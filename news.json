@@ -1,50 +1,320 @@
 {
- "generated": "2026-11-29T17:52:16.042362+00:00",
+ "generated": "2026-11-30T00:17:28.564723+00:00",
  "briefing": [
-  "n5f1d392c4c",
   "n3933843841",
   "nf39e51baad",
+  "nb884208297",
+  "n34ed7f72ad",
   "n1b1e53ec65",
-  "n38701e2916",
-  "nd8fbb88cb4",
-  "n0b2f5367a5",
-  "n18ebcb4821"
+  "n8734485d28",
+  "n80b9cf655c",
+  "n0f5c2c52dd"
  ],
  "ranked": [
   {
-   "id": "n5f1d392c4c",
-   "s": 42.7
-  },
-  {
    "id": "n3933843841",
-   "s": 40.7
+   "s": 39.1
   },
   {
    "id": "nf39e51baad",
-   "s": 39.4
+   "s": 37.8
+  },
+  {
+   "id": "nb884208297",
+   "s": 36.0
+  },
+  {
+   "id": "n34ed7f72ad",
+   "s": 32.9
   },
   {
    "id": "n1b1e53ec65",
-   "s": 32.8
+   "s": 31.2
   },
   {
-   "id": "n38701e2916",
-   "s": 27.0
-  },
-  {
-   "id": "nd8fbb88cb4",
+   "id": "n8734485d28",
    "s": 22.9
   },
   {
-   "id": "n0b2f5367a5",
+   "id": "n80b9cf655c",
    "s": 22.9
   },
   {
-   "id": "n18ebcb4821",
-   "s": 20.3
+   "id": "n0f5c2c52dd",
+   "s": 22.9
   }
  ],
  "items": [
+  {
+   "id": "n7a0812e5fa",
+   "topic": "nfl",
+   "title": "Rhamondre Stevenson matches Patriots record with 4 touchdowns in blowout win over Chargers",
+   "text": "Rhamondre Stevenson is just the third player in Patriots history to record a four-touchdown game, joining Randy Moss and Jonas Gray.",
+   "link": "https://sports.yahoo.com/nfl/breaking-news/article/rhamondre-stevenson-matches-patriots-record-with-4-touchdowns-in-blowout-win-over-chargers-000910932.html",
+   "published": "2026-11-30T00:09:10+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-05T00:09:10+00:00"
+  },
+  {
+   "id": "nef48b1332b",
+   "topic": "nfl",
+   "title": "This is where the Browns sit in the AFC playoff picture at this very moment",
+   "text": "Here is where the Browns stand in the AFC playoff picture at this moment, before Sunday Night Football vs. the Raiders",
+   "link": "https://sports.yahoo.com/nfl/articles/where-browns-sit-afc-playoff-000736484.html",
+   "published": "2026-11-30T00:07:36+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-05T00:07:36+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/96e2b7229cc63b699b1c5df16379dcd4.jpg"
+  },
+  {
+   "id": "n34ed7f72ad",
+   "topic": "welt",
+   "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+   "text": "Nach Auszählung fast aller Stimmen liegt die konservative Volkspartei bei der vorgezogenen Parlamentswahl in Spanien klar vorne. Ministerpräsident Sánchez von der Sozialistischen Arbeiterpartei hat seine Niederlage bereits eingeräumt.",
+   "link": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
+   "published": "2026-11-30T00:04:18+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T00:04:18+00:00",
+   "img": "https://images.tagesschau.de/image/8b2c7d10-fa57-4022-b2f6-4b9e5a47796d/AAABoim3Xzs/AAABnSSvrFg/16x9-big/feijoo-112.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Nach Parlamentswahl - Rechtsruck in Spanien, Sozialist Sánchez räumt Niederlage ein",
+     "link": "https://www.deutschlandfunk.de/rechtsruck-in-spanien-sozialist-s-nchez-raeumt-niederlage-ein-102.html"
+    }
+   ]
+  },
+  {
+   "id": "ne1646e23de",
+   "topic": "politik",
+   "title": "Nach Parlamentswahl - Rechtsruck in Spanien, Sozialist Sánchez räumt Niederlage ein",
+   "text": "In Spanien hat das rechte Lager die vorgezogene Parlamentswahl gewonnen. Der linke Ministerpräsident Sánchez wurde nach achteinhalb Jahren an der Macht abgewählt. Sanchez räumte seine Niederlage bereits ein.",
+   "link": "https://www.deutschlandfunk.de/rechtsruck-in-spanien-sozialist-s-nchez-raeumt-niederlage-ein-102.html",
+   "published": "2026-11-30T00:00:11+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-02T00:00:11+00:00",
+   "img": "https://bilder.deutschlandfunk.de/be/48/71/31/be487131-6819-49ae-a3a2-f3ad55c2af3d/wahl-spanien-stimmabgabe-pp-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+     "link": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n8734485d28",
+   "topic": "politik",
+   "title": "Medienbericht - Bundestagsfraktionen von SPD, Linken und Grünen wollen gegen Ministerpräsidentenwahl in Sachsen-Anhalt demonstrieren",
+   "text": "Die Bundestagsfraktionen von SPD und Linken wollen offenbar geschlossen an einer Demonstration gegen die Ministerpräsidentenwahl in Sachsen-Anhalt teilnehmen. Die \"Bild\"-Zeitung berichtet, dass die 120 SPD-Abgeordneten am 8. Dezember von Berlin mit Bussen nach Magdeburg fahren wollen. Dort ist eine Demonstration gegen …",
+   "link": "https://www.deutschlandfunk.de/bundestagsfraktionen-von-spd-linken-und-gruenen-wollen-gegen-ministerpraesidentenwahl-in-sachsen-anh-108.html",
+   "published": "2026-11-30T00:00:11+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-02T00:00:11+00:00",
+   "img": "https://bilder.deutschlandfunk.de/e6/de/d2/8e/e6ded28e-7c15-428d-96fb-ce33920f5f06/afd-siegmund-sachsen-anhalt-100-1920x1920.jpg"
+  },
+  {
+   "id": "n80b9cf655c",
+   "topic": "politik",
+   "title": "Rentenreform - Union verlangt vom Arbeitsminister Korrekturen am Rentenkonzept",
+   "text": "Beim Thema Rentenreform sind sich die Regierungsparteien Union und SPD weiter nicht einig.",
+   "link": "https://www.deutschlandfunk.de/union-verlangt-vom-arbeitsminister-korrekturen-am-rentenkonzept-108.html",
+   "published": "2026-11-30T00:00:11+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-02T00:00:11+00:00",
+   "img": "https://bilder.deutschlandfunk.de/96/ed/9c/c9/96ed9cc9-39ba-48a6-9f29-d70c1da117e0/rente-renteninformation-100-1920x1920.jpg"
+  },
+  {
+   "id": "nad80b851e4",
+   "topic": "politik",
+   "title": "In eigener Sache - Änderungen beim Deutschlandfunk",
+   "text": "Im Deutschlandfunk-Programm gibt es ab heute einige Änderungen.",
+   "link": "https://www.deutschlandfunk.de/aenderungen-beim-deutschlandfunk-100.html",
+   "published": "2026-11-30T00:00:11+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-02T00:00:11+00:00",
+   "img": "https://bilder.deutschlandfunk.de/a0/6d/e2/9c/a06de29c-de6d-44b3-b7cc-60490a02f5a5/deutschlandfunk-programmreform-100-768x768.jpg"
+  },
+  {
+   "id": "n0f5c2c52dd",
+   "topic": "politik",
+   "title": "Internationaler Strafgerichtshof - Prozess gegen philippinischen Ex-Präsidenten Duterte beginnt",
+   "text": "Vor dem Internationalen Strafgerichtshof in Den Haag beginnt heute der Prozess gegen den früheren philippinischen Präsidenten Duterte.",
+   "link": "https://www.deutschlandfunk.de/prozess-gegen-philippinischen-ex-praesidenten-duterte-beginnt-100.html",
+   "published": "2026-11-30T00:00:11+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-02T00:00:11+00:00",
+   "img": "https://bilder.deutschlandfunk.de/88/14/fb/41/8814fb41-7f70-4fdd-bf3e-0f4125c676c1/prozess-duterte-den-haag-100-1920x1920.jpg"
+  },
+  {
+   "id": "n7e02cd8101",
+   "topic": "politik",
+   "title": "Italien - Merz beim Papst und bei Meloni",
+   "text": "Bundeskanzler Merz wird heute von Papst Leo zu einer Privataudienz empfangen - als erster katholischer Kanzler seit fast 30 Jahren.",
+   "link": "https://www.deutschlandfunk.de/merz-beim-papst-und-bei-meloni-100.html",
+   "published": "2026-11-30T00:00:11+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-02T00:00:11+00:00",
+   "img": "https://bilder.deutschlandfunk.de/9b/3b/62/c3/9b3b62c3-e10c-4f75-888b-7afbf0eda9ed/merz-papst-100-1920x1920.jpg"
+  },
+  {
+   "id": "n7f9e5557bb",
+   "topic": "nfl",
+   "title": "NFL Week 12 grades: Bengals get low mark against struggling Saints, Giants get 'C+' for wild win",
+   "text": "John Harbaugh orchestrated a comeback win, but it wasn't pretty",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-12-grades-giants-colts-bengals-saints/",
+   "published": "2026-11-29T23:53:08+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-04T23:53:08+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/11/29/231aee93-751a-4d94-9dfb-730589c222c2/bengals-burrow.jpg"
+  },
+  {
+   "id": "n51ac8bd057",
+   "topic": "nfl",
+   "title": "NFL Week 12 winners and losers: Giants survive scare to extend NFC East lead, Ravens' wild card hopes crumble",
+   "text": "The Giants' path to the postseason is straightforward, while the Ravens need all kinds of help to join them",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-12-winners-and-losers-giants-survive-nfc-east-lead-ravens-wild-card-crumble/",
+   "published": "2026-11-29T23:37:35+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-04T23:37:35+00:00"
+  },
+  {
+   "id": "nf0b16eeccf",
+   "topic": "welt",
+   "title": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
+   "text": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koaliert.",
+   "link": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
+   "published": "2026-11-29T20:29:30+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-02T20:29:30+00:00",
+   "img": "https://images.tagesschau.de/image/4fbc8467-3437-4ddb-92f6-a95e8131ec91/AAABoijs1V4/AAABnSSvrFg/16x9-big/spanien-feijoo-104.jpg?width=1920"
+  },
+  {
+   "id": "n3f639bc33b",
+   "topic": "politik",
+   "title": "Stichwahl: Neuer Landrat im Schwalm-Eder-Kreis wird Luca Fritsch",
+   "text": "Luca Fritsch hat die Stichwahl um das Landratsamt im Schwalm-Eder-Kreis gewonnen. Der SPD-Kandidat setzte sich mit gut 58 Prozent der Stimmen gegen seine CDU-Konkurrentin Anna-Maria Bischof durch.",
+   "link": "https://www.hessenschau.de/politik/stichwahl-neuer-landrat-im-schwalm-eder-kreis-wird-luca-fritsch-v6,stichwahl-schwalm-eder-100.html",
+   "published": "2026-11-29T20:19:41+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T20:19:41+00:00",
+   "img": "https://www.hessenschau.de/politik/luca-fritsch-100~_t-1795794504707_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "nc420d27335",
+   "topic": "welt",
+   "title": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+   "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
+   "link": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
+   "published": "2026-11-29T19:34:37+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-02T19:34:37+00:00",
+   "img": "https://images.tagesschau.de/image/2828b89e-97a2-4157-8bbf-c055a9e5a665/AAABoibg8ZE/AAABnSSvrFg/16x9-big/musk-338.jpg?width=1920"
+  },
+  {
+   "id": "n78478a8e88",
+   "topic": "ki",
+   "title": "Kryptografie-Experten von Stanford, MIT und Johns Hopkins bereiten gemeinsames Statement vor",
+   "text": "Rund um KI-Labore und Kryptografie verdichten sich Hinweise auf eine große Ankündigung: Die neu formierte Cryptography Incident Review Group – 21 Experten von Stanford, MIT und Johns Hopkins – hat bereits ein erstes Statement angekündigt. Informatiker Scott Aaronson bestätigt konkrete Informationen über einen …",
+   "link": "https://the-decoder.de/kryptografie-experten-von-stanford-mit-und-johns-hopkins-bereiten-gemeinsames-statement-vor/",
+   "published": "2026-11-29T19:01:31+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-06T19:01:31+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/11/math-crypto.png"
+  },
+  {
+   "id": "na6429ea4bd",
+   "topic": "it",
+   "title": "Top 10: Der beste Fitness-Tracker im Test – günstige Pulsuhren ab 30 Euro",
+   "text": "Wer Puls, Schlaf und Schritte erfassen will, benötigt keine teure Sportuhr. Wir zeigen die besten Fitness-Tracker im Test – mit und ohne GPS, schon ab 30 Euro.",
+   "link": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-fitness-tracker-im-test-guenstige-pulsuhren-ab-30-euro/nh3k090?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-11-29T19:00:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-04T19:00:00+00:00"
+  },
+  {
+   "id": "n428fbbeb98",
+   "topic": "politik",
+   "title": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums",
+   "text": "Arbeitsminister Schweitzer ist mit einem Rentenentwurf vorgeprescht - zum Unmut der Union. Um das Konzept gerecht für alle Generationen zu machen, fehlten im SPD-Vorschlag wesentliche Punkte, kritisiert Unionsfraktionschef Frei.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html",
+   "published": "2026-11-29T18:44:09+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-02T18:44:09+00:00",
+   "img": "https://images.tagesschau.de/image/beeec01a-3724-4c6d-9b79-9a3680abfcac/AAABoiiLEf0/AAABnSSvrFg/16x9-big/frei-200.jpg?width=1920"
+  },
+  {
+   "id": "nc0addab455",
+   "topic": "welt",
+   "title": "Schweizer stimmen für Lockerung der Waffenexporte",
+   "text": "Das Schweizer Recht erlaubte den Export von Rüstungsgütern bislang nur unter engen Vorgaben. Das wird sich jetzt ändern. Die Rüstungsindustrie ist erleichtert über den Ausgang der Volksabstimmung. Die Ukraine wird aber nicht profitieren. Von S. Biegger.",
+   "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
+   "published": "2026-11-29T18:19:36+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-02T18:19:36+00:00",
+   "img": "https://images.tagesschau.de/image/94a1fb31-5c0a-4a26-8418-505437cf270b/AAABlZAVztk/AAABnSSvrFg/16x9-big/schweiz-bundeshaus-parlament-100.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Bern - Schweizer stimmen per Volksabstimmung für Lockerung bei Waffenexporten und für weitreichendes Böllerverbot",
+     "link": "https://www.deutschlandfunk.de/schweizer-stimmen-per-volksabstimmung-fuer-lockerung-bei-waffenexporten-und-fuer-weitreichendes-boel-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
+     "link": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n74b25f2794",
+   "topic": "it",
+   "title": "Samsungs erster humanoider Roboter laut Bericht kurz vor Vorstellung",
+   "text": "Wieder einmal soll Samsung zur CES einen neuen Roboter zeigen – diesmal hat sich das Unternehmen besonders viel vorgenommen.",
+   "link": "https://www.heise.de/news/Bericht-Samsung-will-humanoiden-Roboter-auf-der-CES-zeigen-11541880.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-11-29T18:12:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-04T18:12:00+00:00"
+  },
   {
    "id": "n7c5ffcca77",
    "topic": "nfl",
@@ -56,19 +326,6 @@
    "type": "Sportmedium",
    "lang": "en",
    "expires": "2026-12-04T17:50:02+00:00"
-  },
-  {
-   "id": "ndcced3b06f",
-   "topic": "nfl",
-   "title": "2026 Week 12 NFL player props, picks, odds, best bets for Sunday games include Derrick Henry, Trevor Lawrence",
-   "text": "Bet on Week 12 NFL player props at NFL sportsbooks like DraftKings, FanDuel and BetMGM",
-   "link": "https://www.cbssports.com/betting/news/2026-week-12-nfl-player-props-picks-odds-best-bets-for-sunday-games-include-derrick-henry-trevor-lawrence/",
-   "published": "2026-11-29T17:43:43+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-04T17:43:43+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/11/03/cc4033fd-66a9-497f-8085-c4164ad4ae5a/trevor-lawrence-jaguars.jpg"
   },
   {
    "id": "n68debc77ea",
@@ -169,8 +426,8 @@
    "also": [
     {
      "source": "Tagesschau",
-     "title": "Schweizer beschließen per Volksabstimmung Böllerverbot",
-     "link": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html"
+     "title": "Schweizer stimmen für Lockerung der Waffenexporte",
+     "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html"
     },
     {
      "source": "Deutsche Welle",
@@ -189,7 +446,14 @@
    "source": "Deutschlandfunk",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
-   "expires": "2026-12-01T17:38:14+00:00"
+   "expires": "2026-12-01T17:38:14+00:00",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+     "link": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html"
+    }
+   ]
   },
   {
    "id": "n0b2f5367a5",
@@ -202,7 +466,14 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-01T17:38:14+00:00",
-   "img": "https://bilder.deutschlandfunk.de/18/45/02/72/18450272-ddcb-45be-9861-0b0d3e30bace/spanien-wahl-parlamentswahl-madrid-stimmzettel-100-1920x1920.jpg"
+   "img": "https://bilder.deutschlandfunk.de/18/45/02/72/18450272-ddcb-45be-9861-0b0d3e30bace/spanien-wahl-parlamentswahl-madrid-stimmzettel-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+     "link": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html"
+    }
+   ]
   },
   {
    "id": "nca5b01cdd3",
@@ -323,6 +594,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-02T16:08:50+00:00",
+   "img": "https://images.tagesschau.de/image/b86acfe4-1b0f-40af-adcb-9480f3ce83b1/AAABohxXKAY/AAABnSSvrFg/16x9-big/flyer-112.jpg?width=1920",
    "also": [
     {
      "source": "Deutschlandfunk",
@@ -352,7 +624,7 @@
    "id": "nd07ec6a300",
    "topic": "welt",
    "title": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
-   "text": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführenden Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
+   "text": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
    "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
    "published": "2026-11-29T15:44:41+00:00",
    "source": "Tagesschau",
@@ -372,19 +644,6 @@
      "link": "https://www.dw.com/de/ringen-um-regierungsbildung-in-israel-netanjahu-macht-angebot/a-80089649?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
-  },
-  {
-   "id": "n78478a8e88",
-   "topic": "ki",
-   "title": "Kryptografie-Experten von Stanford, MIT und Johns Hopkins bereiten gemeinsames Statement vor",
-   "text": "Rund um KI-Labore und Kryptografie verdichten sich Hinweise auf eine große Ankündigung: Die neu formierte Cryptography Incident Review Group – 21 Experten von Stanford, MIT und Johns Hopkins – hat bereits ein erstes Statement angekündigt. Informatiker Scott Aaronson bestätigt konkrete Informationen über einen …",
-   "link": "https://the-decoder.de/kryptografie-experten-von-stanford-mit-und-johns-hopkins-bereiten-gemeinsames-statement-vor/",
-   "published": "2026-11-29T15:25:31+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-06T15:25:31+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/11/math-crypto.png"
   },
   {
    "id": "n12add67eae",
@@ -426,14 +685,14 @@
    "img": "https://static.dw.com/image/80090252_302.jpg",
    "also": [
     {
+     "source": "Tagesschau",
+     "title": "Schweizer stimmen für Lockerung der Waffenexporte",
+     "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html"
+    },
+    {
      "source": "Deutschlandfunk",
      "title": "Bern - Schweizer stimmen per Volksabstimmung für Lockerung bei Waffenexporten und für weitreichendes Böllerverbot",
      "link": "https://www.deutschlandfunk.de/schweizer-stimmen-per-volksabstimmung-fuer-lockerung-bei-waffenexporten-und-fuer-weitreichendes-boel-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Schweizer beschließen per Volksabstimmung Böllerverbot",
-     "link": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html"
     }
    ]
   },
@@ -602,19 +861,6 @@
    "type": "Wissenschaftsmagazin",
    "lang": "de",
    "expires": "2026-12-13T11:00:00+00:00"
-  },
-  {
-   "id": "nc420d27335",
-   "topic": "welt",
-   "title": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
-   "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
-   "link": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
-   "published": "2026-11-29T10:36:45+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-02T10:36:45+00:00",
-   "img": "https://images.tagesschau.de/image/2828b89e-97a2-4157-8bbf-c055a9e5a665/AAABoibg8ZE/AAABnSSvrFg/16x9-big/musk-338.jpg?width=1920"
   },
   {
    "id": "n8f2a70a943",
@@ -1005,7 +1251,14 @@
    "source": "Deutschlandfunk",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
-   "expires": "2026-11-30T22:43:56+00:00"
+   "expires": "2026-11-30T22:43:56+00:00",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+     "link": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html"
+    }
+   ]
   },
   {
    "id": "n4d5c547715",
@@ -1046,8 +1299,8 @@
    "also": [
     {
      "source": "Tagesschau",
-     "title": "Schweizer beschließen per Volksabstimmung Böllerverbot",
-     "link": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html"
+     "title": "Schweizer stimmen für Lockerung der Waffenexporte",
+     "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html"
     },
     {
      "source": "Deutsche Welle",
@@ -1228,14 +1481,7 @@
    "source": "Deutschlandfunk",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
-   "expires": "2026-11-30T17:29:20+00:00",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Bundesparteitag: BSW gegen Abgrenzung von AfD - mehrere Austritte",
-     "link": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-102.html"
-    }
-   ]
+   "expires": "2026-11-30T17:29:20+00:00"
   },
   {
    "id": "n31eeb78b05",
@@ -1268,14 +1514,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-11-30T17:29:20+00:00",
-   "img": "https://bilder.deutschlandfunk.de/13/16/d9/72/1316d972-5832-49ee-a107-102f42c504b2/renteneintritt-alter-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Kritik aus der Union an Rentenplänen von Arbeitsminister Schweitzer",
-     "link": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-102.html"
-    }
-   ]
+   "img": "https://bilder.deutschlandfunk.de/13/16/d9/72/1316d972-5832-49ee-a107-102f42c504b2/renteneintritt-alter-100-1920x1920.jpg"
   },
   {
    "id": "n89eca46b97",
@@ -1409,14 +1648,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-01T16:10:05+00:00",
-   "img": "https://images.tagesschau.de/image/74b7863c-b6ee-4e9e-a1e6-9f9eb5892ade/AAABoiJ7oco/AAABnSSvrFg/16x9-big/bsw-336.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Dresden - BSW-Parteitag lehnt scharfe Abgrenzung zur AfD ab - 30 Mitglieder erklären Austritt",
-     "link": "https://www.deutschlandfunk.de/bsw-parteitag-lehnt-scharfe-abgrenzung-zur-afd-ab-30-mitglieder-erklaeren-austritt-100.html"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/74b7863c-b6ee-4e9e-a1e6-9f9eb5892ade/AAABoiJ7oco/AAABnSSvrFg/16x9-big/bsw-336.jpg?width=1920"
   },
   {
    "id": "n261a9ba03e",
@@ -1626,225 +1858,6 @@
    "lang": "de",
    "expires": "2026-12-12T13:00:00+00:00",
    "img": "https://static.spektrum.de/fm/912/thumbnails/LESERBILD_Geminid_Meteor_Shower_2025-12-13_Kopie_zuschnitt.jpg.8399983.jpg?f=1280x720"
-  },
-  {
-   "id": "n0a56450a63",
-   "topic": "politik",
-   "title": "Deutschland: Beginn der Ski-Saison - mit Neuschnee und höheren Preisen",
-   "text": "Es ist ausreichend Schnee gefallen, es ist kalt genug und das Wetter spielt auch mit: In Deutschland hat Ski-Saison begonnen - in Bayern, im Sauerland und im Schwarzwald. Wintersportler müssen allerdings wieder tiefer in die Tasche greifen.",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/ski-saison-deutschland-100.html",
-   "published": "2026-11-28T12:48:02+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-01T12:48:02+00:00",
-   "img": "https://images.tagesschau.de/image/9d885923-a824-4a3e-bea4-72254274a27b/AAABoh0M4ZY/AAABnSSvrFg/16x9-big/skifahrer-zugspitze-100.jpg?width=1920"
-  },
-  {
-   "id": "n4284536b4f",
-   "topic": "it",
-   "title": "Pirelli treibt Sensorik voran: Reifen, die mit dem Auto sprechen",
-   "text": "Ein winziger Sensor in der Reifeninnenseite misst Temperatur, Druck und Fahrbahnzustand und funkt die Daten ans Fahrzeug. Die Serienreife rückt näher. ( Auto , Patent )",
-   "link": "https://www.golem.de/news/pirelli-treibt-sensorik-voran-reifen-die-mit-dem-auto-sprechen-2611-215781.html",
-   "published": "2026-11-28T12:23:01+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-03T12:23:01+00:00",
-   "img": "https://www.golem.de/2611/215781-611211-611209_rc.jpg"
-  },
-  {
-   "id": "n3671a2a796",
-   "topic": "politik",
-   "title": "BSW-Chef Fabio de Masi wirbt für Zusammenarbeit mit der AfD",
-   "text": "Das BSW berät in Dresden an diesem Wochenende über seinen künftigen Kurs. Der Streit um den Umgang mit der AfD droht die Partei zu entzweien. BSW-Chef de Masi wirbt für mehr Spielraum bei der Zusammenarbeit.",
-   "link": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-100.html",
-   "published": "2026-11-28T12:20:29+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-01T12:20:29+00:00",
-   "img": "https://images.tagesschau.de/image/79297b0d-b059-419f-8656-f45fa9fb3ff5/AAABoiHay84/AAABnSSvrFg/16x9-big/fabio-de-masi-108.jpg?width=1920"
-  },
-  {
-   "id": "n2a2bbb56c6",
-   "topic": "welt",
-   "title": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
-   "text": "Russland hält die offiziellen Zahlen zu seinen Verlusten im Ukraine-Krieg unter Verschluss. Nun liefert ein Hackerangriff auf die Statistikbehörde Einblicke - und gibt Hinweise auf Hunderttausende getötete russische Soldaten. Von L. Becker.",
-   "link": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
-   "published": "2026-11-28T12:16:17+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-01T12:16:17+00:00",
-   "img": "https://images.tagesschau.de/image/c2a11229-2b74-4907-8d15-0b22a62e7787/AAABnIpmmuk/AAABnSSvrFg/16x9-big/graeber-russland-100.jpg?width=1920"
-  },
-  {
-   "id": "n926d778ccd",
-   "topic": "welt",
-   "title": "14 tote Migranten bei Bootsunglück vor den Kanaren",
-   "text": "Auf den Kanarischen Inseln kommen immer mehr afrikanische Migranten an. Nun erlitt ein Boot vor der Küste von El Hierro offenbar einen Motorschaden. Mindestens 14 Insassen überlebten das Unglück nicht.",
-   "link": "https://www.dw.com/de/14-tote-migranten-bei-bootsunglück-vor-den-kanaren/a-80084267?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-11-28T12:09:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-02T12:09:00+00:00",
-   "img": "https://static.dw.com/image/80084324_302.jpg"
-  },
-  {
-   "id": "nfc470df66e",
-   "topic": "welt",
-   "title": "Rätselraten um UN-Sonderberichterstatterin Albanese",
-   "text": "Costa Rica hatte ihr die Einreise verweigert. Anschließend saß die UN-Sonderberichterstatterin für die Palästinensergebiete, Francesca Albanese, am Flughafen der Hauptstadt San José fest. Unklar ist, wie es weitergeht.",
-   "link": "https://www.dw.com/de/rätselraten-um-un-sonderberichterstatterin-albanese/a-80084232?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-11-28T11:50:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-02T11:50:00+00:00",
-   "img": "https://static.dw.com/image/80084646_302.jpg"
-  },
-  {
-   "id": "n84eeaed799",
-   "topic": "politik",
-   "title": "Kritik aus der Union an Rentenplänen von Arbeitsminister Schweitzer",
-   "text": "Der Vorschlag des Arbeitsministers zur Reform der Rente liegt auf dem Tisch - und der Gegenwind aus der Union ist recht rau. Dem Koalitionspartner stößt auf, dass die \"Rente mit 63\" im Kern erhalten bleibt. Doch nicht nur das.",
-   "link": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-102.html",
-   "published": "2026-11-28T10:11:40+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-01T10:11:40+00:00",
-   "img": "https://images.tagesschau.de/image/0e430599-2cda-4821-8c37-65ff5c608f91/AAABoiCE0T8/AAABnSSvrFg/16x9-big/schweitzer-186.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Sozialpolitik - Union und SPD diskutieren weiter über Rentenreform - Kritik der Arbeitgeber",
-     "link": "https://www.deutschlandfunk.de/union-und-spd-diskutieren-weiter-ueber-rentenreform-kritik-der-arbeitgeber-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n24e8b29dd0",
-   "topic": "welt",
-   "title": "Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
-   "text": "Israel wirft der Hamas im Gazastreifen immer wieder vor, sich als humanitäre Helfer auszugeben. Nun hat das Militär bei einem Angriff zwei Wachleute von Ärzte ohne Grenzen getötet. Die Hilfsorganisation zeigt sich empört.",
-   "link": "https://www.tagesschau.de/ausland/asien/gaza-israel-angriff-hamas-aerzte-ohne-grenzen-100.html",
-   "published": "2026-11-28T09:58:16+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-01T09:58:16+00:00",
-   "img": "https://images.tagesschau.de/image/eb6d0154-0800-4ba0-88c9-109c3942a9ba/AAABoiGKrdA/AAABnSSvrFg/16x9-big/klinik-150.jpg?width=1920"
-  },
-  {
-   "id": "n38f65cce61",
-   "topic": "welt",
-   "title": "Pentagon beschwichtigt nach Bericht über Cyberangriff auf US-Luftwaffe",
-   "text": "Laut Medienberichten haben Cyberkriminelle eine Plattform der US-Luftwaffe gehackt. Das Verteidigungsministerium in Washington bezeichnete die IT-Systeme daraufhin als sicher. Ein Dementi ist das nicht.",
-   "link": "https://www.dw.com/de/pentagon-beschwichtigt-nach-bericht-über-cyberangriff-auf-us-luftwaffe/a-80083610?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-11-28T09:57:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-02T09:57:00+00:00",
-   "img": "https://static.dw.com/image/74585330_302.jpg"
-  },
-  {
-   "id": "ne7652f2eb7",
-   "topic": "welt",
-   "title": "Volksabstimmung: Darf die Schweiz bald einfacher Waffen verkaufen?",
-   "text": "Das Schweizer Recht erlaubt den Export von Rüstungsgütern nur unter engen Vorgaben. Das schwäche die Sicherheit des Landes, meint die Regierung. Sie will das ändern - und lässt die Schweizer am Sonntag darüber abstimmen. Von S. Biegger.",
-   "link": "https://www.tagesschau.de/ausland/europa/schweiz-abstimmung-kriegsmaterialgesetz-100.html",
-   "published": "2026-11-28T09:45:23+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-01T09:45:23+00:00"
-  },
-  {
-   "id": "ne516a77260",
-   "topic": "wissenschaft",
-   "title": "Colibactin: Das Schlüsselmolekül hinter dem Darmkrebs-Anstieg",
-   "text": "Seit Jahren rätseln Fachleute, warum Darmkrebs bei jungen Menschen immer häufiger wird. Nun zeichnet sich ab, dass das Molekül Colibactin der verbindende Faktor sein könnte.",
-   "link": "https://www.spektrum.de/news/warum-darmkrebs-bei-jungen-menschen-zunimmt/2297022",
-   "published": "2026-11-28T09:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-12T09:00:00+00:00"
-  },
-  {
-   "id": "neeb1ea1e36",
-   "topic": "welt",
-   "title": "News kompakt: Tödlicher Angriff auf Gaza-Helfer",
-   "text": "Zwei Männer wurden bei einem israelischen Luftangriff auf eine Klinik im Gazastreifen getötet. Deutschlands Umweltminister plädiert für Umbau des Rheins. Der DW-Nachrichtenüberblick.",
-   "link": "https://www.dw.com/de/news-kompakt-tödlicher-angriff-auf-gaza-helfer/a-80083580?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-11-28T08:32:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-02T08:32:00+00:00",
-   "img": "https://static.dw.com/image/80083695_302.jpg"
-  },
-  {
-   "id": "n68be69f57d",
-   "topic": "politik",
-   "title": "Bundesparteitag in Dresden - BSW-Mitgründer Ernst fordert deutliche Abgrenzung zur AfD und droht mit Austritt",
-   "text": "Der BSW-Mitgründer Ernst hat mit seinem Rückzug aus der Partei gedroht, wenn diese sich nicht deutlich von der AfD abgrenzt. Ernst sagte im Deutschlandfunk, er müsste austreten, wenn der Kurs des BSW nicht eindeutig sei.",
-   "link": "https://www.deutschlandfunk.de/bsw-mitgruender-ernst-fordert-deutliche-abgrenzung-zur-afd-und-droht-mit-austritt-102.html",
-   "published": "2026-11-28T07:37:36+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-11-30T07:37:36+00:00",
-   "img": "https://bilder.deutschlandfunk.de/76/de/e7/8d/76dee78d-ca5e-48e4-baef-9ab0e4646947/bsw-ernst-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Bundesparteitag: BSW gegen Abgrenzung von AfD - mehrere Austritte",
-     "link": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-102.html"
-    }
-   ]
-  },
-  {
-   "id": "nc2f5897f3a",
-   "topic": "politik",
-   "title": "Frankreich - Durchsuchung in Parteizentrale des Rassemblement National",
-   "text": "In Frankreich ist in der Parteizentrale des Rassemblement National das Büro des Wahlprogramm-Koordinators von Präsidentschaftskandidatin Le Pen durchsucht worden. Nach Informationen der Nachrichtenagentur AFP fand die Aktion bereits am 9. November statt. Auch die Wohnung des Mitarbeiters sei durchsucht worden.",
-   "link": "https://www.deutschlandfunk.de/durchsuchung-in-parteizentrale-des-rassemblement-national-100.html",
-   "published": "2026-11-28T07:37:36+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-11-30T07:37:36+00:00",
-   "img": "https://bilder.deutschlandfunk.de/d6/9a/99/aa/d69a99aa-4c80-4710-bd92-f8011d395d10/rassemblement-national-bueroraeume-durchsuchung-ermittlung-wahlkampffinanzierung-100-1920x1920.jpg"
-  },
-  {
-   "id": "n370465a643",
-   "topic": "politik",
-   "title": "Sozialpolitik - Bundesarbeitsminister Schweitzer verteidigt Entwurf für Rentenreform",
-   "text": "Bundesarbeitsminister Schweitzer hat seinen Entwurf für eine Rentenreform verteidigt. Der SPD-Politiker sprach in der ARD von einem tragfähigen Kompromissvorschlag. Auch seien die Gemeinsamkeiten in der schwarz-roten Koalition größer als die Unterschiede. Die Union hatte zuvor zurückhaltend reagiert.",
-   "link": "https://www.deutschlandfunk.de/bundesarbeitsminister-schweitzer-verteidigt-entwurf-fuer-rentenreform-100.html",
-   "published": "2026-11-28T07:37:36+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-11-30T07:37:36+00:00"
-  },
-  {
-   "id": "n3c6d010b3b",
-   "topic": "politik",
-   "title": "Bundesagentur für Arbeit - Nahles: \"Berufseinstieg fällt vielen Jugendlichen offenbar schwer\"",
-   "text": "Die Bundesagentur für Arbeit registriert bei Jugendlichen ein Zögern bei der Entscheidung für einen Berufseinstieg.",
-   "link": "https://www.deutschlandfunk.de/nahles-berufseinstieg-faellt-vielen-jugendlichen-offenbar-schwer-106.html",
-   "published": "2026-11-28T07:37:36+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-11-30T07:37:36+00:00",
-   "img": "https://bilder.deutschlandfunk.de/d9/15/c8/2f/d915c82f-ab41-4675-9325-1fe6dbcef18c/andrea-nahles-100-1920x1920.jpg"
   }
  ]
 }
