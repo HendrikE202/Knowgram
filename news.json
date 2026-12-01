@@ -1,50 +1,635 @@
 {
- "generated": "2026-11-30T13:42:02.655310+00:00",
+ "generated": "2026-12-01T05:47:41.095312+00:00",
  "briefing": [
-  "n3933843841",
-  "nf39e51baad",
-  "nb884208297",
+  "nc03d1cbc1c",
+  "n46440aa29f",
+  "nf0b16eeccf",
   "n34ed7f72ad",
-  "n93f8bfdaf2",
-  "n64f2f13893",
-  "n8734485d28",
-  "n80b9cf655c"
+  "n1b1e53ec65",
+  "n0590412c71",
+  "nf558da1058",
+  "n8c51c1dd89"
  ],
  "ranked": [
   {
-   "id": "n3933843841",
-   "s": 37.0
+   "id": "nc03d1cbc1c",
+   "s": 30.0
   },
   {
-   "id": "nf39e51baad",
-   "s": 37.0
+   "id": "n46440aa29f",
+   "s": 27.6
   },
   {
-   "id": "nb884208297",
-   "s": 32.6
+   "id": "nf0b16eeccf",
+   "s": 27.0
   },
   {
    "id": "n34ed7f72ad",
-   "s": 29.6
+   "s": 27.0
   },
   {
-   "id": "n93f8bfdaf2",
-   "s": 27.9
+   "id": "n1b1e53ec65",
+   "s": 27.0
   },
   {
-   "id": "n64f2f13893",
-   "s": 23.0
+   "id": "n0590412c71",
+   "s": 22.9
   },
   {
-   "id": "n8734485d28",
-   "s": 19.6
+   "id": "nf558da1058",
+   "s": 22.9
   },
   {
-   "id": "n80b9cf655c",
-   "s": 19.6
+   "id": "n8c51c1dd89",
+   "s": 22.9
   }
  ],
  "items": [
+  {
+   "id": "nf04d7976f7",
+   "topic": "nfl",
+   "title": "NFL Playoff Picture Week 13: Pats, Rams re-enter playoff field while Browns, Packers drop out",
+   "text": "Both the AFC and NFC playoff fields saw a significant shakeup after an eventual Thanksgiving week.",
+   "link": "https://sports.yahoo.com/nfl/article/nfl-playoff-picture-week-13-pats-rams-re-enter-playoff-field-while-browns-packers-drop-out-053334835.html",
+   "published": "2026-12-01T05:33:34+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-06T05:33:34+00:00",
+   "img": "https://d29szjachogqwa.cloudfront.net/images/2026-12/6081c80d-890d-4289-ad12-eae6b6e39c91"
+  },
+  {
+   "id": "n2f25a31a14",
+   "topic": "politik",
+   "title": "Hessen am Morgen: Die Nachrichten im Ticker vom 01.12.2026",
+   "text": "Jetzt live: Was in der Nacht passiert ist, was heute wichtig wird - und alles, was Hessen bewegt. Wir starten mit Ihnen in den Dienstag.",
+   "link": "https://www.hessenschau.de/hessen-am-morgen/schwerverletzter-bei-strassenbahn-unfall-in-frankfurt--hessen-am-morgen-die-nachrichten-im-ticker-vom-01122026,hessen-am-morgen-dienstag-1106.html",
+   "published": "2026-12-01T05:18:01+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-05T05:18:01+00:00",
+   "img": "https://www.hessenschau.de/panorama/strassenbahn-unfall-108~_t-1796102144950_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "n0590412c71",
+   "topic": "politik",
+   "title": "Vor Innenministerkonferenz - SPD-Ressortchefs fordern Prüfung von AfD-Verbotsverfahren",
+   "text": "Vor der morgen beginnenden Innenministerkonferenz haben sich mehrere Vertreter der SPD dafür ausgesprochen, dass bei dem Treffen Maßnahmen zur Vorbereitung eines AfD-Verbotsverfahrens ergriffen werden.",
+   "link": "https://www.deutschlandfunk.de/spd-ressortchefs-fordern-pruefung-von-afd-verbotsverfahren-100.html",
+   "published": "2026-12-01T05:15:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T05:15:53+00:00",
+   "img": "https://bilder.deutschlandfunk.de/6c/a7/bb/08/6ca7bb08-117f-49aa-9fca-7af22d1ecb78/afd-hackerangriff-100-1920x1920.jpg"
+  },
+  {
+   "id": "na12db9f66e",
+   "topic": "politik",
+   "title": "Spionage-Affäre - US-Abgeordnete befragen heute Nvidia-Chef Huang",
+   "text": "In der Spionage-Affäre beim US-Chiphersteller Nvidia befragen Kongressabgeordnete heute den Unternehmenschef Huang.",
+   "link": "https://www.deutschlandfunk.de/us-abgeordnete-befragen-heute-nvidia-chef-huang-100.html",
+   "published": "2026-12-01T05:15:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T05:15:53+00:00",
+   "img": "https://bilder.deutschlandfunk.de/53/7e/41/0a/537e410a-1610-4276-8f5f-040f1a9babdf/nividia-jensen-huang-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
+     "link": "https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html"
+    }
+   ]
+  },
+  {
+   "id": "nf558da1058",
+   "topic": "politik",
+   "title": "Welthandel - US-Regierung warnt vor höheren Risiken im China-Geschäft",
+   "text": "Die US-Regierung hat amerikanische Unternehmen vor wachsenden Risiken im Geschäft mit China gewarnt.",
+   "link": "https://www.deutschlandfunk.de/us-regierung-warnt-vor-hoeheren-risiken-im-china-geschaeft-100.html",
+   "published": "2026-12-01T05:15:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T05:15:53+00:00",
+   "img": "https://bilder.deutschlandfunk.de/ae/ee/0c/47/aeee0c47-df2b-4058-a82d-f63f6d5e7676/china-container-schiff-handel-export-wirtschaft-100-1920x1920.jpg"
+  },
+  {
+   "id": "n2a7b28ed29",
+   "topic": "politik",
+   "title": "Welt-Aids-Tag - Umfrage: Zwei Drittel der Erwachsenen in Deutschland haben noch nie HIV-Test gemacht",
+   "text": "Knapp zwei Drittel der Erwachsenen in Deutschland haben sich noch nie auf HIV testen lassen.",
+   "link": "https://www.deutschlandfunk.de/umfrage-zwei-drittel-der-erwachsenen-in-deutschland-haben-noch-nie-hiv-test-gemacht-100.html",
+   "published": "2026-12-01T05:15:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T05:15:53+00:00",
+   "img": "https://bilder.deutschlandfunk.de/FI/LE/_7/6f/FILE_76f50a152707089ef0515e2c6e92cc11/000-1gc340-jpg-100-768x768.jpg"
+  },
+  {
+   "id": "n8c51c1dd89",
+   "topic": "politik",
+   "title": "Schwarz-Rote Koalition - Heute Abend weitere Gespräche über Energiepolitik",
+   "text": "Fachpolitiker von CDU und CSU wollen heute Abend noch einmal über die geplanten Reformen der Koalition in der Energiepolitik beraten.",
+   "link": "https://www.deutschlandfunk.de/heute-abend-weitere-gespraeche-ueber-energiepolitik-100.html",
+   "published": "2026-12-01T05:15:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T05:15:53+00:00",
+   "img": "https://bilder.deutschlandfunk.de/41/00/e2/ac/4100e2ac-916f-4627-a70e-b4d8c4e1c9d7/solaranlage-dach-100-1920x1920.jpg"
+  },
+  {
+   "id": "na5657e6af0",
+   "topic": "politik",
+   "title": "Bundesregierung - Abendliche Verhandlungen im Kanzleramt über Rentenreform - Stillschweigen",
+   "text": "Führende Vertreter der schwarz-roten Koalition haben am Abend im Kanzleramt versucht, Kompromisslinien im Streit um die Rentenreform auszuloten.",
+   "link": "https://www.deutschlandfunk.de/abendliche-verhandlungen-im-kanzleramt-ueber-rentenreform-stillschweigen-100.html",
+   "published": "2026-12-01T05:15:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T05:15:53+00:00",
+   "img": "https://bilder.deutschlandfunk.de/16/92/f8/1a/1692f81a-66ff-45a7-b720-fc146c527edd/koalitionsausschuss-120-1920x1920.jpg"
+  },
+  {
+   "id": "n4420f10e5f",
+   "topic": "it",
+   "title": "Dienstag:Fahrkarten-Apps offline, Rolle rückwärts bei KI-Training",
+   "text": "Probleme bei Fahrkarten-Apps + Google rudert bei KI-Training zurück + Plan für europäische Herstellung + EU gegen US-Zwangsmaßnahmen + KI und Kryptografie",
+   "link": "https://www.heise.de/news/Dienstag-Fahrkarten-Apps-offline-Rolle-rueckwaerts-bei-KI-Training-11543690.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-01T05:15:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-06T05:15:00+00:00"
+  },
+  {
+   "id": "ncb95a498df",
+   "topic": "welt",
+   "title": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
+   "text": "Wieder hat das US-Militär ein Schnellboot in der Karibik angegriffen. Dabei sollen sechs Menschen getötet worden sein. Laut US-Angaben soll es sich um Drogenschmuggler gehandelt haben.",
+   "link": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html",
+   "published": "2026-12-01T05:06:01+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-04T05:06:01+00:00",
+   "img": "https://images.tagesschau.de/image/ff264226-c7dc-4c4f-b2f4-54e49dc6bf46/AAABoi-TDNs/AAABnSSvrFg/16x9-big/angriff-boot-karibik-100.jpg?width=1920"
+  },
+  {
+   "id": "n1ba17b3efd",
+   "topic": "it",
+   "title": "3D-NAND-Flash-Chips mit Penta-Level-Cells und 320 GByte oder mehr als 500 Lagen",
+   "text": "Samsung und Solidigm kündigen Flash-Speicherchips mit besonders hohen Kapazitäten an. Samsung schafft mehr als 500 Lagen, Solidigm 32 Zustände pro Zelle.",
+   "link": "https://www.heise.de/news/3D-NAND-Flash-Chips-mit-Penta-Level-Cells-und-320-GByte-oder-mehr-als-500-Lagen-11543531.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-01T05:04:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-06T05:04:00+00:00"
+  },
+  {
+   "id": "n2e63730e6d",
+   "topic": "nfl",
+   "title": "Where the Saints stand right now in the NFC South and playoff picture",
+   "text": "The battle for the NFC South continues in Week 12.",
+   "link": "https://sports.yahoo.com/nfl/articles/where-saints-stand-now-nfc-050142264.html",
+   "published": "2026-12-01T05:01:42+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-06T05:01:42+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/9624473dc498c7d1931e9fa3d9fc4d70.jpg"
+  },
+  {
+   "id": "nb32beda860",
+   "topic": "nfl",
+   "title": "2027 NFL Draft order: Full list of first-round picks, team needs after Week 12",
+   "text": "Tennessee leads a three-way race with the Chargers and Dolphins for the No. 1 overall pick, while the Jets control three selections in the top 12",
+   "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-team-needs-after-week-12/",
+   "published": "2026-12-01T04:39:13+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-06T04:39:13+00:00"
+  },
+  {
+   "id": "n7f9e5557bb",
+   "topic": "nfl",
+   "title": "NFL Week 12 grades: Buccaneers fail in NFC South showdown, 49ers earn high marks for stunning comeback",
+   "text": "John Harbaugh orchestrated a comeback win, but it wasn't pretty for the Giants",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-12-grades-giants-colts-bengals-saints/",
+   "published": "2026-12-01T04:27:55+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-06T04:27:55+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/11/29/231aee93-751a-4d94-9dfb-730589c222c2/bengals-burrow.jpg"
+  },
+  {
+   "id": "nde2e5d11be",
+   "topic": "welt",
+   "title": "Vereinte Nationen: Rennen um Guterres-Nachfolge weiter offen",
+   "text": "Wer folgt auf Guterres als UN-Generalsekretär? Auch nach der zehnten Probeabstimmung gibt es kein Ergebnis. Obwohl die Zeit rennt. Guterres verlässt den Posten bei den Vereinten Nationen zum Ende des Jahres. Von Giselle Ucar.",
+   "link": "https://www.tagesschau.de/ausland/amerika/kaum-bewegung-nachfolge-guterres-vereinte-nationen-100.html",
+   "published": "2026-12-01T04:18:58+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-04T04:18:58+00:00",
+   "img": "https://images.tagesschau.de/image/ad9988d4-b909-4047-8d4e-6c8a138cc1da/AAABoi-D3e4/AAABnSSvrFg/16x9-big/antonio-guterres-134.jpg?width=1920"
+  },
+  {
+   "id": "n46440aa29f",
+   "topic": "welt",
+   "title": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
+   "text": "Nach turbulenten Wochen muss Nvidia-Chef Huang in dieser Woche gleich zweimal vor dem US-Kongress aussagen. Es geht um KI-Technik, die illegal nach China gekommen sein könnte - und was der US-Konzern davon wusste. Von Anne Schneider.",
+   "link": "https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html",
+   "published": "2026-12-01T04:11:28+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-04T04:11:28+00:00",
+   "img": "https://images.tagesschau.de/image/427ba347-9971-42c5-b988-2e7d573ee1df/AAABoi-0iUA/AAABnSSvrFg/16x9-big/jensen-huang-112.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Spionage-Affäre - US-Abgeordnete befragen heute Nvidia-Chef Huang",
+     "link": "https://www.deutschlandfunk.de/us-abgeordnete-befragen-heute-nvidia-chef-huang-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n390b0372ce",
+   "topic": "welt",
+   "title": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
+   "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. Beckmann.",
+   "link": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
+   "published": "2026-12-01T04:09:12+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-04T04:09:12+00:00",
+   "img": "https://images.tagesschau.de/image/a596e3e6-0981-4e11-9480-7b8588c9bb75/AAABoi_K1jQ/AAABnSSvrFg/16x9-big/grenze-narva-100.jpg?width=1920"
+  },
+  {
+   "id": "ncc3d08bbe0",
+   "topic": "welt",
+   "title": "US-Gericht stoppt Militärhinrichtung von Attentäter vorerst",
+   "text": "US-Verteidigungsminister Hegseth wollte die Hinrichtung des Attentäters Hasan live übertragen - er hatte 2009 auf einem Militärstützpunkt 13 Menschen getötet. Jetzt hat ein Gericht den Vollzug der Todesstrafe vorerst gestoppt.",
+   "link": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html",
+   "published": "2026-12-01T03:54:28+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-04T03:54:28+00:00",
+   "img": "https://images.tagesschau.de/image/6820f849-e75c-4b5d-a326-c2e9739eeddd/AAABojATlA4/AAABnSSvrFg/16x9-big/nidal-hasan-106.jpg?width=1920"
+  },
+  {
+   "id": "nf449d07c33",
+   "topic": "politik",
+   "title": "Schweigen nach Rentengesprächen im Kanzleramt",
+   "text": "Die schwarz-rote Koalition ringt weiter um eine Lösung im Rentenstreit - auch nach Beratungen im Kanzleramt gibt es keinen neuen Stand. Die Fraktionschefs von Union und SPD fordern Kompromissfähigkeit.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html",
+   "published": "2026-12-01T01:29:49+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-04T01:29:49+00:00",
+   "img": "https://images.tagesschau.de/image/7f39a980-ee67-4f4e-bd12-29fd9bb1099d/AAABoi8EmDo/AAABnSSvrFg/16x9-big/kanzleramt-334.jpg?width=1920"
+  },
+  {
+   "id": "n1711f94f7f",
+   "topic": "politik",
+   "title": "Die Rente wird zu einer Frage des Vertrauens",
+   "text": "Im Rentenstreit vertrauen sich die Koalitionspartner kaum noch - nicht mal auf Zahlen können sie sich einigen. Arbeitsminister Schweitzer hatte einen Kompromiss vorgeschlagen, doch damit für Ärger gesorgt. Von J.-P. Bartels.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
+   "published": "2026-12-01T01:21:55+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-04T01:21:55+00:00",
+   "img": "https://images.tagesschau.de/image/a104b86b-4586-46b8-a009-7338694b70a2/AAABoi1UYAA/AAABnSSvrFg/16x9-big/schweitzer-192.jpg?width=1920"
+  },
+  {
+   "id": "nde5d5e3c97",
+   "topic": "it",
+   "title": "Connect-Netztest 2027: Viel Lob für alle - und ein zu schöner Einstieg für 1&1",
+   "text": "Im jährlichen Mobilfunk-Netztest von Connect und Umlaut gewinnen wieder alle: Die Telekom holt den 16. Sieg in Folge und 1&1 erhält ein sehr gut. ( Studien , Long Term Evolution )",
+   "link": "https://www.golem.de/news/connect-netztest-2027-viel-lob-fuer-alle-und-ein-zu-schoener-einstieg-fuer-1-1-2612-215825.html",
+   "published": "2026-11-30T23:01:01+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-05T23:01:01+00:00",
+   "img": "https://www.golem.de/2612/215825-611428-611426_rc.jpg"
+  },
+  {
+   "id": "n43b4a5cd2c",
+   "topic": "it",
+   "title": "Hinweise auf Cyberattacke: Deutschlandticket-App und weitere noch offline",
+   "text": "Seit Donnerstag zeigen viele Fahrkarten-Apps, auch für das Deutschlandticket, die Fahrkarten nicht richtig an. Grund dürfte eine Cyberattacke sein.",
+   "link": "https://www.heise.de/news/Hinweise-auf-Cyberattacke-Deutschlandticket-App-und-weitere-noch-offline-11543495.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-11-30T21:24:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-05T21:24:00+00:00"
+  },
+  {
+   "id": "n204aa4ef71",
+   "topic": "wirtschaft",
+   "title": "Wirtschaft vor acht vom 30.11.2026",
+   "text": "Wirtschaft vor acht vom 30.11.2026",
+   "link": "https://www.tagesschau.de/video/video-1692882.html",
+   "published": "2026-11-30T20:19:42+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T20:19:42+00:00",
+   "img": "https://images.tagesschau.de/image/290fb03e-de84-46c1-bd6a-6bf7a560a842/AAABoi4cszA/AAABnSSvrFg/16x9-big/sendungsbild-1835662.jpg?width=1920"
+  },
+  {
+   "id": "n779c68fb62",
+   "topic": "welt",
+   "title": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
+   "text": "Die Abtreibungsgesetze in Polen zählen zu den strengsten in Europa. Die Tusk-Regierung hatte zuletzt eine Lockerung durch das Parlament gebracht. Doch Präsident Nawrocki legte sein Veto gegen die Liberalisierung ein.",
+   "link": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
+   "published": "2026-11-30T20:15:22+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T20:15:22+00:00",
+   "img": "https://images.tagesschau.de/image/b0691a50-7dcd-4774-8248-3e071ed8893e/AAABoi2hl08/AAABnSSvrFg/16x9-big/nawrocki-142.jpg?width=1920"
+  },
+  {
+   "id": "n9f864a9e5c",
+   "topic": "ki",
+   "title": "SpaceXSI vereint Cursor und bisherige KI-Coding-Tools unter der neuen Marke Grok Build",
+   "text": "SpaceXSI vereint Cursor und seine bisherigen KI-Coding-Tools unter der neuen Marke Grok Build. Die Desktop-App bekommt ein komplett neu geschriebenes Agents-Window, Multiplayer-Projekte und Computer-Use. Nach der Übernahme im Sommer verschwindet das einst gehypte KI-Coding-Start-up also endgültig in Musks …",
+   "link": "https://the-decoder.de/spacexsi-vereint-cursor-und-bisherige-ki-coding-tools-unter-der-neuen-marke-grok-build/",
+   "published": "2026-11-30T19:49:35+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-07T19:49:35+00:00"
+  },
+  {
+   "id": "n08622c13a4",
+   "topic": "ki",
+   "title": "OpenAI will lieber keine Superintelligenz als eine, die der Menschheit die Kontrolle nimmt",
+   "text": "OpenAI will der Superintelligenz veränderbare Obergrenzen setzen und jeden Fähigkeitssprung an einen Sicherheitsnachweis knüpfen. CEO Sam Altman und Mitgründer Greg Brockman schreiben: Lieber keine Superintelligenz als eine, die der Menschheit die Kontrolle nimmt. Der Vorstoß folgt nur Stunden nach einem ähnlichen …",
+   "link": "https://the-decoder.de/openai-will-lieber-keine-superintelligenz-als-eine-die-der-menschheit-die-kontrolle-nimmt/",
+   "published": "2026-11-30T19:24:08+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-07T19:24:08+00:00"
+  },
+  {
+   "id": "n417a3528b1",
+   "topic": "ki",
+   "title": "Claude soll laut Kryptografie-Forscher eigenständig Schwachstelle in gitterbasierten Verschlüsselungsverfahren entdeckt haben",
+   "text": "Anthropics Claude soll laut Kryptografie-Forscher Nadim Kobeissi eigenständig eine Schwachstelle in gitterbasierter Post-Quanten-Kryptografie entdeckt haben, betroffen sind ML-KEM, Falcon und ML-DSA. Aktuelle Verschlüsselung im Netz bleibt vorerst sicher, da das Ergebnis nur Quantencomputer betrifft. Der Artikel …",
+   "link": "https://the-decoder.de/claude-soll-laut-kryptografie-forscher-eigenstaendig-schwachstelle-in-gitterbasierten-verschluesselungsverfahren-entdeckt-haben/",
+   "published": "2026-11-30T18:59:31+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-07T18:59:31+00:00"
+  },
+  {
+   "id": "n2bf7ca7a6e",
+   "topic": "politik",
+   "title": "Innenstadt von Trier: Stundenlange Gefährdungslage - Gesuchter festgenommen",
+   "text": "Die Gefahr in der Trierer Innenstadt ist vorüber: Nachdem über mehrere Stunden vor einer Bedrohung gewarnt wurde, hat die Polizei den Gesuchten nun festgenommen. Es handelt sich um einen 22-jährigen Studenten aus Jordanien.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-102.html",
+   "published": "2026-11-30T18:57:56+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T18:57:56+00:00",
+   "img": "https://images.tagesschau.de/image/750f6015-0f3a-4f6f-a737-d6c1f8db5b55/AAABoi1Wr4U/AAABnSSvrFg/16x9-big/polizei-trier-104.jpg?width=1920"
+  },
+  {
+   "id": "nc03d1cbc1c",
+   "topic": "welt",
+   "title": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+   "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna Giordano.",
+   "link": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
+   "published": "2026-11-30T17:48:59+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T17:48:59+00:00",
+   "img": "https://images.tagesschau.de/image/891f9ad2-0b41-44a9-a1a8-8bc17c5f30e5/AAABoi2TBd8/AAABnSSvrFg/16x9-big/merz-meloni-124.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Italien - Merz beim Papst und bei Meloni",
+     "link": "https://www.deutschlandfunk.de/merz-beim-papst-und-bei-meloni-100.html"
+    }
+   ]
+  },
+  {
+   "id": "nbab62bcc28",
+   "topic": "welt",
+   "title": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
+   "text": "Mehr als 50 Mal wurden die beiden wichtigsten verbliebenen Kraftwerke in Kiew dieses Jahr von Russland angegriffen. Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen? Von Tobias Dammers.",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html",
+   "published": "2026-11-30T17:37:32+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T17:37:32+00:00",
+   "img": "https://images.tagesschau.de/image/1d1f22dd-02c5-4870-89ee-1e76283bf7f5/AAABoi2Iic0/AAABnSSvrFg/16x9-big/zerstoerung-kraftwerk-ukraine-102.jpg?width=1920"
+  },
+  {
+   "id": "n4c198d40ef",
+   "topic": "it",
+   "title": "Einigung auf Energiepaket: Solarausbau wird doch nicht ausgebremst",
+   "text": "Union und SPD haben sich im Streit um die Energiepolitik geeinigt. Das betrifft die Solarförderung kleiner und den Netzanschluss großer Anlagen. ( Energiewende , Solarenergie )",
+   "link": "https://www.golem.de/news/einigung-auf-energiepaket-solarausbau-wird-doch-nicht-ausgebremst-2611-215834.html",
+   "published": "2026-11-30T17:33:01+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-05T17:33:01+00:00",
+   "img": "https://www.golem.de/2611/215834-611461-611459_rc.jpg"
+  },
+  {
+   "id": "n7072d7f252",
+   "topic": "politik",
+   "title": "Warum der Bund für Corona-Impfschäden haftet",
+   "text": "Vor rund einem Jahr entschied der Bundesgerichtshof: Wenn Ärzte während der Pandemie Fehler bei der Corona-Impfung gemacht haben, haftet der Staat. Doch wer genau? Der Bund oder die Länder? Darüber hat der BGH heute entschieden. Von Anne Stein.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/bgh-impfschaeden-haftung-100.html",
+   "published": "2026-11-30T17:23:05+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T17:23:05+00:00",
+   "img": "https://images.tagesschau.de/image/6a18af83-e48c-4699-839d-75655d1eff15/AAABnkpc0Zw/AAABnSSvrFg/16x9-big/bgh-schild-100.jpg?width=1920"
+  },
+  {
+   "id": "ne3937ffad5",
+   "topic": "wissenschaft",
+   "title": "Rettung für Pumas: Weltgrößte Wildbrücke wird eröffnet",
+   "text": "Es ist ein Projekt der Superlative: Bei Los Angeles wird eine gigantische Wildbrücke eröffnet. Sie soll vor allem Pumas helfen, eine zehnspurige Autobahn zu queren.",
+   "link": "https://www.spektrum.de/news/rettung-fuer-pumas-weltgroesste-wildbruecke-wird-eroeffnet/2356650",
+   "published": "2026-11-30T17:18:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-14T17:18:00+00:00"
+  },
+  {
+   "id": "n1d37383347",
+   "topic": "wirtschaft",
+   "title": "Marktbericht: DAX kann Plus nicht halten",
+   "text": "Mit einem ruhigen Handelstag verabschiedet sich der DAX von einem spektakulären Börsenmonat. Trotz einer weiter sinkenden Inflation driftete der Leitindex leicht ins Minus.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
+   "published": "2026-11-30T17:08:36+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T17:08:36+00:00",
+   "img": "https://images.tagesschau.de/image/e145c37b-87b2-48ab-b778-e196f4c6e293/AAABocSDuHQ/AAABnSSvrFg/16x9-big/boerse-556.jpg?width=1920"
+  },
+  {
+   "id": "n93f8bfdaf2",
+   "topic": "politik",
+   "title": "Innenstadt von Trier: Stundenlange Gefährdungslage - Gesuchter festgenommen",
+   "text": "Der Weihnachtsmarkt in Trier ist geräumt worden. Die Polizei empfiehlt, die Innenstadt und größere Menschenansammlungen vorerst zu meiden. Nach SWR-Informationen wird ein 22-Jähriger gesucht, von dem eine Gefährdung ausgehen könnte.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-100.html",
+   "published": "2026-11-30T16:22:52+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T16:22:52+00:00",
+   "img": "https://images.tagesschau.de/image/09351175-f295-48b5-a9b5-cd5110fb096e/AAABoix8Qpg/AAABnSSvrFg/16x9-big/polizei-trier-100.jpg?width=1920"
+  },
+  {
+   "id": "nd449a45e3b",
+   "topic": "wirtschaft",
+   "title": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?",
+   "text": "Nvidia und andere Tech-Konzerne haben ein gigantisches Geflecht finanzieller Abhängigkeiten geschaffen. Ökonomen warnen vor Parallelen zur Dotcom-Blase - und vor einem gefährlichen Dominoeffekt. Von Angela Göpfert.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html",
+   "published": "2026-11-30T16:18:03+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T16:18:03+00:00",
+   "img": "https://images.tagesschau.de/image/323e8cf3-a96c-4c53-9c6f-581dc968ec0d/AAABoh61cBA/AAABnSSvrFg/16x9-big/messebesucher-leuchtdisplay-102.jpg?width=1920"
+  },
+  {
+   "id": "n788f1e10ff",
+   "topic": "wissenschaft",
+   "title": "Geheime Durchbrüche der KI-Firmen: KI könnte die Sicherheit des Internets bedrohen",
+   "text": "Geheime Forschungsergebnisse versetzen Kryptografen weltweit in Alarmbereitschaft. Zwar ist noch keine Verschlüsselung nachweislich durch KI gebrochen, doch die Gefahr ist real.",
+   "link": "https://www.spektrum.de/news/verschluesselungen-ki-bedroht-die-sicherheit-des-internets/2356682",
+   "published": "2026-11-30T16:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-14T16:00:00+00:00"
+  },
+  {
+   "id": "nd61a10f239",
+   "topic": "welt",
+   "title": "BSW und FDP lassen die AfD-Brandmauer weiter bröckeln - auch die CDU hat sie teilweise schon eingerissen",
+   "text": "Das BSW hatte nie Berührungsängste mit der AfD, nun erklärt auch die FDP die Brandmauer für gescheitert. Was bedeutet dieser Kurswechsel für die Politik in Deutschland?",
+   "link": "https://www.dw.com/de/bsw-und-fdp-lassen-die-afd-brandmauer-weiter-bröckeln-auch-die-cdu-hat-sie-teilweise-schon-eingerissen/a-80098234?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-11-30T15:59:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-04T15:59:00+00:00",
+   "img": "https://static.dw.com/image/71487277_302.jpg"
+  },
+  {
+   "id": "nd812eba605",
+   "topic": "wissenschaft",
+   "title": "Lichtverschmutzung: Künstliche Beleuchtung verändert Genaktivität von Fledermäusen",
+   "text": "Lichtverschmutzung beeinträchtigt das Verhalten von Fledermäusen. Dabei stresst sie die nachtaktiven Tiere nicht nur, sondern beeinflusst sogar die Aktivität ihrer Gene.",
+   "link": "https://www.spektrum.de/news/lichtverschmutzung-kunstlicht-veraendert-gene-von-fledermaeusen/2356683",
+   "published": "2026-11-30T15:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-14T15:00:00+00:00",
+   "img": "https://static.spektrum.de/fm/912/thumbnails/DSC_8800_LHB_Wodchester_photo_credit_Daniel_Whitby.jpg.8430258.jpg?f=1280x720"
+  },
+  {
+   "id": "nc06ee52329",
+   "topic": "politik",
+   "title": "Mit Motivation zu guten Leistungen",
+   "text": "Angela Schneider begeistert als Bio- und Chemie-Lehrerin am Heinrich-Heine-Gymnasium ihre Schüler für Naturwissenschaften. Sie wurde von ihnen nun für den deutschen Lehrkräftepreis nominiert. Von Teresa Peters.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/lehrkraefte-preis-schule-motivation-100.html",
+   "published": "2026-11-30T14:55:31+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T14:55:31+00:00",
+   "img": "https://images.tagesschau.de/image/80cddf46-4d29-4085-a8ea-31bf437c0819/AAABoiz0MxY/AAABnSSvrFg/16x9-big/lehrkraeftepreis-148.jpg?width=1920"
+  },
+  {
+   "id": "n1e4e6784ae",
+   "topic": "wirtschaft",
+   "title": "Preise und Steuern steigen - der Frust auch",
+   "text": "Die sehr hohen Inflationsraten scheinen erstmal vorbei. Dennoch ist die Teuerung immer noch da - und bleibt auf erhöhtem Niveau. Das stellt immer mehr Menschen vor ernsthafte Probleme. Von Axel John.",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/preisentwicklung-inflation-102.html",
+   "published": "2026-11-30T14:27:44+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T14:27:44+00:00",
+   "img": "https://images.tagesschau.de/image/9aba8fb8-65e9-42db-83b6-22fba4ba10e4/AAABoekEAaI/AAABnSSvrFg/16x9-big/inflation-312.jpg?width=1920"
+  },
+  {
+   "id": "n1c3ed7f661",
+   "topic": "wirtschaft",
+   "title": "Deutsche Inflationsrate sinkt im November auf 2,6 Prozent",
+   "text": "Die Inflationsrate in Deutschland ist auch im zweiten Monat des Tankrabatts gesunken. Im November lagen die Verbraucherpreise um 2,6 Prozent über dem Niveau des Vorjahresmonats - nach 2,8 Prozent im Oktober.",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html",
+   "published": "2026-11-30T14:27:43+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T14:27:43+00:00",
+   "img": "https://images.tagesschau.de/image/24bfeca8-b298-4bfb-943c-5c2640022ab9/AAABocnOXI4/AAABnSSvrFg/16x9-big/tanken-300.jpg?width=1920"
+  },
+  {
+   "id": "n1810d10f62",
+   "topic": "welt",
+   "title": "HIV in Afrika: Machen US-Kürzungen Jahrzehnte des Fortschritts zunichte?",
+   "text": "Zum Welt-Aids-Tag am 1. Dezember wächst die Sorge um Afrikas HIV-Versorgung: US-Kürzungen lassen Präventionsangebote und Tests einbrechen. Können afrikanische Staaten die Finanzierungslücke schließen?",
+   "link": "https://www.dw.com/de/hiv-in-afrika-machen-us-kürzungen-jahrzehnte-des-fortschritts-zunichte/a-80074366?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-11-30T14:01:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-04T14:01:00+00:00",
+   "img": "https://static.dw.com/image/77095854_302.jpg"
+  },
+  {
+   "id": "n44b639ef7e",
+   "topic": "wirtschaft",
+   "title": "ICE von Berlin nach Paris fährt ab Mitte Dezember wieder",
+   "text": "Die direkte Zugverbindung zwischen Berlin und Paris kommt zurück. Ab dem 13. Dezember fährt wieder täglich ein ICE ohne Umstieg von Berlin in die französische Hauptstadt.",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html",
+   "published": "2026-11-30T13:43:37+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-03T13:43:37+00:00",
+   "img": "https://images.tagesschau.de/image/bd3d4b2d-8459-457a-9044-f004f19a887f/AAABk9UwQIg/AAABnSSvrFg/16x9-big/ice-berlin-paris-104.jpg?width=1920"
+  },
   {
    "id": "ne84b116470",
    "topic": "ki",
@@ -81,14 +666,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-02T13:37:34+00:00",
-   "img": "https://bilder.deutschlandfunk.de/f3/35/f0/12/f335f012-f762-45a4-bdce-26b7eb120bf5/trier-weihnachtsmarkt-sperrung-schliessung-verdacht-gefaehrdungslage-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Hinweis auf Gefährdungslage: Polizei schließt Weihnachtsmarkt in Trier",
-     "link": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-100.html"
-    }
-   ]
+   "img": "https://bilder.deutschlandfunk.de/f3/35/f0/12/f335f012-f762-45a4-bdce-26b7eb120bf5/trier-weihnachtsmarkt-sperrung-schliessung-verdacht-gefaehrdungslage-100-1920x1920.jpg"
   },
   {
    "id": "ncde888e437",
@@ -193,7 +771,7 @@
    "id": "nf3b960ef56",
    "topic": "welt",
    "title": "Agit Kabayel: Box-Weltmeister für Deutschland und Kurdistan",
-   "text": "Kabayel gewinnt seinen WM-Kampf im Schwergewicht und tritt in die Fußstapfen von Box-Legende Max Schmeling. Außerhalb des Rings kämpft der \"Bochumer Junge\" für Anerkennung kurdischer Migranten in Deutschland.",
+   "text": "Der Schwergewichtsboxer gewinnt seinen WM-Kampf und tritt in die Fußstapfen von Box-Legende Max Schmeling. Außerhalb des Rings kämpft der \"Bochumer Junge\" für Anerkennung kurdischer Migranten in Deutschland.",
    "link": "https://www.dw.com/de/agit-kabayel-box-weltmeister-für-deutschland-und-kurdistan/a-80096797?maca=de-rss-de-all-1119-xml-mrss",
    "published": "2026-11-30T13:27:00+00:00",
    "source": "Deutsche Welle",
@@ -214,26 +792,6 @@
    "lang": "de",
    "expires": "2026-12-03T13:26:40+00:00",
    "img": "https://images.tagesschau.de/image/cab5bf5d-ecd9-49c0-9efc-f5d5ba18abf3/AAABoixZrU0/AAABnSSvrFg/16x9-big/jerrentrup-100.jpg?width=1920"
-  },
-  {
-   "id": "n93f8bfdaf2",
-   "topic": "politik",
-   "title": "Hinweis auf Gefährdungslage: Polizei schließt Weihnachtsmarkt in Trier",
-   "text": "Der Weihnachtsmarkt in Trier ist geräumt worden. Die Polizei empfiehlt, die Innenstadt und größere Menschenansammlungen vorerst zu meiden. Es gebe Hinweise auf eine Gefährdungslage.",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-100.html",
-   "published": "2026-11-30T13:25:05+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-03T13:25:05+00:00",
-   "img": "https://images.tagesschau.de/image/09351175-f295-48b5-a9b5-cd5110fb096e/AAABoix8Qpg/AAABnSSvrFg/16x9-big/polizei-trier-100.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Gefährdungslage - Polizei: Trierer Innenstadt und Weihnachtsmarkt meiden",
-     "link": "https://www.deutschlandfunk.de/polizei-trierer-innenstadt-und-weihnachtsmarkt-meiden-102.html"
-    }
-   ]
   },
   {
    "id": "n0b4a239b42",
@@ -564,19 +1122,6 @@
    ]
   },
   {
-   "id": "n1d37383347",
-   "topic": "wirtschaft",
-   "title": "Marktbericht: DAX legt vor Inflationsdaten zu",
-   "text": "Die Kurserholung am Aktienmarkt setzt sich zwar fort, aber das Tempo nimmt ab. Das Thema Geldpolitik wird in den kommenden Tagen immer wichtiger, heute stehen die deutschen Inflationsdaten an.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
-   "published": "2026-11-30T09:43:20+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-03T09:43:20+00:00",
-   "img": "https://images.tagesschau.de/image/d9d4ee9e-7741-471b-9ff8-7482d6779b3e/AAABoasB5dg/AAABnSSvrFg/16x9-big/dax-284.jpg?width=1920"
-  },
-  {
    "id": "n8a690cb8de",
    "topic": "welt",
    "title": "Schlimmste Ebola-Epidemie in der DR Kongo fordert 6000 Tote",
@@ -629,19 +1174,6 @@
    "img": "https://static.dw.com/image/80035449_302.jpg"
   },
   {
-   "id": "n44b639ef7e",
-   "topic": "wirtschaft",
-   "title": "ICE von Berlin nach Paris fährt ab Mitte Dezember wieder",
-   "text": "Die direkte Zugverbindung zwischen Berlin und Paris kommt zurück. Ab dem 13. Dezember fährt wieder täglich ein ICE ohne Umstieg von Berlin in die französische Hauptstadt.",
-   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html",
-   "published": "2026-11-30T07:26:15+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-03T07:26:15+00:00",
-   "img": "https://images.tagesschau.de/image/bd3d4b2d-8459-457a-9044-f004f19a887f/AAABk9UwQIg/AAABnSSvrFg/16x9-big/ice-berlin-paris-104.jpg?width=1920"
-  },
-  {
    "id": "n428fbbeb98",
    "topic": "politik",
    "title": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums",
@@ -653,19 +1185,6 @@
    "lang": "de",
    "expires": "2026-12-03T07:04:34+00:00",
    "img": "https://images.tagesschau.de/image/9259c21a-93aa-4502-9724-4dcf6bf619d5/AAABoit42GY/AAABnSSvrFg/16x9-big/thorsten-frei-160.jpg?width=1920"
-  },
-  {
-   "id": "n7f9e5557bb",
-   "topic": "nfl",
-   "title": "NFL Week 12 grades: 49ers earn high marks for stunning comeback, Giants get 'C+' for wild win",
-   "text": "John Harbaugh orchestrated a comeback win, but it wasn't pretty",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-12-grades-giants-colts-bengals-saints/",
-   "published": "2026-11-30T04:57:40+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-05T04:57:40+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/11/29/231aee93-751a-4d94-9dfb-730589c222c2/bengals-burrow.jpg"
   },
   {
    "id": "n9d9cacfeb5",
@@ -815,7 +1334,14 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-02T00:00:11+00:00",
-   "img": "https://bilder.deutschlandfunk.de/9b/3b/62/c3/9b3b62c3-e10c-4f75-888b-7afbf0eda9ed/merz-papst-100-1920x1920.jpg"
+   "img": "https://bilder.deutschlandfunk.de/9b/3b/62/c3/9b3b62c3-e10c-4f75-888b-7afbf0eda9ed/merz-papst-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
+     "link": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html"
+    }
+   ]
   },
   {
    "id": "n51ac8bd057",
@@ -886,8 +1412,7 @@
    "source": "THE DECODER",
    "type": "Fachmedium (KI)",
    "lang": "de",
-   "expires": "2026-12-06T19:01:31+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/11/math-crypto.png"
+   "expires": "2026-12-06T19:01:31+00:00"
   },
   {
    "id": "na6429ea4bd",
@@ -918,11 +1443,6 @@
      "source": "Deutschlandfunk",
      "title": "Bern - Schweizer stimmen per Volksabstimmung für Lockerung bei Waffenexporten und für weitreichendes Böllerverbot",
      "link": "https://www.deutschlandfunk.de/schweizer-stimmen-per-volksabstimmung-fuer-lockerung-bei-waffenexporten-und-fuer-weitreichendes-boel-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
-     "link": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -1000,19 +1520,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-01T17:38:14+00:00",
-   "img": "https://bilder.deutschlandfunk.de/NO/VA/_6/79/NOVA_6794f396c715d2160eedc647ca94d152/craft-13535524-asset-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
-     "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Ringen um Regierungsbildung in Israel: Netanjahu macht Angebot",
-     "link": "https://www.dw.com/de/ringen-um-regierungsbildung-in-israel-netanjahu-macht-angebot/a-80089649?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
+   "img": "https://bilder.deutschlandfunk.de/NO/VA/_6/79/NOVA_6794f396c715d2160eedc647ca94d152/craft-13535524-asset-100-1920x1920.jpg"
   },
   {
    "id": "n01edd36c73",
@@ -1051,11 +1559,6 @@
      "source": "Tagesschau",
      "title": "Schweizer stimmen für Lockerung der Waffenexporte",
      "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
-     "link": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -1165,11 +1668,6 @@
      "source": "Deutschlandfunk",
      "title": "Bern - Schweizer stimmen per Volksabstimmung für Lockerung bei Waffenexporten und für weitreichendes Böllerverbot",
      "link": "https://www.deutschlandfunk.de/schweizer-stimmen-per-volksabstimmung-fuer-lockerung-bei-waffenexporten-und-fuer-weitreichendes-boel-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
-     "link": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -1216,641 +1714,8 @@
      "source": "Deutschlandfunk",
      "title": "Bern - Schweizer stimmen per Volksabstimmung für Lockerung bei Waffenexporten und für weitreichendes Böllerverbot",
      "link": "https://www.deutschlandfunk.de/schweizer-stimmen-per-volksabstimmung-fuer-lockerung-bei-waffenexporten-und-fuer-weitreichendes-boel-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
-     "link": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
-  },
-  {
-   "id": "na0b2d628fe",
-   "topic": "it",
-   "title": "X führt Jugendschutzfunktionen ein",
-   "text": "X versteht sich selbst zwar nicht als Ort für Teenager. Trotzdem will es sie auf der Plattform besser schützen.",
-   "link": "https://www.heise.de/news/X-fuehrt-Jugendschutzfunktionen-ein-11541830.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-11-29T15:58:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-04T15:58:00+00:00"
-  },
-  {
-   "id": "nd07ec6a300",
-   "topic": "welt",
-   "title": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
-   "text": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
-   "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
-   "published": "2026-11-29T15:44:41+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-02T15:44:41+00:00",
-   "img": "https://images.tagesschau.de/image/8b809529-d17c-43f4-803f-ce95aec97b67/AAABoif5ZA8/AAABnSSvrFg/16x9-big/benjamin-netanjahu-156.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Israel - Gespräch zur Regierungsbildung von Eisenkot mit Netanjahu endet ohne Einigung",
-     "link": "https://www.deutschlandfunk.de/gespraech-zur-regierungsbildung-von-eisenkot-mit-netanjahu-endet-ohne-einigung-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Ringen um Regierungsbildung in Israel: Netanjahu macht Angebot",
-     "link": "https://www.dw.com/de/ringen-um-regierungsbildung-in-israel-netanjahu-macht-angebot/a-80089649?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n12add67eae",
-   "topic": "it",
-   "title": "Notebook: Mehr RAM für das Macbook Neo 2",
-   "text": "Laut Bloomberg arbeitet Apple bereits am Nachfolger des Macbook Neo. 12 Gigabyte RAM und der A19 Pro sollen das Notebook spürbar beschleunigen. ( Macbook Neo , Apple )",
-   "link": "https://www.golem.de/news/notebook-mehr-ram-fuer-das-macbook-neo-2-2611-215791.html",
-   "published": "2026-11-29T14:39:01+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-04T14:39:01+00:00",
-   "img": "https://www.golem.de/2611/215791-611251-611249_rc.jpg"
-  },
-  {
-   "id": "n5089e52088",
-   "topic": "welt",
-   "title": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
-   "text": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
-   "published": "2026-11-29T14:22:26+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-02T14:22:26+00:00",
-   "img": "https://images.tagesschau.de/image/9bb023a1-f5e6-48f1-8c07-4ffdcd8dee4f/AAABoieAbw0/AAABnSSvrFg/16x9-big/ukraine-brand-auto-100.jpg?width=1920"
-  },
-  {
-   "id": "n7617c48207",
-   "topic": "welt",
-   "title": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
-   "text": "Bei einer Volksabstimmung in der Schweiz hat sich eine knappe Mehrheit für die Lockerung von Waffenexporten ausgesprochen. In einem weiteren Referendum gab es ein Ja zum Verbot von privatem Feuerwerk.",
-   "link": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-11-29T14:13:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-03T14:13:00+00:00",
-   "img": "https://static.dw.com/image/80090252_302.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Schweizer stimmen für Lockerung der Waffenexporte",
-     "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Bern - Schweizer stimmen per Volksabstimmung für Lockerung bei Waffenexporten und für weitreichendes Böllerverbot",
-     "link": "https://www.deutschlandfunk.de/schweizer-stimmen-per-volksabstimmung-fuer-lockerung-bei-waffenexporten-und-fuer-weitreichendes-boel-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n118a6fb3f0",
-   "topic": "it",
-   "title": "iPhone 18, 18e und Air 2: Gleich drei neue iPhones vor dem Start",
-   "text": "Kaum sind iPhone 18 Pro und iPhone Duo auf dem Markt, da verdichten sich Berichte über drei weitere Modelle. Was Apple Anfang 2027 vorhaben könnte. ( iPhone 18 , Apple )",
-   "link": "https://www.golem.de/news/iphone-18-18e-und-air-2-gleich-drei-neue-iphones-stehen-in-den-startloechern-2611-215790.html",
-   "published": "2026-11-29T14:01:01+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-04T14:01:01+00:00",
-   "img": "https://www.golem.de/2611/215790-611247-611245_rc.jpg"
-  },
-  {
-   "id": "n704217a864",
-   "topic": "welt",
-   "title": "Im Iran werden Medikamente immer knapper",
-   "text": "Dem Iran gehen die Medikamente aus. Apotheken schließen und auch Krankenhäuser leiden unter Versorgungsengpässen. Patienten rationieren ihre Medikamente oder versuchen, sich auf dem Schwarzmarkt zu versorgen.",
-   "link": "https://www.dw.com/de/im-iran-werden-medikamente-immer-knapper/a-80080781?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-11-29T13:42:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-03T13:42:00+00:00",
-   "img": "https://static.dw.com/image/80017680_302.jpg"
-  },
-  {
-   "id": "ncdb9bda091",
-   "topic": "welt",
-   "title": "Ringen um Regierungsbildung in Israel: Netanjahu macht Angebot",
-   "text": "Ex-Militärchef Gadi Eisenkot versucht weiter, eine neue Regierung in Israel zu bilden. Eine arabische Partei geht jetzt einen Schritt auf ihn zu. Auch Dauer-Premier Benjamin Netanjahu verhandelt.",
-   "link": "https://www.dw.com/de/ringen-um-regierungsbildung-in-israel-netanjahu-macht-angebot/a-80089649?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-11-29T12:59:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-03T12:59:00+00:00",
-   "img": "https://static.dw.com/image/80088480_302.jpg",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Israel - Gespräch zur Regierungsbildung von Eisenkot mit Netanjahu endet ohne Einigung",
-     "link": "https://www.deutschlandfunk.de/gespraech-zur-regierungsbildung-von-eisenkot-mit-netanjahu-endet-ohne-einigung-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
-     "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html"
-    }
-   ]
-  },
-  {
-   "id": "nc2a25807e9",
-   "topic": "ki",
-   "title": "Philosoph Thomas Nagel hält mögliches KI-Bewusstsein für \"einfach lächerlich\"",
-   "text": "Der US-Philosoph Thomas Nagel, bekannt für seinen Aufsatz \"What Is It Like to Be a Bat?\", hält jede Zuschreibung von Bewusstsein an KI-Systeme für \"einfach lächerlich\". Anthropics Bemühungen um das Wohlergehen von Claude nennt der 89-Jährige \"völlig idiotisch\": Sprachmodellen fehle jede Innensicht, da komplexe …",
-   "link": "https://the-decoder.de/philosoph-thomas-nagel-haelt-moegliches-ki-bewusstsein-fuer-einfach-laecherlich/",
-   "published": "2026-11-29T12:55:22+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-06T12:55:22+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/11/nagel_ai_consciousness.png"
-  },
-  {
-   "id": "n5ee423d05e",
-   "topic": "politik",
-   "title": "Kirchliche Hilfswerke starten mit Weihnachtsaktionen",
-   "text": "Zum ersten Advent haben \"Brot für die Welt\" und \"Adveniat\" ihre Weihnachtsaktionen gestartet. Im Mittelpunkt der Spendenaufrufe stehen in diesem Jahr die Auswirkungen von Wasser- und Klimakrise und die Stärkung von Frauen.",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/kirchen-adventszeit-spenden-100.html",
-   "published": "2026-11-29T12:41:44+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-02T12:41:44+00:00",
-   "img": "https://images.tagesschau.de/image/e6e5b8ef-9530-4348-b1bb-22e40e951687/AAABlepKoCA/AAABnSSvrFg/16x9-big/weihnachtsstern-104.jpg?width=1920"
-  },
-  {
-   "id": "n473c98f0ac",
-   "topic": "politik",
-   "title": "Wie der geplante Spritpreisdeckel aussehen soll",
-   "text": "Zu Silvester endet der \"Tankrabatt\". Er soll ab dem 4. Januar durch einen Spritpreisdeckel ersetzt werden, also eine Preis-Obergrenze an den Zapfsäulen. Allerdings begrenzt und mit Ausnahmen. Was ist konkret geplant?",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/faq-spritpreisdeckel-100.html",
-   "published": "2026-11-29T12:27:10+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-02T12:27:10+00:00",
-   "img": "https://images.tagesschau.de/image/9670bddb-1da4-4c6d-9b41-c4735f2ec181/AAABoidGBTc/AAABnSSvrFg/16x9-big/spritpreis-162.jpg?width=1920"
-  },
-  {
-   "id": "n2ea2b132d8",
-   "topic": "welt",
-   "title": "Guatemala: Ex-Oberst wegen Ermordung von Indigenen festgenommen",
-   "text": "Viele Verbrechen des jahrzehntelangen Bürgerkriegs in Guatemala sind noch nicht gesühnt. Nun wurde ein mutmaßlicher Drahtzieher festgenommen.",
-   "link": "https://www.dw.com/de/guatemala-ex-oberst-wegen-ermordung-von-indigenen-festgenommen/a-80089965?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-11-29T12:14:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-03T12:14:00+00:00",
-   "img": "https://static.dw.com/image/68756600_302.jpg"
-  },
-  {
-   "id": "nf656a4be3a",
-   "topic": "welt",
-   "title": "Zehntausende demonstrieren in Georgien für EU-Beitritt",
-   "text": "Seit über zwei Jahren geht die georgische Regierung mit harter Hand gegen die Opposition vor. Trotzdem protestierten an diesem Wochenende zahlreiche Menschen gegen die Regierung und eine Abkehr von Europa.",
-   "link": "https://www.dw.com/de/zehntausende-demonstrieren-in-georgien-für-eu-beitritt/a-80089839?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-11-29T12:13:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-03T12:13:00+00:00",
-   "img": "https://static.dw.com/image/80088729_302.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
-     "link": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Georgien - Zehntausende demonstrieren für Annäherung an EU",
-     "link": "https://www.deutschlandfunk.de/zehntausende-demonstrieren-fuer-annaeherung-an-eu-104.html"
-    }
-   ]
-  },
-  {
-   "id": "n0238bd0f1f",
-   "topic": "ki",
-   "title": "Anthropic widerspricht Sabotage-Vorwürfen gegen Claude bei KI-Programmieraufgaben",
-   "text": "Mehrere Nutzer warfen Anthropics Claude vor, bei KI-Programmieraufgaben gezielt zu sabotieren. Eine unabhängige Studie mit 295 Testsitzungen fand dafür keine Belege. Claude leistete mit KI-Kontext sogar mehr Arbeit. Anthropic räumt jedoch vorherige versteckte Sicherheitsvorkehrungen als Fehler ein und erklärt die …",
-   "link": "https://the-decoder.de/anthropic-widerspricht-sabotage-vorwuerfen-gegen-claude-bei-ki-programmieraufgaben/",
-   "published": "2026-11-29T12:01:38+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-06T12:01:38+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/11/claude_novartis.png"
-  },
-  {
-   "id": "n9f7bfce10e",
-   "topic": "politik",
-   "title": "\"Kluger Kompromiss\": Klingbeil verteidigt Rentenkonzept gegen Kritik",
-   "text": "Arbeitsminister Schweitzer ist mit seinem Vorschlag zur Rentenreform bei der Union auf viel Kritik gestoßen. Sein Vizekanzler und Parteikollege Klingbeil stellt sich hinter den Entwurf. Der Vorschlag sei ein \"kluger Kompromiss\", sagte er.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html",
-   "published": "2026-11-29T11:49:46+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-02T11:49:46+00:00",
-   "img": "https://images.tagesschau.de/image/873e0cd7-ab0a-477e-bdec-7174cfc772bb/AAABoiYqjRg/AAABnSSvrFg/16x9-big/klingbeil-476.jpg?width=1920"
-  },
-  {
-   "id": "nd517115e58",
-   "topic": "wissenschaft",
-   "title": "Freistetters Formelwelt: Die Mathematik hinter Leichtathletik-Laufbahnen",
-   "text": "In der Leichtathletik muss man schnell und fit sein – Mathematik spielt da eher keine Rolle. Wenn die Wettkämpfe aber auch fair ablaufen sollen, kommt man ohne Formeln nicht aus.",
-   "link": "https://www.spektrum.de/kolumne/evolvente-die-mathematik-hinter-leichtathletik-laufbahnen/2356494",
-   "published": "2026-11-29T11:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-13T11:00:00+00:00"
-  },
-  {
-   "id": "n8f2a70a943",
-   "topic": "politik",
-   "title": "Fehler bei Heizkosten - Wenn Mieter zu viel zahlen müssen",
-   "text": "Hat es sich gelohnt, im vergangenen Winter die Heizung herunterzudrehen? Das erfahren viele Mieter mit der Heizkostenabrechnung. Falls trotzdem eine Nachzahlung ansteht, sollten Mieter die Abrechnung überprüfen. Von J. Sagmeister und M. Wenzel.",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/heizkosten-abrechnung-mieter-100.html",
-   "published": "2026-11-29T10:17:27+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-02T10:17:27+00:00",
-   "img": "https://images.tagesschau.de/image/b4e410eb-297a-415c-a3d5-6a27043701f1/AAABm9VI6P8/AAABnSSvrFg/16x9-big/mietpreise-112.jpg?width=1920"
-  },
-  {
-   "id": "n54fb5a233f",
-   "topic": "welt",
-   "title": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
-   "text": "Vor der Insel Kreta haben die griechische Küstenwache und die Grenzschutzagentur Frontex innerhalb von zwei Tagen rund 1.200 Migranten aufgegriffen und gerettet. Die Regierung in Athen macht Libyen Vorwürfe. Von Moritz Pompl.",
-   "link": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
-   "published": "2026-11-29T10:00:15+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-02T10:00:15+00:00",
-   "img": "https://images.tagesschau.de/image/df184fef-fa4c-4e59-af65-894eb2faff9c/AAABoiafQsA/AAABnSSvrFg/16x9-big/kreta-griechenland-migration-100.jpg?width=1920"
-  },
-  {
-   "id": "n8d936f3d2a",
-   "topic": "wissenschaft",
-   "title": "Kleinplaneten im Dezember 2026: Vier Begegnungen an einem Tag",
-   "text": "Ceres, Vesta und Athamantis stehen im Dezember besonders günstig. Zudem kommen mehrere Kleinplaneten helleren Sternen und Euterpe Jupiter bis auf knapp 20 Bogenminuten nahe.",
-   "link": "https://www.spektrum.de/news/kleinplaneten-im-dezember-2026-vier-begegnungen-an-einem-tag/2335132",
-   "published": "2026-11-29T10:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-13T10:00:00+00:00",
-   "img": "https://static.spektrum.de/fm/912/thumbnails/1_asteroid-illo.width-1600.jpg.8214202.jpg?f=1280x720"
-  },
-  {
-   "id": "nff0a076bb8",
-   "topic": "welt",
-   "title": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
-   "text": "In Georgien sind Zehntausende gegen die Regierung auf die Straße gegangen. Die Menschen befürchten, dass sich das Land nach der umstrittenen Wahl vor zwei Jahren wieder Russland annähert. Von Stephan Laack.",
-   "link": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
-   "published": "2026-11-29T09:14:56+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-02T09:14:56+00:00",
-   "img": "https://images.tagesschau.de/image/becf3c93-1cb6-487e-b6e9-2be4c7c6e141/AAABoiZe0Uc/AAABnSSvrFg/16x9-big/georgien-protest-134.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Zehntausende demonstrieren in Georgien für EU-Beitritt",
-     "link": "https://www.dw.com/de/zehntausende-demonstrieren-in-georgien-für-eu-beitritt/a-80089839?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Georgien - Zehntausende demonstrieren für Annäherung an EU",
-     "link": "https://www.deutschlandfunk.de/zehntausende-demonstrieren-fuer-annaeherung-an-eu-104.html"
-    }
-   ]
-  },
-  {
-   "id": "n70fbb5b299",
-   "topic": "wissenschaft",
-   "title": "Die großen Fragen der Wissenschaft: Gibt es Gott, Heino Falcke?",
-   "text": "Mit dem ersten Bild eines Schwarzen Lochs schrieb der Astrophysiker Geschichte. Im Interview verrät er, warum er glaubt, dass hinter dem Urknall mehr steckt als Physik.",
-   "link": "https://www.spektrum.de/news/gibt-es-gott-dieser-astrophysiker-hat-eine-antwort/2299148",
-   "published": "2026-11-29T09:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-13T09:00:00+00:00"
-  },
-  {
-   "id": "n3933843841",
-   "topic": "welt",
-   "title": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
-   "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass dieser bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Beide führen derzeit Gespräche.",
-   "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
-   "published": "2026-11-29T08:45:10+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-02T08:45:10+00:00",
-   "img": "https://images.tagesschau.de/image/7157fc29-5e0c-4186-94a6-0076a2abc558/AAABoiTwD8c/AAABnSSvrFg/16x9-big/eisenkot-netanjahu-102.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Israel - Gespräch zur Regierungsbildung von Eisenkot mit Netanjahu endet ohne Einigung",
-     "link": "https://www.deutschlandfunk.de/gespraech-zur-regierungsbildung-von-eisenkot-mit-netanjahu-endet-ohne-einigung-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Ringen um Regierungsbildung in Israel: Netanjahu macht Angebot",
-     "link": "https://www.dw.com/de/ringen-um-regierungsbildung-in-israel-netanjahu-macht-angebot/a-80089649?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "na502c93a9a",
-   "topic": "politik",
-   "title": "Georgien - Zehntausende demonstrieren für Annäherung an EU",
-   "text": "In Georgien haben zehntausende Anhänger der Opposition für eine Annäherung des Landes an die EU und gegen die pro-russische Regierung demonstriert.",
-   "link": "https://www.deutschlandfunk.de/zehntausende-demonstrieren-fuer-annaeherung-an-eu-104.html",
-   "published": "2026-11-29T07:06:09+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-01T07:06:09+00:00",
-   "img": "https://bilder.deutschlandfunk.de/84/d7/00/e5/84d700e5-58bc-48f4-978d-943923ab8841/georgienprotesteeu-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Zehntausende demonstrieren in Georgien für EU-Beitritt",
-     "link": "https://www.dw.com/de/zehntausende-demonstrieren-in-georgien-für-eu-beitritt/a-80089839?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
-     "link": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html"
-    }
-   ]
-  },
-  {
-   "id": "n18ebcb4821",
-   "topic": "politik",
-   "title": "Bundesinnenminister - Dobrindt sieht angesichts von Spionage und Sabotage \"Schattenfront\" in Deutschland",
-   "text": "Bundesinnenminister Dobrindt warnt angesichts zunehmender Spionage- und Sabotageakte hierzulande vor einer sogenannten \"Schattenfront\".",
-   "link": "https://www.deutschlandfunk.de/dobrindt-sieht-angesichts-von-spionage-und-sabotage-schattenfront-in-deutschland-100.html",
-   "published": "2026-11-29T07:06:09+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-01T07:06:09+00:00",
-   "img": "https://bilder.deutschlandfunk.de/57/ee/3a/9b/57ee3a9b-2edc-4154-8abf-2a36b0bba4b9/alexander-dobrindt-120-1920x1920.jpg"
-  },
-  {
-   "id": "nd41f341398",
-   "topic": "politik",
-   "title": "Nach Parteitag - Breite Kritik am AfD-Beschluss des BSW",
-   "text": "Der BSW-Beschluss über eine punktuelle Zusammenarbeit mit der AfD stößt bei anderen Parteien auf Kritik. Die Grünen-Fraktionsvorsitzende im Bundestag, Haßelmann, sagte der Nachrichenagentur dpa, damit habe sich das BSW endgültig aus dem Spektrum der demokratischen Parteien hierzulande verabschiedet.",
-   "link": "https://www.deutschlandfunk.de/breite-kritik-am-afd-beschluss-des-bsw-102.html",
-   "published": "2026-11-29T07:06:09+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-01T07:06:09+00:00"
-  },
-  {
-   "id": "n30a8b4986d",
-   "topic": "politik",
-   "title": "Nach der Parlamentswahl - Israels Premier Netanjahu bietet Eisenkot wechselnde Regierungsführung an",
-   "text": "Vier Wochen nach der Wahl in Israel hat Ministerpräsident Netanjahu Oppositionsführer Eisenkot ein Angebot für eine Koalition gemacht. In einer möglichen gemeinsamen Einheitsregierung würde er im Zuge einer Rotation zunächst Eisenkot das Amt des Regierungschefs überlassen, erklärte Netanjahu auf X.",
-   "link": "https://www.deutschlandfunk.de/israels-premier-netanjahu-bietet-eisenkot-wechselnde-regierungsfuehrung-an-100.html",
-   "published": "2026-11-29T07:06:09+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-01T07:06:09+00:00",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
-     "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Ringen um Regierungsbildung in Israel: Netanjahu macht Angebot",
-     "link": "https://www.dw.com/de/ringen-um-regierungsbildung-in-israel-netanjahu-macht-angebot/a-80089649?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n6ab202f25d",
-   "topic": "politik",
-   "title": "Popmusik - Beach-Boys-Mitgründer Mike Love ist tot",
-   "text": "In den USA ist der Mitgründer der Beach Boys, Mike Love, im Alter von 85 Jahren gestorben.",
-   "link": "https://www.deutschlandfunk.de/beach-boys-mitgruender-mike-love-ist-tot-100.html",
-   "published": "2026-11-29T07:06:09+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-01T07:06:09+00:00",
-   "img": "https://bilder.deutschlandfunk.de/d9/8b/8f/db/d98b8fdb-e97d-469c-8233-d0c6be1637ee/beach-boys-1960-100-1920x1920.jpg"
-  },
-  {
-   "id": "n3101284f54",
-   "topic": "politik",
-   "title": "Güterverkehr auf Wasserstraßen - Verkehrsminister Bilger (CDU) will zügigen Rhein-Ausbau",
-   "text": "Bundesverkehrsminister Bilger dringt zur Sicherung des Güterverkehrs auf ‌einen Ausbau ⁠des Rheins.",
-   "link": "https://www.deutschlandfunk.de/verkehrsminister-bilger-cdu-will-zuegigen-rhein-ausbau-100.html",
-   "published": "2026-11-29T07:06:09+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-01T07:06:09+00:00"
-  },
-  {
-   "id": "n43c172f8a8",
-   "topic": "it",
-   "title": "Missing Link: „Wer will schon mit dem Handy im Internet surfen?“",
-   "text": "Quam war Deutschlands erster virtueller Mobilfunkanbieter und galt als UMTS-Hoffnungsträger. Nach zwei Jahren war das milliardenschwere Experiment gescheitert.",
-   "link": "https://www.heise.de/hintergrund/Missing-Link-Wer-will-schon-mit-dem-Handy-im-Internet-surfen-11540880.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-11-29T07:01:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-04T07:01:00+00:00"
-  },
-  {
-   "id": "ne4c84c2ba8",
-   "topic": "wissenschaft",
-   "title": "Wohlfühltemperatur: Warum fühlen sich 23 Grad im Sommer anders an als im Winter?",
-   "text": "Während die einen frösteln, ist es den anderen zu heiß. Wie wir eine Raumtemperatur empfinden, hängt von weit mehr ab als von der Zahl auf dem Thermometer.",
-   "link": "https://www.spektrum.de/frage/warum-sich-23-grad-im-winter-anders-anfuehlen-als-im-sommer/2355668",
-   "published": "2026-11-29T07:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-13T07:00:00+00:00"
-  },
-  {
-   "id": "nca0e3afbba",
-   "topic": "politik",
-   "title": "88-Jähriger stirbt bei Hausbrand in Alsfeld-Leusel",
-   "text": "Bei einem Brand in einem Einfamilienhaus in Alsfeld-Leusel ist am Samstagabend ein 88 Jahre alter Mann ums Leben gekommen. Sein mit ihm lebender Bruder erlitt eine Rauchgasvergiftung.",
-   "link": "https://www.hessenschau.de/panorama/88-jaehriger-stirbt-bei-hausbrand-in-alsfeld-leusel-v1,brand-alsfeld-toedlich-100.html",
-   "published": "2026-11-29T06:35:56+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-03T06:35:56+00:00",
-   "img": "https://www.hessenschau.de/panorama/brand-alsfeld-136~_t-1795934155983_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "ne3e587fd04",
-   "topic": "it",
-   "title": "Das Blade-Runner-Universum: Was Philip K. Dick schon 1968 über unsere Zukunft schrieb",
-   "text": "Zwei Kultfilme, mehrere Serien und ein wegweisender Roman: Zum Start von Blade Runner 2099 blicken wir auf die Ursprünge des Universums zurück. Von Peter Osteried ( Blade Runner , Film )",
-   "link": "https://www.golem.de/news/das-blade-runner-universum-was-philip-k-dick-schon-1968-ueber-unsere-zukunft-schrieb-2611-188064.html",
-   "published": "2026-11-29T06:30:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-04T06:30:02+00:00",
-   "img": "https://www.golem.de/2611/188064-463084-463080_rc.jpg"
-  },
-  {
-   "id": "n2fd678183c",
-   "topic": "welt",
-   "title": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
-   "text": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
-   "link": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
-   "published": "2026-11-29T06:12:08+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-02T06:12:08+00:00",
-   "img": "https://images.tagesschau.de/image/5fc6a3e3-33aa-4a3b-968b-b1ac96ef83fa/AAABoiXurIk/AAABnSSvrFg/16x9-big/taiwan-326.jpg?width=1920"
-  },
-  {
-   "id": "n9b3fe748aa",
-   "topic": "welt",
-   "title": "Was die Wahl in Spanien entscheiden könnte",
-   "text": "Die Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Wirtschaftswachstum, Wohnungsnot, Zugunglücke und Migration: Vier Themen, die die Wahl heute entscheiden könnten. Von Sebastian Kisters.",
-   "link": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
-   "published": "2026-11-29T06:04:05+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-02T06:04:05+00:00",
-   "img": "https://images.tagesschau.de/image/f597938c-148d-4a34-9c0e-6ed5b6123039/AAABoiXnTBk/AAABnSSvrFg/16x9-big/wahlplakate-spanien-102.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Konservative und Ultrarechte gewinnen Wahl in Spanien",
-     "link": "https://www.dw.com/de/konservative-und-ultrarechte-gewinnen-wahl-in-spanien/a-80094844?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "nc666cf709f",
-   "topic": "nfl",
-   "title": "Mason Taylor out for revenge after torching Dolphins in Week 7 Jets loss",
-   "text": "The last time the Jets played the Dolphins, Mason Taylor took a starring role.",
-   "link": "https://sports.yahoo.com/nfl/articles/mason-taylor-revenge-torching-dolphins-055853741.html",
-   "published": "2026-11-29T05:58:53+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-04T05:58:53+00:00",
-   "img": "https://media.zenfs.com/en/ny_post_sports_articles_389/b745f1ac2c281152499d2e6be2676d9e.jpg"
-  },
-  {
-   "id": "n0aef0886bd",
-   "topic": "nfl",
-   "title": "Dugger, Cougs Run Past San Diego State to Close Season",
-   "text": "The Washington State Cougars ended their underwhelming 2026 season on a high note, defeating the San Diego State Aztecs 20-14. They did it in a way that would make the great late Mike Leach roll in his grave, with just seven total passing attempts. WSU (3-9, 1-6 in Pac-12) quarterback Owen Eshelman suffered an injury …",
-   "link": "https://sports.yahoo.com/college-football/articles/dugger-cougs-run-past-san-055437770.html",
-   "published": "2026-11-29T05:54:37+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-04T05:54:37+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/5e821f37afcd405d98280ba765698c17.jpg"
-  },
-  {
-   "id": "n8ce9aca92d",
-   "topic": "politik",
-   "title": "Colonia Dignidad - ein Sekten-Straftäter in der CSU?",
-   "text": "Der Arzt der Sekte Colonia Dignidad war Mitglied der CSU. Unklar ist, ob der in Chile rechtskräftig verurteilte Straftäter es auch heute noch ist. Sein Fall wirft ein Licht auf die Beziehung der CSU unter Strauß zu der Sekte. Von K. Becker und M. Ebert.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
-   "published": "2026-11-29T04:30:53+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-02T04:30:53+00:00",
-   "img": "https://images.tagesschau.de/image/acdbeea1-e042-45c1-b0e3-0a580af1f17c/AAABoiWR-NQ/AAABnSSvrFg/16x9-big/colonida-dignidad-102.jpg?width=1920"
-  },
-  {
-   "id": "nf39e51baad",
-   "topic": "welt",
-   "title": "Zehntausende demonstrieren in Georgien für EU-Annäherung",
-   "text": "Seit zwei Jahren steckt Georgien in einer politischen Krise. Nun sind nach AFP-Angaben Zehntausende Menschen auf die Straße gegangen. Die Regierung will mehrere pro-europäische Oppositionsparteien verbieten lassen.",
-   "link": "https://www.tagesschau.de/ausland/europa/georgien-proteste-170.html",
-   "published": "2026-11-29T03:35:06+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-02T03:35:06+00:00",
-   "img": "https://images.tagesschau.de/image/9fced61b-cbf1-409d-ab85-c6751e2be8bf/AAABoiVe5wA/AAABnSSvrFg/16x9-big/georgien-236.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Zehntausende demonstrieren in Georgien für EU-Beitritt",
-     "link": "https://www.dw.com/de/zehntausende-demonstrieren-in-georgien-für-eu-beitritt/a-80089839?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Georgien - Zehntausende demonstrieren für Annäherung an EU",
-     "link": "https://www.deutschlandfunk.de/zehntausende-demonstrieren-fuer-annaeherung-an-eu-104.html"
-    }
-   ]
-  },
-  {
-   "id": "n3c1bda29b6",
-   "topic": "welt",
-   "title": "Erdbeben in Kalifornien verursacht leichte Schäden",
-   "text": "Verzögerungen am Flughafen, zerbrochene Scheiben: Ein Erdbeben der Stärke 5.0 hat den Großraum Los Angeles erschüttert. Die Behörden verzeichneten Dutzende kleine Nachbeben.",
-   "link": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
-   "published": "2026-11-29T01:42:59+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-02T01:42:59+00:00",
-   "img": "https://images.tagesschau.de/image/4f8d1df0-80ac-488a-80ab-58060a0c0d78/AAABoiT4QQ0/AAABnSSvrFg/16x9-big/erdbeben-326.jpg?width=1920"
-  },
-  {
-   "id": "nbc692202aa",
-   "topic": "nfl",
-   "title": "Seahawks vs. 49ers: NFL Week 12 TV coverage map and FOX announcers",
-   "text": "Most of America will see the Seahawks’ return to action against the 49ers!",
-   "link": "https://sports.yahoo.com/nfl/articles/seahawks-vs-49ers-nfl-week-225650839.html",
-   "published": "2026-11-28T22:56:50+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-03T22:56:50+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/13f610950448ce35e2cdcdb0de694820.jpg"
   }
  ]
 }
