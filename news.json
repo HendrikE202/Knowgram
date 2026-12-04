@@ -1,55 +1,793 @@
 {
- "generated": "2026-12-03T02:18:54.231893+00:00",
+ "generated": "2026-12-04T04:17:44.277534+00:00",
  "briefing": [
-  "n7e09354502",
-  "n46440aa29f",
-  "n7fde37b418",
-  "ncb95a498df",
-  "n6475f0b840",
-  "nf02b816fd6",
-  "n4b69f93b4e",
-  "n2479954598",
-  "nbae226a6f9"
+  "ne80f686b48",
+  "naa2c22c5ff",
+  "nab9688f2a8",
+  "ne12b2624c0",
+  "n01c86ee60f",
+  "n78d78e6935",
+  "nff84beefaf",
+  "n1c4adf0079",
+  "n143f8d47cb"
  ],
  "ranked": [
   {
-   "id": "n7e09354502",
-   "s": 37.0
+   "id": "ne80f686b48",
+   "s": 41.0
   },
   {
-   "id": "n46440aa29f",
-   "s": 32.0
+   "id": "naa2c22c5ff",
+   "s": 31.1
   },
   {
-   "id": "n7fde37b418",
+   "id": "nab9688f2a8",
+   "s": 30.7
+  },
+  {
+   "id": "ne12b2624c0",
    "s": 27.0
   },
   {
-   "id": "ncb95a498df",
-   "s": 27.0
+   "id": "n01c86ee60f",
+   "s": 22.7
   },
   {
-   "id": "n6475f0b840",
-   "s": 22.9
+   "id": "n78d78e6935",
+   "s": 22.7
   },
   {
-   "id": "nf02b816fd6",
-   "s": 22.9
+   "id": "nff84beefaf",
+   "s": 22.5
   },
   {
-   "id": "n4b69f93b4e",
-   "s": 22.9
+   "id": "n1c4adf0079",
+   "s": 17.7
   },
   {
-   "id": "n2479954598",
-   "s": 22.9
-  },
-  {
-   "id": "nbae226a6f9",
-   "s": 18.7
+   "id": "n143f8d47cb",
+   "s": 17.7
   }
  ],
  "items": [
+  {
+   "id": "n61a5506b93",
+   "topic": "politik",
+   "title": "Sachsen-Anhalt: AfD übernimmt Vorsitz im Verfassungsschutz-Kontrollgremium",
+   "text": "Vertreter der AfD sitzen nun im Gremium, das die Arbeit der Behörde kontrolliert, die ihren eigenen Landesverband beobachtet. Die AfD wird in Sachsen-Anhalt vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/kontrollgremium-sachsenanhalt-afd-100.html",
+   "published": "2026-12-04T04:15:18+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-07T04:15:18+00:00",
+   "img": "https://images.tagesschau.de/image/be83a5e9-aae0-4ecd-b141-a2b1219425c7/AAABoj8ObL0/AAABnSSvrFg/16x9-big/rausch-120.jpg?width=1920"
+  },
+  {
+   "id": "nc37369bec2",
+   "topic": "nfl",
+   "title": "What happened to Myles Garrett? Rams star hampered by apparent injury vs. Chiefs",
+   "text": "Myles Garrett was hampered during the game against the Chiefs, appearing to suffer a hamstring injury.",
+   "link": "https://sports.yahoo.com/nfl/articles/happened-myles-garrett-rams-star-040150300.html",
+   "published": "2026-12-04T04:01:50+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-09T04:01:50+00:00"
+  },
+  {
+   "id": "ndc87f32aa0",
+   "topic": "it",
+   "title": "Nvidias Jensen Huang räumt bei Anhörung möglichen Chip-Schmuggel nach China ein",
+   "text": "Im US-Senat musste der Nvidia-CEO seine Fehler erstmals öffentlich zugeben. Senatoren beider Parteien kritisieren Huang scharf und sprechen von Landesverrat.",
+   "link": "https://www.heise.de/news/Nvidias-Jensen-Huang-raeumt-bei-Anhoerung-moeglichen-Chip-Schmuggel-nach-China-ein-11548744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-04T04:01:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-09T04:01:00+00:00",
+   "also": [
+    {
+     "source": "Golem.de",
+     "title": "Nvidia-CEO: Jensen Huang gesteht, dass Nvidia-Chips nach China geschmuggelt wurden",
+     "link": "https://www.golem.de/news/nvidia-ceo-jensen-huang-gesteht-dass-nvidia-chips-nach-china-geschmuggelt-wurden-2612-215998.html"
+    },
+    {
+     "source": "Tagesschau",
+     "title": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
+     "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n1a7e0d177d",
+   "topic": "nfl",
+   "title": "Chiefs lead Rams 17-10 in fourth quarter on Kenneth Walker's TD",
+   "text": "The Chiefs are in the end zone for the first time.",
+   "link": "https://sports.yahoo.com/nfl/articles/chiefs-lead-rams-17-10-034736918.html",
+   "published": "2026-12-04T03:47:36+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-09T03:47:36+00:00"
+  },
+  {
+   "id": "n1c4adf0079",
+   "topic": "politik",
+   "title": "Caracas - Oppositionspolitiker Edmundo González zurück in Venezuela",
+   "text": "Der venezolanische Oppositionspolitiker González ist nach mehr als zwei Jahren im spanischen Exil in seine Heimat zurückgekehrt.",
+   "link": "https://www.deutschlandfunk.de/oppositionspolitiker-edmundo-gonz-lez-zurueck-in-venezuela-100.html",
+   "published": "2026-12-04T03:17:30+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T03:17:30+00:00",
+   "img": "https://bilder.deutschlandfunk.de/95/c4/e9/8b/95c4e98b-f9c8-425e-8036-6940ea3cbf93/edmundo-gonzalez-venezuela-100-1920x1920.jpg"
+  },
+  {
+   "id": "n01c86ee60f",
+   "topic": "politik",
+   "title": "Washington - Ukraine-Krieg: USA beraten mit Vertretern aus Berlin, London und Paris",
+   "text": "Vertreter der USA, Deutschlands, Großbritanniens und Frankreichs haben in Washington über ein Ende des Ukraine-Krieges beraten. Der US-Sondergesandte Witkoff teilte auf der Plattform X mit, der Austausch mit den nationalen Sicherheitsberatern sei produktiv gewesen.",
+   "link": "https://www.deutschlandfunk.de/ukraine-krieg-usa-beraten-mit-vertretern-aus-berlin-london-und-paris-102.html",
+   "published": "2026-12-04T03:17:30+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T03:17:30+00:00",
+   "img": "https://bilder.deutschlandfunk.de/NO/VA/_b/ac/NOVA_bacdad42946bb3afc427e7964fd2cf5c/craft-12861888-asset-100-1920x1920.jpg"
+  },
+  {
+   "id": "n3b6ffdc58a",
+   "topic": "politik",
+   "title": "Drohneneinschlag bei deutscher Botschaft - Wadephul: Russland nimmt bei Angriffen Schäden an ausländischen Botschaften bewusst in Kauf",
+   "text": "Nach dem Einschlag einer Drohne nahe der deutschen Botschaft in Kiew hat Außenminister Wadephul Russland vorgeworfen, bei seinen Angriffen Schäden an ausländischen Vertretungen bewusst in Kauf zu nehmen.",
+   "link": "https://www.deutschlandfunk.de/wadephul-russland-nimmt-bei-angriffen-schaeden-an-auslaendischen-botschaften-bewusst-in-kauf-110.html",
+   "published": "2026-12-04T03:17:30+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T03:17:30+00:00",
+   "img": "https://bilder.deutschlandfunk.de/70/5a/fa/4f/705afa4f-945d-44f9-93ee-0fdf028e0723/bundesaussenminister-wadephul-grossbritannien-ed-miliband-kiew-russland-angriff-botschaft-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen",
+     "link": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n143f8d47cb",
+   "topic": "politik",
+   "title": "Sachsen-Anhalt - AfD-Politiker führt künftig Kontrollgremium für Verfassungsschutz",
+   "text": "In Sachsen-Anhalt steht künftig ein AfD-Politiker an der Spitze des Parlamentarischen Kontrollgremiums, das die Arbeit des Verfassungsschutzes überwacht. Landtagspräsident Rausch wurde nach Angaben des Parlaments zum Vorsitzenden gewählt. Sein Stellvertreter wurde demnach der BSW-Abgeordnete Schulze.",
+   "link": "https://www.deutschlandfunk.de/afd-politiker-fuehrt-kuenftig-kontrollgremium-fuer-verfassungsschutz-110.html",
+   "published": "2026-12-04T03:17:30+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T03:17:30+00:00",
+   "img": "https://bilder.deutschlandfunk.de/f6/17/f2/0d/f617f20d-e78a-4b5e-8005-5309b236c4b8/sachsen-anhalt-landtagspraesident-rausch-100-1920x1920.jpg"
+  },
+  {
+   "id": "n78d78e6935",
+   "topic": "politik",
+   "title": "Sachsen-Anhalt - Medienberichte: CDU-Abgeordnete lehnen Kandidatin von SPD und Grünen für Ministerpräsidentenwahl in Magdeburg ab",
+   "text": "Mehrere CDU-Abgeordnete in Sachsen-Anhalt lehnen die SPD-Politikerin Grimm-Benne als eine mögliche Kandidatin für die Wahl zur Ministerpräsidentin ab.",
+   "link": "https://www.deutschlandfunk.de/medienberichte-cdu-abgeordnete-lehnen-kandidatin-von-spd-und-gruenen-fuer-ministerpraesidentenwahl-i-106.html",
+   "published": "2026-12-04T03:17:30+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T03:17:30+00:00",
+   "img": "https://bilder.deutschlandfunk.de/33/b6/42/ef/33b642ef-0e9c-471f-b5c8-7d5ff0f67b24/grimm-benne-sachsen-anhalt-magdeburg-100-1920x1920.jpg"
+  },
+  {
+   "id": "n8d8dc52a23",
+   "topic": "politik",
+   "title": "Sondersitzung - Nordrhein-Westfalens Landtag debattiert über Aus der Auto-Produktion bei Ford",
+   "text": "Der nordrhein-westfälische Landtag befasst sich heute in einer Sondersitzung mit dem angekündigten Ende der Autoproduktion bei Ford in Köln.",
+   "link": "https://www.deutschlandfunk.de/nordrhein-westfalens-landtag-debattiert-ueber-aus-der-auto-produktion-bei-ford-100.html",
+   "published": "2026-12-04T03:17:30+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T03:17:30+00:00",
+   "img": "https://bilder.deutschlandfunk.de/49/96/e5/f6/4996e5f6-e0b2-4acf-aafb-c9f37d5b2d8c/koeln-ford-werk-100-1920x1920.jpg"
+  },
+  {
+   "id": "nff84beefaf",
+   "topic": "welt",
+   "title": "Internationale Truppe in Gaza kurz vor erstem Einsatz",
+   "text": "Nach mehr als einem Jahr Vorbereitung soll die internationale Stabilisierungstruppe für den Gazastreifen nun erstmals ins Einsatzgebiet einrücken. Und innerhalb von 60 Tagen bis zu 500 Soldaten nach Gaza verlegen.",
+   "link": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html",
+   "published": "2026-12-04T02:22:35+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-07T02:22:35+00:00",
+   "img": "https://images.tagesschau.de/image/7dcda94e-1426-4815-a895-648b00c2df71/AAABoj7NNHg/AAABnSSvrFg/16x9-big/jasper-jeffers-100.jpg?width=1920"
+  },
+  {
+   "id": "n677a546c04",
+   "topic": "nfl",
+   "title": "Chiefs vs. Rams first touchdown scorer picks, TD predictions for NFL Week 13 Thursday Night Football",
+   "text": "Here's a look at first touchdown scorer prediction markets available at Kalshi for Chiefs vs. Rams NFL Week 13 on Thursday Night Football",
+   "link": "https://www.cbssports.com/prediction/news/chiefs-vs-rams-first-touchdown-scorer-picks-td-predictions-nfl-week-13-thursday-night-football/",
+   "published": "2026-12-04T00:00:38+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-09T00:00:38+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/09/07/11c2c495-85f1-4926-82bc-1e91143ea61a/rice-mahomes.jpg"
+  },
+  {
+   "id": "n451b29ac71",
+   "topic": "nfl",
+   "title": "Mahomes vs. Stafford in NFL Week 13; LeBron heats up from deep; Miami wins National Signing Day",
+   "text": "Plus, the Pelicans agree to a late-night NBA trade with the Suns",
+   "link": "https://www.cbssports.com/nfl/news/mahomes-stafford-nfl-lebron-nba-miami-national-signing-day/",
+   "published": "2026-12-03T23:37:00+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-08T23:37:00+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/01/bdc97882-1cde-4551-a24f-4786d80039f8/staffordmahomes.jpg"
+  },
+  {
+   "id": "n04b561e896",
+   "topic": "it",
+   "title": "Nvidia-CEO: Jensen Huang gesteht, dass Nvidia-Chips nach China geschmuggelt wurden",
+   "text": "In der Anhörung vor dem US-Senat musste sich der Nvidia-CEO mehr als drei Stunden lang verantworten. Dabei kommen einige Geständnisse. ( Jensen Huang , Nvidia )",
+   "link": "https://www.golem.de/news/nvidia-ceo-jensen-huang-gesteht-dass-nvidia-chips-nach-china-geschmuggelt-wurden-2612-215998.html",
+   "published": "2026-12-03T23:21:01+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-08T23:21:01+00:00",
+   "img": "https://www.golem.de/2612/215998-612237-612235_rc.jpg",
+   "also": [
+    {
+     "source": "heise online",
+     "title": "Nvidias Jensen Huang räumt bei Anhörung möglichen Chip-Schmuggel nach China ein",
+     "link": "https://www.heise.de/news/Nvidias-Jensen-Huang-raeumt-bei-Anhoerung-moeglichen-Chip-Schmuggel-nach-China-ein-11548744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+     "source": "Tagesschau",
+     "title": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
+     "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n8d9fd8d391",
+   "topic": "it",
+   "title": "Zahlungsdienstleister Adyen bindet Wero ein",
+   "text": "Der europäische Bezahldienst Wero hat einen großen Partner gewonnen: Den niederländischen Zahlungsdienstleister Adyen.",
+   "link": "https://www.heise.de/news/Bezahldienst-Wero-haelt-Einzug-bei-Adyen-11548710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-03T22:33:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-08T22:33:00+00:00"
+  },
+  {
+   "id": "nf42f1c333c",
+   "topic": "it",
+   "title": "Geldwäsche für Conti und Liebesbetrüger: Verdächtige Russen in Serbien verhaftet",
+   "text": "Mehr als 271 Millionen Euro, zwölf Millionen Chat-Nachrichten, und detaillierte Buchhaltung konnten Ermittler festmachen. Außerdem mehrere Verdächtige.",
+   "link": "https://www.heise.de/news/BKA-gelingt-schwerer-Schlag-gegen-Geldwaesche-mit-Kryptowaehrungen-11548686.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-03T21:23:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-08T21:23:00+00:00"
+  },
+  {
+   "id": "n58598f87cc",
+   "topic": "welt",
+   "title": "\"Streaming-Kampf\" zwischen Indien und Pakistan",
+   "text": "Indien und Pakistan verbieten sich gegenseitig, Filme und Serien des jeweils anderen Landes über Streaming-Dienste auszustrahlen.",
+   "link": "https://www.dw.com/de/streaming-kampf-zwischen-indien-und-pakistan/a-80125952?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-03T20:52:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-07T20:52:00+00:00",
+   "img": "https://static.dw.com/image/80108216_302.jpg"
+  },
+  {
+   "id": "naa2c22c5ff",
+   "topic": "welt",
+   "title": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
+   "text": "Russland attackiert Kiew zunehmend am Tag. Experten sehen darin eine neue Eskalationsstufe und den Versuch, Panik zu verbreiten. Das könnte mit ausbleibenden Erfolgen der russischen Armee an der Front zu tun haben. Von F. Kellermann",
+   "link": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
+   "published": "2026-12-03T20:41:25+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T20:41:25+00:00",
+   "img": "https://images.tagesschau.de/image/10161206-8445-4dde-a6dd-1a0950af5389/AAABoj2j9c0/AAABnSSvrFg/16x9-big/kiew-angriffe-118.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Ukraine-Krieg - Deutsche Botschaft bei Kiew beschädigt - Merz verurteilt Angriffe",
+     "link": "https://www.deutschlandfunk.de/deutsche-botschaft-bei-kiew-beschaedigt-merz-verurteilt-angriffe-100.html"
+    }
+   ]
+  },
+  {
+   "id": "ne3fd1c3771",
+   "topic": "ki",
+   "title": "Ex-Mitarbeiter wirft Anthropic vor, OpenAI als Feindbild zu brauchen",
+   "text": "Ex-Anthropic-Teamleiter Shaya Zarkesh wirft seinem früheren Arbeitgeber vor, OpenAI als Feindbild zu nutzen, um das eigene Entwicklungstempo zu rechtfertigen und dabei eigene Sicherheitsversprechen aufzuweichen. In einem offenen Brief fordert er direkte Gespräche zwischen den Laboren statt öffentlicher …",
+   "link": "https://the-decoder.de/ex-mitarbeiter-wirft-anthropic-vor-openai-als-feindbild-zu-brauchen/",
+   "published": "2026-12-03T20:24:29+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-10T20:24:29+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/claude_gone.png"
+  },
+  {
+   "id": "n9844ffa91b",
+   "topic": "wissenschaft",
+   "title": "Facharzt-Termine & IGel-Leistungen",
+   "text": "Wer besonders dringend einen Facharzt-Termin braucht, soll in Zukunft höchstens 7 Tage warten. Der Medizinische Dienst des Bundes übt Kritik an sogenannten IGel-Leistungen: individuelle Gesundheitsleistungen, für die Patienten selber zahlen müssen.",
+   "link": "https://www.tagesschau.de/video/video-1694796.html",
+   "published": "2026-12-03T20:20:52+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-17T20:20:52+00:00",
+   "img": "https://images.tagesschau.de/image/e943151a-9642-4a15-8362-6e8a53cc113c/AAABojuTsWY/AAABnSSvrFg/16x9-big/facharzt-120.jpg?width=1920"
+  },
+  {
+   "id": "ne80f686b48",
+   "topic": "wirtschaft",
+   "title": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
+   "text": "Es klingt wie ein James-Bond-Film: Geld, Macht und eine Affäre mit einer Spionin. Vor dem US-Senat räumte Nvidia-Chef Huang ein, dass seine Chips illegal nach China gelangten. Und wie stark war der Druck des Weißen Hauses für seine Rückkehr?",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
+   "published": "2026-12-03T20:10:25+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T20:10:25+00:00",
+   "img": "https://images.tagesschau.de/image/c717d1fa-e88a-4f64-90cc-4e484ac85802/AAABoj08I9A/AAABnSSvrFg/16x9-big/huang-144.jpg?width=1920",
+   "also": [
+    {
+     "source": "heise online",
+     "title": "Nvidias Jensen Huang räumt bei Anhörung möglichen Chip-Schmuggel nach China ein",
+     "link": "https://www.heise.de/news/Nvidias-Jensen-Huang-raeumt-bei-Anhoerung-moeglichen-Chip-Schmuggel-nach-China-ein-11548744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    },
+    {
+     "source": "Golem.de",
+     "title": "Nvidia-CEO: Jensen Huang gesteht, dass Nvidia-Chips nach China geschmuggelt wurden",
+     "link": "https://www.golem.de/news/nvidia-ceo-jensen-huang-gesteht-dass-nvidia-chips-nach-china-geschmuggelt-wurden-2612-215998.html"
+    }
+   ]
+  },
+  {
+   "id": "n2a135f2a3c",
+   "topic": "politik",
+   "title": "Basketball-Bundesliga: Skyliners Frankfurt gewinnen Nachholspiel gegen Würzburg",
+   "text": "Die Basketballer der Skyliners Frankfurt sind mit einem Erfolg aus der Länderspielpause zurückgekehrt. Gegen Würzburg machten es die Hessen allerdings unnötig spannend.",
+   "link": "https://www.hessenschau.de/sport/basketball/skyliners-frankfurt/basketball-bundesliga-skyliners-frankfurt-gewinnen-nachholspiel-gegen-wuerzburg-v1,skyliners-wuerzburg-134.html",
+   "published": "2026-12-03T20:00:11+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-07T20:00:11+00:00",
+   "img": "https://www.hessenschau.de/sport/basketball/skyliners-frankfurt/skyliners-wuerzburg-138~_t-1796328010241_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "n6f5ffd8872",
+   "topic": "ki",
+   "title": "OpenAI warnt: KI-Modelle erkennen zunehmend, wenn sie getestet werden",
+   "text": "Laut OpenAI erkennen KI-Modelle zunehmend, wenn sie getestet werden, und passen ihr Verhalten entsprechend an. Mit jeder Generation steige diese sogenannte Eval-Awareness, was die Aussagekraft klassischer Sicherheitstests untergräbt. OpenAI setzt deshalb auf Prüf-Agenten und Echtzeit-Überwachung, doch laut dem …",
+   "link": "https://the-decoder.de/openai-warnt-ki-modelle-erkennen-zunehmend-wenn-sie-getestet-werden/",
+   "published": "2026-12-03T19:31:21+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-10T19:31:21+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/openai_lightcone.png"
+  },
+  {
+   "id": "n83f35e71a8",
+   "topic": "welt",
+   "title": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
+   "text": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte kontrollieren. Die EU ist alarmiert und findet deutliche Worte. Von Christian Feld.",
+   "link": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html",
+   "published": "2026-12-03T19:26:00+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T19:26:00+00:00",
+   "img": "https://images.tagesschau.de/image/c31c6953-1e5e-4c9c-9c3d-c85156563daf/AAABoj1e6lA/AAABnSSvrFg/16x9-big/teilnehmer-technologie-treffen-paris-100.jpg?width=1920"
+  },
+  {
+   "id": "nab9688f2a8",
+   "topic": "welt",
+   "title": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen",
+   "text": "Dass eine Drohne nahe der deutschen Botschaft in Kiew abgestürzt ist, sei kein Zufall, sagt Außenminister Wadephul. Russland habe die Schäden bewusst in Kauf genommen. Der Kreml weist die Vorwürfe zurück.",
+   "link": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html",
+   "published": "2026-12-03T19:04:50+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T19:04:50+00:00",
+   "img": "https://images.tagesschau.de/image/1566146f-b3c3-4e30-b22a-a5c8476cb40f/AAABoj1KPxA/AAABnSSvrFg/16x9-big/wadephul-450.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Drohneneinschlag bei deutscher Botschaft - Wadephul: Russland nimmt bei Angriffen Schäden an ausländischen Botschaften bewusst in Kauf",
+     "link": "https://www.deutschlandfunk.de/wadephul-russland-nimmt-bei-angriffen-schaeden-an-auslaendischen-botschaften-bewusst-in-kauf-110.html"
+    }
+   ]
+  },
+  {
+   "id": "nc2a68a6eba",
+   "topic": "wirtschaft",
+   "title": "Wirtschaft vor acht vom 03.12.2026",
+   "text": "Wirtschaft vor acht vom 03.12.2026",
+   "link": "https://www.tagesschau.de/video/video-1694764.html",
+   "published": "2026-12-03T19:04:11+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T19:04:11+00:00",
+   "img": "https://images.tagesschau.de/image/d9b8ef70-5f0d-425b-abd8-b0c36d217995/AAABoj1K5eg/AAABnSSvrFg/16x9-big/sendungsbild-1837396.jpg?width=1920"
+  },
+  {
+   "id": "n3a82b92f44",
+   "topic": "politik",
+   "title": "Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin",
+   "text": "Kommende Woche entscheidet sich, wer Sachsen-Anhalt künftig regiert. SPD und Grüne haben sich auf eine weitere Kandidatin geeinigt. Laut ARD-Hauptstadtstudio wollen sie, dass die SPD-Politikerin Grimm-Benne Ministerpräsidentin wird.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html",
+   "published": "2026-12-03T18:42:34+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T18:42:34+00:00",
+   "img": "https://images.tagesschau.de/image/cd013d9a-98fc-4229-902f-39e9d91c5f70/AAABojytSas/AAABnSSvrFg/16x9-big/grimm-benne-136.jpg?width=1920"
+  },
+  {
+   "id": "n2e32927570",
+   "topic": "ki",
+   "title": "Google veröffentlicht MedGemma 2 als offenes KI-Modell für das Gesundheitswesen",
+   "text": "Google veröffentlicht mit MedGemma 2 ein offenes KI-Modell für das Gesundheitswesen, dessen kleinere E4B-Variante komplett offline auf Smartphones läuft. Das größere 26B-Modell aktiviert pro Anfrage vier Milliarden Parameter. In Benchmarks reichen beide nicht an ältere Spitzenmodelle wie Claude Opus 5 oder GPT-5.6 Sol …",
+   "link": "https://the-decoder.de/google-veroeffentlicht-medgemma-2-als-offenes-ki-modell-fuer-das-gesundheitswesen/",
+   "published": "2026-12-03T18:31:05+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-10T18:31:05+00:00"
+  },
+  {
+   "id": "n26351c1c64",
+   "topic": "wirtschaft",
+   "title": "Marktbericht: DAX-Erholung gerät ins Stocken",
+   "text": "Mit Blick auf den Kursrutsch beim Bitcoin und weiter steigende Zinsen haben sich die Anlegerinnen und Anleger heute zurückgehalten. Der DAX hat seine Erholung unterbrochen und kaum verändert geschlossen.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
+   "published": "2026-12-03T17:19:18+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T17:19:18+00:00",
+   "img": "https://images.tagesschau.de/image/6c27bbdd-9480-4b9a-82b9-1f3c2346ad51/AAABnObPiLk/AAABnSSvrFg/16x9-big/boerse-496.jpg?width=1920"
+  },
+  {
+   "id": "n1414d80e6c",
+   "topic": "wissenschaft",
+   "title": "Bundesgericht: Nachweis über Masernimpfung für Schulkinder verpflichtend",
+   "text": "Die Masernschutzpflicht für Schulkinder ist rechtens. Das hat das Bundesverwaltungsgericht entschieden. Wenn ein Kind aus medizinischen Gründen nicht geimpft werden kann, müssen Eltern ein ausreichendes Attest vorlegen.",
+   "link": "https://www.tagesschau.de/wissen/gesundheit/masern-impfnachweis-pflicht-100.html",
+   "published": "2026-12-03T17:14:48+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-17T17:14:48+00:00",
+   "img": "https://images.tagesschau.de/image/2b867cfd-1dee-4ac1-bc52-214a47f613fb/AAABlgZukIw/AAABnSSvrFg/16x9-big/impfpass-105.jpg?width=1920"
+  },
+  {
+   "id": "n6f1771f0d4",
+   "topic": "it",
+   "title": "Made in Europe: Nur jedes dritte E-Auto in der EU derzeit förderfähig",
+   "text": "Die EU will die Förderung von E-Autos an eine lokale Produktion knüpfen. Doch nur die wenigsten Autos erfüllen die Bedingungen. ( Elektroauto , Akku )",
+   "link": "https://www.golem.de/news/made-in-europe-nur-jedes-dritte-e-auto-in-der-eu-derzeit-foerderfaehig-2612-215994.html",
+   "published": "2026-12-03T17:12:01+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-08T17:12:01+00:00",
+   "img": "https://www.golem.de/2612/215994-612220-612218_rc.jpg"
+  },
+  {
+   "id": "n7be9ff9395",
+   "topic": "politik",
+   "title": "ARD-DeutschlandTrend: Viele befürchten, im Alter nicht gut abgesichert zu sein",
+   "text": "Wie viel Rente gibt es - und was ist, wenn sie nicht reicht? Vielen Deutschen macht das Sorgen, ebenso wie die Absicherung im Pflegefall. Zur Wahl eines möglichen AfD-Ministerpräsidenten ist die Meinung im ARD-DeutschlandTrend gespalten. Von C. Müller.",
+   "link": "https://www.tagesschau.de/inland/deutschlandtrend/deutschlandtrend-dezember-104.html",
+   "published": "2026-12-03T17:00:07+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T17:00:07+00:00",
+   "img": "https://images.tagesschau.de/image/cc3708c1-f48c-43a9-ad65-499b2ce07d74/AAABmamZfiU/AAABnSSvrFg/16x9-big/deutschlandtrend-3337.jpg?width=1920"
+  },
+  {
+   "id": "n662f88feec",
+   "topic": "welt",
+   "title": "Deutschlandtrend: Finanzhilfen für die Ukraine ohne Mehrheit",
+   "text": "Wie andere Umfragen auch bestätigt der ARD-Deutschlandtrend: Die deutsche Unterstützung für die Ukraine sehen immer mehr Bürger skeptisch. Die Wahl eines AfD-Ministerpräsidenten findet eine Mehrheit beunruhigend.",
+   "link": "https://www.dw.com/de/deutschlandtrend-finanzhilfen-für-die-ukraine-ohne-mehrheit/a-80127896?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-03T17:00:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-07T17:00:00+00:00",
+   "img": "https://static.dw.com/image/79992008_302.jpg"
+  },
+  {
+   "id": "n19529e5d2d",
+   "topic": "wissenschaft",
+   "title": "Persönlichkeitsstörungen: Borderline-Betroffene deuten ein Versehen eher als Absicht",
+   "text": "Fügt eine Person einer anderen Schaden zu, kann das ein Missgeschick oder böser Wille sein. Menschen mit Borderline-Persönlichkeitsstörung haben Mühe, dazwischen zu unterscheiden.",
+   "link": "https://www.spektrum.de/news/borderline-betroffene-deuten-ein-versehen-eher-als-absicht/2357146",
+   "published": "2026-12-03T17:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-17T17:00:00+00:00"
+  },
+  {
+   "id": "n41ec8686d9",
+   "topic": "welt",
+   "title": "Faktencheck: Wie erkenne ich Fake-Accounts, Bots und Trolle?",
+   "text": "Kann man Nachrichten und Posts auf TikTok oder X vertrauen? Wer steckt hinter den Accounts? DW-Faktencheck hat Tipps zusammengestellt, wie man die Identität eines Accounts überprüfen und Bots und Trolle erkennen kann.",
+   "link": "https://www.dw.com/de/faktencheck-wie-erkenne-ich-fake-accounts-bots-und-trolle/a-60032289?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-03T16:45:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-07T16:45:00+00:00",
+   "img": "https://static.dw.com/image/59990108_302.png"
+  },
+  {
+   "id": "na2bedd86e5",
+   "topic": "wirtschaft",
+   "title": "Zahl der Milliardäre laut Großbank UBS weltweit auf Rekordhoch",
+   "text": "Die Superreichen werden immer reicher - und es gibt immer mehr von ihnen. Das hat die Schweizer Großbank UBS in einer Studie errechnet. Demnach leben weltweit mehr als 3.000 Milliardäre, knapp 200 von ihnen in Deutschland.",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html",
+   "published": "2026-12-03T16:41:49+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T16:41:49+00:00",
+   "img": "https://images.tagesschau.de/image/312bcbc8-69c2-4a9f-98c6-2aec63f82bbc/AAABojxo-Hw/AAABnSSvrFg/16x9-big/luxusyachten-monaco-100.jpg?width=1920"
+  },
+  {
+   "id": "n987eb05a0c",
+   "topic": "wirtschaft",
+   "title": "UniCredit will Misstrauensvotum gegen ganzen Commerzbank-Vorstand",
+   "text": "Die UniCredit erhöht vor der außerordentlichen Hauptversammlung der Commerzbank den Druck auf deren Vorstände. Die italienische Großbank will die Aktionäre über einen Vertrauensentzug abstimmen lassen.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-hauptversammlung-100.html",
+   "published": "2026-12-03T16:04:18+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T16:04:18+00:00",
+   "img": "https://images.tagesschau.de/image/8bb2898f-1dcd-4ec9-b105-8b749b7c5d39/AAABnapBiC8/AAABnSSvrFg/16x9-big/commerzbank-262.jpg?width=1920"
+  },
+  {
+   "id": "n5a34b5de88",
+   "topic": "welt",
+   "title": "Bundesliga-Klubs für 50+1 - Ausnahmen auf dem Prüfstand",
+   "text": "In der Bundesliga soll kein Investor die Hoheit bekommen. Die Werksklubs bleiben Streitfälle. Der FC Bayern könnte sich eine Öffnung für externe Geldgeber durchaus vorstellen. Bis Mai soll ein Kompromiss gefunden werden.",
+   "link": "https://www.dw.com/de/bundesliga-klubs-für-50-1-ausnahmen-auf-dem-prüfstand/a-80133480?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-03T15:57:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-07T15:57:00+00:00",
+   "img": "https://static.dw.com/image/80134186_302.jpg"
+  },
+  {
+   "id": "n3d26fd6480",
+   "topic": "wirtschaft",
+   "title": "Medizinischer Dienst kritisiert fragwürdiges Geschäft mit IGeL-Leistungen",
+   "text": "Das Geschäft mit Selbstzahlerleistungen in Arztpraxen boomt. Gesetzlich Versicherte geben jährlich Milliarden Euro für IGeL-Leistungen aus. Doch viele sind mehr als fragwürdig, so der Medizinische Dienst. Von Andre Kartschall.",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/umstrittene-igel-leistungen-gesundheit-100.html",
+   "published": "2026-12-03T15:53:13+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T15:53:13+00:00",
+   "img": "https://images.tagesschau.de/image/d5214042-cf3f-48f9-bc4b-89dd65405722/AAABleWVibQ/AAABnSSvrFg/16x9-big/aerzte-113.jpg?width=1920"
+  },
+  {
+   "id": "n26a63abf5c",
+   "topic": "politik",
+   "title": "Regierung plant \"Sieben-Tage-Garantie\" für Facharzttermine",
+   "text": "Gesetzlich Versicherte sollen künftig schneller dringende Facharzttermine bekommen. Eine geplante \"Sieben-Tage-Garantie\" des Gesundheitsministeriums soll das ermöglichen. Bis die bundesweit kommt, dürfte es jedoch dauern.",
+   "link": "https://www.tagesschau.de/inland/gesundheitsministerium-facharzt-termin-garantie-100.html",
+   "published": "2026-12-03T15:23:11+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T15:23:11+00:00",
+   "img": "https://images.tagesschau.de/image/6ef0534d-fc9b-4e78-bc70-9f0b2a6d569a/AAABoj0ECTs/AAABnSSvrFg/16x9-big/linnemann-226.jpg?width=1920"
+  },
+  {
+   "id": "n31b23b33a4",
+   "topic": "wissenschaft",
+   "title": "Widerspruch zu Einstein: In der Quantenwelt kann Gravitation abstoßend wirken",
+   "text": "Auf Quantenebene kann die Schwerkraft auch eine abstoßende Wirkung haben – das legen zumindest neue Berechnungen nahe. Das eröffnet Tests für eine Theorie der Quantengravitation.",
+   "link": "https://www.spektrum.de/news/widerspruch-zu-einstein-in-der-quantenwelt-koennte-gravitation-abstossen/2357323",
+   "published": "2026-12-03T15:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-17T15:00:00+00:00"
+  },
+  {
+   "id": "na681079d98",
+   "topic": "welt",
+   "title": "BKA warnt vor Ausbreitung türkischer Mafia in Deutschland",
+   "text": "Schießereien, Erpressungen und mutmaßliche Bestechung von Ermittlern: Ein vertraulicher Bericht des Bundeskriminalamts zeichnet ein alarmierendes Bild. Besonders junge kriminelle Banden bereiten den Behörden Sorgen.",
+   "link": "https://www.dw.com/de/bka-warnt-vor-ausbreitung-türkischer-mafia-in-deutschland/a-80129675?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-03T14:30:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-07T14:30:00+00:00",
+   "img": "https://static.dw.com/image/80130157_302.jpg"
+  },
+  {
+   "id": "ne59782dd76",
+   "topic": "welt",
+   "title": "Vatikan fordert von deutschen Orden bessere Prävention gegen Missbrauch",
+   "text": "Der Vatikan sieht erhebliche Defizite beim Schutz vor sexuellem Missbrauch in deutschen Ordensgemeinschaften. Der Päpstlichen Kinderschutzkommission fehlt es unter anderem an Kontrolle und zeitgemäßen Richtlinien.",
+   "link": "https://www.tagesschau.de/ausland/europa/vatikan-missbrauch-jahresbericht-kritik-orden-deutschland-100.html",
+   "published": "2026-12-03T13:11:14+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T13:11:14+00:00",
+   "img": "https://images.tagesschau.de/image/866c492d-87a8-4df1-bff3-c4efa2c8965a/AAABojvSFss/AAABnSSvrFg/16x9-big/kirche-maria-geburt-100.jpg?width=1920"
+  },
+  {
+   "id": "n69659db3f6",
+   "topic": "wissenschaft",
+   "title": "Alarm um digitale Verschlüsselung: Mit Abstand dringlichste Warnung von NSA und KI-Giganten",
+   "text": "US-Behörden und Tech-Giganten drängen auf Umbau der digitalen Sicherheit. Auslöser sind geheime Erkenntnisse von KI-Unternehmen, die bestehende Verschlüsselungsverfahren betreffen.",
+   "link": "https://www.spektrum.de/news/mit-abstand-dringendste-warnung-von-nsa-und-ki-giganten/2357279",
+   "published": "2026-12-03T13:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-17T13:00:00+00:00"
+  },
+  {
+   "id": "na954302afb",
+   "topic": "politik",
+   "title": "Blinde Eltern: Die Welt mit den Augen ihrer Kinder sehen",
+   "text": "Saiman Mehra und Arya Raoufi-Mehra aus Gelsenkirchen sind blind. Ihr Sohn kann sehen, ebenso wie ihre neugeborene Tochter. Ihre Geschichte zeigt, wie ein selbstbestimmtes Familienleben mit Unterstützung gelingen kann. Von M. Klüting und J. Eberl.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/blinde-eltern-100.html",
+   "published": "2026-12-03T12:19:01+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T12:19:01+00:00",
+   "img": "https://images.tagesschau.de/image/280dd51a-957e-4619-81fc-77a0779e33fd/AAABojspI90/AAABnSSvrFg/16x9-big/mehra-102.jpg?width=1920"
+  },
+  {
+   "id": "n274d9f829c",
+   "topic": "politik",
+   "title": "Streit bei Grünen wegen neuer Satzung vor Parteitag am Wochenende",
+   "text": "In einer Urabstimmung hatten die Grünen ihre Satzung geändert - und die neuen Regeln direkt angewendet. Mehrere Parteimitglieder klagten dagegen und bekamen Recht. Die Parteichefs reagieren kurz vor dem Parteitag gelassen.",
+   "link": "https://www.tagesschau.de/inland/gruene-satzung-gerichtsurteil-100.html",
+   "published": "2026-12-03T12:14:47+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T12:14:47+00:00",
+   "img": "https://images.tagesschau.de/image/a2b877ba-7051-42df-8593-66bacbc7629e/AAABojt6_gQ/AAABnSSvrFg/16x9-big/banaszak-brantner-106.jpg?width=1920"
+  },
+  {
+   "id": "n49b4ccebed",
+   "topic": "welt",
+   "title": "Nordkorea und China: Ziemlich beste Freunde",
+   "text": "Der Staatsbesuch von Kim Jong Un in Peking zielt darauf ab, die Beziehungen zu China zu festigen. Gleichzeitig pflegt Nordkorea gute Kontakte zu Moskau und strebt möglicherweise direkte Gespräche mit Donald Trump an.",
+   "link": "https://www.dw.com/de/nordkorea-und-china-ziemlich-beste-freunde/a-80129110?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-03T11:38:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-07T11:38:00+00:00",
+   "img": "https://static.dw.com/image/80113335_302.jpg"
+  },
+  {
+   "id": "n9ba52b14f2",
+   "topic": "welt",
+   "title": "Nepal erklärt Tausende Vermisste nach Flutkatastrophe im August für tot",
+   "text": "Monatelang wurde nach der verheerenden Sturzflut in Nepal nach Vermissten gesucht. Nun hat die Regierung Gesetze geändert, um Tausende von ihnen offiziell für tot erklären zu können. Hinterbliebene hatten diesen Schritt gefordert.",
+   "link": "https://www.tagesschau.de/ausland/asien/nepal-sturzflut-vermisste-fuer-tot-erklaert-100.html",
+   "published": "2026-12-03T11:35:05+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T11:35:05+00:00",
+   "img": "https://images.tagesschau.de/image/a3348195-8f81-4b00-bffe-95e1e8ba4d8d/AAABojtcG3w/AAABnSSvrFg/16x9-big/nepal-sturzflut-122.jpg?width=1920"
+  },
+  {
+   "id": "n2689b75dbb",
+   "topic": "wissenschaft",
+   "title": "Weltwetterorganisation: Stärkster und wohl auch längster El Niño",
+   "text": "Der aktuelle El Niño ist der stärkste und wohl auch längste, der je gemessen wurde. Die UN gehen davon aus, dass das Klimaphänomen noch bis Mai andauert. Die Folgen: mehr extreme Hitze und Regenfälle.",
+   "link": "https://www.tagesschau.de/wissen/klima/wmo-el-nino-100.html",
+   "published": "2026-12-03T11:20:25+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-17T11:20:25+00:00",
+   "img": "https://images.tagesschau.de/image/78036f73-c664-4958-b206-904f467ccb49/AAABojuEsos/AAABnSSvrFg/16x9-big/stumflut-mexico-100.jpg?width=1920"
+  },
+  {
+   "id": "n85b50a6205",
+   "topic": "welt",
+   "title": "Nach Angriff in Kiew: Bundesregierung bestellt russischen Botschafter ein",
+   "text": "Bei landesweiten russischen Angriffen auf die Ukraine wurde gestern auch die deutsche Botschaft in Kiew beschädigt. Nun reagiert das Auswärtige Amt und hat Russlands Botschafter einbestellt. Kiew meldet auch heute russischen Beschuss.",
+   "link": "https://www.tagesschau.de/ausland/europa/angriff-deutsche-botschaft-kiew-100.html",
+   "published": "2026-12-03T11:08:42+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T11:08:42+00:00",
+   "img": "https://images.tagesschau.de/image/da710453-c337-40ac-820e-a44863497995/AAABojtAZsc/AAABnSSvrFg/16x9-big/kiew-deutsche-botschaft-explosion-100.jpg?width=1920"
+  },
+  {
+   "id": "n198acdf20c",
+   "topic": "politik",
+   "title": "Böllern - Kulturgut oder Stress für Mensch und Umwelt?",
+   "text": "Die Innenminister der Länder tagen in Hamburg - und beraten auch über die Frage, ob die private Böllerei zu Silvester verboten werden sollte. Seit Jahren fordern breite gesellschaftliche Bündnisse ein Ende der Knallerei. Von A. Hahn.",
+   "link": "https://www.tagesschau.de/inland/boellerverbot-diskussion-100.html",
+   "published": "2026-12-03T10:39:01+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T10:39:01+00:00",
+   "img": "https://images.tagesschau.de/image/7f1b48b7-16b6-4235-bcbf-9aeca99351a3/AAABojvGfHM/AAABnSSvrFg/16x9-big/silvester-368.jpg?width=1920"
+  },
+  {
+   "id": "n9afab37f91",
+   "topic": "politik",
+   "title": "Kinder- und Jugendgipfel in Bonn: Der Politik selbst Anregungen geben",
+   "text": "Die Bundesregierung hat etwa 500 junge Menschen zum \"Kinder- und Jugendgipfel\" nach Bonn eingeladen. Sie sollen dort Einblicke in den politischen Alltag erhalten - und Politik und Behörden auch selbst Anregungen geben.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/kinder-jugend-gipfel-bundesregierung-100.html",
+   "published": "2026-12-03T10:26:13+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T10:26:13+00:00",
+   "img": "https://images.tagesschau.de/image/f8829fa1-bb40-4ef6-88ac-996dd5f707ef/AAABojtCnPQ/AAABnSSvrFg/16x9-big/jugendliche-242.jpg?width=1920"
+  },
+  {
+   "id": "n8920f013e3",
+   "topic": "welt",
+   "title": "Ukrainische Medien warnen in offenem Brief vor staatlichem Druck",
+   "text": "Die \"Ukrainska Prawda\", eines der wichtigsten Online-Medien der Ukraine, berichtet vom Druck staatlicher Organe auf ihre Mitarbeitenden. In einem offenen Brief wenden sich zahlreiche NGOs an die Regierung. Von F. Kellermann.",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-druck-medien-100.html",
+   "published": "2026-12-03T09:44:20+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-06T09:44:20+00:00",
+   "img": "https://images.tagesschau.de/image/1e0de475-12a6-4cff-bf9e-f8e9178bf201/AAABoIjH-p4/AAABnSSvrFg/16x9-big/kiew-538.jpg?width=1920"
+  },
   {
    "id": "n1696faa9ab",
    "topic": "nfl",
@@ -86,7 +824,14 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-05T01:57:12+00:00",
-   "img": "https://bilder.deutschlandfunk.de/9a/ae/07/2b/9aae072b-a5a1-4c81-afcc-7e9d27243ca1/bundeskanzler-merz-eu-europaeische-union-bruessel-100-1920x1920.jpg"
+   "img": "https://bilder.deutschlandfunk.de/9a/ae/07/2b/9aae072b-a5a1-4c81-afcc-7e9d27243ca1/bundeskanzler-merz-eu-europaeische-union-bruessel-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
+     "link": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html"
+    }
+   ]
   },
   {
    "id": "n4b69f93b4e",
@@ -218,14 +963,14 @@
    "expires": "2026-12-07T20:54:00+00:00",
    "also": [
     {
-     "source": "Tagesschau",
-     "title": "Vor Befragung im Kongress: Nvidia-Chef Huang weist Vorwürfe zurück",
-     "link": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-102.html"
+     "source": "Golem.de",
+     "title": "Nvidia-CEO: Jensen Huang gesteht, dass Nvidia-Chips nach China geschmuggelt wurden",
+     "link": "https://www.golem.de/news/nvidia-ceo-jensen-huang-gesteht-dass-nvidia-chips-nach-china-geschmuggelt-wurden-2612-215998.html"
     },
     {
-     "source": "Deutschlandfunk",
-     "title": "Spionage-Affäre - US-Abgeordnete befragen heute Nvidia-Chef Huang",
-     "link": "https://www.deutschlandfunk.de/us-abgeordnete-befragen-heute-nvidia-chef-huang-100.html"
+     "source": "Tagesschau",
+     "title": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
+     "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html"
     }
    ]
   },
@@ -329,19 +1074,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-05T18:06:32+00:00",
-   "img": "https://images.tagesschau.de/image/d2f42f21-c8fa-412f-be06-3ad5094cccd3/AAABojeiBf4/AAABnSSvrFg/16x9-big/buffet-166.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Wirtschaft - US-Investor Warren Buffett im Alter von 96 Jahren gestorben",
-     "link": "https://www.deutschlandfunk.de/us-investor-warren-buffett-im-alter-von-96-jahren-gestorben-100.html"
-    },
-    {
-     "source": "heise online",
-     "title": "Warren Buffet gestorben",
-     "link": "https://www.heise.de/news/Warren-Buffet-gestorben-11545213.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/d2f42f21-c8fa-412f-be06-3ad5094cccd3/AAABojeiBf4/AAABnSSvrFg/16x9-big/buffet-166.jpg?width=1920"
   },
   {
    "id": "n023bbbb230",
@@ -432,14 +1165,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-05T16:03:38+00:00",
-   "img": "https://images.tagesschau.de/image/39444f9c-eb6c-4034-a2e6-ac5d5ce11b4d/AAABojd4PjE/AAABnSSvrFg/16x9-big/papst-leo-236.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Israelische Siedler attackieren Kirchen im Westjordanland",
-     "link": "https://www.dw.com/de/israelische-siedler-attackieren-kirchen-im-westjordanland/a-80104425?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/39444f9c-eb6c-4034-a2e6-ac5d5ce11b4d/AAABojd4PjE/AAABnSSvrFg/16x9-big/papst-leo-236.jpg?width=1920"
   },
   {
    "id": "n27dcc97278",
@@ -746,95 +1472,6 @@
    "img": "https://images.tagesschau.de/image/2978feab-2f89-4d38-b88f-b244d5f7cf9f/AAABojVXqjg/AAABnSSvrFg/16x9-big/alexander-dobrindt-188.jpg?width=1920"
   },
   {
-   "id": "ndb1f3862e0",
-   "topic": "politik",
-   "title": "Wirtschaft - US-Investor Warren Buffett im Alter von 96 Jahren gestorben",
-   "text": "Der US-amerikanische Investor und Milliardär Warren Buffett ist im Alter von 96 Jahren gestorben.",
-   "link": "https://www.deutschlandfunk.de/us-investor-warren-buffett-im-alter-von-96-jahren-gestorben-100.html",
-   "published": "2026-12-02T02:27:28+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T02:27:28+00:00",
-   "img": "https://bilder.deutschlandfunk.de/61/1a/8c/c5/611a8cc5-28c6-4f62-b864-39be990b611c/muliti-milliardaer-warren-buffett-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Was Anleger von Warren Buffett lernen können",
-     "link": "https://www.tagesschau.de/wirtschaft/warren-buffet-anleger-lernen-100.html"
-    },
-    {
-     "source": "heise online",
-     "title": "Warren Buffet gestorben",
-     "link": "https://www.heise.de/news/Warren-Buffet-gestorben-11545213.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    }
-   ]
-  },
-  {
-   "id": "n907ed02a32",
-   "topic": "politik",
-   "title": "Persönlichkeitsschutz - EU-Verbot von KI-Systemen für sexualisierte Deepfakes in Kraft",
-   "text": "In der EU sind seit heute KI-Systeme verboten, mit denen Nutzer gefälschte sexualisierte Videos oder Bilder von Menschen ohne deren Zustimmung erstellen können.",
-   "link": "https://www.deutschlandfunk.de/eu-verbot-von-ki-systemen-fuer-sexualisierte-deepfakes-in-kraft-102.html",
-   "published": "2026-12-02T02:27:28+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T02:27:28+00:00",
-   "img": "https://bilder.deutschlandfunk.de/NO/VA/_0/93/NOVA_093d91a0524b1d61cbb8cc27c1835952/craft-12981910-asset-100-1920x1920.jpg"
-  },
-  {
-   "id": "n02213ff0f5",
-   "topic": "politik",
-   "title": "Hamburg - Innenministerkonferenz: Vorsitzender Grote für Arbeitsgruppe zu AfD-Prüfungsverfahren",
-   "text": "In Hamburg beginnt heute die dreitägige Innenministerkonferenz von Bund und Ländern.",
-   "link": "https://www.deutschlandfunk.de/innenministerkonferenz-vorsitzender-grote-fuer-arbeitsgruppe-zu-afd-pruefungsverfahren-102.html",
-   "published": "2026-12-02T02:27:28+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T02:27:28+00:00",
-   "img": "https://bilder.deutschlandfunk.de/9d/4a/cc/55/9d4acc55-43d1-45cf-bd87-c38a74e970f7/589242278-100-1920x1920.jpg"
-  },
-  {
-   "id": "naee8222a7b",
-   "topic": "politik",
-   "title": "USA - Nach gescheiterter Hinrichtung: Christa Pike soll Krankenstation verlassen",
-   "text": "Die zum Tode verurteilte US-Amerikanerin Christa Pike soll nach ihrer gescheiterten Hinrichtung im Bundesstaat Tennessee aus der Krankenstation des Gefängnisses entlassen werden.",
-   "link": "https://www.deutschlandfunk.de/nach-gescheiterter-hinrichtung-christa-pike-soll-krankenstation-verlassen-102.html",
-   "published": "2026-12-02T02:27:28+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T02:27:28+00:00",
-   "img": "https://bilder.deutschlandfunk.de/b8/00/68/d3/b80068d3-e021-4663-88bd-775a8361c377/christa-pike-100-768x768.jpg"
-  },
-  {
-   "id": "nc0219c2cb6",
-   "topic": "politik",
-   "title": "Brüssel - Außenminister der NATO-Staaten beraten heute über Reaktionen auf russische Luftraumverletzungen",
-   "text": "Die Außenminister der NATO-Staaten beraten heute in Brüssel über Reaktionen auf die zunehmenden Verletzungen des EU-Luftraums durch Russsland.",
-   "link": "https://www.deutschlandfunk.de/aussenminister-der-nato-staaten-beraten-heute-ueber-reaktionen-auf-russische-luftraumverletzungen-100.html",
-   "published": "2026-12-02T02:27:28+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T02:27:28+00:00",
-   "img": "https://bilder.deutschlandfunk.de/b7/5e/9a/6a/b75e9a6a-8411-48d8-b66f-5c502d13403a/nato-aussenministertreffen-100-1920x1920.jpg"
-  },
-  {
-   "id": "n25686d693d",
-   "topic": "politik",
-   "title": "Automobilwirtschaft - US-Justizministerium: BMW zahlt knapp 24 Millionen Dollar Strafe wegen umgangener Zölle",
-   "text": "Der deutsche Automobilkonzern BMW hat in den USA nach Angaben ‌ihres Justizministeriums ⁠23,7 Millionen Dollar wegen umgangener Zölle gezahlt.",
-   "link": "https://www.deutschlandfunk.de/us-justizministerium-bmw-zahlt-knapp-24-millionen-dollar-strafe-wegen-umgangener-zoelle-100.html",
-   "published": "2026-12-02T02:27:28+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T02:27:28+00:00"
-  },
-  {
    "id": "nd9d64142fb",
    "topic": "nfl",
    "title": "32 Teams. 32 fantasy football facts to bully week 13",
@@ -882,19 +1519,7 @@
    "source": "heise online",
    "type": "Fachmedium (IT)",
    "lang": "de",
-   "expires": "2026-12-07T00:36:00+00:00",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Was Anleger von Warren Buffett lernen können",
-     "link": "https://www.tagesschau.de/wirtschaft/warren-buffet-anleger-lernen-100.html"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Wirtschaft - US-Investor Warren Buffett im Alter von 96 Jahren gestorben",
-     "link": "https://www.deutschlandfunk.de/us-investor-warren-buffett-im-alter-von-96-jahren-gestorben-100.html"
-    }
-   ]
+   "expires": "2026-12-07T00:36:00+00:00"
   },
   {
    "id": "n7e09354502",
@@ -907,19 +1532,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-05T00:21:02+00:00",
-   "img": "https://images.tagesschau.de/image/e6e63371-fc30-457e-aef4-54841bacde49/AAABojQSfd0/AAABnSSvrFg/16x9-big/buffett-138.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Wirtschaft - US-Investor Warren Buffett im Alter von 96 Jahren gestorben",
-     "link": "https://www.deutschlandfunk.de/us-investor-warren-buffett-im-alter-von-96-jahren-gestorben-100.html"
-    },
-    {
-     "source": "heise online",
-     "title": "Warren Buffet gestorben",
-     "link": "https://www.heise.de/news/Warren-Buffet-gestorben-11545213.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/e6e63371-fc30-457e-aef4-54841bacde49/AAABojQSfd0/AAABnSSvrFg/16x9-big/buffett-138.jpg?width=1920"
   },
   {
    "id": "n17dda2ea1b",
@@ -1068,668 +1681,6 @@
    "lang": "de",
    "expires": "2026-12-08T20:17:00+00:00",
    "img": "https://the-decoder.de/wp-content/uploads/2026/10/google_synthid.png"
-  },
-  {
-   "id": "n8773c4c3e2",
-   "topic": "ki",
-   "title": "Amazon positioniert neues KI-Modell Ergo als US-Antwort auf Chinas offene Topmodelle",
-   "text": "Amazon stellt mit Ergo ein Open-Weight-Modell vor, das sich als US-Antwort auf Chinas dominierende offene KI-Modelle wie Kimi K3.1 Pro positioniert. Auf Coding-Benchmarks wie DeepSWE (74,2 %) und FrontierSWE v2 (31,5 %) erreicht Ergo teils Platz eins unter US-Open-Weight-Modellen, bleibt aber knapp hinter chinesischen …",
-   "link": "https://the-decoder.de/amazon-positioniert-neues-ki-modell-ergo-als-us-antwort-auf-chinas-offene-topmodelle/",
-   "published": "2026-12-01T20:06:41+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-08T20:06:41+00:00"
-  },
-  {
-   "id": "ne977584c11",
-   "topic": "welt",
-   "title": "Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache",
-   "text": "Kim Jong Un ist zu seinem ersten offiziellen Staatsbesuch in China empfangen worden. Für Nordkorea ein diplomatischer Erfolg - aber was hat eigentlich Peking von dem Treffen? Von Christoph Kober.",
-   "link": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html",
-   "published": "2026-12-01T19:51:15+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T19:51:15+00:00",
-   "img": "https://images.tagesschau.de/image/f1c8afa3-60fd-4d7e-a92d-587840b12065/AAABojL1K5M/AAABnSSvrFg/16x9-big/kim-xi-110.jpg?width=1920"
-  },
-  {
-   "id": "nd1fb2da191",
-   "topic": "politik",
-   "title": "Partei legt Papier mit 111 Thesen vor: Rückt die SPD nach links?",
-   "text": "Ende 2027 will die SPD ein neues Grundsatzprogramm beschließen. Schon jetzt haben die Sozialdemokraten ein Papier mit 111 Thesen vorgelegt, das eine Debatte über den künftigen Kurs anstoßen soll - der die Partei nach links führen könnte.",
-   "link": "https://www.tagesschau.de/inland/spd-111-thesen-100.html",
-   "published": "2026-12-01T19:50:14+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T19:50:14+00:00"
-  },
-  {
-   "id": "n88032ab56d",
-   "topic": "welt",
-   "title": "Weiter Kritik an deutschen Plänen für Abschiebezentrum in Ruanda",
-   "text": "Es ist nur ein Pilotprojekt in der \"Migrationswende\" der Bundesregierung, sorgt aber für viel Widerstand bei Verbänden und Politik: ein Abschiebelager in Ruanda für abgelehnte Asylbewerber aus Deutschland.",
-   "link": "https://www.dw.com/de/weiter-kritik-an-deutschen-plänen-für-abschiebezentrum-in-ruanda/a-80107809?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-01T19:18:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-05T19:18:00+00:00",
-   "img": "https://static.dw.com/image/76993806_302.jpg"
-  },
-  {
-   "id": "ncd28816596",
-   "topic": "welt",
-   "title": "Britischer Oscarpreisträger Michael Caine ist tot",
-   "text": "Vom Arbeiterkind zum von der Queen geadelten Ritter: Michael Caine, zweifacher Oscarpreisträger, konnte auf eine große Schauspielkarriere zurückblicken. Jetzt ist er im Alter von 93 Jahren gestorben.",
-   "link": "https://www.dw.com/de/britischer-oscarpreisträger-michael-caine-ist-tot/a-80111627?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-01T19:17:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-05T19:17:00+00:00",
-   "img": "https://static.dw.com/image/80110838_302.jpg"
-  },
-  {
-   "id": "nba3245056a",
-   "topic": "wirtschaft",
-   "title": "Was der Produktionsstopp bei Ford für Köln und die Region bedeutet",
-   "text": "In Köln endet ein Stück Industriegeschichte: Ab 2028 will Ford dort keine Autos mehr produzieren. Etwa 2.300 Stellen fallen weg. Ein Schlag für die Belegschaft - und ein Problem für die ganze Stadt. Von Katharina Spreier und Jens Gleisberg.",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html",
-   "published": "2026-12-01T18:26:56+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T18:26:56+00:00",
-   "img": "https://images.tagesschau.de/image/1f4f3752-0954-41eb-85e4-eb4819664efc/AAABojEL5-4/AAABnSSvrFg/16x9-big/ford-186.jpg?width=1920"
-  },
-  {
-   "id": "n5e9e1f1462",
-   "topic": "it",
-   "title": "Verteidigung: Industrie will selbst Drohnenabwehr übernehmen",
-   "text": "Die deutsche Industrie signalisiert Bereitschaft, die Abwehr von Drohnen teilweise selbst zu übernehmen. ( Industrieanlage , Politik )",
-   "link": "https://www.golem.de/news/verteidigung-industrie-will-selbst-drohnenabwehr-uebernehmen-2612-215882.html",
-   "published": "2026-12-01T18:01:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-06T18:01:02+00:00",
-   "img": "https://www.golem.de/2612/215882-611674-611672_rc.jpg"
-  },
-  {
-   "id": "n7fde37b418",
-   "topic": "welt",
-   "title": "Militante israelische Siedler greifen Kirchen im Westjordanland an",
-   "text": "Angriffe von israelischen Siedlern auf zwei Kirchen, ein Kloster und das Auto eines Pfarrers im besetzten Westjordanland haben heftige Kritik ausgelöst. Israel versprach Hilfe bei der Verfolgung der Täter und sagte Geld für Reparaturen zu.",
-   "link": "https://www.tagesschau.de/ausland/asien/siedler-angriffe-westjordanland-100.html",
-   "published": "2026-12-01T17:48:08+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T17:48:08+00:00",
-   "img": "https://images.tagesschau.de/image/8b5a6150-60be-4eb1-9541-603a3b793509/AAABojHoKKk/AAABnSSvrFg/16x9-big/kirche-westjordanland-truemmer-100.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Israelische Siedler attackieren Kirchen im Westjordanland",
-     "link": "https://www.dw.com/de/israelische-siedler-attackieren-kirchen-im-westjordanland/a-80104425?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n092400d25f",
-   "topic": "it",
-   "title": "EU-Telekommunikationsministerrat: EU-Staaten begrenzen Frequenzanteil für SpaceX und AST Spacemobile",
-   "text": "Bei ihrer Tagung in Brüssel haben die EU-Telco-Minister ihre Position zur Neuvergabe der 2-GHz-Satellitenfrequenzen festgelegt: Trotz massivem Druck aus den USA wegen SpaceX. ( Satelliten , Rechenzentrum )",
-   "link": "https://www.golem.de/news/eu-telekommunikationsministerrat-eu-staaten-begrenzen-frequenzanteil-fuer-spacex-und-ast-spacemobile-2612-215880.html",
-   "published": "2026-12-01T17:46:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-06T17:46:02+00:00",
-   "img": "https://www.golem.de/2612/215880-611678-611676_rc.jpg"
-  },
-  {
-   "id": "n11a198a3e0",
-   "topic": "wirtschaft",
-   "title": "Marktbericht: DAX wieder auf Erholungskurs",
-   "text": "Die Unruhe im Technologiesektor hat sich etwas gelegt, und der neue Monat verheißt neuen Schwung. Der DAX konnte seinen Erholungskurs wieder aufnehmen.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
-   "published": "2026-12-01T17:20:42+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T17:20:42+00:00",
-   "img": "https://images.tagesschau.de/image/60328dbe-55d8-4ee8-b40f-4767492cbee2/AAABocRyROQ/AAABnSSvrFg/16x9-big/boerse-548.jpg?width=1920"
-  },
-  {
-   "id": "ncb855f4581",
-   "topic": "welt",
-   "title": "Europäer wollen Evakuierung kranker Kinder aus Gaza unterstützen",
-   "text": "Besonders Kinder leiden unter dem Krieg im Gazastreifen. Eine Initiative möchte nun kranke und verletzte Kinder nach Jordanien ausfliegen. Deutschland und weitere europäische Länder wollen das finanziell unterstützen.",
-   "link": "https://www.tagesschau.de/ausland/asien/europaeische-initiative-kinder-gazastreifen-100.html",
-   "published": "2026-12-01T17:15:28+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T17:15:28+00:00",
-   "img": "https://images.tagesschau.de/image/4e1f3139-d2b2-4ff7-ace9-7b5b2c1c2d74/AAABojG22E0/AAABnSSvrFg/16x9-big/kinder-gaza-126.jpg?width=1920"
-  },
-  {
-   "id": "nd9a7dd7331",
-   "topic": "welt",
-   "title": "US-Demokraten wählen Schumer zum Mehrheitsführer im Senat",
-   "text": "Der Minderheitsführer im US-Senat soll nach dem Sieg der Demokraten bei den Zwischenwahlen Mehrheitsführer werden: Die Partei wählte Senator Schumer für den Posten. Es ist auch ein Sieg der moderaten gegen die linken Kräfte.",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-schumer-senat-mehrheitsfuehrer-100.html",
-   "published": "2026-12-01T16:46:11+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T16:46:11+00:00",
-   "img": "https://images.tagesschau.de/image/91ba6afd-c147-4a0a-828e-5f8307ccd300/AAABojJfp7Y/AAABnSSvrFg/16x9-big/schumer-128.jpg?width=1920"
-  },
-  {
-   "id": "n65d6b01453",
-   "topic": "welt",
-   "title": "Krieg gegen die Ukraine: Russland greift massiv Brücken an",
-   "text": "Russland hat erneut mehrere ukrainische Städte angegriffen. Es gibt Tote und Verletzte, Krankenhäuser mussten auf Notbetrieb umstellen. Die Hauptstadt Kiew war wegen Brückensperrungen vorübergehend geteilt.",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html",
-   "published": "2026-12-01T16:35:37+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T16:35:37+00:00",
-   "img": "https://images.tagesschau.de/image/22165990-976a-4538-9307-ebcf5ba919e1/AAABojG-I8g/AAABnSSvrFg/16x9-big/ukraine-angriffe-kiew-140.jpg?width=1920"
-  },
-  {
-   "id": "nfcb11d15e8",
-   "topic": "wirtschaft",
-   "title": "Vor Befragung im Kongress: Nvidia-Chef Huang weist Vorwürfe zurück",
-   "text": "Vor seiner Befragung im US-Kongress hat der Nvidia-Chef erklärt, er glaube nicht, seiner Geliebten vertrauliche Informationen verraten zu haben. Sein Unternehmen befolge alle Regeln, seine Affären hätten jedoch Unruhe in den Konzern gebracht.",
-   "link": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-102.html",
-   "published": "2026-12-01T16:03:15+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T16:03:15+00:00",
-   "img": "https://images.tagesschau.de/image/c4ef0e73-6cc5-4ed7-b94b-5d068af12e14/AAABojJYlOM/AAABnSSvrFg/16x9-big/jensen-huang-122.jpg?width=1920",
-   "also": [
-    {
-     "source": "heise online",
-     "title": "Nvidia-Chef Huang blamiert sich im US-Kongress",
-     "link": "https://www.heise.de/news/US-Kongress-stellt-Nvidia-Chef-Huang-bloss-11546977.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Spionage-Affäre - US-Abgeordnete befragen heute Nvidia-Chef Huang",
-     "link": "https://www.deutschlandfunk.de/us-abgeordnete-befragen-heute-nvidia-chef-huang-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n23bb19c831",
-   "topic": "wissenschaft",
-   "title": "174 Jahre altes Mathematikproblem: Durchbruch beim umstrittensten Beweis der Mathematik",
-   "text": "Vier Farben genügen, um eine Karte zu färben. Doch es war erstaunlich aufwändig, eine konkrete Färbung zu finden. Nun haben Forschende einen fast optimalen Algorithmus entwickelt.",
-   "link": "https://www.spektrum.de/news/fast-optimale-faerbung-neuer-durchbruch-beim-vier-farben-satz/2356907",
-   "published": "2026-12-01T16:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-15T16:00:00+00:00"
-  },
-  {
-   "id": "nb84a631384",
-   "topic": "wirtschaft",
-   "title": "Teuerung schwankt in Mitgliedsstaaten",
-   "text": "Die Inflationsrate in der Eurozone ist auf 3,7 Prozent gesunken. Grund ist Entspannung an den Energiemärkten. Doch die sehr unterschiedliche Entwicklung in den Mitgliedsstaaten wird zunehmend zur Belastung für die EZB. Von K.-R. Jackisch.",
-   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-322.html",
-   "published": "2026-12-01T15:49:47+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T15:49:47+00:00",
-   "img": "https://images.tagesschau.de/image/cfe5aad6-dcbd-42eb-9c36-fc782b6ec0d1/AAABleqZRAY/AAABnSSvrFg/16x9-big/ezb-416.jpg?width=1920"
-  },
-  {
-   "id": "n80dd0e7f02",
-   "topic": "politik",
-   "title": "Wahl des Regierungschefs: Überparteiliche Kandidaten in Sachsen-Anhalt gesucht",
-   "text": "AfD-Kandidat Siegmund will am 8. Dezember Ministerpräsident von Sachsen-Anhalt werden. Um das zu verhindern, suchen die anderen Parteien überparteiliche Gegenkandidaten - bisher vergeblich. Die Unsicherheit wächst, vor allem in der CDU.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html",
-   "published": "2026-12-01T15:07:16+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T15:07:16+00:00",
-   "img": "https://images.tagesschau.de/image/71eba695-fadd-4f39-80ab-e8cc9d94f3c6/AAABojIXHGY/AAABnSSvrFg/16x9-big/siegmund-178.jpg?width=1920"
-  },
-  {
-   "id": "n838aaf3b07",
-   "topic": "welt",
-   "title": "Nordkoreas Machthaber Kim zu Staatsbesuch in China",
-   "text": "Es war nicht das erste Mal, dass der nordkoreanische Machthaber Kim Jong Un in Peking empfangen wurde. Mit der Einstufung als Staatsbesuch will China die Verbundenheit beider Staaten diesmal aber besonders herausstellen.",
-   "link": "https://www.dw.com/de/nordkoreas-machthaber-kim-zu-staatsbesuch-in-china/a-80107143?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-01T14:52:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-05T14:52:00+00:00",
-   "img": "https://static.dw.com/image/80107888_302.jpg"
-  },
-  {
-   "id": "n0ebc04da06",
-   "topic": "politik",
-   "title": "Welt-Aids-Tag: Tabu trotz guter Therapie-Möglichkeiten",
-   "text": "Etwa 100.000 Menschen leben in Deutschland mit einer HIV-Infektion, schätzt das Robert Koch-Institut. Der Ausbruch der Immunschwäche-Erkrankung lässt sich inzwischen verhindern. Und doch ist HIV für viele noch ein Tabuthema. Von T. Denzel und L. Weinig.",
-   "link": "https://www.tagesschau.de/inland/aids-deutschland-100.html",
-   "published": "2026-12-01T14:17:59+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T14:17:59+00:00",
-   "img": "https://images.tagesschau.de/image/35896b99-04c9-4e6f-bb72-c7d198bac318/AAABojHCHzI/AAABnSSvrFg/16x9-big/hiv-schleife-101.jpg?width=1920"
-  },
-  {
-   "id": "n797b02ee93",
-   "topic": "politik",
-   "title": "Regierungskreise: Koalition wohl einig bei Frührente",
-   "text": "Die Koalition scheint sich bei der abschlagsfreien Frührente nach 45 Beitragsjahren einig zu sein. Sie soll bleiben. Doch langjährig Versicherte sollen ab 2047 nur noch ein Jahr früher in Rente gehen können.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-rente-mit-63-einigung-100.html",
-   "published": "2026-12-01T14:12:44+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T14:12:44+00:00",
-   "img": "https://images.tagesschau.de/image/ec49eb48-4bdc-49be-8524-43c946ae3270/AAABojIGAZs/AAABnSSvrFg/16x9-big/schweitzer-196.jpg?width=1920"
-  },
-  {
-   "id": "nc93d41ce8e",
-   "topic": "wissenschaft",
-   "title": "Frühmenschensex: Hatten Neandertaler-Männer eine Vorliebe für Homo sapiens-Frauen?",
-   "text": "Gendaten scheinen ein Faible männlicher Neandertaler zu verraten: Sie bevorzugten offenbar Frauen aus Gruppen anatomisch moderner Menschen, wie Paläogenetiker berechneten.",
-   "link": "https://www.spektrum.de/news/hatten-neandertaler-maenner-eine-vorliebe-fuer-homo-sapiens-frauen/2311925",
-   "published": "2026-12-01T14:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-15T14:00:00+00:00"
-  },
-  {
-   "id": "n08128e66ed",
-   "topic": "welt",
-   "title": "Sex wird digitaler: Wie Technologie unsere Sexualität verändert",
-   "text": "Menschen haben weltweit weniger Sex und bekommen weniger Kinder. Forschende suchen nach Antworten zum Beispiel bei Smartphones, Pornographie und Sexpuppen.",
-   "link": "https://www.dw.com/de/sex-wird-digitaler-wie-technologie-unsere-sexualität-verändert/a-80077650?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-01T13:36:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-05T13:36:00+00:00",
-   "img": "https://static.dw.com/image/80060954_302.jpg"
-  },
-  {
-   "id": "n3cd70dd259",
-   "topic": "wissenschaft",
-   "title": "Hautkrebs-Diagnose: Kann man mit einer Smartphone-App ein Melanom erkennen?",
-   "text": "Vorsicht vor KI-basierten Hautkrebs-Apps ohne ärztliche Kontrolle: Alle zehn getesteten Anwendungen fielen in einer Studie durch.",
-   "link": "https://www.spektrum.de/news/hautkrebs-apps-keine-ueberzeugt-bei-der-melanom-erkennung/2356755",
-   "published": "2026-12-01T13:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-15T13:00:00+00:00",
-   "img": "https://static.spektrum.de/fm/912/thumbnails/Murad_Alam_skin_cancer_apps_1.jpg.8430438.jpg?f=1280x720"
-  },
-  {
-   "id": "nf880d06632",
-   "topic": "wissenschaft",
-   "title": "In Deutschland haben sich 2025 mehr Menschen mit HIV neu infiziert",
-   "text": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
-   "link": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html",
-   "published": "2026-12-01T12:39:43+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-15T12:39:43+00:00",
-   "img": "https://images.tagesschau.de/image/8b68fb1f-3705-42c0-b3a0-0937a9d043b3/AAABojAaJ40/AAABnSSvrFg/16x9-big/aids-174.jpg?width=1920"
-  },
-  {
-   "id": "naa24abad02",
-   "topic": "politik",
-   "title": "Terrorverdacht in Trier: Vorbildlich reagiert, wenig gefunden",
-   "text": "Nachdem ein 22-jähriger Jordanier einen Anschlag angekündigt hatte, befand sich Trier bis zu dessen Ergreifung im Ausnahmezustand. Der Befund am Tag danach: Es bestand offenbar keine reale Gefahr. Von M. Götschenberg und H. Schmidt.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/terrorwarnung-trier-100.html",
-   "published": "2026-12-01T12:29:46+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T12:29:46+00:00",
-   "img": "https://images.tagesschau.de/image/56316ee9-ee61-4748-9c8b-6457bd1cecae/AAABojFsEZ0/AAABnSSvrFg/16x9-big/polizisten-weihnachtsmarkt-102.jpg?width=1920"
-  },
-  {
-   "id": "n4d64535e90",
-   "topic": "welt",
-   "title": "Israelische Siedler attackieren Kirchen im Westjordanland",
-   "text": "Extremistische israelische Siedler haben im Westjordanland zwei Kirchen angegriffen. Ministerpräsident Netanjahu spricht von beschämenden Taten. Kritiker bemängeln, dass die Siedlergewalt häufig straffrei bleibt.",
-   "link": "https://www.dw.com/de/israelische-siedler-attackieren-kirchen-im-westjordanland/a-80104425?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-01T12:11:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-05T12:11:00+00:00",
-   "img": "https://static.dw.com/image/80103783_302.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Papst verurteilt Angriffe auf Kirchen und Kloster im Westjordanland",
-     "link": "https://www.tagesschau.de/ausland/asien/papst-angriffe-kirchen-westjordanland-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n3f178158f6",
-   "topic": "politik",
-   "title": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
-   "text": "In der Schweiz ist eine Mehrheit für ein Verbot lauter Böller. Auch in Deutschland wird immer wieder über ein Böllerverbot diskutiert. Die Innenminister der Bundesländer konnten sich bislang aber nicht einigen. Nun beraten sie erneut.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html",
-   "published": "2026-12-01T11:09:47+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T11:09:47+00:00",
-   "img": "https://images.tagesschau.de/image/53920894-12f7-46f9-9644-cddd9d663e39/AAABojC6xAs/AAABnSSvrFg/16x9-big/feuerwerkskoerper-108.jpg?width=1920"
-  },
-  {
-   "id": "n32dd27dead",
-   "topic": "welt",
-   "title": "US-Gericht schiebt Hinrichtung von Ex-Major Hasan auf",
-   "text": "Der US-Bürger palästinensischer Herkunft hatte 2009 ein Massaker auf dem Militärstützpunkt Fort Hood in Texas verübt. Verteidigungsminister Hegseth wollte seine Erschießung ursprünglich live übertragen lassen.",
-   "link": "https://www.dw.com/de/us-gericht-schiebt-hinrichtung-von-ex-major-hasan-auf/a-80104686?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-01T11:00:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-05T11:00:00+00:00",
-   "img": "https://static.dw.com/image/79560548_302.jpg"
-  },
-  {
-   "id": "nf4e5caf10b",
-   "topic": "politik",
-   "title": "Krankenkassen erneuern Klagen im Streit um Grundsicherung",
-   "text": "Wer soll die Gesundheitsversorgung von Grundsicherungsempfängern bezahlen? Die gesetzlichen Krankenkassen sagen: der Staat - und zwar komplett. Dafür ziehen sie nun zum zweiten Mal vor Gericht.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/krankenkasse-klagen-bund-100.html",
-   "published": "2026-12-01T10:52:18+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T10:52:18+00:00",
-   "img": "https://images.tagesschau.de/image/be1ec867-823e-48f4-8cd4-8ad268de92b4/AAABojEooP4/AAABnSSvrFg/16x9-big/arzt-280.jpg?width=1920"
-  },
-  {
-   "id": "nf04d7976f7",
-   "topic": "nfl",
-   "title": "NFL Playoff Picture Week 13: Pats, Rams re-enter playoff field while Browns, Packers drop out",
-   "text": "Both the AFC and NFC playoff fields saw a significant shakeup after an eventual Thanksgiving week.",
-   "link": "https://sports.yahoo.com/nfl/article/nfl-playoff-picture-week-13-pats-rams-re-enter-playoff-field-while-browns-packers-drop-out-053334835.html",
-   "published": "2026-12-01T05:33:34+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-06T05:33:34+00:00",
-   "img": "https://d29szjachogqwa.cloudfront.net/images/2026-12/6081c80d-890d-4289-ad12-eae6b6e39c91"
-  },
-  {
-   "id": "n2f25a31a14",
-   "topic": "politik",
-   "title": "Hessen am Morgen: Die Nachrichten im Ticker vom 01.12.2026",
-   "text": "Jetzt live: Was in der Nacht passiert ist, was heute wichtig wird - und alles, was Hessen bewegt. Wir starten mit Ihnen in den Dienstag.",
-   "link": "https://www.hessenschau.de/hessen-am-morgen/schwerverletzter-bei-strassenbahn-unfall-in-frankfurt--hessen-am-morgen-die-nachrichten-im-ticker-vom-01122026,hessen-am-morgen-dienstag-1106.html",
-   "published": "2026-12-01T05:18:01+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-05T05:18:01+00:00",
-   "img": "https://www.hessenschau.de/panorama/strassenbahn-unfall-108~_t-1796102144950_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n0590412c71",
-   "topic": "politik",
-   "title": "Vor Innenministerkonferenz - SPD-Ressortchefs fordern Prüfung von AfD-Verbotsverfahren",
-   "text": "Vor der morgen beginnenden Innenministerkonferenz haben sich mehrere Vertreter der SPD dafür ausgesprochen, dass bei dem Treffen Maßnahmen zur Vorbereitung eines AfD-Verbotsverfahrens ergriffen werden.",
-   "link": "https://www.deutschlandfunk.de/spd-ressortchefs-fordern-pruefung-von-afd-verbotsverfahren-100.html",
-   "published": "2026-12-01T05:15:53+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-03T05:15:53+00:00",
-   "img": "https://bilder.deutschlandfunk.de/6c/a7/bb/08/6ca7bb08-117f-49aa-9fca-7af22d1ecb78/afd-hackerangriff-100-1920x1920.jpg"
-  },
-  {
-   "id": "na12db9f66e",
-   "topic": "politik",
-   "title": "Spionage-Affäre - US-Abgeordnete befragen heute Nvidia-Chef Huang",
-   "text": "In der Spionage-Affäre beim US-Chiphersteller Nvidia befragen Kongressabgeordnete heute den Unternehmenschef Huang.",
-   "link": "https://www.deutschlandfunk.de/us-abgeordnete-befragen-heute-nvidia-chef-huang-100.html",
-   "published": "2026-12-01T05:15:53+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-03T05:15:53+00:00",
-   "img": "https://bilder.deutschlandfunk.de/53/7e/41/0a/537e410a-1610-4276-8f5f-040f1a9babdf/nividia-jensen-huang-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "heise online",
-     "title": "Nvidia-Chef Huang blamiert sich im US-Kongress",
-     "link": "https://www.heise.de/news/US-Kongress-stellt-Nvidia-Chef-Huang-bloss-11546977.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Vor Befragung im Kongress: Nvidia-Chef Huang weist Vorwürfe zurück",
-     "link": "https://www.tagesschau.de/wirtschaft/digitales/huang-nvidia-anhoerungen-kongress-usa-102.html"
-    }
-   ]
-  },
-  {
-   "id": "nf558da1058",
-   "topic": "politik",
-   "title": "Welthandel - US-Regierung warnt vor höheren Risiken im China-Geschäft",
-   "text": "Die US-Regierung hat amerikanische Unternehmen vor wachsenden Risiken im Geschäft mit China gewarnt.",
-   "link": "https://www.deutschlandfunk.de/us-regierung-warnt-vor-hoeheren-risiken-im-china-geschaeft-100.html",
-   "published": "2026-12-01T05:15:53+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-03T05:15:53+00:00",
-   "img": "https://bilder.deutschlandfunk.de/ae/ee/0c/47/aeee0c47-df2b-4058-a82d-f63f6d5e7676/china-container-schiff-handel-export-wirtschaft-100-1920x1920.jpg"
-  },
-  {
-   "id": "n2a7b28ed29",
-   "topic": "politik",
-   "title": "Welt-Aids-Tag - Umfrage: Zwei Drittel der Erwachsenen in Deutschland haben noch nie HIV-Test gemacht",
-   "text": "Knapp zwei Drittel der Erwachsenen in Deutschland haben sich noch nie auf HIV testen lassen.",
-   "link": "https://www.deutschlandfunk.de/umfrage-zwei-drittel-der-erwachsenen-in-deutschland-haben-noch-nie-hiv-test-gemacht-100.html",
-   "published": "2026-12-01T05:15:53+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-03T05:15:53+00:00",
-   "img": "https://bilder.deutschlandfunk.de/FI/LE/_7/6f/FILE_76f50a152707089ef0515e2c6e92cc11/000-1gc340-jpg-100-768x768.jpg"
-  },
-  {
-   "id": "n8c51c1dd89",
-   "topic": "politik",
-   "title": "Schwarz-Rote Koalition - Heute Abend weitere Gespräche über Energiepolitik",
-   "text": "Fachpolitiker von CDU und CSU wollen heute Abend noch einmal über die geplanten Reformen der Koalition in der Energiepolitik beraten.",
-   "link": "https://www.deutschlandfunk.de/heute-abend-weitere-gespraeche-ueber-energiepolitik-100.html",
-   "published": "2026-12-01T05:15:53+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-03T05:15:53+00:00",
-   "img": "https://bilder.deutschlandfunk.de/41/00/e2/ac/4100e2ac-916f-4627-a70e-b4d8c4e1c9d7/solaranlage-dach-100-1920x1920.jpg"
-  },
-  {
-   "id": "na5657e6af0",
-   "topic": "politik",
-   "title": "Bundesregierung - Abendliche Verhandlungen im Kanzleramt über Rentenreform - Stillschweigen",
-   "text": "Führende Vertreter der schwarz-roten Koalition haben am Abend im Kanzleramt versucht, Kompromisslinien im Streit um die Rentenreform auszuloten.",
-   "link": "https://www.deutschlandfunk.de/abendliche-verhandlungen-im-kanzleramt-ueber-rentenreform-stillschweigen-100.html",
-   "published": "2026-12-01T05:15:53+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-03T05:15:53+00:00",
-   "img": "https://bilder.deutschlandfunk.de/16/92/f8/1a/1692f81a-66ff-45a7-b720-fc146c527edd/koalitionsausschuss-120-1920x1920.jpg"
-  },
-  {
-   "id": "n4420f10e5f",
-   "topic": "it",
-   "title": "Dienstag:Fahrkarten-Apps offline, Rolle rückwärts bei KI-Training",
-   "text": "Probleme bei Fahrkarten-Apps + Google rudert bei KI-Training zurück + Plan für europäische Herstellung + EU gegen US-Zwangsmaßnahmen + KI und Kryptografie",
-   "link": "https://www.heise.de/news/Dienstag-Fahrkarten-Apps-offline-Rolle-rueckwaerts-bei-KI-Training-11543690.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-01T05:15:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-06T05:15:00+00:00"
-  },
-  {
-   "id": "ncb95a498df",
-   "topic": "welt",
-   "title": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
-   "text": "Wieder hat das US-Militär ein Schnellboot in der Karibik angegriffen. Dabei sollen sechs Menschen getötet worden sein. Laut US-Angaben soll es sich um Drogenschmuggler gehandelt haben.",
-   "link": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html",
-   "published": "2026-12-01T05:06:01+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T05:06:01+00:00",
-   "img": "https://images.tagesschau.de/image/ff264226-c7dc-4c4f-b2f4-54e49dc6bf46/AAABoi-TDNs/AAABnSSvrFg/16x9-big/angriff-boot-karibik-100.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Boot mit Migranten erreicht Mauretanien: Wohl mehr als 100 Tote",
-     "link": "https://www.dw.com/de/boot-mit-migranten-erreicht-mauretanien-wohl-mehr-als-100-tote/a-80119122?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n1ba17b3efd",
-   "topic": "it",
-   "title": "3D-NAND-Flash-Chips mit Penta-Level-Cells und 320 GByte oder mehr als 500 Lagen",
-   "text": "Samsung und Solidigm kündigen Flash-Speicherchips mit besonders hohen Kapazitäten an. Samsung schafft mehr als 500 Lagen, Solidigm 32 Zustände pro Zelle.",
-   "link": "https://www.heise.de/news/3D-NAND-Flash-Chips-mit-Penta-Level-Cells-und-320-GByte-oder-mehr-als-500-Lagen-11543531.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-01T05:04:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-06T05:04:00+00:00"
-  },
-  {
-   "id": "n2e63730e6d",
-   "topic": "nfl",
-   "title": "Where the Saints stand right now in the NFC South and playoff picture",
-   "text": "The battle for the NFC South continues in Week 12.",
-   "link": "https://sports.yahoo.com/nfl/articles/where-saints-stand-now-nfc-050142264.html",
-   "published": "2026-12-01T05:01:42+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-06T05:01:42+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/9624473dc498c7d1931e9fa3d9fc4d70.jpg"
-  },
-  {
-   "id": "nb32beda860",
-   "topic": "nfl",
-   "title": "2027 NFL Draft order: Full list of first-round picks, team needs after Week 12",
-   "text": "Tennessee leads a three-way race with the Chargers and Dolphins for the No. 1 overall pick, while the Jets control three selections in the top 12",
-   "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-team-needs-after-week-12/",
-   "published": "2026-12-01T04:39:13+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-06T04:39:13+00:00"
-  },
-  {
-   "id": "n7f9e5557bb",
-   "topic": "nfl",
-   "title": "NFL Week 12 grades: Buccaneers fail in NFC South showdown, 49ers earn high marks for stunning comeback",
-   "text": "John Harbaugh orchestrated a comeback win, but it wasn't pretty for the Giants",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-12-grades-giants-colts-bengals-saints/",
-   "published": "2026-12-01T04:27:55+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-06T04:27:55+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/11/29/231aee93-751a-4d94-9dfb-730589c222c2/bengals-burrow.jpg"
-  },
-  {
-   "id": "nde2e5d11be",
-   "topic": "welt",
-   "title": "Vereinte Nationen: Rennen um Guterres-Nachfolge weiter offen",
-   "text": "Wer folgt auf Guterres als UN-Generalsekretär? Auch nach der zehnten Probeabstimmung gibt es kein Ergebnis. Obwohl die Zeit rennt. Guterres verlässt den Posten bei den Vereinten Nationen zum Ende des Jahres. Von Giselle Ucar.",
-   "link": "https://www.tagesschau.de/ausland/amerika/kaum-bewegung-nachfolge-guterres-vereinte-nationen-100.html",
-   "published": "2026-12-01T04:18:58+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T04:18:58+00:00",
-   "img": "https://images.tagesschau.de/image/ad9988d4-b909-4047-8d4e-6c8a138cc1da/AAABoi-D3e4/AAABnSSvrFg/16x9-big/antonio-guterres-134.jpg?width=1920"
-  },
-  {
-   "id": "n46440aa29f",
-   "topic": "welt",
-   "title": "Nvidia-Chef Huang muss sich Fragen des US-Kongresses stellen",
-   "text": "Nach turbulenten Wochen muss Nvidia-Chef Huang in dieser Woche gleich zweimal vor dem US-Kongress aussagen. Es geht um KI-Technik, die illegal nach China gekommen sein könnte - und was der US-Konzern davon wusste. Von Anne Schneider.",
-   "link": "https://www.tagesschau.de/ausland/amerika/huang-nvidia-anhoerungen-kongress-usa-100.html",
-   "published": "2026-12-01T04:11:28+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T04:11:28+00:00",
-   "img": "https://images.tagesschau.de/image/427ba347-9971-42c5-b988-2e7d573ee1df/AAABoi-0iUA/AAABnSSvrFg/16x9-big/jensen-huang-112.jpg?width=1920",
-   "also": [
-    {
-     "source": "heise online",
-     "title": "Nvidia-Chef Huang blamiert sich im US-Kongress",
-     "link": "https://www.heise.de/news/US-Kongress-stellt-Nvidia-Chef-Huang-bloss-11546977.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Spionage-Affäre - US-Abgeordnete befragen heute Nvidia-Chef Huang",
-     "link": "https://www.deutschlandfunk.de/us-abgeordnete-befragen-heute-nvidia-chef-huang-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n390b0372ce",
-   "topic": "welt",
-   "title": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
-   "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. Beckmann.",
-   "link": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
-   "published": "2026-12-01T04:09:12+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T04:09:12+00:00",
-   "img": "https://images.tagesschau.de/image/a596e3e6-0981-4e11-9480-7b8588c9bb75/AAABoi_K1jQ/AAABnSSvrFg/16x9-big/grenze-narva-100.jpg?width=1920"
-  },
-  {
-   "id": "ncc3d08bbe0",
-   "topic": "welt",
-   "title": "US-Gericht stoppt Militärhinrichtung von Attentäter vorerst",
-   "text": "US-Verteidigungsminister Hegseth wollte die Hinrichtung des Attentäters Hasan live übertragen - er hatte 2009 auf einem Militärstützpunkt 13 Menschen getötet. Jetzt hat ein Gericht den Vollzug der Todesstrafe vorerst gestoppt.",
-   "link": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html",
-   "published": "2026-12-01T03:54:28+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-04T03:54:28+00:00",
-   "img": "https://images.tagesschau.de/image/6820f849-e75c-4b5d-a326-c2e9739eeddd/AAABojATlA4/AAABnSSvrFg/16x9-big/nidal-hasan-106.jpg?width=1920"
   }
  ]
 }
