@@ -1,55 +1,666 @@
 {
- "generated": "2026-12-06T07:34:58.434401+00:00",
+ "generated": "2026-12-06T17:52:57.263202+00:00",
  "briefing": [
-  "nf213d4cef5",
-  "n1ef9022baf",
+  "neda3a75119",
+  "nf8860aea58",
+  "nb5829bd755",
+  "n7b6225f04f",
+  "n926589efe5",
   "n06882fd4e8",
-  "n2a41042d67",
-  "n9df2b7180d",
-  "n1ac569e229",
-  "n665874d8b7",
-  "n1ac5badc4b",
-  "na40fbde058"
+  "n77da31bf48",
+  "n1d95f3f895",
+  "n5467fe363a",
+  "n564cd4416c"
  ],
  "ranked": [
   {
-   "id": "nf213d4cef5",
-   "s": 32.0
+   "id": "neda3a75119",
+   "s": 32.8
   },
   {
-   "id": "n1ef9022baf",
-   "s": 27.0
+   "id": "nf8860aea58",
+   "s": 27.5
+  },
+  {
+   "id": "nb5829bd755",
+   "s": 23.0
+  },
+  {
+   "id": "n7b6225f04f",
+   "s": 22.8
+  },
+  {
+   "id": "n926589efe5",
+   "s": 22.8
   },
   {
    "id": "n06882fd4e8",
-   "s": 24.5
+   "s": 22.0
   },
   {
-   "id": "n2a41042d67",
-   "s": 23.6
+   "id": "n77da31bf48",
+   "s": 22.0
   },
   {
-   "id": "n9df2b7180d",
-   "s": 22.9
+   "id": "n1d95f3f895",
+   "s": 22.0
   },
   {
-   "id": "n1ac569e229",
-   "s": 22.8
+   "id": "n5467fe363a",
+   "s": 21.5
   },
   {
-   "id": "n665874d8b7",
-   "s": 22.8
+   "id": "n564cd4416c",
+   "s": 17.6
   },
   {
-   "id": "n1ac5badc4b",
-   "s": 18.6
+   "id": "n4daee04b21",
+   "s": 17.4
   },
   {
-   "id": "na40fbde058",
-   "s": 17.7
+   "id": "nbe78193b9d",
+   "s": 17.3
+  },
+  {
+   "id": "n02e1b2f7ad",
+   "s": 17.2
+  },
+  {
+   "id": "ne78bb47d5c",
+   "s": 17.2
+  },
+  {
+   "id": "n12ac794861",
+   "s": 17.0
+  },
+  {
+   "id": "n32ff2e688d",
+   "s": 17.0
   }
  ],
  "items": [
+  {
+   "id": "nb5829bd755",
+   "topic": "welt",
+   "title": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
+   "text": "Steinmeier ist zum letzten Mal als Bundespräsident in Israel. Ein Treffen mit Präsident Herzog nutzt er für einen Appell im Nahost-Konflikt - und äußert Sorge wegen des zunehmenden Antisemitismus in Deutschland.",
+   "link": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html",
+   "published": "2026-12-06T17:45:29+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T17:45:29+00:00",
+   "img": "https://images.tagesschau.de/image/a2789c2d-93c8-406d-8579-bc0f149316ee/AAABokvYa1s/AAABnSSvrFg/16x9-big/steinmeier-1518.jpg?width=1920"
+  },
+  {
+   "id": "n57d8e34bb2",
+   "topic": "nfl",
+   "title": "Week 13 NFL Early Games Open Thread",
+   "text": "We’ll have the Denver Broncos and Miami Dolphins game this afternoon, but until then there are some early games to enjoy. For our purposes, we’ll want to root for the Browns to keep the Bengals out of play for playoff seeding and its always fun to watch the Chargers lose. Other than that, this is […]",
+   "link": "https://sports.yahoo.com/nfl/articles/week-13-nfl-early-games-174500046.html",
+   "published": "2026-12-06T17:45:00+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-11T17:45:00+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/5aa5dca35402bbc758f08e9576c948af.jpg"
+  },
+  {
+   "id": "n50e96be500",
+   "topic": "nfl",
+   "title": "Detroit Lions vs. Atlanta Falcons: Live score updates, highlights, injury news",
+   "text": "Get live score updates, highlights and injury news from Detroit Lions at Atlanta Falcons.",
+   "link": "https://sports.yahoo.com/nfl/articles/detroit-lions-vs-atlanta-falcons-174500928.html",
+   "published": "2026-12-06T17:45:00+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-11T17:45:00+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/d22e17a35f00cddab842a602a3c16341.jpg"
+  },
+  {
+   "id": "n32daf0134f",
+   "topic": "it",
+   "title": "Vodafone: Umbau in der Vorstandsetage",
+   "text": "Vodafones Deutschland-Chef steigt in die Konzernführung auf. Ein anderer Manager verliert deutlich an Verantwortung.",
+   "link": "https://www.heise.de/news/Vodafone-Umbau-in-der-Vorstandsetage-11550982.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-06T17:20:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-11T17:20:00+00:00"
+  },
+  {
+   "id": "n5e2019b864",
+   "topic": "nfl",
+   "title": "NFL picks against the spread, Week 13 2026: Expert ATS picks, predictions, best bets, player props for Dec. 6",
+   "text": "The SportsLine experts have locked in their top Week 13 picks from this week's NFL schedule, see who they are backing and fading here",
+   "link": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-13-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-6/",
+   "published": "2026-12-06T17:19:13+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-11T17:19:13+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/11/12/2b38cecf-efd9-48b0-8061-7f7aff3b0dce/justin-jefferson-kirk-cousins-vikings-cbs-reuters.jpg"
+  },
+  {
+   "id": "n486e867262",
+   "topic": "nfl",
+   "title": "Week 13 NFL odds, lines, totals, spreads for every game, including Browns-Bengals, Bears-Jaguars, Giants-49ers",
+   "text": "See the latest Week 13 NFL odds, spreads, moneylines and totals for every game, including Browns-Bengals, Steelers-Texans and Seahawks-Cowboys.",
+   "link": "https://www.cbssports.com/betting/news/week-13-nfl-odds-betting-lines-totals-spreads/",
+   "published": "2026-12-06T17:09:45+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-11T17:09:45+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/10/03/17b58ad9-00b2-47d7-8bf7-f31706035212/brock-purdy-49ers.jpg"
+  },
+  {
+   "id": "n3eb71585f6",
+   "topic": "it",
+   "title": "Rätsel um Jensen Huangs Sicherheitsfreigabe und Meldepflichten",
+   "text": "Jensen Huangs Sicherheitsfreigabe soll erloschen sein, und der Spionageverdacht gegen Alice Huang erhärtet sich.",
+   "link": "https://www.heise.de/news/Raetsel-um-Jensen-Huangs-Sicherheitsfreigabe-und-Meldepflichten-11550986.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-06T17:06:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-11T17:06:00+00:00"
+  },
+  {
+   "id": "n5ff07100d1",
+   "topic": "ki",
+   "title": "Warum man KI-Prognosen aus dem Silicon Valley nicht blind vertrauen sollte",
+   "text": "Geoffrey Hinton gibt zu, dass seine virale Prognose von 2016 – KI werde Radiologen ersetzen – auf dünnem Eis stand: Ein einziger Ex-Doktorand, der als Radiologe vor allem Scans betrachtete und nicht mit Patienten sprach, prägte sein Bild des gesamten Berufs. Die beiläufige Bemerkung ging um die Welt und zeigt …",
+   "link": "https://the-decoder.de/warum-man-ki-prognosen-aus-dem-silicon-valley-nicht-blind-vertrauen-sollte/",
+   "published": "2026-12-06T17:02:57+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-13T17:02:57+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/radiology_beats_AI.png"
+  },
+  {
+   "id": "n291636cbf2",
+   "topic": "politik",
+   "title": "HSG Wetzlar bestätigt in Hannover den Aufwärtstrend",
+   "text": "In der Handball-Bundesliga zeigt die Formkurve der HSG Wetzlar weiter nach oben. Der Sieg in Hannover lässt die Mittelhessen mit Blick auf die Tabelle deutlich aufatmen.",
+   "link": "https://www.hessenschau.de/sport/handball/hsg-wetzlar/hsg-wetzlar-bestaetigt-in-hannover-den-aufwaertstrend-v1,hannover-wetzlar-spielbericht-100.html",
+   "published": "2026-12-06T17:01:18+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-10T17:01:18+00:00",
+   "img": "https://www.hessenschau.de/sport/handball/hsg-wetzlar/wetzlar-hannover-106~_t-1796576477871_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "naa82f099ca",
+   "topic": "politik",
+   "title": "Vor Wahl im Landtag - CDU in Sachsen-Anhalt behält sich eigenen Kandidaten für Amt des Ministerpräsidenten vor",
+   "text": "Zwei Tage vor der Ministerpräsidentenwahl in Sachsen-Anhalt behält sich die Landes-CDU vor, einen eigenen Kandidaten aufzustellen. Einen entsprechenden Beschluss fasste der Landesvorstand der Partei in Magdeburg. Der Vorstoß soll einen Ministerpräsidenten aus den Reihen der AfD verhindern.",
+   "link": "https://www.deutschlandfunk.de/cdu-in-sachsen-anhalt-behaelt-sich-eigenen-kandidaten-fuer-amt-des-ministerpraesidenten-vor-102.html",
+   "published": "2026-12-06T16:58:20+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-08T16:58:20+00:00",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "CDU-Landesvorstand öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt",
+     "link": "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n7b6225f04f",
+   "topic": "politik",
+   "title": "Magdeburg - So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
+   "text": "Drei Monate nach der Landtagswahl in Sachsen-Anhalt soll es am Dienstag im Landtag in Magdeburg zur Ministerpräsidentenwahl kommen. Der AfD-Politiker Siegmund will der deutschlandweit erste Ministerpräsident seiner Partei werden. Ob er bereits im ersten oder zweiten Wahlgang die nötige absolute Mehrheit erhält, ist …",
+   "link": "https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-100.html",
+   "published": "2026-12-06T16:58:20+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-08T16:58:20+00:00",
+   "img": "https://bilder.deutschlandfunk.de/09/11/2a/ff/09112aff-42b2-4952-973c-02baf30406c5/afd-siegmund-104-1920x1920.jpg"
+  },
+  {
+   "id": "neda3a75119",
+   "topic": "politik",
+   "title": "Naher Osten - Bundespräsident Steinmeier besucht Jad Vashem",
+   "text": "Zum Auftakt seines Besuchs in Israel hat Bundespräsident Steinmeier einen Kranz an der Holocaust-Gedenkstätte Jad Vashem in Jerusalem niedergelegt.",
+   "link": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-besucht-jad-vashem-102.html",
+   "published": "2026-12-06T16:58:20+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-08T16:58:20+00:00",
+   "img": "https://bilder.deutschlandfunk.de/14/19/f9/b9/1419f9b9-d0e9-4bc1-aded-880f62a3f62f/steinmeier-israel-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Steinmeier setzt auf Vertrauensbildung im Nahen Osten",
+     "link": "https://www.dw.com/de/steinmeier-setzt-auf-vertrauensbildung-im-nahen-osten/a-80152243?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n926589efe5",
+   "topic": "politik",
+   "title": "Frist läuft ab - Eisenkot führt weitere Gespräche zu Regierungsbildung",
+   "text": "In Israel laufen unter Zeitdruck Gespräche zur Bildung einer Koalition. Oppositionsführer Eisenkot hat noch bis Mitternacht Zeit, eine Mehrheit für seine Wahl in der Knesset zu organisieren. Die Frist kann aber von Präsident Herzog um zwei Wochen verlängert werden.",
+   "link": "https://www.deutschlandfunk.de/eisenkot-fuehrt-weitere-gespraeche-zu-regierungsbildung-100.html",
+   "published": "2026-12-06T16:58:20+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-08T16:58:20+00:00",
+   "img": "https://bilder.deutschlandfunk.de/NO/VA/_6/79/NOVA_6794f396c715d2160eedc647ca94d152/craft-13535524-asset-100-1920x1920.jpg"
+  },
+  {
+   "id": "n2b36f0cebb",
+   "topic": "politik",
+   "title": "Parteitag in Berlin - Grüne fordern mehr Engagement für Entwicklung europäischer KI",
+   "text": "Die Grünen fordern mehr Engagement für die Entwicklung einer souveränen europäischen Künstlichen Intelligenz. Auf ihrem Parteitag in Berlin beschlossen die Delegierten einen Leitantrag, in dem verlangt wird, das System müsse innovativ, sicher, demokratisch und nachhaltig sein. Der Antrag beziffert die notwendigen …",
+   "link": "https://www.deutschlandfunk.de/gruene-fordern-mehr-engagement-fuer-entwicklung-europaeischer-ki-102.html",
+   "published": "2026-12-06T16:58:20+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-08T16:58:20+00:00",
+   "img": "https://bilder.deutschlandfunk.de/c2/35/b0/25/c235b025-9d12-4f2b-a2ed-80c5ad89dbb9/gruene-108-1920x1920.jpg"
+  },
+  {
+   "id": "n6660087b4b",
+   "topic": "politik",
+   "title": "Saisonfinale - Verstappen gewinnt Formel-1-Rennen in Abu Dhabi",
+   "text": "Der Formel-1-Rennfahrer Max Verstappen hat das Saisonfinale in Abu Dhabi gewonnen.",
+   "link": "https://www.deutschlandfunk.de/verstappen-gewinnt-formel-1-rennen-in-abu-dhabi-102.html",
+   "published": "2026-12-06T16:58:20+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-08T16:58:20+00:00",
+   "img": "https://bilder.deutschlandfunk.de/c7/c2/4c/86/c7c24c86-92ea-42bf-b349-4f2b6a881f39/verstappen-abu-dhabi-102-1920x1920.jpg"
+  },
+  {
+   "id": "n1696c7eadd",
+   "topic": "welt",
+   "title": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht",
+   "text": "Das Leben der Kinder in Sumy ist vom Krieg geprägt. Es gibt unentwegt Luftalarm, die Kita findet im Keller statt. Gespielt wird: Krieg. Die Erzieherinnen versuchen trotzdem, ihnen eine unbeschwerte Zeit zu ermöglichen. Von Niels Bula.",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
+   "published": "2026-12-06T16:29:43+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T16:29:43+00:00",
+   "img": "https://images.tagesschau.de/image/0f73dd51-7dc9-42c1-9dc8-61a14116230a/AAABojbffSE/AAABnSSvrFg/16x9-big/kindergarten-sumy-102.jpg?width=1920"
+  },
+  {
+   "id": "n564cd4416c",
+   "topic": "welt",
+   "title": "Erinnerungskultur und AfD: Hat Deutschland versagt?",
+   "text": "Deutschland wollte aus den Verbrechen des Nationalsozialismus lernen. Doch mit dem Aufstieg der AfD stellen Historiker, Überlebende und Minderheitenvertreter nun grundlegende Fragen.",
+   "link": "https://www.dw.com/de/erinnerungskultur-und-afd-hat-deutschland-versagt/a-80130764?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-06T16:24:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-10T16:24:00+00:00",
+   "img": "https://static.dw.com/image/76974085_302.jpg"
+  },
+  {
+   "id": "nf8860aea58",
+   "topic": "politik",
+   "title": "CDU-Landesvorstand öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt",
+   "text": "In Sachsen-Anhalt könnte die CDU nun doch noch mit einem eigenen Kandidaten versuchen, einen AfD-Ministerpräsidenten zu verhindern: Der neue Landesvorstand beschloss, dass die Fraktion einen Bewerber aufstellen kann.",
+   "link": "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html",
+   "published": "2026-12-06T15:57:47+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T15:57:47+00:00",
+   "img": "https://images.tagesschau.de/image/34a5a278-2f8e-4f39-943c-a205b807c50c/AAABojyHEZc/AAABnSSvrFg/16x9-big/landtag-sachsen-anhalt-324.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Vor Wahl im Landtag - CDU in Sachsen-Anhalt behält sich eigenen Kandidaten für Amt des Ministerpräsidenten vor",
+     "link": "https://www.deutschlandfunk.de/cdu-in-sachsen-anhalt-behaelt-sich-eigenen-kandidaten-fuer-amt-des-ministerpraesidenten-vor-102.html"
+    }
+   ]
+  },
+  {
+   "id": "nb3c0bac239",
+   "topic": "it",
+   "title": "YouTube geht gegen KI-Klonstimmen und Musik-Spam vor",
+   "text": "KI-generierte Songs fluten die Streamingdienste und setzen Musiker zusätzlich unter Druck. YouTube führt nun neue Regeln und Werkzeuge ein.",
+   "link": "https://www.heise.de/news/YouTube-geht-gegen-KI-Klonstimmen-und-Musik-Spam-vor-11550966.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-06T15:56:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-11T15:56:00+00:00"
+  },
+  {
+   "id": "n4daee04b21",
+   "topic": "politik",
+   "title": "DAK-Gesundheit: Rauschtrinken bei jungen Menschen nimmt wieder zu",
+   "text": "Nach einem jahrelangen Rückgang gab es laut der DAK-Gesundheit im Jahr 2025 wieder mehr stationäre Behandlungen von Kindern und Jugendlichen wegen Alkoholvergiftungen. Besonders eine Altersgruppe fällt dabei ins Auge.",
+   "link": "https://www.tagesschau.de/inland/alkohol-jugendliche-106.html",
+   "published": "2026-12-06T15:38:20+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T15:38:20+00:00",
+   "img": "https://images.tagesschau.de/image/6b8257a4-31c4-4f9a-957c-a0fac31e9383/AAABokv_vMw/AAABnSSvrFg/16x9-big/alkohol-jugendliche-110.jpg?width=1920"
+  },
+  {
+   "id": "nbe78193b9d",
+   "topic": "welt",
+   "title": "WEF: Millionen Jobs kommen hinzu, Weiterbildungslücke wächst",
+   "text": "Bis 2032 dürften laut einer Studie des Weltwirtschaftsforums deutlich mehr Arbeitsplätze entstehen als wegfallen. Doch vielen Menschen fehlt die nötige Qualifikation für neue Stellen.",
+   "link": "https://www.dw.com/de/wef-millionen-jobs-kommen-hinzu-weiterbildungslücke-wächst/a-80152975?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-06T15:00:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-10T15:00:00+00:00",
+   "img": "https://static.dw.com/image/75412641_302.jpg"
+  },
+  {
+   "id": "n02e1b2f7ad",
+   "topic": "politik",
+   "title": "Grünen-Parteitag: Mit hochgesteckten Zielen ins nächste Jahr",
+   "text": "Für weitere zwei Jahre stehen Banaszak und Brantner an der Grünen-Spitze. Für das kommende Jahr hat sich die Partei selbstbewusste Ziele gesetzt: die demokratische Mitte erobern und sich breit aufstellen. Doch es gibt einige Hürden. Von Sabine Henkel.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-290.html",
+   "published": "2026-12-06T14:51:45+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T14:51:45+00:00",
+   "img": "https://images.tagesschau.de/image/3e42dc8d-64f3-42aa-b533-4a570096d72f/AAABokunAfQ/AAABnSSvrFg/16x9-big/brantner-banaszak-112.jpg?width=1920"
+  },
+  {
+   "id": "ne78bb47d5c",
+   "topic": "politik",
+   "title": "Streit über Umgang mit der AfD: BSW-Vize kehren Partei den Rücken",
+   "text": "Wie hält es das BSW mit der AfD? Diese Frage spaltet die Partei. Nun sind weitere hochrangige Mitglieder ausgetreten. Sie sehen unter der Parteigründerin Wagenknecht eine politische Verschiebung nach rechts.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-austritte-104.html",
+   "published": "2026-12-06T14:50:07+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T14:50:07+00:00",
+   "img": "https://images.tagesschau.de/image/33b38011-84b8-4ccf-91b9-f63041f7a46f/AAABokvCpCk/AAABnSSvrFg/16x9-big/bsw-sahra-wagenknecht-118.jpg?width=1920"
+  },
+  {
+   "id": "n8a44913162",
+   "topic": "it",
+   "title": "Modelljahr 2027: Indian Motorcycle mit 12,3-Zoll-Touchscreen für Carplay",
+   "text": "Indian Motorcycle rüstet die Modellpalette 2027 mit mehr Leistung, neuen Displays und zusätzlichem Zubehör auf. ( Mobilität , Display )",
+   "link": "https://www.golem.de/news/modelljahr-2027-indian-motorcycle-mit-12-3-zoll-touchscreen-fuer-carplay-2612-216061.html",
+   "published": "2026-12-06T14:35:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-11T14:35:02+00:00",
+   "img": "https://www.golem.de/2612/216061-612541-612539_rc.jpg"
+  },
+  {
+   "id": "n4d5f0c282d",
+   "topic": "it",
+   "title": "Hybride Kriegsführung: Innenminister wollen keine neuen Bunker bauen",
+   "text": "Bund und Länder wollen gemeinsam gegen gefährliche Drohneneinsätze vorgehen. Der Bau neuer Bunker zum Zivilschutz ist aber nicht geplant. ( Drohne , Politik )",
+   "link": "https://www.golem.de/news/hybride-kriegsfuehrung-innenminister-wollen-keine-neuen-bunker-bauen-2612-216060.html",
+   "published": "2026-12-06T14:02:01+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-11T14:02:01+00:00",
+   "img": "https://www.golem.de/2612/216060-612547-612545_rc.jpg"
+  },
+  {
+   "id": "n12ac794861",
+   "topic": "welt",
+   "title": "Parteitag der Grünen: Jetzt vor allem die Demokratie verteidigen",
+   "text": "Die Grünen fordern auf ihrem Parteitag, mehr auf die verunsicherten Menschen zuzugehen. Die mögliche Wahl eines AfD-Kandidaten zum Regierungschef in Sachsen-Anhalt liegt wie ein Schatten über dem Treffen",
+   "link": "https://www.dw.com/de/parteitag-der-grünen-jetzt-vor-allem-die-demokratie-verteidigen/a-80149015?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-06T14:00:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-10T14:00:00+00:00",
+   "img": "https://static.dw.com/image/80148680_302.jpg"
+  },
+  {
+   "id": "n32ff2e688d",
+   "topic": "welt",
+   "title": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
+   "text": "Die Regierung in Beirut verschärft ihren Kurs gegenüber der proiranischen Hisbollah-Miliz. Die reagiert zunehmend mit Gewalt auf den Straßen - jetzt gehe es um die bloße Existenz, sagt Hisbollah-Chef Qassem. Von Moritz Behrendt.",
+   "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html",
+   "published": "2026-12-06T13:56:06+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T13:56:06+00:00",
+   "img": "https://images.tagesschau.de/image/86cd6570-4d35-4143-80bd-4cb2722886a3/AAABoks8Bj0/AAABnSSvrFg/16x9-big/beirut-soldaten-102.jpg?width=1920"
+  },
+  {
+   "id": "n77da31bf48",
+   "topic": "wirtschaft",
+   "title": "Wo die Energiewende gerade in Fahrt kommt",
+   "text": "In Norddeutschland wird Wasserstoff aus Windstrom erzeugt, in ehemaligen Gaskavernen wird er eingelagert, und auf dem Gelände früherer Atomkraftwerke entstehen Stromspeicher. Ist Deutschland auf dem Weg in ein neues Energiezeitalter? Von L.-M. Hiltscher.",
+   "link": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html",
+   "published": "2026-12-06T13:51:20+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T13:51:20+00:00",
+   "img": "https://images.tagesschau.de/image/6e21ef1c-1213-4faa-80b0-74d5100595bd/AAABld8vUhU/AAABnSSvrFg/16x9-big/windkraft-offshore-100.jpg?width=1920"
+  },
+  {
+   "id": "n1d95f3f895",
+   "topic": "welt",
+   "title": "Führt die Inflation im Iran zu einer Ernährungskrise?",
+   "text": "Für viele Iraner wird es immer schwieriger, sich und ihre Familien mit Grundnahrungsmitteln zu versorgen. Im Vergleich zum Vorjahr haben sich die Preise für Lebensmittel und Getränke mehr als verdoppelt.",
+   "link": "https://www.dw.com/de/führt-die-inflation-im-iran-zu-einer-ernährungskrise/a-80145559?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-06T13:44:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-10T13:44:00+00:00",
+   "img": "https://static.dw.com/image/75409461_302.jpg"
+  },
+  {
+   "id": "n38b54abdfc",
+   "topic": "ki",
+   "title": "US-Zwischenwahlen 2026: Jeder fünfte Claude-Nutzer führte mindestens ein politisches Gespräch",
+   "text": "Anthropic hat ausgewertet, wie intensiv US-Nutzer Claude.ai rund um die Zwischenwahlen 2026 für politische Fragen nutzten. Rund 10 Prozent der Gespräche am Wahltag drehten sich um Politik, ein bisheriger Höchstwert. Je weniger mediale Aufmerksamkeit eine Abstimmung bekam, desto häufiger baten Nutzer die KI um …",
+   "link": "https://the-decoder.de/us-zwischenwahlen-2026-jeder-fuenfte-claude-nutzer-fuehrte-mindestens-ein-politisches-gespraech/",
+   "published": "2026-12-06T13:27:43+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-13T13:27:43+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/anthropic_midterms.png"
+  },
+  {
+   "id": "n3244e14e82",
+   "topic": "ki",
+   "title": "Der KI-Riemann-Beweis ist \"ein Moment enormer historischer Signifikanz\", aber Menschen müssen ihn verstehen",
+   "text": "Das Clay Mathematics Institute stuft den formal verifizierten Riemann-Beweis von Anthropic-Forscher Levent Alpöge als historisch ein – verweigert aber vorerst den Millionenpreis. Korrektheit allein reiche nicht, der Beweis müsse von Menschen auch wirklich verstanden und akzeptiert werden. Das CMI kündigt ein …",
+   "link": "https://the-decoder.de/der-ki-riemann-beweis-ist-ein-moment-enormer-historischer-signifikanz-aber-menschen-muessen-ihn-verstehen/",
+   "published": "2026-12-06T12:10:23+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-13T12:10:23+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/riemann_synthwave.png"
+  },
+  {
+   "id": "n3a205ff42c",
+   "topic": "welt",
+   "title": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr",
+   "text": "Tausende Seeleute sitzen nach wie vor auf Schiffen im Persischen Golf fest. Ihre Versorgung ist schwierig, eine Heimreise kaum möglich - und bei vielen sind die Arbeitsverträge ausgelaufen. Wie gehen sie damit um? Von A. Osius.",
+   "link": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html",
+   "published": "2026-12-06T12:00:40+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T12:00:40+00:00",
+   "img": "https://images.tagesschau.de/image/72feeee9-f712-437a-b1da-192a89956e63/AAABojwU1II/AAABnSSvrFg/16x9-big/schiffe-hormus-118.jpg?width=1920"
+  },
+  {
+   "id": "n5467fe363a",
+   "topic": "welt",
+   "title": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+   "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
+   "link": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+   "published": "2026-12-06T11:57:09+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T11:57:09+00:00",
+   "img": "https://images.tagesschau.de/image/58a2c32a-0f2f-4c3d-ab96-c6051244376a/AAABokrvUfI/AAABnSSvrFg/16x9-big/beerdigung-130.jpg?width=1920"
+  },
+  {
+   "id": "n06f4f6d302",
+   "topic": "welt",
+   "title": "Erbe der Geschichte: Endlose Suche nach Vermissten in Lateinamerika",
+   "text": "Tausende Menschen sind in Argentinien, Kolumbien und Mexiko verschwunden. Die Täter müssen kaum mit Strafverfolgung rechnen. Die Suche nach den Vermissten lastet vor allem auf den Schultern der Familien.",
+   "link": "https://www.dw.com/de/erbe-der-geschichte-endlose-suche-nach-vermissten-in-lateinamerika/a-80142816?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-06T11:23:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-10T11:23:00+00:00",
+   "img": "https://static.dw.com/image/80060520_302.jpg"
+  },
+  {
+   "id": "ndd5cc719b6",
+   "topic": "welt",
+   "title": "Steinmeier setzt auf Vertrauensbildung im Nahen Osten",
+   "text": "Einst trug der KSZE-Prozess zur Entspannung im Kalten Krieg zwischen Ost und West bei. Im Nahen Osten wirbt der Bundespräsident für ein ähnliches Vorgehen.",
+   "link": "https://www.dw.com/de/steinmeier-setzt-auf-vertrauensbildung-im-nahen-osten/a-80152243?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-06T11:15:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-10T11:15:00+00:00",
+   "img": "https://static.dw.com/image/80151932_302.jpg",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Naher Osten - Bundespräsident Steinmeier besucht Jad Vashem",
+     "link": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-besucht-jad-vashem-102.html"
+    }
+   ]
+  },
+  {
+   "id": "n6f62abfe58",
+   "topic": "wissenschaft",
+   "title": "Freistetters Formelwelt: Hat van Gogh die Geheimnisse der Turbulenz entziffert?",
+   "text": "In der »Sternennacht« von van Gogh finden sich Wirbelstrukturen, die scheinbar einem physikalischen Gesetz folgen, das damals noch gar nicht bekannt war.",
+   "link": "https://www.spektrum.de/kolumne/hat-van-gogh-die-geheimnisse-der-turbulenz-entziffert/2357521",
+   "published": "2026-12-06T11:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-20T11:00:00+00:00"
+  },
+  {
+   "id": "n43ead4fa53",
+   "topic": "welt",
+   "title": "Gemälde von TV-Maler Bob Ross versteigert",
+   "text": "Der US-Amerikaner Bob Ross begeisterte mit seinem Malkurs im Fernsehen Millionen Menschen. Nun wurde ein Bild aus der Sendung für einen guten Zweck versteigert. \"Mountain Splendor\" brachte mehr als 400.000 Euro.",
+   "link": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html",
+   "published": "2026-12-06T10:43:14+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T10:43:14+00:00",
+   "img": "https://images.tagesschau.de/image/7d0be26b-7641-438d-bc39-c038a10e8a03/AAABokrWkLc/AAABnSSvrFg/16x9-big/ross-gemaelde-100.jpg?width=1920"
+  },
+  {
+   "id": "n6788e4d8ce",
+   "topic": "politik",
+   "title": "Wadephul in China: Eine fast unbemerkte Kurskorrektur",
+   "text": "Nach fast einem Jahr reist Außenminister Wadephul erneut nach China. Die Beziehungen zwischen Deutschland und China sind nach wie vor schwierig - und seit seinem letzten Besuch hat sich der Umgang gewandelt. Von Nicole Markwald.",
+   "link": "https://www.tagesschau.de/inland/wadephul-reise-china-102.html",
+   "published": "2026-12-06T10:27:41+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T10:27:41+00:00",
+   "img": "https://images.tagesschau.de/image/932bf284-eeb1-487f-a207-b6760005187c/AAABokHo3Hs/AAABnSSvrFg/16x9-big/wadephul-452.jpg?width=1920"
+  },
+  {
+   "id": "n28c5c89465",
+   "topic": "wissenschaft",
+   "title": "Die Kalenderreform von 1582: Die Entstehungsgeschichte unseres Kalenders",
+   "text": "Kaum bekannt ist, dass der gregorianische Kalender durch seine Schaltregeln auch offen ist für eine Anpassung an langfristige Änderungen im Lauf von Sonne und Mond.",
+   "link": "https://www.spektrum.de/news/kalenderreform-der-geniale-trick-hinter-unserem-kalender/2333796",
+   "published": "2026-12-06T10:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-20T10:00:00+00:00"
+  },
+  {
+   "id": "nb9527583b7",
+   "topic": "politik",
+   "title": "\"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen",
+   "text": "Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch Deutschland zur Folge haben. In Niedersachsen informiert die Bundeswehr, was das für die Zivilgesellschaft heißt. Von T. Hildebrandt.",
+   "link": "https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html",
+   "published": "2026-12-06T09:59:05+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T09:59:05+00:00",
+   "img": "https://images.tagesschau.de/image/bacf2969-4f9a-45ff-bfa5-563c84dbbbfc/AAABojZYctE/AAABnSSvrFg/16x9-big/militaerkolonne-autobahn-100.jpg?width=1920"
+  },
+  {
+   "id": "n95d4578389",
+   "topic": "welt",
+   "title": "Nach Unwetter in Südkalifornien: Zwei Tote und Millionenschäden",
+   "text": "Überflutete Straßen, zwei Tote: Die Behörden in Südkalifornien haben nach dem schweren Wintersturm vergangene Woche eine erste Bilanz gezogen: Sie schätzen die Schäden auf mehrere Hundert Millionen Dollar. Von Antje Sieb.",
+   "link": "https://www.tagesschau.de/ausland/amerika/sturm-bilanz-kalifornien-100.html",
+   "published": "2026-12-06T09:56:44+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T09:56:44+00:00",
+   "img": "https://images.tagesschau.de/image/b80dc191-7fae-41fc-81e3-6bc3d59c9994/AAABokqIDgY/AAABnSSvrFg/16x9-big/unwetter-kalifornien-100.jpg?width=1920"
+  },
+  {
+   "id": "n7041206aab",
+   "topic": "wissenschaft",
+   "title": "Rätselhafter Sternentod: Eine Supernova ohne das gewisse Extra",
+   "text": "Mit einem Röntgenteleskop wurde der erste Lichtblitz einer aufflammenden Supernova registriert. Folgebeobachtungen zeigen, dass die Supernova SN 2026gzf mehr als ungewöhnlich ist.",
+   "link": "https://www.spektrum.de/news/raetselhafter-sternentod-eine-supernova-ohne-das-gewisse-extra/2347568",
+   "published": "2026-12-06T09:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-20T09:00:00+00:00",
+   "img": "https://static.spektrum.de/fm/912/thumbnails/eso1421a.jpg.2939241.jpg?f=1280x720"
+  },
+  {
+   "id": "n09ecbf2050",
+   "topic": "politik",
+   "title": "CDU-Spitze warnt vor Stimmen für AfD-Mann Siegmund: \"Das darf nicht passieren\"",
+   "text": "Am Dienstag will sich der AfD-Politiker Siegmund zum Ministerpräsidenten von Sachsen-Anhalt wählen lassen. Dafür braucht er Stimmen von anderen Parteien. Die CDU-Spitze will verhindern, dass es Überläufer gibt - und warnt erneut die eigenen Leute.",
+   "link": "https://www.tagesschau.de/inland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-100.html",
+   "published": "2026-12-06T08:38:09+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T08:38:09+00:00",
+   "img": "https://images.tagesschau.de/image/d6885630-f4e8-4bf4-a1df-393ac90f97c8/AAABokqA3UY/AAABnSSvrFg/16x9-big/afd-siegmund-116.jpg?width=1920"
+  },
   {
    "id": "nc84c9e1767",
    "topic": "politik",
@@ -176,14 +787,7 @@
    "source": "Deutschlandfunk",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
-   "expires": "2026-12-08T06:52:24+00:00",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Grünen-Bundesparteitag: Brantner als Co-Vorsitzende wiedergewählt",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-brantner-vorsitzende-100.html"
-    }
-   ]
+   "expires": "2026-12-08T06:52:24+00:00"
   },
   {
    "id": "n2d4a4961a2",
@@ -522,8 +1126,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Bundesparteitag - Merz gratuliert Brantner und Banaszak zur Wiederwahl als Grünen-Vorsitzende",
-     "link": "https://www.deutschlandfunk.de/merz-gratuliert-brantner-und-banaszak-zur-wiederwahl-als-gruenen-vorsitzende-100.html"
+     "title": "Berlin - Grünen-Bundesparteitag: Brantner und Banaszak als Vorsitzende wiedergewählt",
+     "link": "https://www.deutschlandfunk.de/gruenen-bundesparteitag-brantner-und-banaszak-als-vorsitzende-wiedergewaehlt-104.html"
     }
    ]
   },
@@ -577,7 +1181,6 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-07T17:53:17+00:00",
-   "img": "https://bilder.deutschlandfunk.de/27/52/2f/da/27522fda-1769-42dc-ae7b-00a68e132ef9/sepp-mueller-cdu-100-1920x1920.jpg",
    "also": [
     {
      "source": "Tagesschau",
@@ -1046,14 +1649,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-08T09:57:56+00:00",
-   "img": "https://images.tagesschau.de/image/1afc4ef3-978e-4497-8e37-33a863249458/AAABokVm9V4/AAABnSSvrFg/16x9-big/klingbeil-482.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Koalition - Klingbeil dringt auf Verabschiedung der Einkommensteuerreform",
-     "link": "https://www.deutschlandfunk.de/klingbeil-dringt-auf-verabschiedung-der-einkommensteuerreform-112.html"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/1afc4ef3-978e-4497-8e37-33a863249458/AAABokVm9V4/AAABnSSvrFg/16x9-big/klingbeil-482.jpg?width=1920"
   },
   {
    "id": "na7e2e19f68",
@@ -1078,19 +1674,7 @@
    "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
    "lang": "de",
    "expires": "2026-12-09T08:55:00+00:00",
-   "img": "https://static.dw.com/image/77177714_302.jpg",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "ESC-Legende - Komponist und Musikproduzent Ralph Siegel gestorben",
-     "link": "https://www.deutschlandfunk.de/komponist-und-musikproduzent-ralph-siegel-gestorben-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
-     "link": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html"
-    }
-   ]
+   "img": "https://static.dw.com/image/77177714_302.jpg"
   },
   {
    "id": "nf5d0d47828",
@@ -1116,623 +1700,6 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-08T08:18:44+00:00"
-  },
-  {
-   "id": "ndf7d26d4f3",
-   "topic": "welt",
-   "title": "News kompakt: Trump holt neuen Pressesprecher an Bord",
-   "text": "US-Präsident Trump hat sich für einen neuen Pressesprecher entschieden. Die Vorgängerinnen waren nur kurz im Amt. Der deutsche Schlagerkomponist Ralph Siegel ist tot. Der DW-Nachrichtenüberblick.",
-   "link": "https://www.dw.com/de/news-kompakt-trump-holt-neuen-pressesprecher-an-bord/a-80147593?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-05T08:01:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-09T08:01:00+00:00",
-   "img": "https://static.dw.com/image/78299321_302.jpg"
-  },
-  {
-   "id": "n3730baa0c6",
-   "topic": "politik",
-   "title": "Sachsen-Anhalt - Landes-CDU wählt neuen Vorsitzenden - JU-Chef Elsner: \"Wichtige Weichenstellung\"",
-   "text": "Die CDU in Sachsen-Anhalt wählt heute einen neuen Vorsitzenden. Der Landesverband steht seit der Wahl vor drei Monaten zunehmend unter Druck. Der Vorsitzende der Jungen Union Sachsen-Anhalt, Elsner, sieht die CDU vor dem Landesparteitag in Zerbst vor einer wichtigen Weichenstellung.",
-   "link": "https://www.deutschlandfunk.de/landes-cdu-waehlt-neuen-vorsitzenden-ju-chef-elsner-wichtige-weichenstellung-102.html",
-   "published": "2026-12-05T07:44:08+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-07T07:44:08+00:00",
-   "img": "https://bilder.deutschlandfunk.de/1e/7a/7a/20/1e7a7a20-fbbe-434d-9a3e-7f5e36af0c83/nico-elsner-ju-100-1920x1920.jpg"
-  },
-  {
-   "id": "nc7ebb7cb25",
-   "topic": "politik",
-   "title": "Bundesparteitag in Berlin - Brantner und Banaszak stellen sich zur Wiederwahl als Vorsitzende",
-   "text": "Die Grünen setzen heute ihren Bundesparteitag in Berlin fort. Am Nachmittag stellen sich die Vorsitzenden Brantner und Banaszak zur Wiederwahl. Auch die weiteren Mitglieder des Parteivorstands werden gewählt. Für das Amt des Generalsekretärs kandidiert der bisherige Parteivize Giegold. Zudem geht es um den Haushalt …",
-   "link": "https://www.deutschlandfunk.de/brantner-und-banaszak-stellen-sich-zur-wiederwahl-als-vorsitzende-110.html",
-   "published": "2026-12-05T07:44:08+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-07T07:44:08+00:00",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Grünen-Bundesparteitag: Brantner als Co-Vorsitzende wiedergewählt",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-brantner-vorsitzende-100.html"
-    }
-   ]
-  },
-  {
-   "id": "nd7193d4f35",
-   "topic": "politik",
-   "title": "Ukraine-Krieg - Russland-Experte Yusupov erwartet weitere Eskalation im Winter",
-   "text": "Das russische Vorgehen im Ukraine-Krieg löst weiter Besorgnis aus. Der Leiter des Russlandprogramms der SPD-nahen Friedrich-Ebert-Stiftung,",
-   "link": "https://www.deutschlandfunk.de/russland-experte-yusupov-erwartet-weitere-eskalation-im-winter-100.html",
-   "published": "2026-12-05T07:44:08+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-07T07:44:08+00:00",
-   "img": "https://bilder.deutschlandfunk.de/ec/9f/85/f5/ec9f85f5-2379-452d-bd16-967843a75a73/ukraine-russland-krieg-angriff-drohnen-raketen-botschaft-kiew-100-1920x1920.jpg"
-  },
-  {
-   "id": "n229f249c5c",
-   "topic": "politik",
-   "title": "Mittlerer Osten - Nach Absturz von US-Kampfjet: Iran spricht von Abschuss durch seine Flugabwehr",
-   "text": "Ein über der Straße von Hormus abgestürztes US-Kampfflugzeug ist nach Angaben aus Teheran vom iranischen Militär abgeschossen worden.",
-   "link": "https://www.deutschlandfunk.de/nach-absturz-von-us-kampfjet-iran-spricht-von-abschuss-durch-seine-flugabwehr-100.html",
-   "published": "2026-12-05T07:44:08+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-07T07:44:08+00:00",
-   "img": "https://bilder.deutschlandfunk.de/04/c6/f1/cf/04c6f1cf-2bda-4bfe-962f-87a0a29646f4/oeltanker-strasse-von-hormus-100-1920x1920.jpg"
-  },
-  {
-   "id": "n9027f3ff40",
-   "topic": "politik",
-   "title": "Koalition - Klingbeil dringt auf Verabschiedung der Einkommensteuerreform",
-   "text": "Bundesfinanzminister Klingbeil drängt den Koalitionspartner Union zu einer raschen Verabschiedung der vereinbarten Einkommensteuerreform.",
-   "link": "https://www.deutschlandfunk.de/klingbeil-dringt-auf-verabschiedung-der-einkommensteuerreform-112.html",
-   "published": "2026-12-05T07:44:08+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-07T07:44:08+00:00",
-   "img": "https://bilder.deutschlandfunk.de/2c/59/ef/81/2c59ef81-a89d-476d-909e-a25dabb0505c/lars-klingbeil-finanzminister-spd-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Klingbeil erhöht bei der Einkommensteuerreform den Druck",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n84f7bcd3ca",
-   "topic": "politik",
-   "title": "Mittelmeer - Mindestens 23 Tote nach gekentertem Migrantenboot vor der Küste Tunesiens",
-   "text": "Im Mittelmeer sind beim Untergang eines Migrantenboots vor der Küste Tunesiens zahlreiche Menschen ums Leben gekommen.",
-   "link": "https://www.deutschlandfunk.de/mindestens-23-tote-nach-gekentertem-migrantenboot-vor-der-kueste-tunesiens-100.html",
-   "published": "2026-12-05T07:44:08+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-07T07:44:08+00:00",
-   "img": "https://bilder.deutschlandfunk.de/a9/98/ac/6b/a998ac6b-3b59-4b59-b03a-623da048dcc5/boot-meer-100-1920x1920.jpg"
-  },
-  {
-   "id": "n522195b871",
-   "topic": "welt",
-   "title": "Huthi-Miliz verschärft Krise im Jemen durch Belagerungen",
-   "text": "Seit Jahren versucht die Huthi-Miliz im Jemen, die Stadt Taiz zu erobern. Seit Oktober hat sich die Lage verschärft - es kommen kaum noch Hilfsgüter hinein. Und eine weitere Stadt stellt sich auf verschärfte Angriffe ein. Von M. Behrendt",
-   "link": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
-   "published": "2026-12-05T07:40:00+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-08T07:40:00+00:00",
-   "img": "https://images.tagesschau.de/image/fc044b9a-a97f-45aa-bdc1-6d9d55057854/AAABokB-sck/AAABnSSvrFg/16x9-big/jemen-huthis-104.jpg?width=1920"
-  },
-  {
-   "id": "n697d0f9ec6",
-   "topic": "welt",
-   "title": "138-mal \"Kann mich nicht erinnern\" von Nvidia-Chef",
-   "text": "Der US-Chipkonzern Nvidia und sein Chef Jensen Huang kommen nicht zur Ruhe: Einen Tag nach der Anhörung im Senat sorgt ein Protokoll zu einem Auftritt von Huang vor dem Repräsentantenhaus für Aufsehen.",
-   "link": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html",
-   "published": "2026-12-05T07:28:20+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-08T07:28:20+00:00",
-   "img": "https://images.tagesschau.de/image/3360f826-8eaa-4e8c-a794-b7b0929b5f1c/AAABokRI04I/AAABnSSvrFg/16x9-big/huang-148.jpg?width=1920"
-  },
-  {
-   "id": "n280001d16b",
-   "topic": "it",
-   "title": "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
-   "text": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Quarkus, Bio7, Next.js, Python Software Foundation, Rancher, Laravel, CMake, PyPy und Routebase.",
-   "link": "https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-05T07:17:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-10T07:17:00+00:00"
-  },
-  {
-   "id": "nd347cea03a",
-   "topic": "welt",
-   "title": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
-   "text": "Nach dem Abgang von Katie Zacharia war der Sprecherposten im Weißen Haus wochenlang unbesetzt, jetzt gibt es einen Nachfolger: Mike Waltz diente Präsident Trump schon in verschiedenen Funktionen - nicht immer pannenfrei.",
-   "link": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html",
-   "published": "2026-12-05T07:12:53+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-08T07:12:53+00:00",
-   "img": "https://images.tagesschau.de/image/6317d85d-77b2-4d57-91f0-b6d08f6d3813/AAABokTQ6L0/AAABnSSvrFg/16x9-big/mike-waltz-118.jpg?width=1920"
-  },
-  {
-   "id": "nb195d95beb",
-   "topic": "it",
-   "title": "Dunst und Strukturen: Die Bilder der Woche 49",
-   "text": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
-   "link": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-05T07:00:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-10T07:00:00+00:00"
-  },
-  {
-   "id": "n38412bd9de",
-   "topic": "it",
-   "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
-   "text": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
-   "link": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-05T07:00:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-10T07:00:00+00:00"
-  },
-  {
-   "id": "n0dc07d36cc",
-   "topic": "it",
-   "title": "Atomwaffentests: Plutoniumspuren in Gewässern als Datierungshilfe",
-   "text": "Weil die oberirdischen Atomwaffentests der letzten 80 Jahre große technische Unterschiede aufweisen, lassen sich die Spuren gut auseinanderhalten. ( Militär , Fallout )",
-   "link": "https://www.golem.de/news/atomwaffentests-plutoniumspuren-in-gewaessern-als-datierungshilfe-2612-216005.html",
-   "published": "2026-12-05T06:31:01+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-10T06:31:01+00:00",
-   "img": "https://www.golem.de/2612/216005-612410-612408_rc.jpg"
-  },
-  {
-   "id": "n74c68614b2",
-   "topic": "it",
-   "title": "Zu dunkel, zu pixelig, zu unergonomisch: Technik zum Abgewöhnen",
-   "text": "Vom Tamagotchi bis zur Magic Mouse: Über sinnlose Technik, die es zum Glück nicht mehr oder leider immer noch gibt. Von Andrea Maurer ( Technik/Hardware , Blu-ray )",
-   "link": "https://www.golem.de/news/zu-dunkel-zu-pixelig-zu-unergonomisch-technik-zum-abgewoehnen-2612-215982.html",
-   "published": "2026-12-05T06:30:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-10T06:30:02+00:00",
-   "img": "https://www.golem.de/2612/215982-612153-612151_rc.jpg"
-  },
-  {
-   "id": "nf278708b47",
-   "topic": "politik",
-   "title": "Weihnachtsbaum selber schlagen oder kaufen: Diese Termine gibt es 2026 in Hessen",
-   "text": "Selbst zur Säge greifen oder den Baum fertig mitnehmen: Die Forstämter in Hessen und andere Anbieter veranstalten im Advent zahlreiche Verkaufsaktionen. Wo Sie in Hessen einen Weihnachtsbaum bekommen - und worauf Sie beim Schlagen achten sollten.",
-   "link": "https://www.hessenschau.de/freizeit/weihnachtsbaum-selber-schlagen-oder-kaufen-diese-termine-gibt-es-2026-in-hessen-v1,weihnachtsbaum-schlagen-hessen-104.html",
-   "published": "2026-12-05T06:28:54+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T06:28:54+00:00",
-   "img": "https://www.hessenschau.de/wirtschaft/weihnachtsbaum-wald-102~_t-1796452133790_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n7b3dcacc68",
-   "topic": "wissenschaft",
-   "title": "Deutsche Weltraummission QUBE-II",
-   "text": "Wie der Austausch eines Quantenschlüssels zwischen einem winzigen Satelliten und einer Bodenstation auf der Erde gelingt, zeigt das Video von »Urknall, Weltall und das Leben«.",
-   "link": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-deutsche-weltraummission-qube-ii/2357490",
-   "published": "2026-12-05T06:16:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-19T06:16:00+00:00"
-  },
-  {
-   "id": "n529904e3d8",
-   "topic": "wissenschaft",
-   "title": "Am runden Tisch",
-   "text": "Heutiges Thema im »Christian Spannagel«-Video: Kombinatorik.",
-   "link": "https://www.spektrum.de/video/christian-spannagel-am-runden-tisch/2357487",
-   "published": "2026-12-05T06:16:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-19T06:16:00+00:00"
-  },
-  {
-   "id": "n40e6673567",
-   "topic": "wissenschaft",
-   "title": "Die Tscherenkow-Strahlung",
-   "text": "Überlichtgeschwindigkeit ist erstens unmöglich und leuchtet zweitens blau. Das klingt verwirrend, ist aber richtig und ein wichtiges Werkzeug für die Astronomie. 🎙️",
-   "link": "https://www.spektrum.de/podcast/sternengeschichten-die-tscherenkow-strahlung/2357484",
-   "published": "2026-12-05T06:15:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-19T06:15:00+00:00"
-  },
-  {
-   "id": "n4bbde57842",
-   "topic": "welt",
-   "title": "Der Traum vom ewigen Leben: Was Walt Disney damit zu tun hat",
-   "text": "Walt Disney wurde vor 125 Jahren geboren und starb mit 65. Bis heute hält sich die Legende, sein Körper sei nach dem Tod eingefroren worden. Warum dieser Mythos Öffentlichkeit und Wissenschaft nach wie vor fasziniert.",
-   "link": "https://www.dw.com/de/der-traum-vom-ewigen-leben-was-walt-disney-damit-zu-tun-hat/a-80132860?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-05T05:55:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-09T05:55:00+00:00",
-   "img": "https://static.dw.com/image/79955414_302.jpg"
-  },
-  {
-   "id": "ne01afd5eea",
-   "topic": "politik",
-   "title": "Bundesparteitag: Grüne wählen Parteivorsitz neu",
-   "text": "Die Grünen setzen ihren Bundesparteitag fort, heute steht die Wahl des Vorstands auf dem Programm. Die Vorsitzenden Brantner und Banaszak kandidieren erneut. Eine Bestätigung gilt als sicher.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
-   "published": "2026-12-05T05:31:23+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-08T05:31:23+00:00",
-   "img": "https://images.tagesschau.de/image/566f8f36-20be-4c00-a6e3-cbcdd4186f9c/AAABokR4oLI/AAABnSSvrFg/16x9-big/banaszak-148.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Bundesparteitag - Merz gratuliert Brantner und Banaszak zur Wiederwahl als Grünen-Vorsitzende",
-     "link": "https://www.deutschlandfunk.de/merz-gratuliert-brantner-und-banaszak-zur-wiederwahl-als-gruenen-vorsitzende-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n5069bd6a25",
-   "topic": "nfl",
-   "title": "Bears vs. Jaguars: How to Watch and Listen, Odds, Previews, and More",
-   "text": "Here’s everything you need to know about the Bears-Jaguars game!",
-   "link": "https://sports.yahoo.com/nfl/articles/bears-vs-jaguars-watch-listen-040000197.html",
-   "published": "2026-12-05T04:00:00+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-10T04:00:00+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/55c295febccf8b3f15b2815da3f181a2.jpg"
-  },
-  {
-   "id": "n31e2190806",
-   "topic": "nfl",
-   "title": "Is Justin Herbert playing this week? Chargers QB's status for NFL Week 13",
-   "text": "Quarterback Justin Herbert is working toward a return to the field for the Los Angeles Chargers this weekend.",
-   "link": "https://sports.yahoo.com/nfl/articles/justin-herbert-playing-week-chargers-035755831.html",
-   "published": "2026-12-05T03:57:55+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-10T03:57:55+00:00"
-  },
-  {
-   "id": "n5d49d9bcfe",
-   "topic": "welt",
-   "title": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
-   "text": "Ein Kleinflugzeug hat über Kubas Hauptstadt Havanna Flugblätter abgeworfen. Die regierungskritischen Botschaften umfassten die Forderung nach freien Wahlen und Meinungsfreiheit. Medienberichten zufolge steckt ein Kanadier hinter der Aktion.",
-   "link": "https://www.tagesschau.de/ausland/amerika/kuba-flugblaetter-100.html",
-   "published": "2026-12-05T02:03:03+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-08T02:03:03+00:00",
-   "img": "https://images.tagesschau.de/image/5b6bd547-02a9-48ea-abe6-da98d0c21ebf/AAABokPamSU/AAABnSSvrFg/16x9-big/havanna-kapitol-100.jpg?width=1920"
-  },
-  {
-   "id": "nca8f24979d",
-   "topic": "nfl",
-   "title": "NFL Week 13 injury report: 49ers' Deebo Samuel out, Jaguars missing key pieces on offense",
-   "text": "Get the latest Week 13 injury updates on Brock Purdy, Joe Burrow, Will Anderson Jr., the banged-up Giants and other notable NFL players",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/",
-   "published": "2026-12-05T01:36:44+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-10T01:36:44+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/09/27/89a4c78f-cedd-4342-b05f-fdf7a95886f8/2026-09-27t203414z-1825372770-mt1usatoday29934482-rtrmadp-3-nfl-arizona-cardinals-at-san-francisco-49ers-1.jpg"
-  },
-  {
-   "id": "n2f37e1e4a9",
-   "topic": "nfl",
-   "title": "Joe Burrow injury update: QB left practice early, but Bengals still 'feel good' about his chances of playing",
-   "text": "The Bengals operated with an abundance of caution after the team's transition to practicing outdoors to indoors.",
-   "link": "https://www.cbssports.com/nfl/news/joe-burrow-injury-update-qb-left-practice-early-bengals-feel-good-chances-playing/",
-   "published": "2026-12-04T22:39:01+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-09T22:39:01+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/04/232f88de-ea4d-4f73-8c17-66fa3fbc811b/burrow-slide.jpg"
-  },
-  {
-   "id": "n72597d342a",
-   "topic": "nfl",
-   "title": "NY Giants roster moves: Newly-signed return man to practice squad IR",
-   "text": "Giants make a series of practice squad transactions.",
-   "link": "https://sports.yahoo.com/nfl/articles/ny-giants-roster-moves-newly-222300877.html",
-   "published": "2026-12-04T22:23:00+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-09T22:23:00+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/81a8a1d271cee8d18ba2b91998a3c0e9.jpg"
-  },
-  {
-   "id": "n72daabf5f0",
-   "topic": "nfl",
-   "title": "Cleveland Browns vs. Cincinnati Bengals: Week 13 Need to Know",
-   "text": "Cleveland looks to stay in the playoff race as they host the Bengals. Here is everything to know about the game.",
-   "link": "https://sports.yahoo.com/nfl/articles/cleveland-browns-vs-cincinnati-bengals-221719541.html",
-   "published": "2026-12-04T22:17:19+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-09T22:17:19+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/fa73629de74f2a96f4bd87e3abd93c82.jpg"
-  },
-  {
-   "id": "n82150a6e27",
-   "topic": "politik",
-   "title": "Sicherheitspolitik - Breuer bezeichnet aktuelle Phase im Ukraine-Krieg als \"gefährlichste Zeit\"",
-   "text": "Der Generalinspekteur der Bundeswehr, Breuer, hat die aktuelle Phase des Ukraine-Kriegs als die gefährlichste Zeit in seinen mehr als 42 Jahren als Soldat bezeichnet. Es gebe ein \"brisantes Angriffsverhalten von russischer Seite\".",
-   "link": "https://www.deutschlandfunk.de/breuer-bezeichnet-aktuelle-phase-im-ukraine-krieg-als-gefaehrlichste-zeit-102.html",
-   "published": "2026-12-04T22:03:48+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-06T22:03:48+00:00",
-   "img": "https://bilder.deutschlandfunk.de/43/71/36/05/43713605-f60a-4c1a-8728-21d6643fbb40/bundeswehr-breuer-quadriga-100-1920x1920.jpg"
-  },
-  {
-   "id": "ncdc6fad197",
-   "topic": "politik",
-   "title": "Bundesparteitag in Berlin - Banaszak: \"Grüne müssen auf Menschen zugehen\"",
-   "text": "Beim Bundesparteitag der Grünen hat der Vorsitzende Banaszak seine Partei aufgerufen, stärker auf die Menschen zuzugehen.",
-   "link": "https://www.deutschlandfunk.de/banaszak-gruene-muessen-auf-menschen-zugehen-100.html",
-   "published": "2026-12-04T22:03:48+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-06T22:03:48+00:00",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Grünen-Bundesparteitag: Brantner als Co-Vorsitzende wiedergewählt",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-brantner-vorsitzende-100.html"
-    }
-   ]
-  },
-  {
-   "id": "nbd67166628",
-   "topic": "politik",
-   "title": "Russland - Auswärtiges Amt besorgt wegen Explosion in Atom-Institut",
-   "text": "Das Auswärtige Amt in Berlin hat die Explosion im russischen Atomforschungszentrum Sarow als besorgniserregend bezeichnet.",
-   "link": "https://www.deutschlandfunk.de/auswaertiges-amt-besorgt-wegen-explosion-in-atom-institut-102.html",
-   "published": "2026-12-04T22:03:48+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-06T22:03:48+00:00",
-   "img": "https://bilder.deutschlandfunk.de/5e/22/45/28/5e224528-3f1d-421b-940b-9cd123be4637/auswaertiges-amt-berlin-102-1920x1920.jpg"
-  },
-  {
-   "id": "na9e30e30e4",
-   "topic": "politik",
-   "title": "USA - Trumps früherer Sicherheitsberater Bolton zu sechs Monaten Haft verurteilt",
-   "text": "Der frühere Sicherheitsberater von US-Präsident Trump, Bolton, ist wegen der Weitergabe geheimer Informationen zu sechs Monaten Haft verurteilt worden.",
-   "link": "https://www.deutschlandfunk.de/trumps-frueherer-sicherheitsberater-bolton-zu-sechs-monaten-haft-verurteilt-102.html",
-   "published": "2026-12-04T22:03:48+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-06T22:03:48+00:00",
-   "img": "https://bilder.deutschlandfunk.de/f5/bb/12/d9/f5bb12d9-dfd0-4f60-bab7-d37bf6b94f34/john-r-bolton-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
-     "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n7dbf1f9947",
-   "topic": "politik",
-   "title": "ESC-Legende - Komponist und Musikproduzent Ralph Siegel gestorben",
-   "text": "Der Schlagerkomponist und Musikproduzent Ralph Siegel ist im Alter von 81 Jahren gestorben. Das teilte seine Familie mit.",
-   "link": "https://www.deutschlandfunk.de/komponist-und-musikproduzent-ralph-siegel-gestorben-100.html",
-   "published": "2026-12-04T22:03:48+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-06T22:03:48+00:00",
-   "img": "https://bilder.deutschlandfunk.de/db/36/a2/93/db36a293-e143-4c13-b15c-91df3a893932/ralph-siegel-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Ein bisschen Frieden: Abschied von ESC-Legende Ralph Siegel",
-     "link": "https://www.dw.com/de/ein-bisschen-frieden-abschied-von-esc-legende-ralph-siegel/a-80147896?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
-     "link": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html"
-    }
-   ]
-  },
-  {
-   "id": "n355d08d22a",
-   "topic": "politik",
-   "title": "Fußball-Bundesliga - Bayern München besiegt Paderborn",
-   "text": "Im Freitagsspiel der Fußball-Bundesliga hat Bayern München mit 1:0 gegen Paderborn gewonnen. Das Tor erzielte der Franzose Michael Olise in der 11. Minute.",
-   "link": "https://www.deutschlandfunk.de/bayern-muenchen-besiegt-paderborn-100.html",
-   "published": "2026-12-04T22:03:48+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-06T22:03:48+00:00",
-   "img": "https://bilder.deutschlandfunk.de/b8/6a/27/84/b86a2784-9408-467b-bbdf-d30f3ce5f995/bayern-paderborn-100-1280x1280.jpg"
-  },
-  {
-   "id": "n3735975664",
-   "topic": "politik",
-   "title": "Harmlose Frankfurter Löwen unterliegen Kölner Haien",
-   "text": "Die Löwen Frankfurt kommen in der DEL einfach nicht in Tritt. Gegen Köln können sich die Hessen abermals bei Torhüter Adam Scheel bedanken, dass die Niederlage nicht noch höher ausfällt. Besser lief es für Kassel in der DEL2.",
-   "link": "https://www.hessenschau.de/sport/eishockey/harmlose-frankfurter-loewen-unterliegen-koelner-haien-v1,loewen-koeln-118.html",
-   "published": "2026-12-04T21:07:31+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-08T21:07:31+00:00",
-   "img": "https://www.hessenschau.de/sport/eishockey/loewen-koeln-120~_t-1796418450926_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "na7abbcd427",
-   "topic": "welt",
-   "title": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
-   "text": "Die Todesstrafe gegen den Fort-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Er soll heute von US-Soldaten erschossen werden.",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
-   "published": "2026-12-04T20:51:52+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-07T20:51:52+00:00",
-   "img": "https://images.tagesschau.de/image/2f51b7b4-af90-4b6a-8189-ae9f5e9d0183/AAABnx8ky30/AAABnSSvrFg/16x9-big/supreme-court-180.jpg?width=1920"
-  },
-  {
-   "id": "nf213d4cef5",
-   "topic": "politik",
-   "title": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
-   "text": "\"Ein bisschen Frieden\", \"Griechischer Wein\" oder \"Dschingis Kahn\" - kaum jemand hat den deutschen Schlager so geprägt wie Ralph Siegel. Nun ist der Komponist und Musikproduzent mit 81 Jahren gestorben.",
-   "link": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html",
-   "published": "2026-12-04T20:31:11+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-07T20:31:11+00:00",
-   "img": "https://images.tagesschau.de/image/60d37b3f-224f-42b6-8140-d2a316963a31/AAABokKo0vk/AAABnSSvrFg/16x9-big/ralph-siegel-298.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Ein bisschen Frieden: Abschied von ESC-Legende Ralph Siegel",
-     "link": "https://www.dw.com/de/ein-bisschen-frieden-abschied-von-esc-legende-ralph-siegel/a-80147896?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "ESC-Legende - Komponist und Musikproduzent Ralph Siegel gestorben",
-     "link": "https://www.deutschlandfunk.de/komponist-und-musikproduzent-ralph-siegel-gestorben-100.html"
-    }
-   ]
-  },
-  {
-   "id": "nbc16dcafec",
-   "topic": "nfl",
-   "title": "Drew Lock is out for the season, giving Sam Darnold a crucial Seahawks opportunity",
-   "text": "With Drew Lock headed for season-ending elbow surgery, Sam Darnold gets an important opportunity against a vulnerable Cowboys defense",
-   "link": "https://www.cbssports.com/nfl/news/drew-lock-injury-out-for-season-sam-darnold-seahawks-qb/",
-   "published": "2026-12-04T20:15:49+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-09T20:15:49+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/04/bd404fd0-836a-43c9-83db-2408c11d5e81/lock.jpg"
-  },
-  {
-   "id": "n1ef9022baf",
-   "topic": "welt",
-   "title": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
-   "text": "John Bolton war bis 2019 Sicherheitsberater von US-Präsident Trump, dann zerstritt er sich mit dem US-Präsidenten. Nun wurde der 78-Jährige zu sechs Monaten Haft verurteilt, weil er geheime Dokumente weitergegeben hatte.",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
-   "published": "2026-12-04T19:52:44+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-07T19:52:44+00:00",
-   "img": "https://images.tagesschau.de/image/52e02063-1788-4548-a4aa-c08e28e5995f/AAABokJbXoY/AAABnSSvrFg/16x9-big/bolton-154.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "USA - Trumps früherer Sicherheitsberater Bolton zu sechs Monaten Haft verurteilt",
-     "link": "https://www.deutschlandfunk.de/trumps-frueherer-sicherheitsberater-bolton-zu-sechs-monaten-haft-verurteilt-102.html"
-    }
-   ]
-  },
-  {
-   "id": "nce9bdac6c5",
-   "topic": "wirtschaft",
-   "title": "Wirtschaft vor acht vom 04.12.2026",
-   "text": "Wirtschaft vor acht vom 04.12.2026",
-   "link": "https://www.tagesschau.de/video/video-1695394.html",
-   "published": "2026-12-04T19:00:43+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-07T19:00:43+00:00",
-   "img": "https://images.tagesschau.de/image/dbe92d9a-5bbe-4165-9683-16b3883c8919/AAABokJt8j4/AAABnSSvrFg/16x9-big/sendungsbild-1838028.jpg?width=1920"
-  },
-  {
-   "id": "n6bde942a1f",
-   "topic": "it",
-   "title": "Vögel beobachten vom Sofa: Die besten Futterhäuser & Nistkästen mit Kamera",
-   "text": "Ein Vogelhaus oder Futterhaus mit Kamera bringt das Gartenleben live aufs Smartphone: mit Livestream, KI-Vogelerkennung oder zum Selberbauen.",
-   "link": "https://www.heise.de/bestenlisten/testsieger/voegel-beobachten-vom-sofa-die-besten-futterhaeuser-und-nistkaesten-mit-kamera/1zfv3b1?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-04T19:00:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-09T19:00:00+00:00"
-  },
-  {
-   "id": "ncfd5107846",
-   "topic": "welt",
-   "title": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
-   "text": "Kriva Palanka hatte über Jahre ein tierisches Problem: Hunderte herrenlose Kühe streiften durch die nordmazedonische Stadt - zum Leidwesen der Einwohner. Jetzt werden sie in einer großen Aktion eingefangen. Von Oliver Soos.",
-   "link": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
-   "published": "2026-12-04T18:51:08+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-07T18:51:08+00:00",
-   "img": "https://images.tagesschau.de/image/fd2b4e38-d638-4182-8c17-6e42124c506a/AAABokIXBRw/AAABnSSvrFg/16x9-big/kuehe-184.jpg?width=1920"
-  },
-  {
-   "id": "n034c28e237",
-   "topic": "nfl",
-   "title": "NFL Week 13 expert picks, predictions, best bets: Can Bengals outlast Browns? Who takes Giants-49ers matchup?",
-   "text": "Can the Borwns make the AFC North race interesting? Can Denver cover a two-touchdown spread? Will Carolina stay hot? CBSSports.com and SportsLine break down every single NFL game in Week 13",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-13-expert-picks-predictions-best-bets-spreads-teasers/",
-   "published": "2026-12-04T18:42:36+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-09T18:42:36+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/03/8c9335ce-c82d-46bd-806f-a1e7d45f298e/cin-cle.jpg"
   }
  ]
 }
