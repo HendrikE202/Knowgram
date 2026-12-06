@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-06T00:05:56.942592+00:00",
+ "generated": "2026-12-06T07:34:58.434401+00:00",
  "briefing": [
   "nf213d4cef5",
   "n1ef9022baf",
   "n06882fd4e8",
   "n2a41042d67",
-  "n40cea586d4",
+  "n9df2b7180d",
   "n1ac569e229",
+  "n665874d8b7",
   "n1ac5badc4b",
-  "na40fbde058",
-  "n7984f974ed"
+  "na40fbde058"
  ],
  "ranked": [
   {
@@ -22,45 +22,109 @@
   },
   {
    "id": "n06882fd4e8",
-   "s": 26.3
-  },
-  {
-   "id": "n2a41042d67",
-   "s": 25.5
-  },
-  {
-   "id": "n40cea586d4",
    "s": 24.5
   },
   {
+   "id": "n2a41042d67",
+   "s": 23.6
+  },
+  {
+   "id": "n9df2b7180d",
+   "s": 22.9
+  },
+  {
    "id": "n1ac569e229",
-   "s": 23.0
+   "s": 22.8
+  },
+  {
+   "id": "n665874d8b7",
+   "s": 22.8
   },
   {
    "id": "n1ac5badc4b",
-   "s": 20.5
+   "s": 18.6
   },
   {
    "id": "na40fbde058",
-   "s": 19.5
-  },
-  {
-   "id": "n7984f974ed",
-   "s": 17.0
+   "s": 17.7
   }
  ],
  "items": [
   {
+   "id": "nc84c9e1767",
+   "topic": "politik",
+   "title": "E-Scooter-Unfall in Brensbach: Jugendlicher stirbt auf Landstraße",
+   "text": "Ein Autofahrer ist in Brensbach mit seinem Wagen auf einen E-Scooter aufgefahren. Ein 16-Jähriger kam dabei ums Leben, seine jüngere Schwester wurde schwer verletzt. In dem kleinen Odenwald-Ort ist es bereits das dritte junge Todesopfer binnen einer Woche.",
+   "link": "https://www.hessenschau.de/panorama/e-scooter-unfall-in-brensbach-jugendlicher-stirbt-auf-landstrasse-v2,brensbach-unfall-108.html",
+   "published": "2026-12-06T07:21:49+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-10T07:21:49+00:00",
+   "img": "https://www.hessenschau.de/panorama/e-scooter-unfall-brensbach-100~_t-1796539572209_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "n9b70336762",
+   "topic": "wirtschaft",
+   "title": "Warum Erbschaften frühzeitig geregelt werden sollten",
+   "text": "Nur ein Drittel der Deutschen hat für den eigenen Tod vorgesorgt und ein Testament gemacht. Dabei lohnt es sich immer, Erbschaften schon im Vorfeld zu regeln - auch dann, wenn nur wenig Geld vererbt wird. Von L.-M. Hiltscher.",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html",
+   "published": "2026-12-06T07:17:02+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T07:17:02+00:00",
+   "img": "https://images.tagesschau.de/image/6cbb27a4-96b8-4996-a36d-b0b2311ee882/AAABmmz-tNw/AAABnSSvrFg/16x9-big/testament-erbschaft-100.jpg?width=1920"
+  },
+  {
+   "id": "n9df2b7180d",
+   "topic": "welt",
+   "title": "Wahl in Nordzypern: Kommt Bewegung in die Zypernfrage?",
+   "text": "Im von der Türkei gestützten Nordzypern könnte es bei der Wahl heute einen Machtwechsel geben. Auch wenn es kein Thema im Wahlkampf war: Die Opposition will eine Vereinigung mit der Republik Zypern. Kommt Bewegung in die Zypernfrage? Von B. Weber.",
+   "link": "https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html",
+   "published": "2026-12-06T07:11:31+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T07:11:31+00:00",
+   "img": "https://images.tagesschau.de/image/5716dca3-c0ab-48d4-a6ec-d406a0cc0426/AAABokEd2W4/AAABnSSvrFg/16x9-big/stadtansicht-nikosia-100.jpg?width=1920"
+  },
+  {
+   "id": "n035f4bf75f",
+   "topic": "it",
+   "title": "Emacs wird 50: Wie der Texteditor die Softwarewelt prägte",
+   "text": "Emacs feiert seinen 50. Geburtstag und wird noch immer weiterentwickelt. Ein Rückblick auf die Geschichte des legendären Texteditors.",
+   "link": "https://www.heise.de/hintergrund/Emacs-wird-50-Wie-der-Texteditor-die-Softwarewelt-praegte-11545601.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-06T07:08:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-11T07:08:00+00:00"
+  },
+  {
+   "id": "na86a24c1fe",
+   "topic": "wissenschaft",
+   "title": "Welche Zahl ist gesucht?",
+   "text": "Wie lässt sich die erste Ziffer des Produkts ermitteln?",
+   "link": "https://www.spektrum.de/raetsel/welche-zahl-ist-gesucht/2265318",
+   "published": "2026-12-06T07:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-20T07:00:00+00:00"
+  },
+  {
    "id": "n1ac569e229",
    "topic": "politik",
    "title": "Kinder- und Jugendgipfel - 500 junge Menschen übergeben Forderungen an die Bundesregierung - viel Austausch, aber Zweifel an politischen Folgen",
-   "text": "500 junge Menschen haben beim Kinder- und Jugendgipfel in Bonn Forderungen und Erwartungen an die Bundesregierung formuliert. Sie trugen sie drei Tage lang zusammen.",
+   "text": "500 junge Menschen haben beim Kinder- und Jugendgipfel in Bonn Forderungen und Erwartungen an die Bundesregierung formuliert. Sie trugen sie drei Tage lang zusammen. Es geht unter anderem um Schule, Bildung, Wehrdienst, Wohlstand, Schutz im digitalen Raum, mentale Gesundheit und Lebensentwürfe.",
    "link": "https://www.deutschlandfunk.de/500-junge-menschen-uebergeben-forderungen-an-die-bundesregierung-viel-austausch-aber-zweifel-an-poli-100.html",
-   "published": "2026-12-05T23:58:29+00:00",
+   "published": "2026-12-06T06:52:24+00:00",
    "source": "Deutschlandfunk",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
-   "expires": "2026-12-07T23:58:29+00:00",
+   "expires": "2026-12-08T06:52:24+00:00",
    "img": "https://bilder.deutschlandfunk.de/76/ed/e9/be/76ede9be-683f-4ad3-ae9a-bca009635c02/kinder-jugendgipfel-prien-100-1920x1920.jpg"
   },
   {
@@ -69,12 +133,173 @@
    "title": "75 Jahre Deutsche Meisterschaft - Tradition, Innovation, Unternehmergeist und soziale Verantwortung: Deutsches Handwerk für Steinmeier unverzichtbar",
    "text": "Bundespräsident Steinmeier hat Traditionsbewusstsein, Innovationskraft, Unternehmergeist und soziale Verantwortung im deutschen Handwerk hervorgehoben.",
    "link": "https://www.deutschlandfunk.de/tradition-innovation-unternehmergeist-und-soziale-verantwortung-deutsches-handwerk-fuer-steinmeier-u-100.html",
-   "published": "2026-12-05T23:58:29+00:00",
+   "published": "2026-12-06T06:52:24+00:00",
    "source": "Deutschlandfunk",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
-   "expires": "2026-12-07T23:58:29+00:00",
+   "expires": "2026-12-08T06:52:24+00:00",
    "img": "https://bilder.deutschlandfunk.de/42/ab/3a/2f/42ab3a2f-9721-4c53-9abd-4d334a1de447/steinmeier-handwerk-75-100-1920x1920.jpg"
+  },
+  {
+   "id": "n665874d8b7",
+   "topic": "politik",
+   "title": "Rechtsextremismus - Bundesjustizministerin Hubig: AfD-Verbotsverfahren \"endlich systematisch prüfen\"",
+   "text": "Bundesjustizministerin Hubig dringt auf Klarheit über ein AfD-Verbotsverfahren. Die SPD-Politikerin sagte, man müsse endlich systematisch prüfen, ob der Schritt vor dem Bundesverfassungsgericht beantragt werden müsse.",
+   "link": "https://www.deutschlandfunk.de/bundesjustizministerin-hubig-afd-verbotsverfahren-endlich-systematisch-pruefen-100.html",
+   "published": "2026-12-06T06:52:24+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-08T06:52:24+00:00",
+   "img": "https://bilder.deutschlandfunk.de/57/d1/6a/9c/57d16a9c-4ba5-4fee-9976-a5de03e158dd/bundes-justizministerin-hubig-100-1920x1920.jpg"
+  },
+  {
+   "id": "nd2450597ff",
+   "topic": "politik",
+   "title": "Sachsen-Anhalt - CDU-Generalsekretärin Hoppermann warnt vor Wahl von Siegmund",
+   "text": "Vor der Ministerpräsidenten-Wahl in Sachsen-Anhalt warnen führende CDU-Politiker vor einer Unterstützung von AfD-Politiker Siegmund.",
+   "link": "https://www.deutschlandfunk.de/cdu-generalsekretaerin-hoppermann-warnt-vor-wahl-von-siegmund-100.html",
+   "published": "2026-12-06T06:52:24+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-08T06:52:24+00:00",
+   "img": "https://bilder.deutschlandfunk.de/2d/1a/da/1b/2d1ada1b-fa1a-498e-86a8-42e78f95e907/franziska-hoppermann-100-1920x1920.jpg"
+  },
+  {
+   "id": "ncd39447ca8",
+   "topic": "politik",
+   "title": "Bundesparteitag - Merz gratuliert Brantner und Banaszak zur Wiederwahl als Grünen-Vorsitzende",
+   "text": "Bundeskanzler Merz hat den Vorsitzenden der Grünen, Brantner und Banaszak, zu ihrer Wiederwahl gratuliert. Er freue sich auf den weiteren konstruktiven Austausch und die demokratischen und manchmal auch kontroversen Debatten mit ihnen, teilte der CDU-Vorsitzende mit.",
+   "link": "https://www.deutschlandfunk.de/merz-gratuliert-brantner-und-banaszak-zur-wiederwahl-als-gruenen-vorsitzende-100.html",
+   "published": "2026-12-06T06:52:24+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-08T06:52:24+00:00",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Grünen-Bundesparteitag: Brantner als Co-Vorsitzende wiedergewählt",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-brantner-vorsitzende-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n2d4a4961a2",
+   "topic": "politik",
+   "title": "Ex-Grünenchef - Habeck räumt ein: AKW-Weiterbetrieb hätte günstigeren Strom gebracht - Rückkehr in Politik vorerst ausgeschlossen",
+   "text": "Der ehemalige Vizekanzler und frühere Grünenchef Habeck hat eingeräumt, dass Deutschland mit weiterlaufenden Atomkraftwerken mehr günstigen Strom gehabt hätte.",
+   "link": "https://www.deutschlandfunk.de/habeck-raeumt-ein-akw-weiterbetrieb-haette-guenstigeren-strom-gebracht-rueckkehr-in-politik-vorerst--100.html",
+   "published": "2026-12-06T06:52:24+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-08T06:52:24+00:00",
+   "img": "https://bilder.deutschlandfunk.de/ea/ec/82/22/eaec8222-799a-49b1-9376-ca269d9a9d40/robert-habeck-162-1920x1920.jpg"
+  },
+  {
+   "id": "n87cedd62ef",
+   "topic": "it",
+   "title": "Notfall-Kommunikationsset: Die richtige Ausrüstung für den Ernstfall",
+   "text": "Wenn Strom und Mobilfunk ausfallen, hilft die richtige Ausrüstung. Wir stellen Notfallsets in drei Preisklassen zusammen. Ein Ratgebertext von Fabian Deitelhoff ( Blackout , Mesh )",
+   "link": "https://www.golem.de/news/notfall-kommunikationsset-die-richtige-ausruestung-fuer-den-ernstfall-2612-215851.html",
+   "published": "2026-12-06T06:30:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-11T06:30:02+00:00",
+   "img": "https://www.golem.de/2612/215851-611541-611539_rc.jpg"
+  },
+  {
+   "id": "ndb534ff665",
+   "topic": "wissenschaft",
+   "title": "Eine Prise Advent: Eine Orange zum Experimentieren",
+   "text": "Feurige Versuche lassen die Adventszeit weniger besinnlich, dafür etwas spannender werden. Unser 6. Türchen öffnet sich für Experimentierfreudige.",
+   "link": "https://www.spektrum.de/news/eine-prise-advent-eine-orange-zum-experimentieren/2348426",
+   "published": "2026-12-06T06:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-20T06:00:00+00:00",
+   "img": "https://static.spektrum.de/fm/912/thumbnails/Adventskalender16zu9_06.jpg.8426921.jpg?f=1280x720"
+  },
+  {
+   "id": "n7a02815c99",
+   "topic": "welt",
+   "title": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
+   "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
+   "link": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
+   "published": "2026-12-06T03:58:54+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T03:58:54+00:00",
+   "img": "https://images.tagesschau.de/image/3b2b5a37-95c1-42e5-b1bd-248076a4a53b/AAABokmBNjQ/AAABnSSvrFg/16x9-big/john-ratcliffe-106.jpg?width=1920"
+  },
+  {
+   "id": "nd7ea50cbc3",
+   "topic": "nfl",
+   "title": "Since Week 6 loss to 49ers, Commanders have surged",
+   "text": "In the marathon of a football season, some teams get worse — and some teams get better.",
+   "link": "https://sports.yahoo.com/nfl/articles/since-week-6-loss-49ers-035724839.html",
+   "published": "2026-12-06T03:57:24+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-11T03:57:24+00:00"
+  },
+  {
+   "id": "n65308ef0b6",
+   "topic": "nfl",
+   "title": "Divine Deablo lands on injured reserve, Jam Miller joins roster",
+   "text": "The team’s starting linebacker is on the shelf, possibly for the rest of the season.",
+   "link": "https://sports.yahoo.com/nfl/articles/divine-deablo-lands-injured-jam-033658590.html",
+   "published": "2026-12-06T03:36:58+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-11T03:36:58+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/92aa41411d74e3a817d8eaeb092cfd0e.jpg"
+  },
+  {
+   "id": "naa529c694f",
+   "topic": "welt",
+   "title": "Acht Minenarbeiter getötet: Pakistanische Armee beendet Geiselnahme",
+   "text": "In Pakistan hat die Armee eine Geiselnahme an einer Gold- und Kupfermine beendet. Acht Arbeiter sind getötet worden. Die Regierung wirft dem Nachbarn Indien vor, hinter dem Überfall zu stecken.",
+   "link": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html",
+   "published": "2026-12-06T03:04:03+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T03:04:03+00:00",
+   "img": "https://images.tagesschau.de/image/4003fab3-dfdf-41b9-a2d1-0a65c71dada0/AAABoklO_Xo/AAABnSSvrFg/16x9-big/pakistan-soldaten-104.jpg?width=1920"
+  },
+  {
+   "id": "n8632dd0bb3",
+   "topic": "wirtschaft",
+   "title": "Wie China den Bau von Rechenzentren vorantreibt",
+   "text": "China will die USA an der Weltspitze ablösen, gerade bei Zukunftstechnologien und der Künstlichen Intelligenz. Darum boomt der Bau von Rechenzentren - vor allem in der Inneren Mongolei. Von Marie von Mallinckrodt.",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html",
+   "published": "2026-12-06T03:03:55+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T03:03:55+00:00",
+   "img": "https://images.tagesschau.de/image/09225109-7e15-47ac-a14b-db8c2589f40a/AAABoiwLZ-w/AAABnSSvrFg/16x9-big/rechenzentrum-china-100.jpg?width=1920"
+  },
+  {
+   "id": "nc114f1fda3",
+   "topic": "politik",
+   "title": "Anstehende Pflegereform: Deutlich mehr Anträge bei großen Pflegekassen",
+   "text": "Die Koalition will vor Weihnachten ein Spargesetz für die Pflegeversicherung beschließen. Einer Befragung großer Pflegekassen zufolge reichen deshalb viele Menschen jetzt noch ihre Anträge ein.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html",
+   "published": "2026-12-06T03:03:40+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-09T03:03:40+00:00",
+   "img": "https://images.tagesschau.de/image/f95c326e-a16f-4009-b6db-f4e4c2fafffa/AAABoklOpYI/AAABnSSvrFg/16x9-big/man-am-rollator-100.jpg?width=1920"
   },
   {
    "id": "n5cb1853cdd",
@@ -100,7 +325,6 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-07T23:58:29+00:00",
-   "img": "https://bilder.deutschlandfunk.de/75/ac/7a/9d/75ac7a9d-e21d-40c2-9eb6-a9fd6293ec5f/brantner-banaszak-102-1920x1920.jpg",
    "also": [
     {
      "source": "Tagesschau",
@@ -298,8 +522,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Berlin - Grünen-Bundesparteitag: Brantner und Banaszak als Vorsitzende wiedergewählt",
-     "link": "https://www.deutschlandfunk.de/gruenen-bundesparteitag-brantner-und-banaszak-als-vorsitzende-wiedergewaehlt-104.html"
+     "title": "Bundesparteitag - Merz gratuliert Brantner und Banaszak zur Wiederwahl als Grünen-Vorsitzende",
+     "link": "https://www.deutschlandfunk.de/merz-gratuliert-brantner-und-banaszak-zur-wiederwahl-als-gruenen-vorsitzende-100.html"
     }
    ]
   },
@@ -1176,8 +1400,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Berlin - Grünen-Bundesparteitag: Brantner und Banaszak als Vorsitzende wiedergewählt",
-     "link": "https://www.deutschlandfunk.de/gruenen-bundesparteitag-brantner-und-banaszak-als-vorsitzende-wiedergewaehlt-104.html"
+     "title": "Bundesparteitag - Merz gratuliert Brantner und Banaszak zur Wiederwahl als Grünen-Vorsitzende",
+     "link": "https://www.deutschlandfunk.de/merz-gratuliert-brantner-und-banaszak-zur-wiederwahl-als-gruenen-vorsitzende-100.html"
     }
    ]
   },
@@ -1509,223 +1733,6 @@
    "lang": "en",
    "expires": "2026-12-09T18:42:36+00:00",
    "img": "https://sportshub.cbsistatic.com/i/2026/12/03/8c9335ce-c82d-46bd-806f-a1e7d45f298e/cin-cle.jpg"
-  },
-  {
-   "id": "n4693ba0c88",
-   "topic": "ki",
-   "title": "UBS-Report: 440 \"Moonshot\"-Milliardäre investieren fast 40 Prozent ihres Kapitals in KI",
-   "text": "Laut UBS Billionaire Ambitions Report stieg das globale Milliardärsvermögen um fast 25 Prozent auf 19,7 Billionen Dollar – ein Rekord. 440 sogenannte \"Moonshot\"-Milliardäre investieren dabei fast 40 Prozent ihres Kapitals in KI. Ihr Vermögen wächst doppelt so schnell wie das aller Milliardäre, fast drei Viertel wollen …",
-   "link": "https://the-decoder.de/ubs-report-440-moonshot-milliardaere-investieren-fast-40-prozent-ihres-kapitals-in-ki/",
-   "published": "2026-12-04T18:33:44+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-11T18:33:44+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/12/wireframe_robot_dollar.png"
-  },
-  {
-   "id": "n22ff3f0f89",
-   "topic": "welt",
-   "title": "EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum",
-   "text": "Ende Oktober hat Christine Lagarde ihren vorzeitigen Rückzug von der Europäischen Zentralbank verkündet. Nun steht fest, dass die Französin zum Weltwirtschaftsforum in die Schweiz wechselt.",
-   "link": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html",
-   "published": "2026-12-04T18:15:13+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-07T18:15:13+00:00",
-   "img": "https://images.tagesschau.de/image/d76634b7-6317-4e2b-92d5-5882910934ed/AAABokIwWOQ/AAABnSSvrFg/16x9-big/lagarde-336.jpg?width=1920"
-  },
-  {
-   "id": "n7833e5cb68",
-   "topic": "welt",
-   "title": "Fake-Telefonat von Macron und Burnham: Welchen Zweck verfolgt Moskau",
-   "text": "Im Internet kursiert ein gefälschtes Protokoll eines Gesprächs zwischen dem französischen Präsidenten Emmanuel Macron und dem britischen Premierminister Andy Burnham. Russland verhält sich so, als wäre es echt.",
-   "link": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welchen-zweck-verfolgt-moskau/a-80143879?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-04T17:36:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-08T17:36:00+00:00",
-   "img": "https://static.dw.com/image/79687159_302.jpg"
-  },
-  {
-   "id": "n634191bdfe",
-   "topic": "welt",
-   "title": "In Norwegen sorgt die Besetzung des Nobelpreiskommitees für Streit",
-   "text": "Kommende Woche wird in Oslo der Friedensnobelpreis verliehen. Diesmal kam im Vorfeld Streit auf. Der Vorwurf: Das Nobelpreiskomitee sei politisch beeinflusst. Sogar US-Präsident Trump hat sich in die Debatte eingeschaltet. Von Annette Leiterer.",
-   "link": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
-   "published": "2026-12-04T17:30:13+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-07T17:30:13+00:00",
-   "img": "https://images.tagesschau.de/image/29552def-484a-4d23-8ac2-7aeace17c13d/AAABokG-kmA/AAABnSSvrFg/16x9-big/friedensnobelpreis-taube-100.jpg?width=1920"
-  },
-  {
-   "id": "nbfdabd9e21",
-   "topic": "ki",
-   "title": "Black Forest Labs bringt FLUX 3.1 Image für schnelle und günstige KI-Bildbearbeitung",
-   "text": "Black Forest Labs veröffentlicht FLUX 3.1 Image: Das Modell erstellt und bearbeitet Ein-Megapixel-Bilder in drei Sekunden, Auflösungen bis 16 Megapixel sollen in unter 15 Sekunden fertig sein. Zwei Modi starten ab 0,015 Dollar pro Bild. Gezielte Maskenbearbeitung und Personenkonsistenz sollen das Modell besonders für …",
-   "link": "https://the-decoder.de/black-forest-labs-bringt-flux-3-1-image-fuer-schnelle-und-guenstige-ki-bildbearbeitung/",
-   "published": "2026-12-04T17:28:52+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-11T17:28:52+00:00"
-  },
-  {
-   "id": "ne4f82e10e0",
-   "topic": "politik",
-   "title": "25 Jahre PiSA-Studie: Das Auf und Ab bei Deutschlands Bildung",
-   "text": "Nach dem \"PiSA-Schock\" vor 25 Jahren verbesserte sich das deutsche Bildungssystem deutlich. Doch seit einigen Jahren werden die Leistungen wieder schlechter. Wie gelingt eine nachhaltige Trendumkehr? Von Anja Braun.",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html",
-   "published": "2026-12-04T17:27:28+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-07T17:27:28+00:00",
-   "img": "https://images.tagesschau.de/image/def87eb9-e98a-48ce-badb-c55c2fd4e373/AAABokDN3jM/AAABnSSvrFg/16x9-big/schulklasse-grundschule-100.jpg?width=1920"
-  },
-  {
-   "id": "ne8d05b4e59",
-   "topic": "welt",
-   "title": "Claude Monet und der Blick für den Moment",
-   "text": "100 Jahre nach seinem Tod kann man vom \"Vater des Impressionismus\" noch vieles lernen: Denn auch Claude Monet lebte in sich rasant verändernden Zeiten.",
-   "link": "https://www.dw.com/de/claude-monet-und-der-blick-für-den-moment/a-80129502?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-04T17:26:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-08T17:26:00+00:00",
-   "img": "https://static.dw.com/image/80048157_302.jpg"
-  },
-  {
-   "id": "nb826efc57f",
-   "topic": "wirtschaft",
-   "title": "Marktbericht: Anleger wagen sich wieder vor",
-   "text": "Der DAX hat zum Wochenschluss der KI-Unsicherheit an der Wall Street getrotzt. Der Leitindex beendete eine erfolgreiche Börsenwoche und nähert sich wieder der Marke von 26.000 Punkten an.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
-   "published": "2026-12-04T17:18:11+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-07T17:18:11+00:00",
-   "img": "https://images.tagesschau.de/image/3270f35e-94f0-4240-aca1-d48eeae66ca3/AAABmjPoS5c/AAABnSSvrFg/16x9-big/dax-185.jpg?width=1920"
-  },
-  {
-   "id": "nbfb5f10162",
-   "topic": "it",
-   "title": "Quantensichere Kryptografie: Projekte beschleunigen Umstieg",
-   "text": "Aus akutem Misstrauen gegenüber gängigen kryptografischen Verfahren forcieren viele Projekte ihren Umstieg auf quantensichere Alternativen.",
-   "link": "https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-04T17:12:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-09T17:12:00+00:00"
-  },
-  {
-   "id": "n38293bbf17",
-   "topic": "it",
-   "title": "(g+) KI: Die \"Intelligenzexplosion\" muss eingedämmt werden",
-   "text": "KI könnte sich bald ohne menschliches Zutun weiterentwickeln. Die Meinungsredaktion der Financial Times erklärt, warum die Selbstregulierung der KI-Konzerne nicht ausreicht. Von The Editorial Board ( KI , Software )",
-   "link": "https://www.golem.de/news/ki-die-intelligenzexplosion-muss-eingedaemmt-werden-2612-216026.html",
-   "published": "2026-12-04T17:00:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-09T17:00:02+00:00",
-   "img": "https://www.golem.de/2612/216026-612370-612368_rc.jpg"
-  },
-  {
-   "id": "ne611f1536d",
-   "topic": "wissenschaft",
-   "title": "NSA-Geheimnisse schüren Angst: Hört endlich mit dieser Panikmache auf!",
-   "text": "Die NSA warnt vor einer Gefahr für unsere Verschlüsselungen, deren Ausmaß unklar ist. Von dieser Aufregung profitieren bloß KI- und Sicherheitsfirmen, kommentiert Manon Bischoff.",
-   "link": "https://www.spektrum.de/kolumne/nsa-krypto-geheimnisse-hoert-endlich-mit-dieser-panikmache-auf/2357588",
-   "published": "2026-12-04T17:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-18T17:00:00+00:00",
-   "img": "https://static.spektrum.de/fm/912/thumbnails/PANIC_Megaphon_21x9.jpg.8432257.jpg?f=1280x720"
-  },
-  {
-   "id": "n7984f974ed",
-   "topic": "welt",
-   "title": "Tote im Zentrum von Russlands Atomprogramm: Was geschah wirklich?",
-   "text": "Bei einem Brand im russischen Atomforschungszentrum sterben fünf Menschen. Den Behörden zufolge sei die Lage unter Kontrolle. Experten sehen keine Parallelen zur Katastrophe von Tschernobyl. Dennoch bleiben Fragen offen.",
-   "link": "https://www.dw.com/de/tote-im-zentrum-von-russlands-atomprogramm-was-geschah-wirklich/a-80144746?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-04T16:46:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-08T16:46:00+00:00",
-   "img": "https://static.dw.com/image/80141736_302.jpg"
-  },
-  {
-   "id": "ne0cb084283",
-   "topic": "it",
-   "title": "Ausfall bei Handyticket.de dauert an: Nun sollen PDFs verschickt werden",
-   "text": "Seit letzter Woche ist das Angebot der Init Cloud Solutions, vormals HanseCom, nicht zu nutzen. Nun ist ein Workaround geplant. Ungeklärt bleiben Kündigungen.",
-   "link": "https://www.heise.de/news/Ausfall-bei-Handyticket-de-dauert-an-Nun-sollen-PDFs-verschickt-werden-11549653.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-04T16:44:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-09T16:44:00+00:00"
-  },
-  {
-   "id": "nd6dbb35c52",
-   "topic": "ki",
-   "title": "EU und acht Konzerne wollen mit Chip- und KI-Offensive zu USA und China aufschließen",
-   "text": "Die EU und acht Großkonzerne, darunter ASML, SAP, Siemens und Mistral, haben auf dem Pariser Tech Creators Summit konkrete Industrie-KI- und Chipprojekte angekündigt. Eine von der Industrie finanzierte Chip-Design-Firma soll bis 2028 erste Entwürfe liefern. Konkrete Finanzierungszahlen fehlen, die Beteiligten …",
-   "link": "https://the-decoder.de/eu-und-acht-konzerne-wollen-mit-chip-und-ki-offensive-zu-usa-und-china-aufschliessen/",
-   "published": "2026-12-04T16:21:40+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-11T16:21:40+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/12/eu_ai_summit.png"
-  },
-  {
-   "id": "n9fbc69c295",
-   "topic": "it",
-   "title": "Autonomes Taxi: Cybercab-Start und Musks Wette mit MKBHD",
-   "text": "Die ersten Cybercab-Verkäufe sollen auch eine Wette mit einem Youtuber entscheiden. Fragen zu Versicherung und Flottenbetrieb lässt Elon Musk offen. ( Cybercab , Elektroauto )",
-   "link": "https://www.golem.de/news/autonomes-taxi-cybercab-start-und-musks-wette-mit-mkbhd-2612-216025.html",
-   "published": "2026-12-04T16:17:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-09T16:17:02+00:00",
-   "img": "https://www.golem.de/2612/216025-612360-612358_rc.jpg"
-  },
-  {
-   "id": "nddf04a84a8",
-   "topic": "wissenschaft",
-   "title": "Studie zu Europas Stromnetzen: Mit mehr Wind- und Solarstrom steigt das Risiko von Blackouts",
-   "text": "Je höher der Anteil erneuerbarer Energien, desto stärker neigt das europäische Stromnetz zu Instabilität. Mit zwei Maßnahmen lassen sich die Risiken aber auffangen.",
-   "link": "https://www.spektrum.de/news/stromnetz-mit-mehr-wind-und-solarstrom-steigt-risiko-von-blackouts/2357505",
-   "published": "2026-12-04T16:15:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-18T16:15:00+00:00"
-  },
-  {
-   "id": "n5557360d9f",
-   "topic": "wirtschaft",
-   "title": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
-   "text": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.",
-   "link": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
-   "published": "2026-12-04T16:07:03+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-07T16:07:03+00:00",
-   "img": "https://images.tagesschau.de/image/58f3ba3b-8cc9-439c-8cc0-db63557765ca/AAABokE52OI/AAABnSSvrFg/16x9-big/schattenflotte-162.jpg?width=1920"
   }
  ]
 }
