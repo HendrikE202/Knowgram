@@ -1,55 +1,691 @@
 {
- "generated": "2026-12-07T22:52:38.445638+00:00",
+ "generated": "2026-12-08T10:56:03.266866+00:00",
  "briefing": [
+  "n869325a599",
   "nf9c880e05d",
+  "n0b44035743",
+  "neae5df8d40",
+  "nb60378eba0",
+  "n05395995ad",
   "n513b4dd986",
-  "n958b7ccef9",
-  "nb5829bd755",
   "ne66ea397bd",
-  "nf2f0228dbc",
-  "nf8860aea58",
-  "n64f885a1d9",
   "nf949141e00"
  ],
  "ranked": [
   {
+   "id": "n869325a599",
+   "s": 37.5
+  },
+  {
    "id": "nf9c880e05d",
-   "s": 39.0
+   "s": 37.0
+  },
+  {
+   "id": "n0b44035743",
+   "s": 22.9
+  },
+  {
+   "id": "neae5df8d40",
+   "s": 22.8
+  },
+  {
+   "id": "nb60378eba0",
+   "s": 22.6
+  },
+  {
+   "id": "n05395995ad",
+   "s": 22.1
   },
   {
    "id": "n513b4dd986",
-   "s": 32.7
-  },
-  {
-   "id": "n958b7ccef9",
-   "s": 27.0
-  },
-  {
-   "id": "nb5829bd755",
-   "s": 27.0
+   "s": 19.7
   },
   {
    "id": "ne66ea397bd",
-   "s": 22.7
-  },
-  {
-   "id": "nf2f0228dbc",
-   "s": 22.7
-  },
-  {
-   "id": "nf8860aea58",
-   "s": 22.0
-  },
-  {
-   "id": "n64f885a1d9",
-   "s": 22.0
+   "s": 19.7
   },
   {
    "id": "nf949141e00",
-   "s": 21.6
+   "s": 18.6
   }
  ],
  "items": [
+  {
+   "id": "n16b9e114fb",
+   "topic": "politik",
+   "title": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund",
+   "text": "Bei der Ministerpräsidentenwahl in Sachsen-Anhalt hat es im ersten Wahlgang noch keine Entscheidung gegeben. AfD-Kandidat Siegmund erhielt 41 Stimmen - zwei mehr, als die AfD Abgeordnete stellt.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html",
+   "published": "2026-12-08T10:54:04+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-11T10:54:04+00:00",
+   "img": "https://images.tagesschau.de/image/93544a60-ee43-40e3-8b03-bafdf5683360/AAABolUCqmY/AAABnSSvrFg/16x9-big/siegmund-204.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Newsblog zur Ministerpräsidentenwahl in Sachsen-Anhalt - Keine Entscheidung im ersten Wahlgang - Sitzung bis 12 Uhr unterbrochen",
+     "link": "https://www.deutschlandfunk.de/keine-entscheidung-im-ersten-wahlgang-sitzung-bis-12-uhr-unterbrochen-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
+     "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n20354d372c",
+   "topic": "it",
+   "title": "Quantenrisiko: Binance verschiebt Bitcoin im Wert von 15 Milliarden US-Dollar",
+   "text": "Binance überträgt Cold-Wallet-Bestände auf Segwit-Adressen und ein früher Bitcoin-Miner bewegt nach fast 17 Jahren erstmals wieder seine Coins. ( Bitcoin , Verschlüsselung )",
+   "link": "https://www.golem.de/news/quantenrisiko-binance-verschiebt-bitcoin-im-wert-von-15-milliarden-us-dollar-2612-216126.html",
+   "published": "2026-12-08T10:52:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-13T10:52:02+00:00",
+   "img": "https://www.golem.de/2612/216126-612838-612836_rc.jpg"
+  },
+  {
+   "id": "n0a5c365cbd",
+   "topic": "welt",
+   "title": "\"Geradezu magisch\": NASA-Teleskop liefert Bilder aus dem All",
+   "text": "Der Chef der US-Weltraumbehörde will seinen Blick \"nicht mehr abwenden\" - so faszinierend seien die Aufnahmen aus dem All. Mit Hilfe des Teleskops soll ein \"neuer Atlas des Universums\" erstellt werden.",
+   "link": "https://www.dw.com/de/geradezu-magisch-nasa-teleskop-liefert-bilder-aus-dem-all/a-80165645?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-08T10:51:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-12T10:51:00+00:00",
+   "img": "https://static.dw.com/image/80164574_302.jpg"
+  },
+  {
+   "id": "n491f0b797d",
+   "topic": "it",
+   "title": "Mithörende Apple Watch: US-Bundesstaat beäugt Apples KI-Funktion",
+   "text": "Apple Watches können bald Zusammenfassungen von Gesprächen in der Umgebung liefern. Ein US-Bundesstaat prüft die viel diskutierte Funktion juristisch.",
+   "link": "https://www.heise.de/news/Mithoerende-Apple-Watch-US-Bundesstaat-beaeugt-Apples-KI-Funktion-11552881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-08T10:43:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-13T10:43:00+00:00"
+  },
+  {
+   "id": "ne77354b81d",
+   "topic": "politik",
+   "title": "Newsblog zur Ministerpräsidentenwahl in Sachsen-Anhalt - Keine Entscheidung im ersten Wahlgang - Sitzung bis 12 Uhr unterbrochen",
+   "text": "Der AfD-Politiker Siegmund hat bei der Ministerpräsidentenwahl in Sachsen-Anhalt die im ersten Wahlgang erforderliche absolute Mehrheit verfehlt. Er bekam aber zwei Stimmen mehr, als die AfD im Landtag Sitze hat. Mehr im Newsblog.",
+   "link": "https://www.deutschlandfunk.de/keine-entscheidung-im-ersten-wahlgang-sitzung-bis-12-uhr-unterbrochen-100.html",
+   "published": "2026-12-08T10:42:48+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-10T10:42:48+00:00",
+   "img": "https://bilder.deutschlandfunk.de/7a/2e/19/8f/7a2e198f-b507-4ab5-960a-b1c9537f29f6/sachsen-anhalt-magdeburg-landtag-wahl-ministerpraesident-110-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
+     "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "ncc7f696e96",
+   "topic": "politik",
+   "title": "Sachsen-Anhalt - Proteste in Magdeburg gegen die AfD",
+   "text": "Nach dem ersten Wahlgang zu einem neuen Ministerpräsidenten in Sachsen-Anhalt ist unter den rund 2.000 Demonstranten vor dem Magdeburger Landtag verhaltener Jubel ausgebrochen. Der AfD-Politiker Siegmund hatte nicht die erforderliche Mehrheit bekommen.",
+   "link": "https://www.deutschlandfunk.de/proteste-in-magdeburg-gegen-die-afd-100.html",
+   "published": "2026-12-08T10:42:48+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-10T10:42:48+00:00",
+   "img": "https://bilder.deutschlandfunk.de/d5/2b/7a/27/d52b7a27-f48c-4a50-b9bb-b34425e6fd69/demo-magdeburg-mp-wahl-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
+     "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "nb3e26f0c73",
+   "topic": "politik",
+   "title": "Magdeburg - So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
+   "text": "Der AfD-Politiker Siegmund will der deutschlandweit erste Ministerpräsident seiner Partei werden. Im ersten Wahlgang hat er die erforderliche absolute Mehrheit knapp verfehlt. Das weitere Vorgehen ist in der Landesverfassung geregelt.",
+   "link": "https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-104.html",
+   "published": "2026-12-08T10:42:48+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-10T10:42:48+00:00",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
+     "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n697659d23e",
+   "topic": "politik",
+   "title": "Sozialpolitik - SPD-Fraktionschef Miersch bestätigt: Rentenreform wird verschoben und kommt erst nächstes Jahr ins Kabinett",
+   "text": "Die Koalition aus Union und SPD verschiebt den Kabinettsbeschluss zur Rentenreform ins nächste Jahr. SPD-Fraktionschef Miersch bestätigte entsprechende Medienberichte. Er sagte heute früh im ZDF, gerade von CDU-Abgeordneten habe es die Bitte gegeben, dass die Kapitalrente mit in das Gesetzespaket aufgenommen werde.",
+   "link": "https://www.deutschlandfunk.de/spd-fraktionschef-miersch-bestaetigt-rentenreform-wird-verschoben-und-kommt-erst-naechstes-jahr-ins--100.html",
+   "published": "2026-12-08T10:42:48+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-10T10:42:48+00:00",
+   "img": "https://bilder.deutschlandfunk.de/49/d6/03/03/49d60303-6781-45d1-9958-81fc676e4b4b/rente-alter-102-1920x1920.jpg"
+  },
+  {
+   "id": "n0b44035743",
+   "topic": "politik",
+   "title": "Neuer EZB-Präsident - Volkswirt Heinemann begrüßt Berufung von Hernandez de Cos",
+   "text": "Der Volkswirt Friedrich Heinemann vom Leibniz-Zentrum für Europäische Wirtschaftsforschung hat die Personalentscheidung für den Spanier Hernandez de Cos als neuen EZB-Präsidenten begrüßt. Hernandez de Cos sei Eigengewächs der Zentralbanken, sagte Heinemann. Der neue EZB-Chef sei kein politischer Akteur, habe aber …",
+   "link": "https://www.deutschlandfunk.de/volkswirt-heinemann-begruesst-berufung-von-hernandez-de-cos-100.html",
+   "published": "2026-12-08T10:42:48+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-10T10:42:48+00:00",
+   "img": "https://bilder.deutschlandfunk.de/e0/b4/95/1c/e0b4951c-1ea7-4279-b4b6-6bbd314f6533/europaeische-zentralbank-frankfurt-102-1920x1920.jpg"
+  },
+  {
+   "id": "n14cc5d97bd",
+   "topic": "politik",
+   "title": "Verband VCI - Umsatz der deutschen Chemie- und Pharmaindustrie in diesem Jahr deutlich gesteigert",
+   "text": "Die deutsche Chemie- und Pharmaindustrie hat im ablaufenden Jahr ihre Umsätze deutlich gesteigert.",
+   "link": "https://www.deutschlandfunk.de/umsatz-der-deutschen-chemie-und-pharmaindustrie-in-diesem-jahr-deutlich-gesteigert-102.html",
+   "published": "2026-12-08T10:42:48+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-10T10:42:48+00:00",
+   "img": "https://bilder.deutschlandfunk.de/cd/91/20/42/cd912042-6000-4914-b02a-d922efc7a507/chempark-leverkusen-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Tanken war noch nie so teuer wie in diesem Jahr",
+     "link": "https://www.tagesschau.de/wirtschaft/energie/spritpreis-rekord-2026-100.html"
+    }
+   ]
+  },
+  {
+   "id": "ndcea0e6030",
+   "topic": "it",
+   "title": "SAP-Patchday: 32 Sicherheitsnotizen, diverse kritische Lücken",
+   "text": "SAP-Admins bekommen eine Menge zu tun. Das Unternehmen veröffentlicht 32 Sicherheitsmitteilungen zum Dezember-Patchday.",
+   "link": "https://www.heise.de/news/SAP-Patchday-32-Sicherheitsnotizen-diverse-kritische-Luecken-11552586.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-08T10:42:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-13T10:42:00+00:00"
+  },
+  {
+   "id": "n812bbb634b",
+   "topic": "it",
+   "title": "Sicherheitsvorfall bei webgo: Cyberkriminelle gelangen an Kundendaten",
+   "text": "Unbefugte haben sich Anfang Dezember Zugang zu personenbezogenen Daten verschafft, Mail- und Hostingserver jedoch nicht übernommen. Betroffene sollten handeln.",
+   "link": "https://www.heise.de/news/Sicherheitsvorfall-bei-webgo-Cyberkriminelle-gelangen-an-Kundendaten-11552770.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-08T10:41:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-13T10:41:00+00:00",
+   "also": [
+    {
+     "source": "Golem.de",
+     "title": "Kundendaten erbeutet: Hoster Webgo meldet Cyberangriff mit Datenklau",
+     "link": "https://www.golem.de/news/kundendaten-erbeutet-hoster-webgo-meldet-cyberangriff-mit-datenklau-2612-216064.html"
+    }
+   ]
+  },
+  {
+   "id": "nd353cc310a",
+   "topic": "politik",
+   "title": "Schwarz-rote Koalition kippt Zeitplan für Rentenpaket",
+   "text": "Bis Weihnachten sollte das Rentenpaket vom Kabinett auf den Weg gebracht werden - so der Plan von Kanzler Merz. Doch das Ganze verschiebt sich. Eine Einigung gibt es aber: Die Kapitalrente soll ab 2028 kommen.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
+   "published": "2026-12-08T10:31:47+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-11T10:31:47+00:00",
+   "img": "https://images.tagesschau.de/image/98180dbe-c7a2-4099-b24a-d4463ea0c659/AAABolUcgy0/AAABnSSvrFg/16x9-big/merz-schweitzer-102.jpg?width=1920"
+  },
+  {
+   "id": "nbe71f7c2b4",
+   "topic": "politik",
+   "title": "Tradition in Gemünden: Kurt Hönisch spielt den Nikolaus seit 57 Jahren",
+   "text": "Wenn der Nikolaus nach Gemünden-Grüsen kommt, dann steckt seit über einem halben Jahrhundert immer derselbe unter dem roten Mantel. Kurt Hönisch hat die Aufgaben als junger Mann übernommen. Heute ist er 84 Jahre alt und empfindet noch immer großes Glück dabei.",
+   "link": "https://www.hessenschau.de/panorama/tradition-in-gemuenden-kurt-hoenisch-spielt-den-nikolaus-seit-57-jahren-v1,nikolaus-gemuenden-100.html",
+   "published": "2026-12-08T10:30:49+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-12T10:30:49+00:00",
+   "img": "https://www.hessenschau.de/gesellschaft/nikolaus-gruesen-104~_t-1796725847855_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "nae4b909ac8",
+   "topic": "it",
+   "title": "Rockstar Games: GTA 6 lässt sich mit PS5-Spielstand auf dem PC weiterspielen",
+   "text": "Ein Community-Tool ermöglicht die Übertragung von Spielständen aus GTA 6 auf den PC. Ein Jailbreak der Playstation 5 ist offenbar nicht nötig. ( GTA 6 , Take-Two )",
+   "link": "https://www.golem.de/news/rockstar-games-gta-6-laesst-sich-mit-ps5-spielstand-auf-dem-pc-weiterspielen-2612-216124.html",
+   "published": "2026-12-08T10:30:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-13T10:30:02+00:00",
+   "img": "https://www.golem.de/2612/216124-612830-612828_rc.jpg"
+  },
+  {
+   "id": "nc941dec2e9",
+   "topic": "wissenschaft",
+   "title": "Die Rätsel der Zahlen endlich gelöst: Anthropic-Mitarbeiter verkündet Mathematik-Sensation",
+   "text": "Levent Alpöge hat schon oft mit spektakulären KI-Beweisen für Aufsehen gesorgt. Nun will er durch eine neue Definition Dutzende offene Probleme der Zahlentheorie geknackt haben.",
+   "link": "https://www.spektrum.de/news/raetsel-der-zahlen-erneut-spektakulaere-mathematik-ankuendigung/2357961",
+   "published": "2026-12-08T10:30:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-22T10:30:00+00:00"
+  },
+  {
+   "id": "nb3fb9f4e6f",
+   "topic": "wirtschaft",
+   "title": "Thyssenkrupp erwartet weiter schwierige Bedingungen",
+   "text": "Der Industriekonzern Thyssenkrupp rechnet auch im neuen Geschäftsjahr mit schwierigen Marktbedingungen. Das laufende Restrukturierungs-Programm und damit verbundene Einsparungen sollen das Ergebnis stützen.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/thyssenkrupp-jahreszahlen-ausblick-100.html",
+   "published": "2026-12-08T10:19:52+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-11T10:19:52+00:00",
+   "img": "https://images.tagesschau.de/image/061f3e29-86b9-4def-8a2f-8c4112381384/AAABolTxOW0/AAABnSSvrFg/16x9-big/stahl-234.jpg?width=1920"
+  },
+  {
+   "id": "neae5df8d40",
+   "topic": "welt",
+   "title": "Ein Jahr Regierung Babis: Der rechtspopulistische Umbau Tschechiens",
+   "text": "Ukraine-Hilfen gestrichen, Medien und Kulturschaffende unter Druck gesetzt: Seit knapp einem Jahr regiert in Tschechien wieder der Rechtspopulist Babis. Kritiker werfen seiner Koalition vor, ein illiberales System aufzubauen. Von Marianne Allweiss.",
+   "link": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
+   "published": "2026-12-08T10:18:52+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-11T10:18:52+00:00",
+   "img": "https://images.tagesschau.de/image/19f04a24-921b-4ded-a512-1f93b839e8d2/AAABolTsOAU/AAABnSSvrFg/16x9-big/andrej-babis-144.jpg?width=1920"
+  },
+  {
+   "id": "nd0b8d80a4e",
+   "topic": "nfl",
+   "title": "Golden Nuggets: Baby come back",
+   "text": "Your daily San Francisco 49ers news for Tuesday, December 8th, 2026",
+   "link": "https://sports.yahoo.com/nfl/articles/golden-nuggets-baby-come-back-100000545.html",
+   "published": "2026-12-08T10:00:00+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-13T10:00:00+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/c9e61c707bdccfad8eb3304a7e6cfc3a.jpg"
+  },
+  {
+   "id": "n407977a7a3",
+   "topic": "nfl",
+   "title": "Prisco's NFL Week 14 Power Rankings: Steelers changing the narrative, Bears climb to No. 2",
+   "text": "Pete Prisco shares his Week 14 Power Rankings for the 2026 NFL season, including the Bengals dropping four spots",
+   "link": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/",
+   "published": "2026-12-08T09:59:24+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-13T09:59:24+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/08/c6eed8b9-104a-4e96-a686-22f346b63f68/steelerspr.jpg"
+  },
+  {
+   "id": "nbff3af05ec",
+   "topic": "welt",
+   "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
+   "text": "Nur eine Stimme fehlt Ulrich Siegmund im ersten Wahlgang zur Wahl als Ministerpräsident. Auch die Kandidatinnen von CDU und Linken erreichen keine Mehrheit. Wie es im Landtag von Magdeburg weitergeht, ist noch offen.",
+   "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-08T09:59:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-12T09:59:00+00:00",
+   "img": "https://static.dw.com/image/80165383_302.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "title": "Newsblog zur Ministerpräsidentenwahl in Sachsen-Anhalt - Keine Entscheidung im ersten Wahlgang - Sitzung bis 12 Uhr unterbrochen",
+     "link": "https://www.deutschlandfunk.de/keine-entscheidung-im-ersten-wahlgang-sitzung-bis-12-uhr-unterbrochen-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n5d05367452",
+   "topic": "wirtschaft",
+   "title": "Marktbericht: DAX trotzt schwacher Industrieproduktion",
+   "text": "Der DAX startet heute einen Erholungsversuch. Dabei sind die Voraussetzungen nicht ideal: Die deutsche Industrieproduktion schrumpft, und in den USA steht am Mittwoch der Zinsentscheid der Notenbank an.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
+   "published": "2026-12-08T09:54:15+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-11T09:54:15+00:00",
+   "img": "https://images.tagesschau.de/image/2609e1b0-d1f0-4c7b-b37c-1557eb7b88f2/AAABn8telGg/AAABnSSvrFg/16x9-big/boerse-536.jpg?width=1920"
+  },
+  {
+   "id": "n798d06ac06",
+   "topic": "nfl",
+   "title": "Jerry Jones: I won't make a coaching change, I don't owe you an answer about why",
+   "text": "Jones said Brian Schottenheimer will remain the Cowboys' head coach after Monday night's 36-10 loss.",
+   "link": "https://sports.yahoo.com/nfl/articles/jerry-jones-wont-coaching-change-093548096.html",
+   "published": "2026-12-08T09:35:48+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-13T09:35:48+00:00"
+  },
+  {
+   "id": "n835a7b8226",
+   "topic": "ki",
+   "title": "KI-Systeme sammeln mehr Spenden und Unterschriften als erfahrene Profis",
+   "text": "Das britische AI Security Institute zieht nach zwei Jahren KI-Beeinflussungsforschung mit über 80.000 Teilnehmenden Bilanz: Sprachmodelle übertreffen Debattier-Weltmeister und Profi-Fundraiser und ein zehnminütiges KI-Gespräch verdoppelt Petitionsunterschriften. Der entscheidende Vorteil der Modelle liegt mitunter im …",
+   "link": "https://the-decoder.de/ki-systeme-sammeln-mehr-spenden-und-unterschriften-als-erfahrene-profis/",
+   "published": "2026-12-08T09:17:50+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-15T09:17:50+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/neural_net_humans.png"
+  },
+  {
+   "id": "ne960017bb9",
+   "topic": "wissenschaft",
+   "title": "Der Beginn einer neuen Ära: Roman präsentiert erste spektakuläre Bilder",
+   "text": "Die ersten Aufnahmen des Weltraumteleskops Roman offenbaren das Potenzial des neuen Observatoriums. Große Himmelsbereiche lassen sich in hoher Auflösung und sehr schnell erfassen.",
+   "link": "https://www.spektrum.de/news/der-beginn-einer-neuen-aera-roman-praesentiert-seine-ersten-bilder/2357927",
+   "published": "2026-12-08T09:15:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-22T09:15:00+00:00",
+   "img": "https://static.spektrum.de/fm/912/thumbnails/STScI-01M9127D0NP9VQR3GVYXKY7AYM.jpg.8432858.jpg?f=1280x720"
+  },
+  {
+   "id": "n5d9b1f52c7",
+   "topic": "wissenschaft",
+   "title": "Kollagen ist ein Scam",
+   "text": "Kollagen-Pulver, -Ampullen und -Cremes können deine Haut zum Strahlen bringen! Oder? Das Video beschäftigt sich mit dem Kollagen-Hype.",
+   "link": "https://www.spektrum.de/video/doktor-whatson-kollagen-ist-ein-scam/2357797",
+   "published": "2026-12-08T09:15:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-22T09:15:00+00:00"
+  },
+  {
+   "id": "nf03b4fc8f9",
+   "topic": "ki",
+   "title": "Sunos KI-Songs sollen künftig zeigen, wie viel Mensch in ihnen steckt",
+   "text": "Der KI-Musikgenerator Suno will mit neuen Transparenzfunktionen sichtbar machen, wie viel menschliche Arbeit in einem Song steckt. Der Artikel Sunos KI-Songs sollen künftig zeigen, wie viel Mensch in ihnen steckt erschien zuerst auf The Decoder .",
+   "link": "https://the-decoder.de/sunos-ki-songs-sollen-kuenftig-zeigen-wie-viel-mensch-in-ihnen-steckt/",
+   "published": "2026-12-08T08:52:05+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-15T08:52:05+00:00"
+  },
+  {
+   "id": "ne99456d0c1",
+   "topic": "wirtschaft",
+   "title": "Nvidia-Chef Jensen Huang gerät weiter unter Druck",
+   "text": "Nvidia-Chef Huang gerät weiter unter Druck. Dabei geht es um Spenden für den von US-Präsident Trump geplanten Ballsaal am Weißen Haus. Außerdem widersprach der Nvidia-Chefjurist Huang in wesentlichen Punkten.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjursit-widerspricht-huang-100.html",
+   "published": "2026-12-08T08:45:55+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-11T08:45:55+00:00",
+   "img": "https://images.tagesschau.de/image/21f4db5d-bb6e-4b63-8d45-71079cf73b9e/AAABolAx58U/AAABnSSvrFg/16x9-big/nvidia-boerse-102.jpg?width=1920"
+  },
+  {
+   "id": "n4d587d0a11",
+   "topic": "ki",
+   "title": "Chinesischer Geopolitik-Experte warnt vor US-KI-Monopol und kritisiert Deutschlands Energiepolitik",
+   "text": "Der chinesische Analyst und Ex-Diplomat Victor Gao sieht in Open-Source-KI das zentrale Mittel gegen eine amerikanische Technologie-Hegemonie. Wer die Kontrolle über seine KI fremden Akteuren überlasse, riskiere Souveränität und Kultur. Nebenbei kritisierte er Deutschlands Energiepolitik scharf – und warnte vor dem …",
+   "link": "https://the-decoder.de/chinesischer-geopolitik-experte-warnt-vor-us-ki-monopol-und-kritisiert-deutschlands-energiepolitik/",
+   "published": "2026-12-08T08:42:06+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-15T08:42:06+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/10/ai_empires.png"
+  },
+  {
+   "id": "n3d8dbe74db",
+   "topic": "politik",
+   "title": "So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
+   "text": "Der Landtag von Sachsen-Anhalt ist zur Ministerpräsidentenwahl zusammengekommen. Wie läuft die Wahl ab? Welche Mehrheiten sind erforderlich? Und was passiert, falls kein Kandidat gewählt wird? Von Kolja Schwartz und Frank Bräutigam.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/minsterpraesident-sachsen-anhalt-wahl-100.html",
+   "published": "2026-12-08T08:24:07+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-11T08:24:07+00:00",
+   "img": "https://images.tagesschau.de/image/90f54f70-07e1-4123-8444-3b1cd796bc57/AAABoivYs60/AAABnSSvrFg/16x9-big/landtag-magdeburg-168.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Newsblog zur Ministerpräsidentenwahl in Sachsen-Anhalt - Keine Entscheidung im ersten Wahlgang - Sitzung bis 12 Uhr unterbrochen",
+     "link": "https://www.deutschlandfunk.de/keine-entscheidung-im-ersten-wahlgang-sitzung-bis-12-uhr-unterbrochen-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
+     "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "nf8824be626",
+   "topic": "welt",
+   "title": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
+   "text": "Pläne gibt es schon länger, nun will die britische Regierung ein Gesetz für ein Social-Media-Verbot für unter 16-Jährige einbringen. Es soll ab Mai 2027 gelten - mit Ausnahmen.",
+   "link": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html",
+   "published": "2026-12-08T08:06:21+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-11T08:06:21+00:00",
+   "img": "https://images.tagesschau.de/image/d3d7a309-4516-4df9-8739-f1c3a3656973/AAABolSTiwc/AAABnSSvrFg/16x9-big/social-media-apps-104.jpg?width=1920"
+  },
+  {
+   "id": "nb5b5fa5d2d",
+   "topic": "welt",
+   "title": "News kompakt: Ministerpräsidenten-Wahl in Sachsen-Anhalt",
+   "text": "Ulrich Siegmund will sich als erster AfD-Politiker zum Regierungschef eines deutschen Bundeslandes wählen lassen. ​In Großbritannien ist ab Mai Schluss mit Social Media für unter 16-Jährige. Der DW-Nachrichtenüberblick.",
+   "link": "https://www.dw.com/de/news-kompakt-ministerpräsidenten-wahl-in-sachsen-anhalt/a-80164024?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-08T08:00:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-12T08:00:00+00:00",
+   "img": "https://static.dw.com/image/80160433_302.jpg"
+  },
+  {
+   "id": "n627d796b44",
+   "topic": "welt",
+   "title": "Syrien zwei Jahre nach Assad: Zwischen Reform und Machtkonzentration",
+   "text": "Zwei Jahre nach Assad erhält Syriens neue Führung internationale Anerkennung und Hilfe beim Wiederaufbau. Doch im Inneren bleiben ungelöste Konflikte sowie Defizite bei Rechtsstaat und Minderheitenschutz.",
+   "link": "https://www.dw.com/de/syrien-zwei-jahre-nach-assad-zwischen-reform-und-machtkonzentration/a-80106166?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-08T07:59:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-12T07:59:00+00:00",
+   "img": "https://static.dw.com/image/80069783_302.jpg"
+  },
+  {
+   "id": "n84b944cdcb",
+   "topic": "welt",
+   "title": "Wadephul in China - Putin, Handel und viel Schnee",
+   "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
+   "link": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
+   "published": "2026-12-08T07:55:55+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-11T07:55:55+00:00",
+   "img": "https://images.tagesschau.de/image/e8283933-be8a-4553-8f7e-f7282a675dc3/AAABolRyFao/AAABnSSvrFg/16x9-big/wadephul-458.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Ukraine-Krieg und Handel: Wadephul auf diplomatischer Mission in China",
+     "link": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "title": "Asien-Reise - Außenminister Wadephul fordert von China Öffnung der Märkte und Einsatz für Ukraine-Frieden",
+     "link": "https://www.deutschlandfunk.de/aussenminister-wadephul-fordert-von-china-oeffnung-der-maerkte-und-einsatz-fuer-ukraine-frieden-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n05395995ad",
+   "topic": "welt",
+   "title": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
+   "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
+   "link": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html",
+   "published": "2026-12-08T07:17:33+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-11T07:17:33+00:00",
+   "img": "https://images.tagesschau.de/image/bbaab05b-947d-4639-a80b-b6661cf7ff0f/AAABolSBVl4/AAABnSSvrFg/16x9-big/rutte-316.jpg?width=1920"
+  },
+  {
+   "id": "n8ddca196f7",
+   "topic": "welt",
+   "title": "Albaniens schwieriger Kampf gegen die Mafia",
+   "text": "In Albanien kommt es zu einem großen Prozess gegen die Kokain-Mafia - ein Erfolg für die Sonderstaatsanwaltschaft. Doch der Kampf gegen die Mafia ist schwierig. Sie ist gut in Gesellschaft und Politik vernetzt. Von O. Soos.",
+   "link": "https://www.tagesschau.de/ausland/europa/albanien-mafia-100.html",
+   "published": "2026-12-08T06:53:42+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-11T06:53:42+00:00",
+   "img": "https://images.tagesschau.de/image/b9a4b682-1eab-4ff6-9c7e-37ec1c3b1198/AAABolRt9s8/AAABnSSvrFg/16x9-big/kokain-276.jpg?width=1920"
+  },
+  {
+   "id": "nc1dd899cd9",
+   "topic": "welt",
+   "title": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+   "text": "In den USA verhandeln Republikaner und Demokraten über einen neuen Haushalt. Sollte bis Freitag keine Einigung gefunden werden, könnten US-Truppen aus Europa abgezogen werden, droht Präsident Trump.",
+   "link": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
+   "published": "2026-12-08T06:03:14+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-11T06:03:14+00:00",
+   "img": "https://images.tagesschau.de/image/babbe193-a0e8-4675-b06e-01c1a79df650/AAABolOxnrY/AAABnSSvrFg/16x9-big/trump-5468.jpg?width=1920"
+  },
+  {
+   "id": "ncd334f4573",
+   "topic": "wirtschaft",
+   "title": "Der Elektroindustrie gehen die Chips für Künstliche Intelligenz aus",
+   "text": "Die Elektroindustrie profitiert vom weltweiten KI-Boom. Viele sehen in der Branche einen Treiber der deutschen Wirtschaft. Doch immer mehr Unternehmen werden durch Engpässe bei Mikrochips ausgebremst. Von Tobias Faißt und Thomas Denzel.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ki-boom-elektroindustrie-100.html",
+   "published": "2026-12-08T05:00:07+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-11T05:00:07+00:00",
+   "img": "https://images.tagesschau.de/image/fb04eaf8-809c-4ade-85f1-a9c25a7d8333/AAABoehZdVc/AAABnSSvrFg/16x9-big/ki-chips-100.jpg?width=1920"
+  },
+  {
+   "id": "nb0ebcf314c",
+   "topic": "nfl",
+   "title": "2027 NFL Draft order, full list of first-round picks: Cowboys loss gives Jets three picks in top 12",
+   "text": "The Chargers and Dolphins are locked in a battle for the top overall pick, while the Jets hold three selections inside the top 12",
+   "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-chargers-hold-no-1-pick/",
+   "published": "2026-12-08T04:55:23+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-13T04:55:23+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/11/16/e0c98113-df1a-458d-8384-52e8bd3fd91a/justin-herbert-los-angeles-chargers-imagn-images-1.jpg"
+  },
+  {
+   "id": "nc9b527d72a",
+   "topic": "politik",
+   "title": "Zahlreiche Proteste geplant zur Ministerpräsidentenwahl in Sachsen-Anhalt",
+   "text": "Zur Ministerpräsidentenwahl in Magdeburg sind zahlreiche Proteste angekündigt. In Sachsen-Anhalts Landeshauptstadt werden neben Demonstranten auch Bundestagsabgeordnete und prominente Gäste erwartet.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/proteste-ministerpraesidentenwahl-magdeburg-100.html",
+   "published": "2026-12-08T01:55:29+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-11T01:55:29+00:00",
+   "img": "https://images.tagesschau.de/image/48400b9a-5d0b-44af-8a14-9f2f6fa53838/AAABolNQK2g/AAABnSSvrFg/16x9-big/landtag-sachsenanhalt-100.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Newsblog zur Ministerpräsidentenwahl in Sachsen-Anhalt - Keine Entscheidung im ersten Wahlgang - Sitzung bis 12 Uhr unterbrochen",
+     "link": "https://www.deutschlandfunk.de/keine-entscheidung-im-ersten-wahlgang-sitzung-bis-12-uhr-unterbrochen-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
+     "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "naa29d44f15",
+   "topic": "wirtschaft",
+   "title": "Erneut Hackerangriffe auf große Unternehmen",
+   "text": "Der Rückversicherer Munich Re ist zum Ziel von Hackerangriffen geworden. Auch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke geworden und prüft Hinweise.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
+   "published": "2026-12-08T00:48:33+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-11T00:48:33+00:00",
+   "img": "https://images.tagesschau.de/image/6a8cc718-660f-4879-b39d-e8fdb05d129e/AAABolMUvjQ/AAABnSSvrFg/16x9-big/munich-re-104.jpg?width=1920"
+  },
   {
    "id": "nb90098e114",
    "topic": "nfl",
@@ -114,8 +750,13 @@
    "also": [
     {
      "source": "Tagesschau",
-     "title": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"
+     "title": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
+     "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -133,8 +774,13 @@
    "also": [
     {
      "source": "Tagesschau",
-     "title": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"
+     "title": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
+     "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -162,14 +808,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-09T21:50:38+00:00",
-   "img": "https://bilder.deutschlandfunk.de/18/eb/8e/71/18eb8e71-7195-43ce-ac54-873fa9dba225/burnham-selenskyj-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht",
-     "link": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html"
-    }
-   ]
+   "img": "https://bilder.deutschlandfunk.de/18/eb/8e/71/18eb8e71-7195-43ce-ac54-873fa9dba225/burnham-selenskyj-100-1920x1920.jpg"
   },
   {
    "id": "ne66ea397bd",
@@ -263,8 +902,13 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Magdeburg - So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
-     "link": "https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-102.html"
+     "title": "Newsblog zur Ministerpräsidentenwahl in Sachsen-Anhalt - Keine Entscheidung im ersten Wahlgang - Sitzung bis 12 Uhr unterbrochen",
+     "link": "https://www.deutschlandfunk.de/keine-entscheidung-im-ersten-wahlgang-sitzung-bis-12-uhr-unterbrochen-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
+     "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -283,8 +927,13 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Magdeburg - So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
-     "link": "https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-102.html"
+     "title": "Newsblog zur Ministerpräsidentenwahl in Sachsen-Anhalt - Keine Entscheidung im ersten Wahlgang - Sitzung bis 12 Uhr unterbrochen",
+     "link": "https://www.deutschlandfunk.de/keine-entscheidung-im-ersten-wahlgang-sitzung-bis-12-uhr-unterbrochen-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
+     "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -327,14 +976,14 @@
    "img": "https://static.dw.com/image/80155006_302.jpg",
    "also": [
     {
+     "source": "Tagesschau",
+     "title": "Wadephul in China - Putin, Handel und viel Schnee",
+     "link": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html"
+    },
+    {
      "source": "Deutschlandfunk",
      "title": "Asien-Reise - Außenminister Wadephul fordert von China Öffnung der Märkte und Einsatz für Ukraine-Frieden",
      "link": "https://www.deutschlandfunk.de/aussenminister-wadephul-fordert-von-china-oeffnung-der-maerkte-und-einsatz-fuer-ukraine-frieden-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
-     "link": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html"
     }
    ]
   },
@@ -432,7 +1081,7 @@
    "id": "nf949141e00",
    "topic": "welt",
    "title": "Beteiligt sich der BND schon bald stärker am Ukraine-Krieg?",
-   "text": "Der Bundesnachrichtendienst präpariert sich angeblich dafür, die Ukraine im Krieg mit Russland besser zu unterstützen. Rechtlich wäre das nach der Geheimdienst-Reform möglich. Umstritten bleibt es trotzdem.",
+   "text": "Der Bundesnachrichtendienst bereitet angeblich eine stärkere Unterstützung der Ukraine im Krieg mit Russland vor. Rechtlich wäre das nach der Geheimdienst-Reform möglich. Umstritten bleibt es trotzdem.",
    "link": "https://www.dw.com/de/beteiligt-sich-der-bnd-schon-bald-stärker-am-ukraine-krieg/a-80160055?maca=de-rss-de-all-1119-xml-mrss",
    "published": "2026-12-07T17:17:00+00:00",
    "source": "Deutsche Welle",
@@ -478,14 +1127,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-10T16:38:47+00:00",
-   "img": "https://images.tagesschau.de/image/ebdc156c-3cb6-421f-8d57-ecc4cb1ec8bd/AAABolEIO5E/AAABnSSvrFg/16x9-big/spd-gruene-sachsen-anhalt-100.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Magdeburg - So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
-     "link": "https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-102.html"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/ebdc156c-3cb6-421f-8d57-ecc4cb1ec8bd/AAABolEIO5E/AAABnSSvrFg/16x9-big/spd-gruene-sachsen-anhalt-100.jpg?width=1920"
   },
   {
    "id": "n36d70b7cdb",
@@ -625,7 +1267,14 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-10T13:16:12+00:00",
-   "img": "https://images.tagesschau.de/image/51c77e91-55be-4d0c-a47f-94772134fd65/AAABnWdYBks/AAABnSSvrFg/16x9-big/tankstelle-230.jpg?width=1920"
+   "img": "https://images.tagesschau.de/image/51c77e91-55be-4d0c-a47f-94772134fd65/AAABnWdYBks/AAABnSSvrFg/16x9-big/tankstelle-230.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Verband VCI - Umsatz der deutschen Chemie- und Pharmaindustrie in diesem Jahr deutlich gesteigert",
+     "link": "https://www.deutschlandfunk.de/umsatz-der-deutschen-chemie-und-pharmaindustrie-in-diesem-jahr-deutlich-gesteigert-102.html"
+    }
+   ]
   },
   {
    "id": "n0bf6a87ba5",
@@ -655,8 +1304,13 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Magdeburg - So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
-     "link": "https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-102.html"
+     "title": "Newsblog zur Ministerpräsidentenwahl in Sachsen-Anhalt - Keine Entscheidung im ersten Wahlgang - Sitzung bis 12 Uhr unterbrochen",
+     "link": "https://www.deutschlandfunk.de/keine-entscheidung-im-ersten-wahlgang-sitzung-bis-12-uhr-unterbrochen-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
+     "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -741,8 +1395,13 @@
    "also": [
     {
      "source": "Tagesschau",
-     "title": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"
+     "title": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
+     "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -760,8 +1419,13 @@
    "also": [
     {
      "source": "Tagesschau",
-     "title": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"
+     "title": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
+     "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -792,14 +1456,14 @@
    "img": "https://bilder.deutschlandfunk.de/0f/7a/ab/a2/0f7aaba2-0d4c-4abc-9838-cb16352a8c82/aussenminister-bundesaussenminister-wadephul-reise-besuch-empfangg-chinaa-peking-liu-haixing-100-1920x1920.jpg",
    "also": [
     {
+     "source": "Tagesschau",
+     "title": "Wadephul in China - Putin, Handel und viel Schnee",
+     "link": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html"
+    },
+    {
      "source": "Deutsche Welle",
      "title": "Ukraine-Krieg und Handel: Wadephul auf diplomatischer Mission in China",
      "link": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
-     "link": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html"
     }
    ]
   },
@@ -941,7 +1605,14 @@
    "type": "Fachmedium (IT)",
    "lang": "de",
    "expires": "2026-12-12T07:29:01+00:00",
-   "img": "https://www.golem.de/2612/216064-612559-612557_rc.jpg"
+   "img": "https://www.golem.de/2612/216064-612559-612557_rc.jpg",
+   "also": [
+    {
+     "source": "heise online",
+     "title": "Sicherheitsvorfall bei webgo: Cyberkriminelle gelangen an Kundendaten",
+     "link": "https://www.heise.de/news/Sicherheitsvorfall-bei-webgo-Cyberkriminelle-gelangen-an-Kundendaten-11552770.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    }
+   ]
   },
   {
    "id": "n1ef862e655",
@@ -1058,19 +1729,6 @@
    "img": "https://sportshub.cbsistatic.com/i/2026/12/06/eb147374-a058-463a-b551-ecfb3a7f9ea6/burrow-bengals.jpg"
   },
   {
-   "id": "nb0ebcf314c",
-   "topic": "nfl",
-   "title": "2027 NFL Draft order, full list of first-round picks: Titans win drops them to third, Eagles slide into Top 10",
-   "text": "The Chargers and Dolphins are locked in a battle for the top overall pick, while the Jets hold three selections inside the top 13",
-   "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-chargers-hold-no-1-pick/",
-   "published": "2026-12-07T04:29:51+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-12T04:29:51+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/11/16/e0c98113-df1a-458d-8384-52e8bd3fd91a/justin-herbert-los-angeles-chargers-imagn-images-1.jpg"
-  },
-  {
    "id": "na68401d541",
    "topic": "welt",
    "title": "Jordanien will Helfer besser schützen - hochrangige Konferenz",
@@ -1149,8 +1807,13 @@
    "also": [
     {
      "source": "Tagesschau",
-     "title": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"
+     "title": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund scheitert im ersten Wahlgang",
+     "link": "https://www.dw.com/de/sachsen-anhalt-afd-kandidat-siegmund-scheitert-im-ersten-wahlgang/a-80164266?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -1178,612 +1841,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-09T00:01:18+00:00",
-   "img": "https://bilder.deutschlandfunk.de/NO/VA/_9/73/NOVA_973d0dfdef72eedf2fd7cecfe00b7b5f/craft-13535080-asset-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Eisenkot meldet Regierungsbildung in Israel",
-     "link": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n330099b54d",
-   "topic": "politik",
-   "title": "Naher Osten - Bundespräsident Steinmeier wirbt in Israel für Zwei-Staaten-Lösung",
-   "text": "Bundespräsident Steinmeier hat bei einem Besuch in Israel eine Zwei-Staaten-Lösung in Palästina angemahnt. Auch Israel müsse ‌ein Interesse daran ⁠haben, dass ⁠eine politische Lösung für diese von Krieg und Gewalt gezeichnete Nachbarschaft möglich bleibe, sagte der Bundespräsident bei einem Abendessen mit dem …",
-   "link": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-wirbt-in-israel-fuer-zwei-staaten-loesung-104.html",
-   "published": "2026-12-07T00:01:18+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T00:01:18+00:00",
-   "img": "https://bilder.deutschlandfunk.de/64/44/fb/5c/6444fb5c-08e8-4975-99d4-8b12ca0ddc27/steinmeier-israel-102-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
-     "link": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n4fbaeb441b",
-   "topic": "politik",
-   "title": "Naher Osten - Bundespräsident Steinmeier nimmt in Jordanien an Konferenz zum Völkerrecht teil",
-   "text": "Bundespräsident Steinmeier wird heute zum Abschluss seiner Nahost-Reise Jordanien besuchen.",
-   "link": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-nimmt-in-jordanien-an-konferenz-zum-voelkerrecht-teil-100.html",
-   "published": "2026-12-07T00:01:18+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T00:01:18+00:00",
-   "img": "https://bilder.deutschlandfunk.de/9a/fb/32/6e/9afb326e-d5f9-41e5-9253-0d7548af56bf/steinmeier-doha-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
-     "link": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n8154fa23ba",
-   "topic": "nfl",
-   "title": "Titans' Cam Ward calls out Commanders defense, says Washington has 'dirty players'",
-   "text": "Ward shredded the Commanders defense for 285 passing yards, 2 passing touchdowns and a 3-yard rushing touchdown",
-   "link": "https://www.cbssports.com/nfl/news/titans-cam-ward-calls-out-commanders-defense-washington-dirty-players/",
-   "published": "2026-12-06T23:54:14+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-11T23:54:14+00:00"
-  },
-  {
-   "id": "n54dca0a77c",
-   "topic": "nfl",
-   "title": "Carson Schwesinger injury: Browns star linebacker suffers season-ending injury in win vs. Bengals",
-   "text": "Cleveland will have to forge ahead without the reigning Defensive Rookie of the Year",
-   "link": "https://www.cbssports.com/nfl/news/carson-schwesinger-injury-browns-season-ending-injury-win-bengals/",
-   "published": "2026-12-06T23:53:44+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-11T23:53:44+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/06/0d4ba06f-9360-4308-a71c-16489fad5a13/carson-schwesinger.jpg"
-  },
-  {
-   "id": "n940401dd2b",
-   "topic": "welt",
-   "title": "SIPRI-Bericht zur Rüstungsindustrie: Die Welt rüstet weiter auf",
-   "text": "Das Stockholmer Friedensforschungsinstitut SIPRI hat die Umsätze der größten Rüstungskonzerne im Jahr 2025 ausgewertet - und meldet einen neuen Rekordwert. Dabei steigt auch ein russisches Unternehmen im Ranking auf. Von Jana Sinram.",
-   "link": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html",
-   "published": "2026-12-06T23:03:13+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T23:03:13+00:00",
-   "img": "https://images.tagesschau.de/image/b585a113-1fe4-4173-84c3-e12e441b21d8/AAABoks2G8w/AAABnSSvrFg/16x9-big/arrow3-annaburger-heide-100.jpg?width=1920"
-  },
-  {
-   "id": "nfd14095f85",
-   "topic": "politik",
-   "title": "CDU einigt sich auf Tamara Zieschang als Kandidatin in Sachsen-Anhalt",
-   "text": "Kurz vor der Ministerpräsidentenwahl in Sachsen-Anhalt hat sich die CDU offenbar auf eine Kandidatin geeinigt: Die bisherige Innenministerin Zieschang soll nach ARD-Informationen am Dienstag gegen den AfD-Politiker Siegmund antreten.",
-   "link": "https://www.tagesschau.de/inland/cdu-kandidatin-100.html",
-   "published": "2026-12-06T21:43:43+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T21:43:43+00:00",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Magdeburg - So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
-     "link": "https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-102.html"
-    }
-   ]
-  },
-  {
-   "id": "n7498371a5f",
-   "topic": "politik",
-   "title": "CDU einigt sich auf Zieschang als Kandidatin in Sachsen-Anhalt",
-   "text": "Kurz vor der Ministerpräsidentenwahl in Sachsen-Anhalt hat sich die CDU offenbar auf eine Kandidatin geeinigt: Die bisherige Innenministerin Zieschang soll nach ARD-Informationen am Dienstag gegen den AfD-Politiker Siegmund antreten.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-kandidatin-100.html",
-   "published": "2026-12-06T21:43:43+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T21:43:43+00:00",
-   "img": "https://images.tagesschau.de/image/4c9a1d04-5e05-4d72-9721-e38085a64250/AAABok1J0qg/AAABnSSvrFg/16x9-big/zieschang-140.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Magdeburg - So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
-     "link": "https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-102.html"
-    }
-   ]
-  },
-  {
-   "id": "n443bda073c",
-   "topic": "politik",
-   "title": "Bürgermeisterwahl in Laubach: Björn Erik Ruppel holt fast 80 Prozent im ersten Wahlgang",
-   "text": "Vier Kandidaten traten in der Kleinstadt Laubach im Kreis Gießen zur Bürgermeisterwahl an. Dennoch gibt es ein mehr als eindeutiges Ergebnis: Der bisherige Erste Stadtrat Ruppel wird neuer Rathauschef.",
-   "link": "https://www.hessenschau.de/politik/buergermeisterwahl-in-laubach-bjoern-erik-ruppel-holt-fast-80-prozent-im-ersten-wahlgang-v4,laubach-wahl-100.html",
-   "published": "2026-12-06T21:27:35+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-10T21:27:35+00:00",
-   "img": "https://www.hessenschau.de/politik/direktwahlen/direktwahl-laubach-ruppel-cdu-100~_t-1606836732139_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n958b7ccef9",
-   "topic": "welt",
-   "title": "Eisenkot meldet Regierungsbildung in Israel",
-   "text": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet. Um die Regierung Netanjahu abzulösen, muss er ein Vertrauensvotum im Parlament gewinnen.",
-   "link": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
-   "published": "2026-12-06T20:10:48+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T20:10:48+00:00",
-   "img": "https://images.tagesschau.de/image/af9e8c86-3686-4e76-8ed5-6143e66d8082/AAABokzU698/AAABnSSvrFg/16x9-big/eisenkot-128.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Nahost - Israel: Oppositionsführer Eisenkot gibt Einigung zur Bildung einer Minderheitsregierung bekannt",
-     "link": "https://www.deutschlandfunk.de/israel-oppositionsfuehrer-eisenkot-gibt-einigung-zur-bildung-einer-minderheitsregierung-bekannt-102.html"
-    }
-   ]
-  },
-  {
-   "id": "n35112f2937",
-   "topic": "welt",
-   "title": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
-   "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
-   "link": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
-   "published": "2026-12-06T19:40:24+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T19:40:24+00:00",
-   "img": "https://images.tagesschau.de/image/7837fc57-9450-420c-8ed2-8ab3c2284488/AAABokzBtzk/AAABnSSvrFg/16x9-big/meloni-le-pen-100.jpg?width=1920"
-  },
-  {
-   "id": "n4572498655",
-   "topic": "it",
-   "title": "Top 10: Überwachungskamera mit Akku & Solar – neuer Testsieger hat zwei Augen",
-   "text": "4K-Auflösung, Dual-Objektiv, Akku, Wi-Fi und Laden per Solarmodul: Kabellose Überwachungskameras haben viel zu bieten. Wir zeigen die besten Modelle.",
-   "link": "https://www.heise.de/bestenlisten/testsieger/top-10-ueberwachungskamera-mit-akku-und-solar-neuer-testsieger-hat-zwei-augen/0spn5e4?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-06T19:00:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-11T19:00:00+00:00"
-  },
-  {
-   "id": "n6f49c7d4b1",
-   "topic": "welt",
-   "title": "Mindestens 80 Tote bei Angriffen in Nigeria - Opfer überwiegend Christen",
-   "text": "Nigeria wird immer wieder von Gewalt erschüttert. Bei jüngsten Angriffen wurden 80 Menschen getötet. Die Hintergründe sind noch nicht geklärt - allerdings verschärft der Klimawandel Streitigkeiten um Landflächen.",
-   "link": "https://www.tagesschau.de/ausland/afrika/nigeria-angriffe-100.html",
-   "published": "2026-12-06T18:46:04+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T18:46:04+00:00",
-   "img": "https://images.tagesschau.de/image/f5e5f9c6-41e5-48ad-9a7c-2633c5d1437e/AAABleak5xw/AAABnSSvrFg/16x9-big/karte-nigeria-104.jpg?width=1920"
-  },
-  {
-   "id": "nb5829bd755",
-   "topic": "welt",
-   "title": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
-   "text": "Steinmeier ist zum letzten Mal als Bundespräsident in Israel. Ein Treffen mit Präsident Herzog nutzt er für einen Appell im Nahost-Konflikt - und äußert Sorge wegen des zunehmenden Antisemitismus in Deutschland.",
-   "link": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html",
-   "published": "2026-12-06T17:45:29+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T17:45:29+00:00",
-   "img": "https://images.tagesschau.de/image/a2789c2d-93c8-406d-8579-bc0f149316ee/AAABokvYa1s/AAABnSSvrFg/16x9-big/steinmeier-1518.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Naher Osten - Bundespräsident Steinmeier wirbt in Israel für Zwei-Staaten-Lösung",
-     "link": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-wirbt-in-israel-fuer-zwei-staaten-loesung-104.html"
-    }
-   ]
-  },
-  {
-   "id": "n57d8e34bb2",
-   "topic": "nfl",
-   "title": "Week 13 NFL Early Games Open Thread",
-   "text": "We’ll have the Denver Broncos and Miami Dolphins game this afternoon, but until then there are some early games to enjoy. For our purposes, we’ll want to root for the Browns to keep the Bengals out of play for playoff seeding and its always fun to watch the Chargers lose. Other than that, this is […]",
-   "link": "https://sports.yahoo.com/nfl/articles/week-13-nfl-early-games-174500046.html",
-   "published": "2026-12-06T17:45:00+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-11T17:45:00+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/5aa5dca35402bbc758f08e9576c948af.jpg"
-  },
-  {
-   "id": "n50e96be500",
-   "topic": "nfl",
-   "title": "Detroit Lions vs. Atlanta Falcons: Live score updates, highlights, injury news",
-   "text": "Get live score updates, highlights and injury news from Detroit Lions at Atlanta Falcons.",
-   "link": "https://sports.yahoo.com/nfl/articles/detroit-lions-vs-atlanta-falcons-174500928.html",
-   "published": "2026-12-06T17:45:00+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-11T17:45:00+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/d22e17a35f00cddab842a602a3c16341.jpg"
-  },
-  {
-   "id": "n32daf0134f",
-   "topic": "it",
-   "title": "Vodafone: Umbau in der Vorstandsetage",
-   "text": "Vodafones Deutschland-Chef steigt in die Konzernführung auf. Ein anderer Manager verliert deutlich an Verantwortung.",
-   "link": "https://www.heise.de/news/Vodafone-Umbau-in-der-Vorstandsetage-11550982.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-06T17:20:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-11T17:20:00+00:00"
-  },
-  {
-   "id": "n5e2019b864",
-   "topic": "nfl",
-   "title": "NFL picks against the spread, Week 13 2026: Expert ATS picks, predictions, best bets, player props for Dec. 6",
-   "text": "The SportsLine experts have locked in their top Week 13 picks from this week's NFL schedule, see who they are backing and fading here",
-   "link": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-13-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-6/",
-   "published": "2026-12-06T17:19:13+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-11T17:19:13+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/11/12/2b38cecf-efd9-48b0-8061-7f7aff3b0dce/justin-jefferson-kirk-cousins-vikings-cbs-reuters.jpg"
-  },
-  {
-   "id": "n486e867262",
-   "topic": "nfl",
-   "title": "Week 13 NFL odds, lines, totals, spreads for every game, including Browns-Bengals, Bears-Jaguars, Giants-49ers",
-   "text": "See the latest Week 13 NFL odds, spreads, moneylines and totals for every game, including Browns-Bengals, Steelers-Texans and Seahawks-Cowboys.",
-   "link": "https://www.cbssports.com/betting/news/week-13-nfl-odds-betting-lines-totals-spreads/",
-   "published": "2026-12-06T17:09:45+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-11T17:09:45+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/10/03/17b58ad9-00b2-47d7-8bf7-f31706035212/brock-purdy-49ers.jpg"
-  },
-  {
-   "id": "n3eb71585f6",
-   "topic": "it",
-   "title": "Rätsel um Jensen Huangs Sicherheitsfreigabe und Meldepflichten",
-   "text": "Jensen Huangs Sicherheitsfreigabe soll erloschen sein, und der Spionageverdacht gegen Alice Huang erhärtet sich.",
-   "link": "https://www.heise.de/news/Raetsel-um-Jensen-Huangs-Sicherheitsfreigabe-und-Meldepflichten-11550986.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-06T17:06:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-11T17:06:00+00:00"
-  },
-  {
-   "id": "n5ff07100d1",
-   "topic": "ki",
-   "title": "Warum man KI-Prognosen aus dem Silicon Valley nicht blind vertrauen sollte",
-   "text": "Geoffrey Hinton gibt zu, dass seine virale Prognose von 2016 – KI werde Radiologen ersetzen – auf dünnem Eis stand: Ein einziger Ex-Doktorand, der als Radiologe vor allem Scans betrachtete und nicht mit Patienten sprach, prägte sein Bild des gesamten Berufs. Die beiläufige Bemerkung ging um die Welt und zeigt …",
-   "link": "https://the-decoder.de/warum-man-ki-prognosen-aus-dem-silicon-valley-nicht-blind-vertrauen-sollte/",
-   "published": "2026-12-06T17:02:57+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-13T17:02:57+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/12/radiology_beats_AI.png"
-  },
-  {
-   "id": "n291636cbf2",
-   "topic": "politik",
-   "title": "HSG Wetzlar bestätigt in Hannover den Aufwärtstrend",
-   "text": "In der Handball-Bundesliga zeigt die Formkurve der HSG Wetzlar weiter nach oben. Der Sieg in Hannover lässt die Mittelhessen mit Blick auf die Tabelle deutlich aufatmen.",
-   "link": "https://www.hessenschau.de/sport/handball/hsg-wetzlar/hsg-wetzlar-bestaetigt-in-hannover-den-aufwaertstrend-v1,hannover-wetzlar-spielbericht-100.html",
-   "published": "2026-12-06T17:01:18+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-10T17:01:18+00:00",
-   "img": "https://www.hessenschau.de/sport/handball/hsg-wetzlar/wetzlar-hannover-106~_t-1796576477871_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "naa82f099ca",
-   "topic": "politik",
-   "title": "Vor Wahl im Landtag - CDU in Sachsen-Anhalt behält sich eigenen Kandidaten für Amt des Ministerpräsidenten vor",
-   "text": "Zwei Tage vor der Ministerpräsidentenwahl in Sachsen-Anhalt behält sich die Landes-CDU vor, einen eigenen Kandidaten aufzustellen. Einen entsprechenden Beschluss fasste der Landesvorstand der Partei in Magdeburg. Der Vorstoß soll einen Ministerpräsidenten aus den Reihen der AfD verhindern.",
-   "link": "https://www.deutschlandfunk.de/cdu-in-sachsen-anhalt-behaelt-sich-eigenen-kandidaten-fuer-amt-des-ministerpraesidenten-vor-102.html",
-   "published": "2026-12-06T16:58:20+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-08T16:58:20+00:00",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"
-    }
-   ]
-  },
-  {
-   "id": "n7b6225f04f",
-   "topic": "politik",
-   "title": "Magdeburg - So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
-   "text": "Drei Monate nach der Landtagswahl in Sachsen-Anhalt soll es am Dienstag im Landtag in Magdeburg zur Ministerpräsidentenwahl kommen. Der AfD-Politiker Siegmund will der deutschlandweit erste Ministerpräsident seiner Partei werden. Ob er bereits im ersten oder zweiten Wahlgang die nötige absolute Mehrheit erhält, ist …",
-   "link": "https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-100.html",
-   "published": "2026-12-06T16:58:20+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-08T16:58:20+00:00",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"
-    }
-   ]
-  },
-  {
-   "id": "neda3a75119",
-   "topic": "politik",
-   "title": "Naher Osten - Bundespräsident Steinmeier besucht Jad Vashem",
-   "text": "Zum Auftakt seines Besuchs in Israel hat Bundespräsident Steinmeier einen Kranz an der Holocaust-Gedenkstätte Jad Vashem in Jerusalem niedergelegt.",
-   "link": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-besucht-jad-vashem-102.html",
-   "published": "2026-12-06T16:58:20+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-08T16:58:20+00:00",
-   "img": "https://bilder.deutschlandfunk.de/14/19/f9/b9/1419f9b9-d0e9-4bc1-aded-880f62a3f62f/steinmeier-israel-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
-     "link": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n926589efe5",
-   "topic": "politik",
-   "title": "Frist läuft ab - Eisenkot führt weitere Gespräche zu Regierungsbildung",
-   "text": "In Israel laufen unter Zeitdruck Gespräche zur Bildung einer Koalition. Oppositionsführer Eisenkot hat noch bis Mitternacht Zeit, eine Mehrheit für seine Wahl in der Knesset zu organisieren. Die Frist kann aber von Präsident Herzog um zwei Wochen verlängert werden.",
-   "link": "https://www.deutschlandfunk.de/eisenkot-fuehrt-weitere-gespraeche-zu-regierungsbildung-100.html",
-   "published": "2026-12-06T16:58:20+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-08T16:58:20+00:00",
-   "img": "https://bilder.deutschlandfunk.de/NO/VA/_6/79/NOVA_6794f396c715d2160eedc647ca94d152/craft-13535524-asset-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Eisenkot meldet Regierungsbildung in Israel",
-     "link": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n2b36f0cebb",
-   "topic": "politik",
-   "title": "Parteitag in Berlin - Grüne fordern mehr Engagement für Entwicklung europäischer KI",
-   "text": "Die Grünen fordern mehr Engagement für die Entwicklung einer souveränen europäischen Künstlichen Intelligenz. Auf ihrem Parteitag in Berlin beschlossen die Delegierten einen Leitantrag, in dem verlangt wird, das System müsse innovativ, sicher, demokratisch und nachhaltig sein. Der Antrag beziffert die notwendigen …",
-   "link": "https://www.deutschlandfunk.de/gruene-fordern-mehr-engagement-fuer-entwicklung-europaeischer-ki-102.html",
-   "published": "2026-12-06T16:58:20+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-08T16:58:20+00:00",
-   "img": "https://bilder.deutschlandfunk.de/c2/35/b0/25/c235b025-9d12-4f2b-a2ed-80c5ad89dbb9/gruene-108-1920x1920.jpg"
-  },
-  {
-   "id": "n6660087b4b",
-   "topic": "politik",
-   "title": "Saisonfinale - Verstappen gewinnt Formel-1-Rennen in Abu Dhabi",
-   "text": "Der Formel-1-Rennfahrer Max Verstappen hat das Saisonfinale in Abu Dhabi gewonnen.",
-   "link": "https://www.deutschlandfunk.de/verstappen-gewinnt-formel-1-rennen-in-abu-dhabi-102.html",
-   "published": "2026-12-06T16:58:20+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-08T16:58:20+00:00",
-   "img": "https://bilder.deutschlandfunk.de/c7/c2/4c/86/c7c24c86-92ea-42bf-b349-4f2b6a881f39/verstappen-abu-dhabi-102-1920x1920.jpg"
-  },
-  {
-   "id": "n1696c7eadd",
-   "topic": "welt",
-   "title": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht",
-   "text": "Das Leben der Kinder in Sumy ist vom Krieg geprägt. Es gibt unentwegt Luftalarm, die Kita findet im Keller statt. Gespielt wird: Krieg. Die Erzieherinnen versuchen trotzdem, ihnen eine unbeschwerte Zeit zu ermöglichen. Von Niels Bula.",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
-   "published": "2026-12-06T16:29:43+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T16:29:43+00:00",
-   "img": "https://images.tagesschau.de/image/0f73dd51-7dc9-42c1-9dc8-61a14116230a/AAABojbffSE/AAABnSSvrFg/16x9-big/kindergarten-sumy-102.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Krieg - Großbritannien liefert weitere Marschflugkörper mit großer Reichweite an die Ukraine",
-     "link": "https://www.deutschlandfunk.de/grossbritannien-liefert-weitere-marschflugkoerper-mit-grosser-reichweite-an-die-ukraine-102.html"
-    }
-   ]
-  },
-  {
-   "id": "n564cd4416c",
-   "topic": "welt",
-   "title": "Erinnerungskultur und AfD: Hat Deutschland versagt?",
-   "text": "Deutschland wollte aus den Verbrechen des Nationalsozialismus lernen. Doch mit dem Aufstieg der AfD stellen Historiker, Überlebende und Minderheitenvertreter nun grundlegende Fragen.",
-   "link": "https://www.dw.com/de/erinnerungskultur-und-afd-hat-deutschland-versagt/a-80130764?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-06T16:24:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-10T16:24:00+00:00",
-   "img": "https://static.dw.com/image/76974085_302.jpg"
-  },
-  {
-   "id": "nf8860aea58",
-   "topic": "politik",
-   "title": "CDU-Landesvorstand öffnet Weg für eigenen Kandidaten in Sachsen-Anhalt",
-   "text": "In Sachsen-Anhalt könnte die CDU nun doch noch mit einem eigenen Kandidaten versuchen, einen AfD-Ministerpräsidenten zu verhindern: Der neue Landesvorstand beschloss, dass die Fraktion einen Bewerber aufstellen kann.",
-   "link": "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html",
-   "published": "2026-12-06T15:57:47+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T15:57:47+00:00",
-   "img": "https://images.tagesschau.de/image/34a5a278-2f8e-4f39-943c-a205b807c50c/AAABojyHEZc/AAABnSSvrFg/16x9-big/landtag-sachsen-anhalt-324.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Magdeburg - So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
-     "link": "https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-102.html"
-    }
-   ]
-  },
-  {
-   "id": "nb3c0bac239",
-   "topic": "it",
-   "title": "YouTube geht gegen KI-Klonstimmen und Musik-Spam vor",
-   "text": "KI-generierte Songs fluten die Streamingdienste und setzen Musiker zusätzlich unter Druck. YouTube führt nun neue Regeln und Werkzeuge ein.",
-   "link": "https://www.heise.de/news/YouTube-geht-gegen-KI-Klonstimmen-und-Musik-Spam-vor-11550966.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-06T15:56:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-11T15:56:00+00:00"
-  },
-  {
-   "id": "n4daee04b21",
-   "topic": "politik",
-   "title": "DAK-Gesundheit: Rauschtrinken bei jungen Menschen nimmt wieder zu",
-   "text": "Nach einem jahrelangen Rückgang gab es laut der DAK-Gesundheit im Jahr 2025 wieder mehr stationäre Behandlungen von Kindern und Jugendlichen wegen Alkoholvergiftungen. Besonders eine Altersgruppe fällt dabei ins Auge.",
-   "link": "https://www.tagesschau.de/inland/alkohol-jugendliche-106.html",
-   "published": "2026-12-06T15:38:20+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T15:38:20+00:00",
-   "img": "https://images.tagesschau.de/image/6b8257a4-31c4-4f9a-957c-a0fac31e9383/AAABokv_vMw/AAABnSSvrFg/16x9-big/alkohol-jugendliche-110.jpg?width=1920"
-  },
-  {
-   "id": "nbe78193b9d",
-   "topic": "welt",
-   "title": "WEF: Millionen Jobs kommen hinzu, Weiterbildungslücke wächst",
-   "text": "Bis 2032 dürften laut einer Studie des Weltwirtschaftsforums deutlich mehr Arbeitsplätze entstehen als wegfallen. Doch vielen Menschen fehlt die nötige Qualifikation für neue Stellen.",
-   "link": "https://www.dw.com/de/wef-millionen-jobs-kommen-hinzu-weiterbildungslücke-wächst/a-80152975?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-06T15:00:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-10T15:00:00+00:00",
-   "img": "https://static.dw.com/image/75412641_302.jpg"
-  },
-  {
-   "id": "n02e1b2f7ad",
-   "topic": "politik",
-   "title": "Grünen-Parteitag: Mit hochgesteckten Zielen ins nächste Jahr",
-   "text": "Für weitere zwei Jahre stehen Banaszak und Brantner an der Grünen-Spitze. Für das kommende Jahr hat sich die Partei selbstbewusste Ziele gesetzt: die demokratische Mitte erobern und sich breit aufstellen. Doch es gibt einige Hürden. Von Sabine Henkel.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-290.html",
-   "published": "2026-12-06T14:51:45+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T14:51:45+00:00",
-   "img": "https://images.tagesschau.de/image/3e42dc8d-64f3-42aa-b533-4a570096d72f/AAABokunAfQ/AAABnSSvrFg/16x9-big/brantner-banaszak-112.jpg?width=1920"
-  },
-  {
-   "id": "ne78bb47d5c",
-   "topic": "politik",
-   "title": "Streit über Umgang mit der AfD: BSW-Vize kehren Partei den Rücken",
-   "text": "Wie hält es das BSW mit der AfD? Diese Frage spaltet die Partei. Nun sind weitere hochrangige Mitglieder ausgetreten. Sie sehen unter der Parteigründerin Wagenknecht eine politische Verschiebung nach rechts.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-austritte-104.html",
-   "published": "2026-12-06T14:50:07+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T14:50:07+00:00",
-   "img": "https://images.tagesschau.de/image/33b38011-84b8-4ccf-91b9-f63041f7a46f/AAABokvCpCk/AAABnSSvrFg/16x9-big/bsw-sahra-wagenknecht-118.jpg?width=1920"
-  },
-  {
-   "id": "n8a44913162",
-   "topic": "it",
-   "title": "Modelljahr 2027: Indian Motorcycle mit 12,3-Zoll-Touchscreen für Carplay",
-   "text": "Indian Motorcycle rüstet die Modellpalette 2027 mit mehr Leistung, neuen Displays und zusätzlichem Zubehör auf. ( Mobilität , Display )",
-   "link": "https://www.golem.de/news/modelljahr-2027-indian-motorcycle-mit-12-3-zoll-touchscreen-fuer-carplay-2612-216061.html",
-   "published": "2026-12-06T14:35:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-11T14:35:02+00:00",
-   "img": "https://www.golem.de/2612/216061-612541-612539_rc.jpg"
-  },
-  {
-   "id": "n4d5f0c282d",
-   "topic": "it",
-   "title": "Hybride Kriegsführung: Innenminister wollen keine neuen Bunker bauen",
-   "text": "Bund und Länder wollen gemeinsam gegen gefährliche Drohneneinsätze vorgehen. Der Bau neuer Bunker zum Zivilschutz ist aber nicht geplant. ( Drohne , Politik )",
-   "link": "https://www.golem.de/news/hybride-kriegsfuehrung-innenminister-wollen-keine-neuen-bunker-bauen-2612-216060.html",
-   "published": "2026-12-06T14:02:01+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-11T14:02:01+00:00",
-   "img": "https://www.golem.de/2612/216060-612547-612545_rc.jpg"
-  },
-  {
-   "id": "n12ac794861",
-   "topic": "welt",
-   "title": "Parteitag der Grünen: Jetzt vor allem die Demokratie verteidigen",
-   "text": "Die Grünen fordern auf ihrem Parteitag, mehr auf die verunsicherten Menschen zuzugehen. Die mögliche Wahl eines AfD-Kandidaten zum Regierungschef in Sachsen-Anhalt liegt wie ein Schatten über dem Treffen",
-   "link": "https://www.dw.com/de/parteitag-der-grünen-jetzt-vor-allem-die-demokratie-verteidigen/a-80149015?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-06T14:00:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-10T14:00:00+00:00",
-   "img": "https://static.dw.com/image/80148680_302.jpg"
-  },
-  {
-   "id": "n32ff2e688d",
-   "topic": "welt",
-   "title": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
-   "text": "Die Regierung in Beirut verschärft ihren Kurs gegenüber der proiranischen Hisbollah-Miliz. Die reagiert zunehmend mit Gewalt auf den Straßen - jetzt gehe es um die bloße Existenz, sagt Hisbollah-Chef Qassem. Von Moritz Behrendt.",
-   "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html",
-   "published": "2026-12-06T13:56:06+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T13:56:06+00:00",
-   "img": "https://images.tagesschau.de/image/86cd6570-4d35-4143-80bd-4cb2722886a3/AAABoks8Bj0/AAABnSSvrFg/16x9-big/beirut-soldaten-102.jpg?width=1920"
-  },
-  {
-   "id": "n77da31bf48",
-   "topic": "wirtschaft",
-   "title": "Wo die Energiewende gerade in Fahrt kommt",
-   "text": "In Norddeutschland wird Wasserstoff aus Windstrom erzeugt, in ehemaligen Gaskavernen wird er eingelagert, und auf dem Gelände früherer Atomkraftwerke entstehen Stromspeicher. Ist Deutschland auf dem Weg in ein neues Energiezeitalter? Von L.-M. Hiltscher.",
-   "link": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html",
-   "published": "2026-12-06T13:51:20+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-09T13:51:20+00:00",
-   "img": "https://images.tagesschau.de/image/6e21ef1c-1213-4faa-80b0-74d5100595bd/AAABld8vUhU/AAABnSSvrFg/16x9-big/windkraft-offshore-100.jpg?width=1920"
+   "img": "https://bilder.deutschlandfunk.de/NO/VA/_9/73/NOVA_973d0dfdef72eedf2fd7cecfe00b7b5f/craft-13535080-asset-100-1920x1920.jpg"
   }
  ]
 }
