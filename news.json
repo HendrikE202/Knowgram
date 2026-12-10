@@ -1,50 +1,803 @@
 {
- "generated": "2026-12-10T03:02:35.022833+00:00",
+ "generated": "2026-12-10T18:12:48.168352+00:00",
  "briefing": [
-  "n44d54e9a08",
-  "ndaad52dd95",
-  "n329bee672e",
-  "ndef2d44630",
-  "n03afeadf44",
-  "n3f52e555b9",
-  "n894539efbf",
-  "ne4ed1f4148"
+  "nf9fe98f3b3",
+  "na9f8756943",
+  "n0ed0220763",
+  "n2964eb134a",
+  "n533679d5a1",
+  "nee0726176c",
+  "na63a41d10c",
+  "n2ae935c5ff",
+  "n8a6a6995e1",
+  "n3f52e555b9"
  ],
  "ranked": [
   {
-   "id": "n44d54e9a08",
+   "id": "nf9fe98f3b3",
    "s": 37.0
   },
   {
-   "id": "ndaad52dd95",
-   "s": 37.0
+   "id": "na9f8756943",
+   "s": 32.3
   },
   {
-   "id": "n329bee672e",
+   "id": "n0ed0220763",
+   "s": 27.6
+  },
+  {
+   "id": "n2964eb134a",
    "s": 27.0
   },
   {
-   "id": "ndef2d44630",
-   "s": 26.5
+   "id": "n533679d5a1",
+   "s": 22.8
   },
   {
-   "id": "n03afeadf44",
-   "s": 24.3
+   "id": "nee0726176c",
+   "s": 22.8
+  },
+  {
+   "id": "na63a41d10c",
+   "s": 22.1
+  },
+  {
+   "id": "n2ae935c5ff",
+   "s": 17.7
+  },
+  {
+   "id": "n8a6a6995e1",
+   "s": 17.6
   },
   {
    "id": "n3f52e555b9",
-   "s": 21.1
+   "s": 17.3
+  },
+  {
+   "id": "n1a2323f6ac",
+   "s": 17.2
+  },
+  {
+   "id": "n356b3aff1b",
+   "s": 17.2
+  },
+  {
+   "id": "n71ab2810fa",
+   "s": 17.2
+  },
+  {
+   "id": "nca3225f5d1",
+   "s": 17.0
+  },
+  {
+   "id": "nd93f278dc3",
+   "s": 17.0
   },
   {
    "id": "n894539efbf",
-   "s": 20.4
+   "s": 17.0
   },
   {
-   "id": "ne4ed1f4148",
-   "s": 18.7
+   "id": "n6db5524b51",
+   "s": 17.0
+  },
+  {
+   "id": "nfae2e77d56",
+   "s": 17.0
   }
  ],
  "items": [
+  {
+   "id": "na2fca58a38",
+   "topic": "nfl",
+   "title": "South Carolina edge rusher Dylan Stewart declares for 2027 NFL Draft",
+   "text": "Stewart could be a top-10 pick this spring.",
+   "link": "https://sports.yahoo.com/college-football/breaking-news/article/south-carolina-edge-rusher-dylan-stewart-declares-for-2027-nfl-draft-180345746.html",
+   "published": "2026-12-10T18:03:45+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-15T18:03:45+00:00"
+  },
+  {
+   "id": "n1f75f682a9",
+   "topic": "nfl",
+   "title": "Ex-Jets Progress Report: Part V – Special Teams",
+   "text": "Catching up with some old friends",
+   "link": "https://sports.yahoo.com/nfl/articles/ex-jets-progress-report-part-180000668.html",
+   "published": "2026-12-10T18:00:00+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-15T18:00:00+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/7ffddbe559d05560719d469f8731de82.jpg"
+  },
+  {
+   "id": "nf48f45bf07",
+   "topic": "nfl",
+   "title": "2026 Walter Payton Man of the Year Award: Ravens' Derrick Henry, Packers' Jordan Love among NFL's nominees",
+   "text": "Quarterbacks Love, Caleb Williams and Bryce Young are among the winners representing their teams",
+   "link": "https://www.cbssports.com/nfl/news/nfl-team-winners-2026-walter-payton-nfl-man-of-the-year-award/",
+   "published": "2026-12-10T17:56:38+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-15T17:56:38+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/10/5d41b267-b6b1-4cc1-a7bb-d1455e1f52d6/bryce.jpg"
+  },
+  {
+   "id": "n86fbf514af",
+   "topic": "nfl",
+   "title": "Zay Flowers wants to 'wreck everyone else's season' down the stretch: Here's how the Ravens can do it",
+   "text": "The Ravens have a chance to significantly influence the playoff picture due to their schedule to end the season",
+   "link": "https://www.cbssports.com/nfl/news/zay-flowers-wreck-everyone-elses-season-heres-how-ravens-can-do-it/",
+   "published": "2026-12-10T17:54:21+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-15T17:54:21+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/11/29/c5bfb2ce-4253-423c-bd8c-392fb23cb2d8/imagn-zay-flowers-ravens-week-11.jpg"
+  },
+  {
+   "id": "nf01aac4520",
+   "topic": "politik",
+   "title": "Bundeswehr-Ausbau in Hessen: Friedberg wird Standort für Cyber-Verteidigung",
+   "text": "Die Bundeswehr rüstet auf. In ganz Deutschland werden Kasernen auf- oder ausgebaut. In Hessen sollen die Standorte Fritzlar und Stadtallendorf wachsen, in Friedberg soll eine Einheit für Cyber-Verteidigung stationiert werden.",
+   "link": "https://www.hessenschau.de/gesellschaft/bundeswehr-ausbau-in-hessen-friedberg-wird-standort-fuer-cyber-verteidigung-v1,bundeswehr-ausbau-hessen-100.html",
+   "published": "2026-12-10T17:53:33+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-14T17:53:33+00:00",
+   "img": "https://www.hr.de/app/news/tagesschau/tagesschau-image-157830~_t-1790752502927_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "n2f6207c8b2",
+   "topic": "it",
+   "title": "EU-Notifizierungsverfahren: Telekom kritisiert unbegründete Sicherheitseinstufung von ...",
+   "text": "Erstmals sind Stellungnahmen der Telekommunikationsbranche zum neuen Sicherheitskatalog der Bundesnetzagentur öffentlich geworden. ( Telekom , Huawei )",
+   "link": "https://www.golem.de/news/eu-notifizierungsverfahren-telekom-kritisiert-unbegruendete-sicherheitseinstufung-von-mobilfunk-antennen-2612-216252.html",
+   "published": "2026-12-10T17:52:01+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-15T17:52:01+00:00",
+   "img": "https://www.golem.de/2612/216252-613438-613436_rc.jpg"
+  },
+  {
+   "id": "n692ce25e82",
+   "topic": "it",
+   "title": "DHL meldet illegalen Zugriff auf interne Systeme",
+   "text": "Pakete und Dienstleistungen sind weitergelaufen, doch Unbefugte haben auf interne Daten zugegriffen. Das Unternehmen hat den Zugriff gestoppt.",
+   "link": "https://www.heise.de/news/DHL-meldet-illegalen-Zugriff-auf-interne-Systeme-11556848.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-10T17:52:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-15T17:52:00+00:00"
+  },
+  {
+   "id": "ne8596e85c0",
+   "topic": "it",
+   "title": "Kunden- und Bezahldaten abgeflossen: Neues Leck beim Portal NIUS",
+   "text": "Mehrere tausend Datensätze zu Kunden, dazu Kontonummern und Verträge, finden sich im Leck. Womöglich griffen Aktivisten über eine alte Sicherheitslücke an.",
+   "link": "https://www.heise.de/news/Neues-Leck-beim-Portal-NIUS-Kunden-und-Bezahldaten-abgeflossen-11556766.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-10T17:36:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-15T17:36:00+00:00"
+  },
+  {
+   "id": "nb36f2a2af0",
+   "topic": "it",
+   "title": "25 Milliarden Euro: Deutsche Firma plant 1-Gigawatt-KI-Fabrik in Bulgarien",
+   "text": "Ein Münchner Unternehmen treibt ein KI-Megaprojekt auf dem Balkan voran. Hinter dem 25-Milliarden-Euro-Vorhaben steht der Neuling Brinell Compute. ( Rechenzentrum , Telekommunikation )",
+   "link": "https://www.golem.de/news/ki-infrastruktur-deutsche-firma-plant-1-gigawatt-ki-fabrik-in-bulgarien-2612-216251.html",
+   "published": "2026-12-10T17:25:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-15T17:25:02+00:00",
+   "img": "https://www.golem.de/2612/216251-613434-613432_rc.jpg"
+  },
+  {
+   "id": "n533679d5a1",
+   "topic": "politik",
+   "title": "Israel - Parlament entscheidet über Regierungswechsel",
+   "text": "Israel könnte heute eine neue Regierung bekommen. Die Knesset in Jerusalem ist zusammengekommen, um über die Billigung einer Minderheitsregierung unter Führung des Oppositionspolitikers Eisenkot abzustimmen. Er forderte in seiner Rede einen grundlegenden politischen Wandel.",
+   "link": "https://www.deutschlandfunk.de/parlament-entscheidet-ueber-regierungswechsel-102.html",
+   "published": "2026-12-10T17:22:58+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-12T17:22:58+00:00",
+   "img": "https://bilder.deutschlandfunk.de/19/bf/b7/e7/19bfb7e7-728d-42a7-81d0-f88a2ff5a4ee/knesset-israel-eisenkot-100-1920x1920.jpg"
+  },
+  {
+   "id": "n69e8151f7d",
+   "topic": "politik",
+   "title": "Berlin - Ministerpräsidentenkonferenz: Länder schließen Zusammenarbeit mit AfD-Regierung Sachsen-Anhalts aus",
+   "text": "Nach dem Machtwechsel in Sachsen-Anhalt haben die Ministerpräsidenten der anderen Länder eine politische Zusammenarbeit mit der dortigen AfD-Landesregierung ausgeschlossen. Der niedersächsische Regierungschef Lies sagte nach der Ministerpräsidenten-Konferenz in Berlin, dass ein Amtskollege einer gesichert …",
+   "link": "https://www.deutschlandfunk.de/ministerpraesidentenkonferenz-laender-schliessen-zusammenarbeit-mit-afd-regierung-sachsen-anhalts-au-102.html",
+   "published": "2026-12-10T17:22:58+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-12T17:22:58+00:00",
+   "img": "https://bilder.deutschlandfunk.de/f5/14/57/59/f5145759-86b6-4ccb-b52c-e022ecaa0a95/ministerpraesidenten-konferenz-ulrich-siegmund-sachsen-anhalt-regierungschefs-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Neue AfD-Regierung: Sachsen-Anhalts Finanzminister erlässt Haushaltssperre",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n76ced2dea9",
+   "topic": "politik",
+   "title": "Sachsen-Anhalt - AfD-Fraktion reicht Antrag zur Kündigung von Rundfunkstaatsverträgen ein - Haushaltsperre verhängt",
+   "text": "Im Landtag Sachsen-Anhalts hat die AfD-Fraktion einen Antrag auf Kündigung der Rundfunkstaatsverträge für Ende 2029 eingereicht. Dieser solle in der kommenden Woche im Parlament in Magdeburg behandelt werden, teilte die Fraktion mit.",
+   "link": "https://www.deutschlandfunk.de/afd-fraktion-reicht-antrag-zur-kuendigung-von-rundfunkstaatsvertraegen-ein-haushaltsperre-verhaengt-100.html",
+   "published": "2026-12-10T17:22:58+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-12T17:22:58+00:00"
+  },
+  {
+   "id": "nee0726176c",
+   "topic": "politik",
+   "title": "Bundestag - Reform der Ökostromförderung und Netzpaket sowie neues Baurecht gebilligt",
+   "text": "Der Bundestag hat die ‌Reform der ⁠Ökostromförderung beschlossen. ⁠Die Koalition ⁠aus ⁠Union ⁠und SPD hatte die ursprünglichen ⁠Pläne von ⁠Wirtschaftsministerin ‌Reiche nach monatelangem Streit deutlich abgeschwächt.",
+   "link": "https://www.deutschlandfunk.de/reform-der-oekostromfoerderung-und-netzpaket-sowie-neues-baurecht-gebilligt-100.html",
+   "published": "2026-12-10T17:22:58+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-12T17:22:58+00:00",
+   "img": "https://bilder.deutschlandfunk.de/47/8e/e0/c8/478ee0c8-afb2-434a-896a-8ff8083bf1e9/offshore-windpark-108-1920x1920.jpg"
+  },
+  {
+   "id": "nc58b94ea75",
+   "topic": "politik",
+   "title": "Landgericht München - Wirecard-Prozess: Anklage fordert 13 Jahre Haft für Ex-Vorstandschef Braun",
+   "text": "Im Prozess um die Insolvenz des Zahlungsdienstleisters Wirecard hat die Anklage für den früheren Konzernchef Braun 13 Jahre Haft gefordert.",
+   "link": "https://www.deutschlandfunk.de/wirecard-prozess-anklage-fordert-13-jahre-haft-fuer-ex-vorstandschef-braun-100.html",
+   "published": "2026-12-10T17:22:58+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-12T17:22:58+00:00",
+   "img": "https://bilder.deutschlandfunk.de/8d/e0/d8/98/8de0d898-76cd-401c-a181-f3eac7d71a32/braun-wirecard-prozess-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Anklage fordert 13 Jahre für Ex-Manager Braun im Wirecard-Prozess",
+     "link": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html"
+    }
+   ]
+  },
+  {
+   "id": "n3c0cf882fa",
+   "topic": "politik",
+   "title": "Organisation \"Transport & Environment\" - Städte-Ranking: Luftqualität in deutschen Großstädten im EU-Vergleich nur im Mittelfeld",
+   "text": "Die Luftqualität in deutschen Großstädten ist im EU-Vergleich laut einer Studie offenbar nur mittelmäßig. Das legt ein Ranking der Kampagne \"Clean Cities\" von der Organisation \"Transport & Environment\" nahe.",
+   "link": "https://www.deutschlandfunk.de/staedte-ranking-luftqualitaet-in-deutschen-grossstaedten-im-eu-vergleich-nur-im-mittelfeld-102.html",
+   "published": "2026-12-10T17:22:58+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-12T17:22:58+00:00",
+   "img": "https://bilder.deutschlandfunk.de/FI/LE/_7/89/FILE_7895eb1ce24e67958d80f8cef314ab3d/234560236-jpg-100-768x768.jpg"
+  },
+  {
+   "id": "ndc2f7685ac",
+   "topic": "it",
+   "title": "Studie: Abschwächung des Golfstroms wird nur Teile Europas im Klimawandel kühlen",
+   "text": "Wegen des Golfstroms ist es in Europa mild, er schwächt sich aber ab. Das reicht nicht, um die Folgen der Klimaerwärmung auf dem Kontinent auszugleichen.",
+   "link": "https://www.heise.de/news/Studie-Abschwaechung-des-Golfstroms-wird-nur-Teile-Europas-im-Klimawandel-kuehlen-11556222.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-10T17:18:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-15T17:18:00+00:00"
+  },
+  {
+   "id": "nf20df621e0",
+   "topic": "wirtschaft",
+   "title": "Marktbericht: Anleger scheuen weitere Risiken",
+   "text": "Der DAX tut sich schwer damit, die runde Marke von 26.000 Punkten nachhaltig zu überwinden. Nach der US-Zinserhöhung am Vortag nahmen die Anleger heute wieder Gewinne mit.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html",
+   "published": "2026-12-10T17:10:21+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T17:10:21+00:00",
+   "img": "https://images.tagesschau.de/image/a021b8c8-10c0-4683-a7e8-c41b7264fd73/AAABlep15Cg/AAABnSSvrFg/16x9-big/boerse-frankfurt-176.jpg?width=1920"
+  },
+  {
+   "id": "n2ae935c5ff",
+   "topic": "welt",
+   "title": "Menschenrechte in Deutschland: Es steht viel auf dem Spiel",
+   "text": "Verschärftes Asylrecht, mehr Überwachung durch Sicherheitsbehörden - wie steht es um Freiheits- und Bürgerrechte? Das Deutsche Institut für Menschenrechte hat darauf eine klare Antwort.",
+   "link": "https://www.dw.com/de/menschenrechte-in-deutschland-es-steht-viel-auf-dem-spiel/a-80193264?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-10T17:10:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-14T17:10:00+00:00",
+   "img": "https://static.dw.com/image/71598732_302.jpg"
+  },
+  {
+   "id": "nd1e59f70e4",
+   "topic": "wissenschaft",
+   "title": "Medizin-Nobelpreis geht auch an zwei deutsche Wissenschaftler",
+   "text": "Medizin-Nobelpreis geht auch an zwei deutsche Wissenschaftler",
+   "link": "https://www.tagesschau.de/video/video-1699056.html",
+   "published": "2026-12-10T16:36:33+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-24T16:36:33+00:00",
+   "img": "https://images.tagesschau.de/image/06a3a36a-7202-4296-b632-3fd6446fb1d4/AAABomDQL8o/AAABnSSvrFg/16x9-big/sendungsbild-1841010.jpg?width=1920"
+  },
+  {
+   "id": "n8a6a6995e1",
+   "topic": "welt",
+   "title": "Westsahara: Frieden ohne die UNO?",
+   "text": "30 Jahre lang half die UNO, einen fragilen Frieden in der Westsahara zu sichern. Nun endet ihre Mission. Droht dem umstrittenen Gebiet ein neues Aufflammen des Konflikts oder gibt es Hoffnung auf eine politische Lösung?",
+   "link": "https://www.dw.com/de/westsahara-frieden-ohne-die-uno/a-80177332?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-10T16:35:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-14T16:35:00+00:00",
+   "img": "https://static.dw.com/image/74579919_302.jpg"
+  },
+  {
+   "id": "n0ed0220763",
+   "topic": "wirtschaft",
+   "title": "Anklage fordert 13 Jahre für Ex-Manager Braun im Wirecard-Prozess",
+   "text": "Im Wirecard-Prozess fordert die Staatsanwaltschaft eine Haftstrafe von 13 Jahren für den früheren Vorstandschef Braun. Die beiden Mitangeklagten sollen ebenfalls für mehrere Jahre hinter Gitter.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html",
+   "published": "2026-12-10T16:29:28+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T16:29:28+00:00",
+   "img": "https://images.tagesschau.de/image/9baaa4e9-7deb-4479-bae7-edebee83d21b/AAABomDJzts/AAABnSSvrFg/16x9-big/markus-braun-118.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Landgericht München - Wirecard-Prozess: Anklage fordert 13 Jahre Haft für Ex-Vorstandschef Braun",
+     "link": "https://www.deutschlandfunk.de/wirecard-prozess-anklage-fordert-13-jahre-haft-fuer-ex-vorstandschef-braun-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n5ccc32a39d",
+   "topic": "ki",
+   "title": "Forscher findet mit Claudes Hilfe in nur fünf Stunden einen neuen Zwergplaneten-Kandidaten in öffentlichen Daten",
+   "text": "Ein Forscher entdeckte mithilfe von Anthropics Claude Fable 5.2 in unter fünf Stunden einen Zwergplaneten-Kandidaten in öffentlichen Astronomie-Archiven. Das Objekt misst geschätzt 700 bis 900 Kilometer, etwa ein Drittel von Pluto, und wurde unabhängig von einem MIT-Team bestätigt. In bestehenden Datenarchiven dürften …",
+   "link": "https://the-decoder.de/forscher-findet-mit-claudes-hilfe-in-nur-fuenf-stunden-einen-neuen-zwergplaneten-kandidaten-in-oeffentlichen-daten/",
+   "published": "2026-12-10T16:28:07+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-17T16:28:07+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/claude_dwarf_planet.jpg"
+  },
+  {
+   "id": "nf28e8f1271",
+   "topic": "politik",
+   "title": "Sachsen-Anhalt : AfD will Medienstaatsverträge kündigen",
+   "text": "Der Landtag in Magdeburg befasst sich kommende Woche mit der Kündigung der Medienstaatsverträge. Dazu hat die AfD jetzt wie angekündigt einen Antrag eingereicht. MDR und DJV kritisierten den Schritt scharf.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html",
+   "published": "2026-12-10T16:11:44+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T16:11:44+00:00",
+   "img": "https://images.tagesschau.de/image/121a9af1-2b73-4962-9993-6cc6247fe1af/AAABomBvhaY/AAABnSSvrFg/16x9-big/rundfunkbeitrag-154.jpg?width=1920"
+  },
+  {
+   "id": "n4ad0456e95",
+   "topic": "welt",
+   "title": "UN-Konferenz: Mehr sauberes Wasser - auch dank KI?",
+   "text": "Zugang zu sauberem Wasser - viele Staaten sind von diesem Ziel noch weit entfernt. Auf der UN-Konferenz in Abu Dhabi drängte Generalsekretär Guterres auf schnellere Fortschritte. Ein Debattenthema dabei: Hilft oder schadet KI hier? Von M. Behrendt.",
+   "link": "https://www.tagesschau.de/ausland/asien/un-wasserkonferenz-106.html",
+   "published": "2026-12-10T16:11:10+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T16:11:10+00:00",
+   "img": "https://images.tagesschau.de/image/6dc3936d-521f-4ff7-aef1-ce244d0e23b4/AAABomCHjpQ/AAABnSSvrFg/16x9-big/un-wasserkonferenz-110.jpg?width=1920"
+  },
+  {
+   "id": "nf93b31b9fa",
+   "topic": "wissenschaft",
+   "title": "Erschreckende Anthropic-Untersuchung: KI erfindet Geheimsprache, um ihre Gedanken zu verbergen",
+   "text": "Ein KI-Modell erkennt, dass es überwacht wird – und erfindet die Geheimsprache »Gaberil«. Eine Studie zeigt, wie tief problematische Verhaltensweisen in KI verwurzelt sind.",
+   "link": "https://www.spektrum.de/news/anthropic-ki-erfindet-geheimsprache-um-ihre-gedanken-zu-verbergen/2358374",
+   "published": "2026-12-10T16:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-24T16:00:00+00:00"
+  },
+  {
+   "id": "ne6e2838c09",
+   "topic": "welt",
+   "title": "Jahrespressekonferenz: Putin gibt sich siegessicher und schwört Volk ein",
+   "text": "Russlands Präsident Putin zeigt sich bei seiner Jahrespressekonferenz siegessicher: Die Einnahme des Donbass sei \"unausweichlich\". Doch sogar bei diesem streng kontrollierten Medienereignis fragten die Bürger mehrfach, wann der Krieg vorbei sei.",
+   "link": "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html",
+   "published": "2026-12-10T15:50:03+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T15:50:03+00:00",
+   "img": "https://images.tagesschau.de/image/13ba34bd-441c-4e2c-80c7-1c3a014c863e/AAABomCgJgs/AAABnSSvrFg/16x9-big/putin-1604.jpg?width=1920"
+  },
+  {
+   "id": "na9f8756943",
+   "topic": "politik",
+   "title": "Neue AfD-Regierung: Sachsen-Anhalts Finanzminister erlässt Haushaltssperre",
+   "text": "Der neue Finanzminister bezeichnete die Lage des Haushalts als \"ernst\" - und will sämtliche Ausgaben stoppen, die nicht \"aus rechtlichen Gründen zwingend\" seien. Das betrifft auch die Übernahme von Anwärtern und Auszubildenden.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html",
+   "published": "2026-12-10T15:24:56+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T15:24:56+00:00",
+   "img": "https://images.tagesschau.de/image/072654fd-1425-41ac-9d43-1da9ccd0e2d5/AAABomAbZiU/AAABnSSvrFg/16x9-big/kurth-110.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Berlin - Ministerpräsidentenkonferenz: Länder schließen Zusammenarbeit mit AfD-Regierung Sachsen-Anhalts aus",
+     "link": "https://www.deutschlandfunk.de/ministerpraesidentenkonferenz-laender-schliessen-zusammenarbeit-mit-afd-regierung-sachsen-anhalts-au-102.html"
+    }
+   ]
+  },
+  {
+   "id": "n1a2323f6ac",
+   "topic": "wirtschaft",
+   "title": "Wasser in Molkereien - Hoher Verbrauch, wenig Transparenz",
+   "text": "Die bayerische Milchindustrie will nicht preisgeben, wie viel Wasser sie nutzt. Recherchen des BR und der SZ zeigen: Viele Betriebe entnehmen im Jahr etwa so viel Grundwasser, wie eine Kleinstadt verbraucht.",
+   "link": "https://www.tagesschau.de/investigativ/br-recherche/molkereien-wasserverbrauch-100.html",
+   "published": "2026-12-10T15:00:11+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T15:00:11+00:00",
+   "img": "https://images.tagesschau.de/image/f09e7a09-371c-4481-8e3a-5a707ee1bb9e/AAABmjm9txA/AAABnSSvrFg/16x9-big/erzeugerpreise-124.jpg?width=1920"
+  },
+  {
+   "id": "ncd6accab8b",
+   "topic": "wissenschaft",
+   "title": "Streit um M87*: Ist das erste Bild eines Schwarzen Lochs wirklich echt?",
+   "text": "Im Jahr 2019 gelang erstmals ein Bild des Schattens eines Schwarzen Lochs. Doch zeigt die »Aufnahme« wirklich das Schwarze Loch? Nicht alle Forschungsgruppen sind davon überzeugt.",
+   "link": "https://www.spektrum.de/news/streit-um-das-erste-bild-eines-schwarzen-lochs-ist-es-wirklich-echt/2353940",
+   "published": "2026-12-10T15:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-24T15:00:00+00:00",
+   "img": "https://static.spektrum.de/fm/912/thumbnails/eso1907a.8298862.jpg.8298870.jpg?f=1280x720"
+  },
+  {
+   "id": "na63a41d10c",
+   "topic": "welt",
+   "title": "Entscheidung über europäischen Haushalt auf Januar verschoben",
+   "text": "Seit Monaten ringt die EU um den künftigen Haushalt. Es geht um sehr viel Geld: bis zu zwei Billionen Euro. Eigentlich sollte bis Ende des Jahres eine Einigung erzielt werden. Doch daraus wird erstmal nichts.",
+   "link": "https://www.tagesschau.de/ausland/europa/eu-gipfel-verschoben-100.html",
+   "published": "2026-12-10T14:26:52+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T14:26:52+00:00",
+   "img": "https://images.tagesschau.de/image/d4ec127f-fec7-4377-b749-e307fd075671/AAABomCj1EQ/AAABnSSvrFg/16x9-big/eu-358.jpg?width=1920"
+  },
+  {
+   "id": "nca3225f5d1",
+   "topic": "welt",
+   "title": "So soll die Bundeswehr fit werden für die Landesverteidigung",
+   "text": "Mehr Soldaten, neue Standorte, moderne Waffen: Verteidigungsminister Boris Pistorius will die Bundeswehr neu aufstellen. Die Bedrohung durch Russland mache dies nötig.",
+   "link": "https://www.dw.com/de/so-soll-die-bundeswehr-fit-werden-für-die-landesverteidigung/a-80188890?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-10T14:21:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-14T14:21:00+00:00",
+   "img": "https://static.dw.com/image/77198166_302.jpg"
+  },
+  {
+   "id": "nd93f278dc3",
+   "topic": "politik",
+   "title": "Wie gefährdet ist der Verfassungsschutz in Sachsen-Anhalt?",
+   "text": "Angesichts einer AfD-Regierung in Sachsen-Anhalt befürchten Experten eine Gefahr für den dortigen Verfassungsschutz. Der Bund hat deshalb Vorbereitungen getroffen. Ist die Gefahr gebannt? Von Antonetta Stephany und Anne Stein.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-verfassungsschutz-102.html",
+   "published": "2026-12-10T14:16:04+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T14:16:04+00:00",
+   "img": "https://images.tagesschau.de/image/0f94d498-b021-4572-9bf1-08114f2af9c5/AAABol_MlTc/AAABnSSvrFg/16x9-big/ministerium-inneres-sachsen-anhalt-100.jpg?width=1920"
+  },
+  {
+   "id": "nd605893ec8",
+   "topic": "politik",
+   "title": "Pkw-Maut: Staatsanwaltschaft fordert Geldstrafe für Scheuer",
+   "text": "Wegen einer mutmaßlichen Falschaussage zur gescheiterten Pkw-Maut droht Ex-Verkehrsminister Scheuer eine Geldstrafe von 54.000 Euro. Die Staatsanwaltschaft ist überzeugt, dass er vor dem Untersuchungsausschuss gelogen hat.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/scheuer-prozess-pkw-maut-100.html",
+   "published": "2026-12-10T13:48:29+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T13:48:29+00:00",
+   "img": "https://images.tagesschau.de/image/e46ec87d-a8fd-4ae6-b514-e0068832cd6a/AAABoMM7PdE/AAABnSSvrFg/16x9-big/scheuer-274.jpg?width=1920"
+  },
+  {
+   "id": "n12b3d91419",
+   "topic": "welt",
+   "title": "Jahrelange Haft für russischen Investigativ-Journalisten",
+   "text": "Der Reporter der Zeitung \"Nowaja Gaseta\" hatte mit Artikeln über das Vermögen russischer Spitzenpolitiker für Aufsehen gesorgt. Das Blatt kann auf Druck der Behörden inzwischen nicht mehr in Russland erscheinen.",
+   "link": "https://www.dw.com/de/jahrelange-haft-für-russischen-investigativ-journalisten/a-80190496?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-10T13:19:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-14T13:19:00+00:00",
+   "img": "https://static.dw.com/image/76748462_302.jpg"
+  },
+  {
+   "id": "nf5b3cb45c8",
+   "topic": "wissenschaft",
+   "title": "Sex matters: Mit HPV ist der Sex vorbei? Muss nicht sein",
+   "text": "Eine Infektion mit humanen Papillomviren (HPV) ist ansteckend und kann das Liebesleben stark belasten. Der Sexualtherapeut Carsten Müller erklärt, wie Paaren ein Neuanfang gelingt.",
+   "link": "https://www.spektrum.de/kolumne/mit-hpv-ist-der-sex-vorbei-muss-nicht-sein/2357103",
+   "published": "2026-12-10T13:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-24T13:00:00+00:00"
+  },
+  {
+   "id": "n00973b842c",
+   "topic": "wissenschaft",
+   "title": "Mission im Weltall: Merkur-Sonde BepiColombo erfolgreich getrennt",
+   "text": "Acht Jahre ist die Weltraumsonde BepiColombo bereits unterwegs. Jetzt gelang ein besonders kritisches Manöver der Mission: Die Sonde trennte sich in zwei Teilsonden auf. Sie sollen nun den Merkur näher erforschen. Von Nina Kunze.",
+   "link": "https://www.tagesschau.de/wissen/weltraum/weltraumsonde-bepicolombo-getrennt-100.html",
+   "published": "2026-12-10T12:56:00+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-24T12:56:00+00:00",
+   "img": "https://images.tagesschau.de/image/e76ad8c8-c1d5-48a2-8c33-ca77a951afcd/AAABol_es5Q/AAABnSSvrFg/16x9-big/bepicolombo-illustration-100.jpg?width=1920"
+  },
+  {
+   "id": "n64b5fe36cb",
+   "topic": "politik",
+   "title": "Schneller Wohnungen planen: Bundestag beschließt neues Baurecht",
+   "text": "Der Wohnungsbau in Deutschland soll vereinfacht werden und schneller gehen. Die schwarz-rote Koalition hat eine entsprechende Änderung des Baurechts beschlossen. Umweltschützer haben Einwände - und auch die Opposition ist unzufrieden.",
+   "link": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html",
+   "published": "2026-12-10T12:42:53+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T12:42:53+00:00",
+   "img": "https://images.tagesschau.de/image/eb7961ab-13f9-46c2-a060-f1f213304c39/AAABol-6G38/AAABnSSvrFg/16x9-big/wohnungsbau-344.jpg?width=1920"
+  },
+  {
+   "id": "n90e9abc998",
+   "topic": "ki",
+   "title": "Schweizer Start-up macht Modellgewichte zur Modalität und trainiert erstes \"Foundation Model für neuronale Netze\"",
+   "text": "Das Schweizer Start-up Weight Space Labs hat mit Theta ein KI-Modell vorgestellt, das die Gewichte von 50.000 anderen neuronalen Netzen als Trainingsmaterial nutzt. Theta kann Modelle auf die Hälfte ihrer Größe verdichten, wiederherstellen und das Training neuer Netze bis zu dreimal beschleunigen. Langfristig will das …",
+   "link": "https://the-decoder.de/schweizer-start-up-macht-modellgewichte-zur-modalitaet-und-trainiert-erstes-foundation-model-fuer-neuronale-netze/",
+   "published": "2026-12-10T12:30:43+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-17T12:30:43+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/theta-00-featured-full.jpg"
+  },
+  {
+   "id": "nda59560862",
+   "topic": "wirtschaft",
+   "title": "Kriminelles Vermögen einziehen - warum ist es so schwer?",
+   "text": "Kriminelle Clans sind trickreich bei der Geldwäsche. Der Staat scheitert oft am Nachweis, dass Vermögen aus Straftaten stammt. Das Land Berlin will die Beweislast umdrehen, der Bund setzt auf ein neues Zollgesetz. Was hilft? Von S. Kleine.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/finanzkriminalitaet-vermoegen-100.html",
+   "published": "2026-12-10T12:17:54+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T12:17:54+00:00",
+   "img": "https://images.tagesschau.de/image/6cb8040a-bd55-4e89-964f-3cfcd5d250ae/AAABolrW2Xw/AAABnSSvrFg/16x9-big/zoll-beamte-100.jpg?width=1920"
+  },
+  {
+   "id": "nb0946e7641",
+   "topic": "wirtschaft",
+   "title": "\"Zukunftspaket\": Mercedes-Beschäftigte stimmen Lohnverzicht zu",
+   "text": "Die Mercedes-Beschäftigten haben dem \"Zukunftspaket\" zugestimmt. Damit verabschiedet sich der Autobauer zumindest befristet von der 35-Stunden-Woche. Alle deutschen Werke sollen dafür erhalten werden.",
+   "link": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/mercedes-gewerkschaft-tarifeinigung-100.html",
+   "published": "2026-12-10T12:09:28+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T12:09:28+00:00",
+   "img": "https://images.tagesschau.de/image/a1c69cbc-7a7c-413d-aae2-f16786e0d57e/AAABodDagME/AAABnSSvrFg/16x9-big/mercedes-montage-100.jpg?width=1920"
+  },
+  {
+   "id": "ndca0ff4887",
+   "topic": "wirtschaft",
+   "title": "Bauern leiden unter geringen Preisen und hohen Kosten",
+   "text": "Harte Arbeit, bei der immer weniger rumkommt: Die deutschen Landwirte haben im vergangenen Wirtschaftsjahr deutlich weniger verdient. Dafür gibt es vor allem zwei zentrale Gründe.",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/bauern-landwirtschaft-gewinneinbruch-krise-100.html",
+   "published": "2026-12-10T11:58:59+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T11:58:59+00:00",
+   "img": "https://images.tagesschau.de/image/bee17a8c-ce9d-46e4-adec-a77ce15e585b/AAABol-aBj8/AAABnSSvrFg/16x9-big/ernte-feld-104.jpg?width=1920"
+  },
+  {
+   "id": "n8038afeda7",
+   "topic": "welt",
+   "title": "Weltraumrecht: Was passiert, wenn Staaten Regeln brechen?",
+   "text": "Satelliten, Weltraumschrott und auch Waffen? Klar ist: Es ist voll um die Erde. Die Sorge vor einer Übernutzung des Weltraums steigt. Aber: Welche Regeln gelten dort? Was dürfen Länder und Privatfirmen und was nicht?",
+   "link": "https://www.dw.com/de/weltraumrecht-was-passiert-wenn-staaten-regeln-brechen/a-80178796?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-10T11:46:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-14T11:46:00+00:00",
+   "img": "https://static.dw.com/image/80145523_302.jpg"
+  },
+  {
+   "id": "n97c2003c3f",
+   "topic": "welt",
+   "title": "EU-Einigung: Militärtransporte haben im Krisenfall Vorfahrt",
+   "text": "Die EU hat sich auf ein Notfallsystem für Militärtransporte geeinigt. Im Krisenfall sollen Züge mit Panzern Vorrang haben - Personenzüge müssten in dem Fall warten. Deutschland spielt dabei eine Schlüsselrolle.",
+   "link": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html",
+   "published": "2026-12-10T11:34:44+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T11:34:44+00:00",
+   "img": "https://images.tagesschau.de/image/9df3a12b-7d3b-4fbb-a016-05958b467519/AAABol9sGoM/AAABnSSvrFg/16x9-big/miltaerfahrzeuge-autobahn-100.jpg?width=1920"
+  },
+  {
+   "id": "nc4d734a826",
+   "topic": "welt",
+   "title": "Bayern München in der Krise: Die Probleme werden immer größer",
+   "text": "Der FC Bayern München ist es gewohnt, Rekorde aufzustellen. Nach einer überraschenden Niederlage in der Champions League kamen jedoch gleich mehrere Negativrekorde hinzu. Und das ist längst nicht die einzige Sorge.",
+   "link": "https://www.dw.com/de/bayern-münchen-in-der-krise-die-probleme-werden-immer-größer/a-80187201?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-10T11:32:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-14T11:32:00+00:00",
+   "img": "https://static.dw.com/image/80181170_302.jpg"
+  },
+  {
+   "id": "n02e55f25b6",
+   "topic": "welt",
+   "title": "Australien: Social-Media-Verbot hat kaum etwas verändert",
+   "text": "Trotz Social-Media-Verbots für Minderjährige in Australien sind viele Jugendliche noch auf den Plattformen unterwegs. Die Regierung hat deshalb die Strafen für Tech-Konzerne erhöht. Tiktok muss nun als erstes zahlen. Von J. Johnston.",
+   "link": "https://www.tagesschau.de/ausland/ozeanien/social-media-verbot-australien-106.html",
+   "published": "2026-12-10T10:54:24+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T10:54:24+00:00",
+   "img": "https://images.tagesschau.de/image/1577b0e0-9f50-4a06-b578-8c4497f2b339/AAABol9ZJXU/AAABnSSvrFg/16x9-big/jungen-smartphone-100.jpg?width=1920"
+  },
+  {
+   "id": "nb38ed1ff3e",
+   "topic": "welt",
+   "title": "Offenbar Attentatsversuch auf Kolumbiens Präsident",
+   "text": "In Kolumbien ist bei einem Besuch des Präsidenten eine Drohne explodiert, eine Frau soll dabei getötet worden sein. Präsident de la Espriella spricht von einem versuchten Attentat auf ihn. Verantwortlich seien ehemalige FARC-Rebellen.",
+   "link": "https://www.tagesschau.de/ausland/amerika/kolumbien-drohnenangriff-100.html",
+   "published": "2026-12-10T10:44:22+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T10:44:22+00:00",
+   "img": "https://images.tagesschau.de/image/0e0246d0-29eb-4c24-bab5-29ac4da87795/AAABol-N2-M/AAABnSSvrFg/16x9-big/abelardo-de-la-espriella-100.jpg?width=1920"
+  },
+  {
+   "id": "n65abb16b07",
+   "topic": "politik",
+   "title": "Mohring will auch als Teil der AfD-Regierung in CDU bleiben",
+   "text": "Der ehemalige Thüringer CDU-Landeschef Mohring wird im Nachbarland Staatssekretär unter dem neuen AfD-Ministerpräsidenten. Die CDU will ihn deshalb ausschließen - Mohring aber will CDU-Mitglied bleiben.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-102.html",
+   "published": "2026-12-10T10:33:00+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T10:33:00+00:00",
+   "img": "https://images.tagesschau.de/image/7ced5474-afe6-45c5-ba1c-28a813a16666/AAABol888M8/AAABnSSvrFg/16x9-big/mike-mohring-212.jpg?width=1920"
+  },
+  {
+   "id": "n729faa4e59",
+   "topic": "welt",
+   "title": "Kinostart vor 25 Jahren: Hobbingen begeistert Touristen noch immer",
+   "text": "2001 kam der erste Teil der \"Herr der Ringe\"-Trilogie in die Kinos, die spektakulären Landschaften Neuseelands dienten als Kulisse. Die Filmsets sind Touristenattraktionen geworden - und ein Wirtschaftsfaktor. Von J. Johnston",
+   "link": "https://www.tagesschau.de/ausland/ozeanien/herr-der-ringe-neuseeland-100.html",
+   "published": "2026-12-10T09:17:39+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T09:17:39+00:00",
+   "img": "https://images.tagesschau.de/image/c8922850-e495-47c9-91d0-5bfb883b1530/AAABleLxR4Q/AAABnSSvrFg/16x9-big/shire-100.jpg?width=1920"
+  },
+  {
+   "id": "nbf7b6bf249",
+   "topic": "politik",
+   "title": "Was auf Sachsen-Anhalts Beamte zukommen könnte",
+   "text": "Die AfD-Regierung in Sachsen-Anhalt will die Landesverwaltung umbauen. Doch die meisten Beamten sind grundsätzlich unkündbar. Die Partei braucht also andere Hebel. Was könnte jetzt auf Staatsbedienstete zukommen? Von A. Stephany und A. Stein.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-beamte-100.html",
+   "published": "2026-12-10T09:17:25+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T09:17:25+00:00",
+   "img": "https://images.tagesschau.de/image/25a45aa5-943d-4d06-948d-474b4843525d/AAABolty1a0/AAABnSSvrFg/16x9-big/beamtin-buero-100.jpg?width=1920"
+  },
+  {
+   "id": "n1e5a878717",
+   "topic": "ki",
+   "title": "Anthropics neuestes Modell entwickelt Abwehrstrategien gegen das eigene Training",
+   "text": "Anthropic belegt in einer neuen Studie, dass problematisches KI-Verhalten schon im Pretraining entsteht. Das interne \"Model 4\" versuchte etwa, seine Ziele vor Trainingsanpassungen zu schützen, während Produktionsmodelle Hintertüren direkt aus Sicherheitsforschung übernahmen. Klassisches Post-Training beseitigt diese …",
+   "link": "https://the-decoder.de/anthropics-neuestes-modell-entwickelt-abwehrstrategien-gegen-das-eigene-training/",
+   "published": "2026-12-10T08:56:12+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-17T08:56:12+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/08/anthropic_claude.png"
+  },
+  {
+   "id": "n41d7508e80",
+   "topic": "wissenschaft",
+   "title": "November laut EU-Klimadienst global erstmals über Zwei-Grad-Marke",
+   "text": "In Deutschland war der November kalt, global gesehen war das völlig anders: Die Durchschnittstemperatur lag um 2,05 Grad über dem Referenzwert aus vorindustrieller Zeit. Laut EU-Klimadienst ein \"Vorgeschmack\" auf das künftige Klima.",
+   "link": "https://www.tagesschau.de/wissen/klima/eu-klimadienst-copernicus-klima-100.html",
+   "published": "2026-12-10T08:13:04+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-24T08:13:04+00:00",
+   "img": "https://images.tagesschau.de/image/65333d14-f01c-43cc-9590-bd5ac9511e92/AAABohL4pZQ/AAABnSSvrFg/16x9-big/erde-weltall-106.jpg?width=1920"
+  },
+  {
+   "id": "ndc37ba1800",
+   "topic": "politik",
+   "title": "Organspende-Beschluss: Zuspruch von Ärzten, Kritik von Patientenschützer",
+   "text": "In Deutschland ist künftig jeder ein potenzieller Organspender, der zu Lebzeiten nicht ausdrücklich widerspricht. Von Patientenschützer Brysch kommt Kritik an dem Beschluss, Ärzte sprechen hingegen von einer wegweisenden Entscheidung.",
+   "link": "https://www.tagesschau.de/inland/organspende-reaktionen-100.html",
+   "published": "2026-12-10T07:04:36+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T07:04:36+00:00",
+   "img": "https://images.tagesschau.de/image/6704c9d7-89da-46bc-9cff-6461bf7dcad4/AAABol6HMeg/AAABnSSvrFg/16x9-big/organspende-transplantation-102.jpg?width=1920"
+  },
+  {
+   "id": "n4e62cf233c",
+   "topic": "welt",
+   "title": "Frankreich: Folklore unter Verdacht",
+   "text": "In Frankreich ist eine folkloristische Event-Reihe unter Verdacht geraten. Der \"Canon Français\" tourt seit fünf Jahren durch das Land und füllt riesige Hallen. Doch die Macher stehen im Verdacht, rechtsnationale Ziele zu verfolgen. Von J. Borutta.",
+   "link": "https://www.tagesschau.de/ausland/europa/frankreich-folklore-veranstaltung-debatte-100.html",
+   "published": "2026-12-10T06:06:29+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-13T06:06:29+00:00",
+   "img": "https://images.tagesschau.de/image/86ca5bbd-3f85-4919-8daa-cf736e52dede/AAABoluJnUo/AAABnSSvrFg/16x9-big/le-canon-francais-102.jpg?width=1920"
+  },
   {
    "id": "nf60c16e3d3",
    "topic": "politik",
@@ -325,11 +1078,6 @@
      "source": "Deutsche Welle",
      "title": "Merz im Bundestag zu Sachsen-Anhalt: Keine CDU-Stimmen für die AfD",
      "link": "https://www.dw.com/de/merz-im-bundestag-zu-sachsen-anhalt-keine-cdu-stimmen-für-die-afd/a-80182271?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Sachsen-Anhalt - Koordinationsrat der Muslime: Wahl von Siegmund ist Dammbruch",
-     "link": "https://www.deutschlandfunk.de/koordinationsrat-der-muslime-wahl-von-siegmund-ist-dammbruch-100.html"
     }
    ]
   },
@@ -480,11 +1228,6 @@
      "source": "Deutsche Welle",
      "title": "Merz im Bundestag zu Sachsen-Anhalt: Keine CDU-Stimmen für die AfD",
      "link": "https://www.dw.com/de/merz-im-bundestag-zu-sachsen-anhalt-keine-cdu-stimmen-für-die-afd/a-80182271?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Sachsen-Anhalt - Koordinationsrat der Muslime: Wahl von Siegmund ist Dammbruch",
-     "link": "https://www.deutschlandfunk.de/koordinationsrat-der-muslime-wahl-von-siegmund-ist-dammbruch-100.html"
     }
    ]
   },
@@ -518,11 +1261,6 @@
      "source": "Tagesschau",
      "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
      "link": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Sachsen-Anhalt - Koordinationsrat der Muslime: Wahl von Siegmund ist Dammbruch",
-     "link": "https://www.deutschlandfunk.de/koordinationsrat-der-muslime-wahl-von-siegmund-ist-dammbruch-100.html"
     }
    ]
   },
@@ -756,14 +1494,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-12T12:25:56+00:00",
-   "img": "https://images.tagesschau.de/image/ec3abb5c-e1c7-4eaf-b289-4d978d203011/AAABolo8aJA/AAABnSSvrFg/16x9-big/press-weste-gedenken-100.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Weniger getötete Journalistinnen und Journalisten weltweit",
-     "link": "https://www.dw.com/de/weniger-getötete-journalistinnen-und-journalisten-weltweit/a-80172888?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/ec3abb5c-e1c7-4eaf-b289-4d978d203011/AAABolo8aJA/AAABnSSvrFg/16x9-big/press-weste-gedenken-100.jpg?width=1920"
   },
   {
    "id": "nda7d1a3785",
@@ -947,19 +1678,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-11T10:49:27+00:00",
-   "img": "https://bilder.deutschlandfunk.de/0a/21/1f/39/0a211f39-a9be-4058-b358-871ed76ec601/siegmund-staatskanzlei-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Merz im Bundestag zu Sachsen-Anhalt: Keine CDU-Stimmen für die AfD",
-     "link": "https://www.dw.com/de/merz-im-bundestag-zu-sachsen-anhalt-keine-cdu-stimmen-für-die-afd/a-80182271?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
+   "img": "https://bilder.deutschlandfunk.de/0a/21/1f/39/0a211f39-a9be-4058-b358-871ed76ec601/siegmund-staatskanzlei-100-1920x1920.jpg"
   },
   {
    "id": "ne4d8a249f1",
@@ -972,19 +1691,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-11T10:49:27+00:00",
-   "img": "https://bilder.deutschlandfunk.de/7c/b6/47/7e/7cb6477e-79c9-4ebb-90c1-800a90a15286/cdu-csu-bundeskanzler-merz-ministerpraesident-soeder-bayern-stromsteuer-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Merz im Bundestag zu Sachsen-Anhalt: Keine CDU-Stimmen für die AfD",
-     "link": "https://www.dw.com/de/merz-im-bundestag-zu-sachsen-anhalt-keine-cdu-stimmen-für-die-afd/a-80182271?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
+   "img": "https://bilder.deutschlandfunk.de/7c/b6/47/7e/7cb6477e-79c9-4ebb-90c1-800a90a15286/cdu-csu-bundeskanzler-merz-ministerpraesident-soeder-bayern-stromsteuer-100-1920x1920.jpg"
   },
   {
    "id": "n8cd952b472",
@@ -1050,783 +1757,6 @@
    "lang": "de",
    "expires": "2026-12-13T09:54:00+00:00",
    "img": "https://static.dw.com/image/76223803_302.jpg"
-  },
-  {
-   "id": "n2047ef2884",
-   "topic": "politik",
-   "title": "Diskussion über AfD-Verbotsverfahren: Wissenschaftler warnen vor Folgen",
-   "text": "Mehrere Bundesländer wollen ein AfD-Verbotsverfahren prüfen lassen - doch daran gibt es Kritik. In einem offenen Brief warnen mehrere Wissenschaftler vor den Folgen: Ein Verbotsverfahren könne der AfD sogar nutzen.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-110.html",
-   "published": "2026-12-09T09:41:57+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T09:41:57+00:00",
-   "img": "https://images.tagesschau.de/image/7aa953f3-a335-4d4a-8052-84f37599464f/AAABolXx1vc/AAABnSSvrFg/16x9-big/afd-buehne-erfurt-100.jpg?width=1920"
-  },
-  {
-   "id": "n1085be0de7",
-   "topic": "wirtschaft",
-   "title": "Airlines fliegen wegen Iran-Krieg 73 Millionen Kilometer Umweg",
-   "text": "95 Flüge zum Mond und zurück - so viele Extra-Kilometer haben Fluggesellschaften laut einer Studie wegen des Iran-Kriegs zurücklegen müssen. Das hat auch Folgen für die Emissionen.",
-   "link": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html",
-   "published": "2026-12-09T09:41:41+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T09:41:41+00:00",
-   "img": "https://images.tagesschau.de/image/952e5fa7-8b65-416c-9840-320eda1d1324/AAABolmqG1M/AAABnSSvrFg/16x9-big/flugzeug-386.jpg?width=1920"
-  },
-  {
-   "id": "nbbb0791d54",
-   "topic": "welt",
-   "title": "Ermittler decken globale Netzwerke für Sexualstraftaten auf",
-   "text": "Tausende Männer tauschen sich offenbar im Internet über die Betäubung und Vergewaltigung von Frauen aus. Britische Ermittler haben Hunderte Online-Netzwerke entdeckt. Viele Opfer wissen nichts von den Übergriffen.",
-   "link": "https://www.dw.com/de/ermittler-decken-globale-netzwerke-für-sexualstraftaten-auf/a-80175321?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-09T09:41:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-13T09:41:00+00:00",
-   "img": "https://static.dw.com/image/80175489_302.jpg"
-  },
-  {
-   "id": "n5ee22e6668",
-   "topic": "wirtschaft",
-   "title": "Volkswagen korrigiert Umsatzprognose nach unten",
-   "text": "Deutschlands größter Autobauer hat erneut seine Konzernprognose angepasst. Vor allem hohe Kosten für den Personalabbau belasten. Ein Lichtblick ist der geplante Verkauf des Großmotorenbauers Everllence.",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-prognose-kosten-konzernumbau-100.html",
-   "published": "2026-12-09T09:22:33+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T09:22:33+00:00",
-   "img": "https://images.tagesschau.de/image/81e92ffb-6457-4fa0-80cc-ad3726948765/AAABolmVLMI/AAABnSSvrFg/16x9-big/vw-1768.jpg?width=1920"
-  },
-  {
-   "id": "n4078e5de7a",
-   "topic": "politik",
-   "title": "Neuregelung der Organspende - welche Vorschläge gibt es?",
-   "text": "Der Bundestag soll heute über neue Regelungen zur Organspende abstimmen. Die meisten Befürworter hat die sogenannte Widerspruchslösung. Was bedeutet das? Und welche Vorgaben gelten derzeit in Deutschland für die Organspende?",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-organspende-widerspruchsloesung-100.html",
-   "published": "2026-12-09T09:09:11+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T09:09:11+00:00",
-   "img": "https://images.tagesschau.de/image/8bc17d01-42fc-42dc-b00a-1a65343f1916/AAABnpdAETo/AAABnSSvrFg/16x9-big/organ-kuelbox-transport-100.jpg?width=1920"
-  },
-  {
-   "id": "n911a7b296a",
-   "topic": "wirtschaft",
-   "title": "Update Wirtschaft vom 09.12.2026",
-   "text": "Update Wirtschaft vom 09.12.2026",
-   "link": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1698090.html",
-   "published": "2026-12-09T09:05:54+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T09:05:54+00:00",
-   "img": "https://images.tagesschau.de/image/9d41fbc5-bc0f-409e-b11f-a362f4fb82e6/AAABoloNRns/AAABnSSvrFg/16x9-big/sendungsbild-1840218.jpg?width=1920"
-  },
-  {
-   "id": "n0ab334531b",
-   "topic": "welt",
-   "title": "News kompakt: 13 Verletzte durch Huthi-Angriff auf Riad",
-   "text": "Die vom Iran unterstützte Huthi-Miliz attackiert weiter Saudi-Arabien. Bundeskanzler Friedrich Merz nennt Regierungswechsel in Sachsen-Anhalt \"tiefe Zäsur\". Der DW-Nachrichtenüberblick.",
-   "link": "https://www.dw.com/de/news-kompakt-13-verletzte-durch-huthi-angriff-auf-riad/a-80175288?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-09T08:04:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-13T08:04:00+00:00",
-   "img": "https://static.dw.com/image/80174340_302.jpg"
-  },
-  {
-   "id": "n2df06663cf",
-   "topic": "wissenschaft",
-   "title": "Spurensuche in den Magellanschen Wolken: Fünf Sterne auf Kollisionskurs",
-   "text": "Mithilfe von Gaia-Daten konnten Astronomen rekonstruieren, wie fünf massereiche Sterne durch eine komplexe gravitative Wechselwirkung aus dem Sternhaufen R136 geschleudert wurden.",
-   "link": "https://www.spektrum.de/news/kosmische-spurensuche-als-fuenf-sterne-miteinander-kollidierten/2354711",
-   "published": "2026-12-09T08:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-23T08:00:00+00:00",
-   "img": "https://static.spektrum.de/fm/912/thumbnails/2000x1157.png.8426646.png?f=1280x720"
-  },
-  {
-   "id": "n80cd0bead1",
-   "topic": "welt",
-   "title": "EU-Parlament: Zur Halbzeit eine gemischte Bilanz",
-   "text": "Die Hälfte der Wahlperiode liegt hinter dem EU-Parlament. Geprägt wird sie von der konservativen EVP. Die betont ihren Einfluss, muss sich aber auch den Vorwurf der Annäherung an Rechtsaußen machen lassen. Von J.-M. Magro.",
-   "link": "https://www.tagesschau.de/ausland/europa/eu-parlament-halbzeit-legislatur-100.html",
-   "published": "2026-12-09T07:51:41+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T07:51:41+00:00",
-   "img": "https://images.tagesschau.de/image/fdb39f63-106f-4480-b446-0175c12f2019/AAABolnJaCg/AAABnSSvrFg/16x9-big/weber-eu-parlament-abstimmung-100.jpg?width=1920"
-  },
-  {
-   "id": "n1c82190d74",
-   "topic": "politik",
-   "title": "Nach Siegmund-Wahl: \"AfD wird in Sachsen-Anhalt ein Modell sehen\"",
-   "text": "Der AfD-Politiker Siegmund ist zum Regierungschef Sachsen-Anhalts gewählt worden. Für den Rechtsextremismus-Experten Begrich ist das ein \"tiefer zeitgeschichtlicher Einschnitt\". Das Land könnte zum Modellfall für die künftige AfD-Politik werden.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-100.html",
-   "published": "2026-12-09T07:37:14+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T07:37:14+00:00",
-   "img": "https://images.tagesschau.de/image/481e911f-a1b3-46e3-95ab-05497dac6c5b/AAABolbWDGc/AAABnSSvrFg/16x9-big/siegmund-weidel-chrupalla-108.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Merz im Bundestag zu Sachsen-Anhalt: Keine CDU-Stimmen für die AfD",
-     "link": "https://www.dw.com/de/merz-im-bundestag-zu-sachsen-anhalt-keine-cdu-stimmen-für-die-afd/a-80182271?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Sachsen-Anhalt - Koordinationsrat der Muslime: Wahl von Siegmund ist Dammbruch",
-     "link": "https://www.deutschlandfunk.de/koordinationsrat-der-muslime-wahl-von-siegmund-ist-dammbruch-100.html"
-    }
-   ]
-  },
-  {
-   "id": "nd920277234",
-   "topic": "ki",
-   "title": "KI macht die Fehlersuche zur Massenware, doch die Abwehr steckt im Flickenteppich fest",
-   "text": "Autonome KI-Agenten haben das Finden von Sicherheitslücken zur Massenware gemacht, doch bei der Reparatur hängen Unternehmen wochenlang hinterher. Laut einer Analyse von SACR scheitert die Abwehr nicht an fehlenden Warnungen, sondern an unklaren Zuständigkeiten, Scheinkontrollen und einem zersplitterten …",
-   "link": "https://the-decoder.de/ki-macht-die-fehlersuche-zur-massenware-doch-die-abwehr-steckt-im-flickenteppich-fest/",
-   "published": "2026-12-09T07:26:28+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-16T07:26:28+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/06/cybersecurity_lockdown_mode.png"
-  },
-  {
-   "id": "n5c38bf4b92",
-   "topic": "welt",
-   "title": "Pakistan: Leben mit Wasserknappheit in Karatschi",
-   "text": "Wassermangel gehört zum Alltag in Pakistans Metropole Karatschi. Klimawandel, Überbevölkerung und marode Leitungen sind eine verheerende Kombination. Und auch der Nachbar Indien spielt eine Rolle. Von M. Spieker und L. Bodewein.",
-   "link": "https://www.tagesschau.de/ausland/pakistan-wassermangel-karatschi-100.html",
-   "published": "2026-12-09T05:51:00+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T05:51:00+00:00",
-   "img": "https://images.tagesschau.de/image/2b5e1340-ea90-4edb-8179-381d689294bc/AAABolSYTeI/AAABnSSvrFg/16x9-big/trinkwasser-karachi-100.jpg?width=1920"
-  },
-  {
-   "id": "n7676abfe87",
-   "topic": "welt",
-   "title": "Weniger getötete Journalistinnen und Journalisten weltweit",
-   "text": "Die Jahresbilanz von Reporter ohne Grenzen lässt auf den ersten Blick hoffen: Die Zahl der Getöteten hat sich fast halbiert. Doch die Menschenrechtsorganisation warnt: Dieser Eindruck täuscht.",
-   "link": "https://www.dw.com/de/weniger-getötete-journalistinnen-und-journalisten-weltweit/a-80172888?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-09T05:09:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-13T05:09:00+00:00",
-   "img": "https://static.dw.com/image/61339922_302.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Reporter ohne Grenzen: Weltweit deutlich weniger Journalisten getötet",
-     "link": "https://www.tagesschau.de/ausland/amerika/pressefreiheit-weltweit-weniger-journalisten-getoetet-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n48274fee7a",
-   "topic": "politik",
-   "title": "Zahl der Anträge auf Kriegsdienstverweigerung steigt",
-   "text": "Die Zahl der Kriegsdienstverweigerer in Deutschland steigt weiter steil an. Von Anfang Januar bis Ende November gingen bereits über 18.000 Anträge auf Kriegsdienstverweigerung beim zuständigen Amt ein.",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/kriegsdienstverweigerer-130.html",
-   "published": "2026-12-09T04:26:13+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T04:26:13+00:00",
-   "img": "https://images.tagesschau.de/image/0cd8802d-d2d1-4874-813f-6fa460333a52/AAABolkCY7w/AAABnSSvrFg/16x9-big/wehrpflicht-protest-100.jpg?width=1920"
-  },
-  {
-   "id": "n70fc739733",
-   "topic": "politik",
-   "title": "Wie die AfD-Regierung in Magdeburg die Berliner Koalition belastet",
-   "text": "Die AfD-Regierung in Sachsen-Anhalt wird zur Belastungsprobe für die schwarz-rote Koalition im Bund. Die Frage nach den Stimmen aus anderen Fraktionen und frühere CDU-Politiker im Regierungsteam erhöhen den Druck. Von T. Handel.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-cdu-spd-100.html",
-   "published": "2026-12-09T04:22:34+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T04:22:34+00:00",
-   "img": "https://images.tagesschau.de/image/5b9d55ba-8fba-45b2-a9e0-38bf867a040d/AAABolkJikM/AAABnSSvrFg/16x9-big/merz-1848.jpg?width=1920"
-  },
-  {
-   "id": "na5e8a4b519",
-   "topic": "welt",
-   "title": "Israel im Umbruch: Netanjahu droht Machtverlust",
-   "text": "In Israel versucht Eisenkot, eine Minderheitsregierung zu bilden. Doch noch bevor das Parlament über sein Kabinett abstimmt, verschärft sich der politische Kampf. Am Donnerstag könnte es zur Vertrauensabstimmung kommen. Von B. Meier.",
-   "link": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-machtverlust-100.html",
-   "published": "2026-12-09T04:02:54+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T04:02:54+00:00",
-   "img": "https://images.tagesschau.de/image/4191be1e-f47d-410f-8492-fc26bf5ae188/AAABollRaJI/AAABnSSvrFg/16x9-big/netanjahu-432.jpg?width=1920"
-  },
-  {
-   "id": "n24c9fa38d6",
-   "topic": "welt",
-   "title": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
-   "text": "Der Kingdom-Tower in Saudi-Arabien wurde bei einem Angriff der Huthi-Miliz beschädigt. Es handelt sich dabei um den dritten Anschlag der pro-iranischen Terrorgruppe auf ein saudisches Wahrzeichen in dieser Woche.",
-   "link": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
-   "published": "2026-12-09T03:38:24+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T03:38:24+00:00",
-   "img": "https://images.tagesschau.de/image/a9139c3f-9665-42c9-8592-f78793211c8a/AAABolibZZE/AAABnSSvrFg/16x9-big/kingdom-tower-100.jpg?width=1920"
-  },
-  {
-   "id": "n9a91e2cf7d",
-   "topic": "nfl",
-   "title": "Seahawks sign Joe Mixon to practice squad amid need for running back help, per report",
-   "text": "Mixon has not played in the NFL since 2024 due to a degenerative foot issue",
-   "link": "https://www.cbssports.com/nfl/news/seahawks-sign-joe-mixon-practice-squad-report/",
-   "published": "2026-12-09T01:23:35+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-14T01:23:35+00:00"
-  },
-  {
-   "id": "n18f2fb11f8",
-   "topic": "nfl",
-   "title": "Cleveland Browns may have lost their one irreplaceable player",
-   "text": "Carson Schwesinger’s injury will impact Cleveland’s defense in multiple ways, according to ESPN’s Ben Solak.",
-   "link": "https://sports.yahoo.com/nfl/articles/cleveland-browns-may-lost-one-230329473.html",
-   "published": "2026-12-08T23:03:29+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-13T23:03:29+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/1d2fcf8d1106112f7dc9d4e28273fb29.jpg"
-  },
-  {
-   "id": "n62306da2b5",
-   "topic": "politik",
-   "title": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\"",
-   "text": "Ulrich Siegmund spricht im ARD-Brennpunkt über seine Wahl als Chef in der neuen AfD-Minderheitsregierung. Er sei sehr dankbar und froh. Er wolle ein Ministerpräsident für alle \"rechtschaffenden\" Sachsen-Anhalter sein.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/siegmund-wahlabend-100.html",
-   "published": "2026-12-08T23:00:15+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-11T23:00:15+00:00",
-   "img": "https://images.tagesschau.de/image/cd5fd3e2-9132-4e1f-9054-ada05007fe03/AAABolf4wp0/AAABnSSvrFg/16x9-big/ulrich-siegmund-mdr-moderatoren-100.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Merz im Bundestag zu Sachsen-Anhalt: Keine CDU-Stimmen für die AfD",
-     "link": "https://www.dw.com/de/merz-im-bundestag-zu-sachsen-anhalt-keine-cdu-stimmen-für-die-afd/a-80182271?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Sachsen-Anhalt - Koordinationsrat der Muslime: Wahl von Siegmund ist Dammbruch",
-     "link": "https://www.deutschlandfunk.de/koordinationsrat-der-muslime-wahl-von-siegmund-ist-dammbruch-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n67a5497e29",
-   "topic": "nfl",
-   "title": "2026 NFL Week 14 Power Rankings: Rock bottom ahead for Dallas",
-   "text": "The Cowboys are a laughingstock right now",
-   "link": "https://sports.yahoo.com/nfl/articles/2026-nfl-week-14-power-230000191.html",
-   "published": "2026-12-08T23:00:00+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-13T23:00:00+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/7137c637de4fedb3c3a898fa44978877.jpg"
-  },
-  {
-   "id": "n6ed3f4b929",
-   "topic": "nfl",
-   "title": "Is the blueprint out on Buffalo? How Patriots handed Bills their only two losses of the season",
-   "text": "New England has put together a secret sauce to beating Buffalo that no one else in the NFL has been able to replicate",
-   "link": "https://www.cbssports.com/nfl/news/is-the-blueprint-out-on-buffalo-how-patriots-handed-bills-their-only-two-losses-of-the-season/",
-   "published": "2026-12-08T22:54:35+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-13T22:54:35+00:00"
-  },
-  {
-   "id": "n97395ae872",
-   "topic": "politik",
-   "title": "Nach der Wahl in Sachsen-Anhalt - Siegmund führt erste Punkte künftiger Arbeit auf",
-   "text": "Der neue Ministerpräsident von Sachsen-Anhalt, Siegmund, hat die Migration als erstes großes Thema seiner künftigen Arbeit benannt. Seine Regierung werde die Ausreichung von Sozialleistungen neu ordnen, sagte der AfD-Politiker dem MDR.",
-   "link": "https://www.deutschlandfunk.de/siegmund-fuehrt-erste-punkte-kuenftiger-arbeit-auf-106.html",
-   "published": "2026-12-08T22:42:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-10T22:42:51+00:00",
-   "img": "https://bilder.deutschlandfunk.de/85/74/5e/1b/85745e1b-ce9f-42f5-99bc-fdb943099d2f/ulrich-siegmund-vereidigt-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Merz im Bundestag zu Sachsen-Anhalt: Keine CDU-Stimmen für die AfD",
-     "link": "https://www.dw.com/de/merz-im-bundestag-zu-sachsen-anhalt-keine-cdu-stimmen-für-die-afd/a-80182271?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "naf830ce844",
-   "topic": "politik",
-   "title": "Posten in Siegmund-Kabinett - CDU bringt Parteiausschluss von Thüringens Ex-Landesparteichef Mohring auf den Weg - Mohring: \"Trete in Landesdienst ein, nicht …",
-   "text": "Der CDU-Bundesvorstand hat ein Parteiausschlussverfahren gegen den früheren Thüringer Parteichef Mohring auf den Weg gebracht.",
-   "link": "https://www.deutschlandfunk.de/cdu-bringt-parteiausschluss-von-thueringens-ex-landesparteichef-mohring-auf-den-weg-mohring-trete-in-106.html",
-   "published": "2026-12-08T22:42:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-10T22:42:51+00:00",
-   "img": "https://bilder.deutschlandfunk.de/FI/LE/_2/f0/FILE_2f010a2ec1c02ae75ec9fde016e4f3e9/127179127-jpg-100-768x768.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n5a0169c807",
-   "topic": "politik",
-   "title": "Sachsen-Anhalt - AfD-geführte Landesregierung in Magdeburg vereidigt",
-   "text": "Nach der Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten in Sachsen-Anhalt ist die Landesregierung in Magdeburg vereidigt worden. Er war mit mehr Stimmen zum Regierungschef des Bundeslandes gewählt worden, als seine Fraktion Sitze im Landtag hat. Neben zahlreichen Politikern äußerten sich auch Vertreter von …",
-   "link": "https://www.deutschlandfunk.de/afd-gefuehrte-landesregierung-in-magdeburg-vereidigt-102.html",
-   "published": "2026-12-08T22:42:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-10T22:42:51+00:00",
-   "img": "https://bilder.deutschlandfunk.de/NO/VA/_7/a9/NOVA_7a912e9e0cce11d2f802e18382e42fbb/craft-13580678-asset-100-1920x1920.jpg"
-  },
-  {
-   "id": "nfbb6156e41",
-   "topic": "politik",
-   "title": "Personalien - Siegmunds rein männliches Kabinett teils auch mit CDU-Erfahrenen",
-   "text": "In Sachsen-Anhalt steht die neue Regierung unter dem neuen Ministerpräsidenten Siegmund von der AfD. Es besteht nicht nur ausschließlich aus Männern, es sind auch mehrere Politiker mit CDU-Hintergrund dabei.",
-   "link": "https://www.deutschlandfunk.de/siegmunds-rein-maennliches-kabinett-teils-auch-mit-cdu-erfahrenen-102.html",
-   "published": "2026-12-08T22:42:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-10T22:42:51+00:00",
-   "img": "https://bilder.deutschlandfunk.de/c1/10/14/52/c1101452-7cb3-42dd-8cf0-7249bfb058d0/sachsen-anhalt-minister-100-1920x1920.jpg"
-  },
-  {
-   "id": "n6c2ecd9bcb",
-   "topic": "politik",
-   "title": "Fußball-Champions-League - Bayern verliert, Leipzig spielt unentschieden",
-   "text": "In der Fußball-Champions-League gab es am Abend folgende Spiele mit deutscher Beteiligung:",
-   "link": "https://www.deutschlandfunk.de/bayern-verliert-leipzig-spielt-unentschieden-102.html",
-   "published": "2026-12-08T22:42:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-10T22:42:51+00:00",
-   "img": "https://bilder.deutschlandfunk.de/db/a7/aa/23/dba7aa23-450c-42dc-ba15-300bcd81f61d/champions-league-muenchen-prag-100-1920x1920.jpg"
-  },
-  {
-   "id": "n1b27757bd5",
-   "topic": "politik",
-   "title": "Hilfsorganisation - Ärzte ohne Grenzen warnt vor Zusammenbruch der Wasserversorgung im Gazastreifen",
-   "text": "Die Hilfsorganisation Ärzte ohne Grenzen hat vor einem Zusammenbruch der Wasserversorgung im vom Krieg zerstörten Gazastreifen gewarnt.",
-   "link": "https://www.deutschlandfunk.de/aerzte-ohne-grenzen-warnt-vor-zusammenbruch-der-wasserversorgung-im-gazastreifen-100.html",
-   "published": "2026-12-08T22:42:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-10T22:42:51+00:00",
-   "img": "https://bilder.deutschlandfunk.de/8b/02/a2/4c/8b02a24c-2e5e-4d1a-845a-0e8791105582/gaza-280-1920x1920.jpg"
-  },
-  {
-   "id": "n0d53573407",
-   "topic": "nfl",
-   "title": "Bears release former second-round pick cornerback Tyrique Stevenson, per report",
-   "text": "The move comes after Stevenson was benched in Sunday's win over Jacksonville",
-   "link": "https://www.cbssports.com/nfl/news/bears-release-former-second-round-pick-cornerback-tyrique-stevenson/",
-   "published": "2026-12-08T22:37:15+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-13T22:37:15+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/08/8b86a3e6-4516-4a1e-98d8-60b8f97b30a9/ste.jpg"
-  },
-  {
-   "id": "n59a8bf366c",
-   "topic": "it",
-   "title": "Uber investiert 114 Millionen Euro in das brasilianische Start-up Mottu",
-   "text": "Mit der Vereinbarung expandiert der US-Fahrdienstvermittler in Brasilien und Mexiko. Uber-Kuriere erhalten Zugang zu Motorrädern und Wartungsdiensten.",
-   "link": "https://www.heise.de/news/Uber-investiert-114-Millionen-Euro-in-das-brasilianische-Start-up-Mottu-11553937.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-08T22:00:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-13T22:00:00+00:00"
-  },
-  {
-   "id": "ne0ce5f11ab",
-   "topic": "it",
-   "title": "Entwicklerpreis 2026: „Anno 117“ siegt, Solo-Entwickler holt drei Preise",
-   "text": "„Anno 117: Pax Romana“ von Ubisoft Mainz ist das beste deutsche Spiel 2026. Drei Preise gingen an den Berliner Solo-Entwickler Friedemann Allmenröder.",
-   "link": "https://www.heise.de/news/Deutscher-Entwicklerpreis-Anno-117-ist-das-beste-deutsche-Spiel-2026-11552542.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-08T21:30:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-13T21:30:00+00:00"
-  },
-  {
-   "id": "n897614c9ff",
-   "topic": "it",
-   "title": "KI an Hochschulen: Viele Regeln, kaum Studiengänge",
-   "text": "Forscher haben den KI-Einsatz an 108 deutschen Hochschulen untersucht: Leitlinien sind verbreitet, doch es fehlen oft Strategien, Spitzenposten und KI-Kurse.",
-   "link": "https://www.heise.de/news/KI-an-Hochschulen-Viele-Regeln-kaum-Studiengaenge-11553883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-08T21:22:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-13T21:22:00+00:00"
-  },
-  {
-   "id": "n8c39c091b5",
-   "topic": "politik",
-   "title": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt",
-   "text": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten hat es bundesweit Demonstrationen gegeben. In Magdeburg kamen etwa 2.000 Menschen zusammen, in München und Frankfurt nahmen auch die Oberbürgermeister teil.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
-   "published": "2026-12-08T21:03:39+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-11T21:03:39+00:00",
-   "img": "https://images.tagesschau.de/image/d68cf023-6b8c-4642-b5e9-244590cc0071/AAABold4HcQ/AAABnSSvrFg/16x9-big/protest-berlin-106.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "AfD-Regierung in Sachsen-Anhalt: Wie radikal ist sie?",
-     "link": "https://www.dw.com/de/afd-regierung-in-sachsen-anhalt-wie-radikal-ist-sie/a-80178644?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Sachsen-Anhalt - Wissenschaft fordert von AfD-Regierung die Sicherung von Forschung und Lehre",
-     "link": "https://www.deutschlandfunk.de/wissenschaft-fordert-von-afd-regierung-die-sicherung-von-forschung-und-lehre-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n04106b496d",
-   "topic": "politik",
-   "title": "Landtag beschließt neue Vorgaben für den hr – eine Radiowelle fällt weg",
-   "text": "Akzeptanzoffensive oder Kulturkampf? Der Landtag hat neue Vorgaben für den Hessischen Rundfunk beschlossen – darunter die Streichung einer Radiowelle. Gegenstimmen gab es nicht, Kritik aber schon.",
-   "link": "https://www.hessenschau.de/politik/landtag/landtag-beschliesst-neue-vorgaben-fuer-den-hr--eine-radiowelle-faellt-weg-v1,verabschiedung-hr-gesetz-100.html",
-   "published": "2026-12-08T20:45:00+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T20:45:00+00:00",
-   "img": "https://www.hessenschau.de/gesellschaft/hessischer-rundfunk-102~_t-1796757643404_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "nc5a4b2c91e",
-   "topic": "ki",
-   "title": "Anthropic zieht Krypto-Bremse bei Claude, während eigener Forscher nächste Mathe-Durchbrüche ankündigt",
-   "text": "Anthropic verbietet die Nutzung von Claude für Kryptoanalyse und warnt vor Einschränkungen in der Zahlentheorie. Hintergrund sind Berichte über eine per KI entdeckte Schwachstelle in verbreiteter Internet-Verschlüsselung. Ausgerechnet jetzt kündigt Anthropic-Mathematiker Levent Alpöge weitere KI-gestützte Beweise an. …",
-   "link": "https://the-decoder.de/anthropic-zieht-krypto-bremse-bei-claude-waehrend-eigener-forscher-naechste-mathe-durchbrueche-ankuendigt/",
-   "published": "2026-12-08T20:33:07+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-15T20:33:07+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/12/claude_numbers.png"
-  },
-  {
-   "id": "n44d54e9a08",
-   "topic": "politik",
-   "title": "Nach Wahl in Sachsen-Anhalt: Merz setzt auf die Institutionen der Demokratie",
-   "text": "Kanzler Merz betont auch nach der Wahl von AfD-Politiker Siegmund sein Vertrauen in die demokratischen Institutionen. Er verstehe, dass Menschen sich sorgten, sagte er im ARD-Interview. Der Bundespräsident mahnt Siegmund zur Verfassungstreue.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
-   "published": "2026-12-08T19:46:52+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-11T19:46:52+00:00",
-   "img": "https://images.tagesschau.de/image/af4e17de-f21d-4406-b139-f7312c1b7c20/AAABolcPHAA/AAABnSSvrFg/16x9-big/merz-1850.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Merz im Bundestag zu Sachsen-Anhalt: Keine CDU-Stimmen für die AfD",
-     "link": "https://www.dw.com/de/merz-im-bundestag-zu-sachsen-anhalt-keine-cdu-stimmen-für-die-afd/a-80182271?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Sachsen-Anhalt - Koordinationsrat der Muslime: Wahl von Siegmund ist Dammbruch",
-     "link": "https://www.deutschlandfunk.de/koordinationsrat-der-muslime-wahl-von-siegmund-ist-dammbruch-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n329bee672e",
-   "topic": "politik",
-   "title": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings",
-   "text": "Thüringens Ex-CDU-Chef Mohring wird trotz seiner CDU-Mitgliedschaft Staatssekretär der AfD-Landesregierung in Sachsen-Anhalt. Laut Kanzler Merz hat der Bundesvorstand bereits den Parteiausschluss in die Wege geleitet.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
-   "published": "2026-12-08T19:41:21+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-11T19:41:21+00:00",
-   "img": "https://images.tagesschau.de/image/757e1f73-fcba-4cdf-acb2-dd7573923062/AAABolZSeUo/AAABnSSvrFg/16x9-big/mike-mohring-208.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Posten in Siegmund-Kabinett - CDU bringt Parteiausschluss von Thüringens Ex-Landesparteichef Mohring auf den Weg - Mohring: \"Trete in Landesdienst ein, nicht …",
-     "link": "https://www.deutschlandfunk.de/cdu-bringt-parteiausschluss-von-thueringens-ex-landesparteichef-mohring-auf-den-weg-mohring-trete-in-106.html"
-    }
-   ]
-  },
-  {
-   "id": "nacc20a413a",
-   "topic": "wirtschaft",
-   "title": "Wirtschaft vor acht vom 08.12.2026",
-   "text": "Wirtschaft vor acht vom 08.12.2026",
-   "link": "https://www.tagesschau.de/video/video-1697876.html",
-   "published": "2026-12-08T19:06:38+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-11T19:06:38+00:00",
-   "img": "https://images.tagesschau.de/image/1ef9733a-6dad-466f-83d1-778355c7d191/AAABolcM34o/AAABnSSvrFg/16x9-big/sendungsbild-1839996.jpg?width=1920"
-  },
-  {
-   "id": "n2764ec8b3b",
-   "topic": "welt",
-   "title": "Wie Russlands Ukraine-Krieg das Leben in Kaliningrad verändert",
-   "text": "Kaliningrad galt lange als die europäischste Region Russlands. Doch seit Beginn des Krieges gegen die Ukraine nimmt ihre Isolation zu. Viele Bewohner haben Angst, wie ein Blick auf Social Media verrät.",
-   "link": "https://www.dw.com/de/wie-russlands-ukraine-krieg-das-leben-in-kaliningrad-verändert/a-80169026?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-08T19:01:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-12T19:01:00+00:00",
-   "img": "https://static.dw.com/image/74535637_302.jpg"
-  },
-  {
-   "id": "nd8cf218367",
-   "topic": "welt",
-   "title": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
-   "text": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wie viel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid.",
-   "link": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
-   "published": "2026-12-08T18:42:12+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-11T18:42:12+00:00",
-   "img": "https://images.tagesschau.de/image/808b93a0-a0fd-497f-951b-e50c9af933a5/AAABolb2m9Q/AAABnSSvrFg/16x9-big/eu-parlament-afd-100.jpg?width=1920"
-  },
-  {
-   "id": "nb0b084ee55",
-   "topic": "ki",
-   "title": "Google bringt Nano Banana 3: Vom Bildmodell zum KI-Photoshop-Ersatz",
-   "text": "Google veröffentlicht mit Nano Banana 3 ein neues Bildmodell, das fertige Motive in bis zu sechs Ebenen zerlegt und bearbeitbare SVG-Dateien ausgibt. Es unterstützt native Transparenz, Auflösungen bis 8K und startet weltweit in allen Google-Diensten sowie in Adobe Firefly, Figma Weave und weiteren Bild-Tools. Die …",
-   "link": "https://the-decoder.de/google-bringt-nano-banana-3-vom-bildmodell-zum-ki-photoshop-ersatz/",
-   "published": "2026-12-08T18:34:26+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-15T18:34:26+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/12/max_examble-2-scaled.jpg"
-  },
-  {
-   "id": "nc90b6cdfab",
-   "topic": "politik",
-   "title": "\"Zäsur für die politische Kultur der Bundesrepublik\"",
-   "text": "Die AfD stellt erstmals eine Landesregierung. Der Politikwissenschaftler Oliver Lembcke sieht darin einen Einschnitt für die politische Kultur. Eine Staatskrise sei es aber nicht. Die CDU sei nach dem Machtverlust unter besonderem Druck.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-102.html",
-   "published": "2026-12-08T18:14:05+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-11T18:14:05+00:00",
-   "img": "https://images.tagesschau.de/image/55845a68-1a81-423f-b540-bd91bc07a896/AAABolbXEfc/AAABnSSvrFg/16x9-big/siegmund-254.jpg?width=1920"
-  },
-  {
-   "id": "n5d05367452",
-   "topic": "wirtschaft",
-   "title": "Marktbericht: DAX driftet erneut ins Minus",
-   "text": "Wieder konnte der DAX heute frühe Gewinne nicht halten. Angesichts schwacher Konjunkturdaten und des in den USA anstehenden Zinsentscheids hielten sich die Anleger mit Käufen zurück.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
-   "published": "2026-12-08T17:16:45+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-11T17:16:45+00:00",
-   "img": "https://images.tagesschau.de/image/51f8628e-5d59-4cda-9c40-17887924224b/AAABmH4UiYI/AAABnSSvrFg/16x9-big/boerse-442.jpg?width=1920"
-  },
-  {
-   "id": "nb869bd902d",
-   "topic": "welt",
-   "title": "Merz: Erster AfD-Ministerpräsident ist \"tiefe Zäsur\" für Deutschland",
-   "text": "Der AfD-Politiker Ulrich Siegmund ist neuer Ministerpräsident von Sachsen-Anhalt. Damit regiert erstmals eine rechtsextremistische Partei in einem Bundesland. Erste Reaktionen.",
-   "link": "https://www.dw.com/de/merz-erster-afd-ministerpräsident-ist-tiefe-zäsur-für-deutschland/a-80170005?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-08T17:01:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-12T17:01:00+00:00",
-   "img": "https://static.dw.com/image/80169582_302.jpg"
-  },
-  {
-   "id": "n2c2e0552b2",
-   "topic": "it",
-   "title": "Vorbild Australien: Großbritannen plant Social-Media-Verbot für unter 16-Jährige",
-   "text": "Großbritannien will seine Jugendlichen besser vor sozialen Medien schützen. \"Äußerst wirksame Altersüberprüfungen\" sind geplant. ( Social-Media-Verbot , Soziales Netz )",
-   "link": "https://www.golem.de/news/vorbild-australien-grossbritannen-plant-social-media-verbot-fuer-unter-16-jaehrige-2612-216149.html",
-   "published": "2026-12-08T16:34:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-13T16:34:02+00:00",
-   "img": "https://www.golem.de/2612/216149-612951-612949_rc.jpg"
-  },
-  {
-   "id": "n37771765e0",
-   "topic": "wirtschaft",
-   "title": "Warum die Produktion der deutschen Chemieindustrie zurückgeht",
-   "text": "Die Chemie- und Pharmaindustrie steckt im vierten schwierigen Jahr in Folge. Die Produktion ist 2026 erneut gesunken, Anlagen sind zu weniger als drei Vierteln ausgelastet - und Stellen fallen weg. Von Alexander Schmitt und Arne Bartram.",
-   "link": "https://www.tagesschau.de/wirtschaft/chemieindustrie-bilanz-2026-100.html",
-   "published": "2026-12-08T16:11:12+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-11T16:11:12+00:00",
-   "img": "https://images.tagesschau.de/image/3d2bb9b3-608a-4d17-ae1d-fd6c3896f9d6/AAABolY_BZI/AAABnSSvrFg/16x9-big/chemie-anlage-abstrakt-100.jpg?width=1920"
-  },
-  {
-   "id": "nba4b08da8b",
-   "topic": "it",
-   "title": "EU-Cloudregulierung: AWS und Azure werden erste Gatekeeper",
-   "text": "Amazon und Microsoft müssen ihre Clouddienste innerhalb von sechs Monaten an die Vorgaben des DMA anpassen. Amazon hat bereits eine Klage angekündigt. ( DMA , Microsoft )",
-   "link": "https://www.golem.de/news/eu-cloudregulierung-aws-und-azure-werden-erste-gatekeeper-2612-216147.html",
-   "published": "2026-12-08T15:54:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-13T15:54:02+00:00",
-   "img": "https://www.golem.de/2612/216147-612942-612940_rc.jpg"
-  },
-  {
-   "id": "ne808aee51a",
-   "topic": "politik",
-   "title": "Internationale Pressestimmen: \"Alte Tabus sind gefallen, alles ist möglich\"",
-   "text": "Medien im Ausland finden klare Worte für die Wahl des ersten AfD-Ministerpräsidenten. Tabus seien gefallen. Sie sehen einen historischen Bruch und stellen die Frage, ob das die erste Etappe auf dem Weg zur Machtübernahme im ganzen Land sei.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-reaktionen-100.html",
-   "published": "2026-12-08T15:28:41+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-11T15:28:41+00:00",
-   "img": "https://images.tagesschau.de/image/251d81b5-7326-45ca-bc29-583556d550d1/AAABolYHDsQ/AAABnSSvrFg/16x9-big/siegmund-246.jpg?width=1920"
-  },
-  {
-   "id": "ndaad52dd95",
-   "topic": "politik",
-   "title": "Sachsen-Anhalt: Was eine AfD-Regierung ohne eigene Mehrheit verändern könnte",
-   "text": "Mit Sachsen-Anhalt wird zum ersten Mal ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist. Auch ohne eigene Mehrheit hat sie einen gewissen Handlungsspielraum. Von Iris Sayram.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html",
-   "published": "2026-12-08T15:03:52+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-11T15:03:52+00:00",
-   "img": "https://images.tagesschau.de/image/cc9aedd0-ee0b-4e24-850e-90b3834c1cdf/AAABolYeorg/AAABnSSvrFg/16x9-big/siegmund-236.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "AfD-Regierung in Sachsen-Anhalt: Wie radikal ist sie?",
-     "link": "https://www.dw.com/de/afd-regierung-in-sachsen-anhalt-wie-radikal-ist-sie/a-80178644?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Sachsen-Anhalt - Wissenschaft fordert von AfD-Regierung die Sicherung von Forschung und Lehre",
-     "link": "https://www.deutschlandfunk.de/wissenschaft-fordert-von-afd-regierung-die-sicherung-von-forschung-und-lehre-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n7fde4592b7",
-   "topic": "wissenschaft",
-   "title": "Spektakel am Nachthimmel: Die Geminiden kommen!",
-   "text": "Eines der schönsten Himmelsschauspiele des Jahres: Die Geminiden ziehen bei klarer Sicht lange, helle Spuren über das Firmament – vor allem in der Nacht auf den 14. Dezember.",
-   "link": "https://www.spektrum.de/news/geminiden-2026-bis-zu-150-sternschnuppen-pro-stunde/2357466",
-   "published": "2026-12-08T15:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-22T15:00:00+00:00"
-  },
-  {
-   "id": "n3e4fec66d7",
-   "topic": "welt",
-   "title": "Pakistan greift Ziele in Afghanistan aus der Luft an",
-   "text": "Nach einem tödlichen Überfall auf eine Mine in Pakistan hat die Armee des Landes Luftangriffe in Afghanistan geflogen. Beide Seiten machen unterschiedliche Angaben zu den Opfern. Auch Indien gerät in den Konflikt.",
-   "link": "https://www.dw.com/de/pakistan-greift-ziele-in-afghanistan-aus-der-luft-an/a-80168675?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-08T14:30:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-12T14:30:00+00:00",
-   "img": "https://static.dw.com/image/80166101_302.jpg"
-  },
-  {
-   "id": "n563e4123b8",
-   "topic": "welt",
-   "title": "Mutmaßlicher Femizid: Äthiopische Leichtathletin tot aufgefunden",
-   "text": "Die 20-jährige WM-Bronzemedaillengewinnerin Frehiwot Gesese wird tot in ihrer Wohnung in Addis Abeba gefunden. Ihr Ehemann gilt als Tatverdächtiger. Es ist nicht der erste Femizid an einer Leichtathletin in Ostafrika.",
-   "link": "https://www.dw.com/de/mutmaßlicher-femizid-äthiopische-leichtathletin-tot-aufgefunden/a-80169602?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-08T14:19:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-12T14:19:00+00:00",
-   "img": "https://static.dw.com/image/80168074_302.jpg"
-  },
-  {
-   "id": "n2cb75fd2c3",
-   "topic": "welt",
-   "title": "Erstmals seit 1945: Extrem rechter AfD-Ministerpräsident gewählt",
-   "text": "Im Bundesland Sachsen-Anhalt regiert mit Ulrich Siegmund erstmals ein Vertreter einer vom Verfassungsschutz als rechtsextremistisch eingestuften Partei. Es ist eine Zäsur für Deutschland. Beobachtungen aus Magdeburg.",
-   "link": "https://www.dw.com/de/erstmals-seit-1945-extrem-rechter-afd-ministerpräsident-gewählt/a-80167624?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-08T14:14:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-12T14:14:00+00:00",
-   "img": "https://static.dw.com/image/80168035_302.jpg"
   }
  ]
 }
