@@ -1,55 +1,731 @@
 {
- "generated": "2026-12-12T02:33:16.487831+00:00",
+ "generated": "2026-12-12T18:15:08.616717+00:00",
  "briefing": [
-  "n164809937d",
   "nba562608b8",
-  "n503c95eed8",
-  "nddc202b0ff",
-  "n145c57ee5c",
-  "n859502c84f",
-  "n20f495e0bd",
-  "n57ab7d5c80",
-  "n0ed0220763"
+  "nc62179e1d4",
+  "n66ccc16500",
+  "nb63c4695c4",
+  "n4777eaf736",
+  "n8da97cc1a4",
+  "n7a6b6479cb",
+  "n55643266fe",
+  "n9759a9e226",
+  "nf90a56a1e6"
  ],
  "ranked": [
   {
-   "id": "n164809937d",
-   "s": 30.5
-  },
-  {
    "id": "nba562608b8",
-   "s": 30.2
+   "s": 37.0
   },
   {
-   "id": "n503c95eed8",
-   "s": 27.0
+   "id": "nc62179e1d4",
+   "s": 22.9
   },
   {
-   "id": "nddc202b0ff",
-   "s": 23.0
+   "id": "n66ccc16500",
+   "s": 22.9
   },
   {
-   "id": "n145c57ee5c",
-   "s": 23.0
+   "id": "nb63c4695c4",
+   "s": 22.3
   },
   {
-   "id": "n859502c84f",
-   "s": 23.0
+   "id": "n4777eaf736",
+   "s": 22.3
   },
   {
-   "id": "n20f495e0bd",
-   "s": 23.0
+   "id": "n8da97cc1a4",
+   "s": 22.1
   },
   {
-   "id": "n57ab7d5c80",
-   "s": 23.0
-  },
-  {
-   "id": "n0ed0220763",
+   "id": "n7a6b6479cb",
    "s": 22.0
+  },
+  {
+   "id": "n55643266fe",
+   "s": 22.0
+  },
+  {
+   "id": "n9759a9e226",
+   "s": 19.4
+  },
+  {
+   "id": "nf90a56a1e6",
+   "s": 17.2
+  },
+  {
+   "id": "ne5e72ef24b",
+   "s": 17.2
+  },
+  {
+   "id": "n80e282918a",
+   "s": 17.1
+  },
+  {
+   "id": "nc14d541f2f",
+   "s": 17.0
+  },
+  {
+   "id": "n164809937d",
+   "s": 17.0
+  },
+  {
+   "id": "n0823260953",
+   "s": 17.0
+  },
+  {
+   "id": "n3eb2bec657",
+   "s": 17.0
+  },
+  {
+   "id": "n6eb70df7ad",
+   "s": 17.0
+  },
+  {
+   "id": "n704dc3640f",
+   "s": 17.0
   }
  ],
  "items": [
+  {
+   "id": "n90a165e3ef",
+   "topic": "ki",
+   "title": "OpenAI erklärt \"Persistenten Modus\" in Codex: GPT-6.3 Astra soll ohne ständige Prompts weiterarbeiten",
+   "text": "OpenAI erklärt in einer Dokumentation, wie der „Persistente Modus“ in Codex mit GPT-6.3 Astra mehrstufige Projekte ohne ständige neue Prompts abarbeiten soll. Von App-Migrationen bis zu 3D-Szenen iteriert das System eigenständig weiter und pausiert im „Resting“-Status ohne Token-Verbrauch. Die Kehrseite: Bei …",
+   "link": "https://the-decoder.de/openai-erklaert-persistenten-modus-in-codex-gpt-6-3-astra-soll-ohne-staendige-prompts-weiterarbeiten/",
+   "published": "2026-12-12T18:08:18+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-19T18:08:18+00:00"
+  },
+  {
+   "id": "nce5dea7d6a",
+   "topic": "it",
+   "title": "Reaktionsschnell ins All: Bund vergibt Aufträge für vier Schutz-Satelliten",
+   "text": "Bundesregierung und DLR wollen zeigen, dass Satelliten kurzfristig gebaut, gestartet und im Orbit betrieben werden können.",
+   "link": "https://www.heise.de/news/Reaktionsschnell-ins-All-Bund-vergibt-Auftraege-fuer-vier-Schutz-Satelliten-11558601.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-12T18:03:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-17T18:03:00+00:00"
+  },
+  {
+   "id": "n947cb04b2f",
+   "topic": "nfl",
+   "title": "Eagles to waive LB A.J. Epenesa",
+   "text": "The Eagles are parting ways with a veteran member of their defense.",
+   "link": "https://sports.yahoo.com/nfl/articles/eagles-waive-lb-j-epenesa-180235939.html",
+   "published": "2026-12-12T18:02:35+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-17T18:02:35+00:00"
+  },
+  {
+   "id": "n182e54d43a",
+   "topic": "nfl",
+   "title": "Raiders Mailbag: What adjustments do Klint Kubiak, Fernando Mendoza need to make after bye week?",
+   "text": "Answering Raider Nation’s questions for the week",
+   "link": "https://sports.yahoo.com/nfl/articles/raiders-mailbag-adjustments-klint-kubiak-180100566.html",
+   "published": "2026-12-12T18:01:00+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-17T18:01:00+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/f9b2b2ba70fa2ab7e7b89c1ff6e48b58.jpg"
+  },
+  {
+   "id": "nf4466951f2",
+   "topic": "politik",
+   "title": "In mehr als 40 Städten - Bundesweit Proteste gegen AfD-Regierung in Sachsen-Anhalt",
+   "text": "Nach der Wahl des ersten Ministerpräsidenten der AfD in Sachsen-Anhalt haben bundesweit zehntausende Menschen gegen die Partei demonstriert. Nach Angaben der Veranstalter beteiligten sich mehr als 130.000 Menschen in über 40 Städten.",
+   "link": "https://www.deutschlandfunk.de/bundesweit-proteste-gegen-afd-regierung-in-sachsen-anhalt-104.html",
+   "published": "2026-12-12T17:51:29+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-14T17:51:29+00:00",
+   "img": "https://bilder.deutschlandfunk.de/44/85/4a/c8/44854ac8-0b7a-43db-93f5-dc5246e68818/berlin-demo-abend-100-1920x1920.jpg"
+  },
+  {
+   "id": "nc62179e1d4",
+   "topic": "politik",
+   "title": "Nach Regierungswechsel - Wadephul hofft auf engere Beziehungen zu Israel",
+   "text": "Bundesaußenminister Wadephul hat der neuen israelischen Regierung zur Ernennung gratuliert und seine Hoffnung auf eine Verbesserung der Beziehungen Israels zu vielen anderen Staaten ausgedrückt.",
+   "link": "https://www.deutschlandfunk.de/wadephul-hofft-auf-engere-beziehungen-zu-israel-100.html",
+   "published": "2026-12-12T17:51:29+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-14T17:51:29+00:00",
+   "img": "https://bilder.deutschlandfunk.de/d8/53/6f/fc/d8536ffc-23d1-451a-98c0-db1d20665b83/johann-wadephul-116-1920x1920.jpg"
+  },
+  {
+   "id": "n51fbade757",
+   "topic": "politik",
+   "title": "Rückkehr aus dem Exil - Separatistenführer Puigdemont von Tausenden Anhängern in Katalonien empfangen",
+   "text": "Rund neun Jahre nach seiner Flucht ist der katalanische Separatistenführer Puigdemont nach Spanien zurückgekehrt.",
+   "link": "https://www.deutschlandfunk.de/separatistenfuehrer-puigdemont-von-tausenden-anhaengern-in-katalonien-empfangen-100.html",
+   "published": "2026-12-12T17:51:29+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-14T17:51:29+00:00",
+   "img": "https://bilder.deutschlandfunk.de/cc/9a/27/8d/cc9a278d-6125-4ccd-a303-2951de230da4/puidgemont-zurueck-in-barcelona-100-1920x1920.jpg"
+  },
+  {
+   "id": "nf50a7e70e5",
+   "topic": "politik",
+   "title": "Serbien - Mindestens elf Tote und Hunderte Verletzte bei Explosionen in Sprengstofffabrik nahe Belgrad - Regierung ordnet Staatstrauer an",
+   "text": "Nach den verheerenden Explosionen in einer Sprengstofffabrik in Serbien ist die Zahl der Verletzten auf rund 1.600 gestiegen. Wie die serbische Polizei mitteilite, kamen mindestens elf Menschen ums Leben, darunter ein Feuerwehrmann.",
+   "link": "https://www.deutschlandfunk.de/mindestens-elf-tote-und-hunderte-verletzte-bei-explosionen-in-sprengstofffabrik-nahe-belgrad-regieru-100.html",
+   "published": "2026-12-12T17:51:29+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-14T17:51:29+00:00",
+   "img": "https://bilder.deutschlandfunk.de/9b/d1/da/35/9bd1da35-bbc1-4269-bc82-01da4b33e757/serbien-explosion-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Tote und Verletzte bei Explosionen in Munitionsfabrik in Serbien",
+     "link": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+     "source": "Tagesschau",
+     "title": "Serbien: Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik",
+     "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n66ccc16500",
+   "topic": "politik",
+   "title": "Haushaltsstreit - Belgischer König nimmt Rücktrittsgesuch von Ministerpräsident De Wever an",
+   "text": "In Belgien hat König Philippe ein Rücktrittsgesuch von Ministerpräsident De Wever angenommen. Das teilte der Palast in Brüssel mit. Zuvor war es De Wever nicht gelungen, sich in den Haushaltsverhandlungen mit den fünf Regierungsparteien auf ein Sparpaket zu einigen.",
+   "link": "https://www.deutschlandfunk.de/belgischer-koenig-nimmt-ruecktrittsgesuch-von-ministerpraesident-de-wever-an-100.html",
+   "published": "2026-12-12T17:51:29+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-14T17:51:29+00:00",
+   "img": "https://bilder.deutschlandfunk.de/c6/de/45/92/c6de4592-888f-4c7f-b6fe-5d8d39e9a44f/de-wever-belgien-104-1920x1920.jpg"
+  },
+  {
+   "id": "n1298290f6d",
+   "topic": "politik",
+   "title": "Fußball-Bundesliga - Dortmund festigt Tabellenführung - Köln besiegt Leipzig deutlich",
+   "text": "Borussia Dortmund bleibt auch nach dem 13. Spieltag Tabellenführer. Die Mannschaft besiegte Augsburg mit 4:2.",
+   "link": "https://www.deutschlandfunk.de/dortmund-festigt-tabellenfuehrung-koeln-besiegt-leipzig-deutlich-100.html",
+   "published": "2026-12-12T17:51:29+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-14T17:51:29+00:00",
+   "img": "https://bilder.deutschlandfunk.de/4e/19/a7/79/4e19a779-23a6-4bd5-9614-2451dfa887c3/dortmund-augsburg-100-1920x1920.jpg"
+  },
+  {
+   "id": "n5c83f88cd7",
+   "topic": "it",
+   "title": "Neues Design: Betatest von Android Auto gestartet",
+   "text": "Neue Optik, flexiblere Anpassung, YouTube-Integration – wer möchte, kann das neue Android Auto schon jetzt ausprobieren.",
+   "link": "https://www.heise.de/news/Neues-Design-Betatest-von-Android-Auto-gestartet-11558605.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-12T17:12:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-17T17:12:00+00:00"
+  },
+  {
+   "id": "nfffef22ec5",
+   "topic": "welt",
+   "title": "Barič: Liegt Serbiens Rüstungsindustrie in Schutt und Asche?",
+   "text": "Die verheerende Explosion in der Munitionsfabrik Prva Iskra in Barič bei Belgrad hat Auswirkungen auf einen bedeutenden Wirtschaftszweig Serbiens: Die Rüstungsindustrie. Die wichtigsten Fragen und Antworten.",
+   "link": "https://www.dw.com/de/barič-liegt-serbiens-rüstungsindustrie-in-schutt-und-asche/a-80209279?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-12T17:11:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-16T17:11:00+00:00",
+   "img": "https://static.dw.com/image/80209036_302.jpg"
+  },
+  {
+   "id": "n24441b91a5",
+   "topic": "ki",
+   "title": "Britisches Sicherheitsinstitut will KI-Entwickler zu mehr Transparenz und Kontrolle verpflichten",
+   "text": "Das britische AI Security Institute legt erstmals drei technische Leitlinien vor, die Entwicklern von Frontier-KI konkrete Vorgaben zu Monitoring, Transparenz und Risikodokumentation machen. Anthropic, Google Deepmind und OpenAI gaben bereits Rückmeldungen zu früheren Fassungen. Das AISI stellt allerdings klar: Die …",
+   "link": "https://the-decoder.de/britisches-sicherheitsinstitut-will-ki-entwickler-zu-mehr-transparenz-und-kontrolle-verpflichten/",
+   "published": "2026-12-12T16:56:55+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-19T16:56:55+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/uk_flag_wireframe.png"
+  },
+  {
+   "id": "n66bbb08221",
+   "topic": "nfl",
+   "title": "Brandon Aiyuk's Week 14 status: Commanders won't elevate former All-Pro wide receiver vs. Texans, per report",
+   "text": "Aiyuk remains on Washington's practice squad",
+   "link": "https://www.cbssports.com/nfl/news/brandon-aiyuks-week-14-status-commanders-texans/",
+   "published": "2026-12-12T16:56:23+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-17T16:56:23+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/12/c87de42e-e96c-47a0-9b40-8d0bcdcd243c/brandon-aiyuk-commanders.jpg"
+  },
+  {
+   "id": "nb0642b31f1",
+   "topic": "politik",
+   "title": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
+   "text": "Trotz Regen und Kälte haben bundesweit Zehntausende für ein Prüfverfahren der AfD durch das Bundesverfassungsgericht demonstriert. In vielen der 40 Städte kamen deutlich mehr Menschen als erwartet. Die Proteste blieben bislang friedlich.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
+   "published": "2026-12-12T16:48:12+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T16:48:12+00:00",
+   "img": "https://images.tagesschau.de/image/51d41dc4-712f-44fb-89a9-75160b3a4c3d/AAABomrI8Gg/AAABnSSvrFg/16x9-big/demonstration-hamburg-110.jpg?width=1920"
+  },
+  {
+   "id": "n37044bb2f3",
+   "topic": "nfl",
+   "title": "NFL Week 14 anytime TD best bets: Anthony Richardson and Josh Allen find pay dirt Sunday",
+   "text": "Bijan Robinson offers rare value, and Josh Allen is primed for goal-line redemption",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-14-anytime-td-best-bets-anthony-richardson-josh-allen/",
+   "published": "2026-12-12T16:44:23+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-17T16:44:23+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/12/fa231031-90a5-4d83-acb1-0a3712c6eabd/rich.jpg"
+  },
+  {
+   "id": "n2e9341ff7d",
+   "topic": "politik",
+   "title": "News zu Eintracht Frankfurt",
+   "text": "Hier bekommen Sie immer die neuesten Nachrichten über Eintracht Frankfurt.",
+   "link": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/news-zu-eintracht-frankfurt--null,bundesliga-ticker-104.html",
+   "published": "2026-12-12T16:38:14+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-16T16:38:14+00:00",
+   "img": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/maluze-108~_t-1788506464392_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "nb1dec3adc8",
+   "topic": "it",
+   "title": "Lex Netflix: Koalition einigt sich auf mildere Streaming-Investitionspflicht",
+   "text": "CDU/CSU und SPD haben sich auf die finale Fassung des „Lex Netflix“ genannten Gesetzes geeinigt – mit mehr Vertragsfreiheit für Streamingdienste.",
+   "link": "https://www.heise.de/news/Lex-Netflix-Koalition-einigt-sich-auf-mildere-Streaming-Investitionspflicht-11558579.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-12T16:02:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-17T16:02:00+00:00"
+  },
+  {
+   "id": "nb63c4695c4",
+   "topic": "welt",
+   "title": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
+   "text": "Monatelang hat die Fünf-Parteien-Koalition von Premier De Wever über ein Sparpaket gestritten, nun gibt sie auf. König Philippe nahm den Rücktritt an. Ob es Neuwahlen gibt, ist offen.",
+   "link": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
+   "published": "2026-12-12T15:33:55+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T15:33:55+00:00",
+   "img": "https://images.tagesschau.de/image/4a55202a-6bc9-4b40-b307-b206371b2818/AAABomq5QuI/AAABnSSvrFg/16x9-big/bart-de-wever-106.jpg?width=1920"
+  },
+  {
+   "id": "n8ae2b7212e",
+   "topic": "welt",
+   "title": "Tote und Verletzte bei Explosionen in Munitionsfabrik in Serbien",
+   "text": "Verwüstete Gebäude, brennende Wohnhäuser und überfüllte Krankenhäuser: Nach den Explosionen in einer Rüstungsfabrik in Barič bei Belgrad herrscht Ausnahmezustand. Die Ursache des Unglücks ist noch unklar.",
+   "link": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-12T15:30:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-16T15:30:00+00:00",
+   "img": "https://static.dw.com/image/80209169_302.jpg",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Serbien - Mindestens elf Tote und Hunderte Verletzte bei Explosionen in Sprengstofffabrik nahe Belgrad - Regierung ordnet Staatstrauer an",
+     "link": "https://www.deutschlandfunk.de/mindestens-elf-tote-und-hunderte-verletzte-bei-explosionen-in-sprengstofffabrik-nahe-belgrad-regieru-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "title": "Serbien: Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik",
+     "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n4777eaf736",
+   "topic": "welt",
+   "title": "Cyberangriffe auf zahlreiche Fluglinien",
+   "text": "Daten von Hunderttausenden Passagieren könnten abgeflossen sein, schreibt die \"Financial Times\". Auch die britische Atomenergiebehörde war Ziel einer Attacke.",
+   "link": "https://www.dw.com/de/cyberangriffe-auf-zahlreiche-fluglinien/a-80208836?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-12T15:27:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-16T15:27:00+00:00",
+   "img": "https://static.dw.com/image/77508399_302.jpg"
+  },
+  {
+   "id": "nf90a56a1e6",
+   "topic": "wirtschaft",
+   "title": "Wirkung der Stromsteuersenkung könnte verpuffen",
+   "text": "Die Stromsteuersenkung soll Verbraucher entlasten. Experten bezweifeln, dass das dauerhaft wirkt. Denn Versorgungssicherheit hat ihren Preis. Was ist mit kostengünstigen Alternativen? Von Jörg Hommer.",
+   "link": "https://www.tagesschau.de/wirtschaft/energie/stromsteuersenkung-teuer-100.html",
+   "published": "2026-12-12T15:02:19+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T15:02:19+00:00",
+   "img": "https://images.tagesschau.de/image/261407e9-3aba-4359-aa4f-1e5a0e6fcf04/AAABohMAKSE/AAABnSSvrFg/16x9-big/strom-318.jpg?width=1920"
+  },
+  {
+   "id": "n2fdbd5b0ff",
+   "topic": "it",
+   "title": "USA: Lieferdrohnen-Lärm lässt Anwohner auf die Barrikaden gehen",
+   "text": "Mit dem Ausbau von Lieferdrohnen steigen in den USA die Lärmbeschwerden. Sensoren deuten auf häufige Flüge entlang fester Routen hin. ( Drohne , Amazon )",
+   "link": "https://www.golem.de/news/usa-lieferdrohnen-laerm-laesst-anwohner-auf-die-barrikaden-gehen-2612-216318.html",
+   "published": "2026-12-12T14:58:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-17T14:58:02+00:00",
+   "img": "https://www.golem.de/2612/216318-613767-613765_rc.jpg"
+  },
+  {
+   "id": "n8da97cc1a4",
+   "topic": "politik",
+   "title": "Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?",
+   "text": "Sachsen-Anhalts Justizministerium wird künftig von der AfD geführt. Bundeskanzler Merz spricht von wehrhaften Institutionen. Was heißt das in Bezug auf Justiz und Staatsanwaltschaft? Von Nikolai Vack.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html",
+   "published": "2026-12-12T14:40:59+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T14:40:59+00:00",
+   "img": "https://images.tagesschau.de/image/d856747c-6ab3-43df-a5ab-f151af4b15bb/AAABle-TsyM/AAABnSSvrFg/16x9-big/recht-symbol-101.jpg?width=1920"
+  },
+  {
+   "id": "ne2d1c3f943",
+   "topic": "it",
+   "title": "Sicherheit: USA verschärfen Exportregeln für Quantencomputing",
+   "text": "Kühlsysteme, Chipdesign und Spezialsoftware für Quantencomputer stehen künftig unter weltweiter US-Genehmigungspflicht. ( Quantencomputer , Politik )",
+   "link": "https://www.golem.de/news/sicherheit-usa-verschaerfen-exportregeln-fuer-quantencomputing-2612-216317.html",
+   "published": "2026-12-12T14:23:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-17T14:23:02+00:00",
+   "img": "https://www.golem.de/2612/216317-613774-613772_rc.jpg"
+  },
+  {
+   "id": "n55643266fe",
+   "topic": "welt",
+   "title": "USA schlittern an Haushaltssperre vorbei",
+   "text": "Ein Shutdown hätte auch Chaos an Flughäfen verursacht - in der Hauptreisezeit rund um die Weihnachtstage. Dieses Szenario ist nun abgewendet. Doch das Ringen um eine längerfristige Finanzierung steht noch aus.",
+   "link": "https://www.dw.com/de/usa-schlittern-an-haushaltssperre-vorbei/a-80208474?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-12T14:09:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-16T14:09:00+00:00",
+   "img": "https://static.dw.com/image/79863582_302.jpg"
+  },
+  {
+   "id": "n78ec637d9c",
+   "topic": "wissenschaft",
+   "title": "Krise in der Mathematik: KI löst die größten Probleme. Was bleibt für die Menschen?",
+   "text": "Werden Mathematiker zu Kuratoren der Erkenntnis oder zu Buchhaltern maschineller Resultate? Sieben Forscher erzählen, wie KI ihre Arbeit und ihr Verständnis von Mathematik ändert.",
+   "link": "https://www.spektrum.de/news/ki-loest-die-groessten-probleme-der-mathematik-was-bleibt-dem-menschen/2358030",
+   "published": "2026-12-12T14:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-26T14:00:00+00:00"
+  },
+  {
+   "id": "n0073b95247",
+   "topic": "welt",
+   "title": "Serbien: Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik",
+   "text": "Apokalyptische Bilder in Serbien: Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es mehrere Todesopfer gegeben. Mehr als 1.600 Menschen wurden verletzt. Der Verteidigungsminister schließt Sabotage nicht aus.",
+   "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html",
+   "published": "2026-12-12T13:50:16+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T13:50:16+00:00",
+   "img": "https://images.tagesschau.de/image/d003f220-443d-480a-9204-5bfe13b1df33/AAABommr9CE/AAABnSSvrFg/16x9-big/feuer-zerstoerter-gebauedekomplex-100.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Serbien - Mindestens elf Tote und Hunderte Verletzte bei Explosionen in Sprengstofffabrik nahe Belgrad - Regierung ordnet Staatstrauer an",
+     "link": "https://www.deutschlandfunk.de/mindestens-elf-tote-und-hunderte-verletzte-bei-explosionen-in-sprengstofffabrik-nahe-belgrad-regieru-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Tote und Verletzte bei Explosionen in Munitionsfabrik in Serbien",
+     "link": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n9d35344294",
+   "topic": "welt",
+   "title": "Blockade im Schwarzen Meer: Ukrainischen Landwirten droht die Pleite",
+   "text": "Wegen der russischen Angriffe auf Frachtschiffe kann die Ukraine kaum noch Getreide exportieren. Viele Landwirte drohen pleitezugehen. Die EU will helfen - doch alternative Handelswege sind teuer. Von Florian Kellermann.",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html",
+   "published": "2026-12-12T13:05:49+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T13:05:49+00:00",
+   "img": "https://images.tagesschau.de/image/3dd11a55-4691-4cd0-9ff7-2abcae5e3ad0/AAABolobuqE/AAABnSSvrFg/16x9-big/sonnenblumen-ernte-ukraine-104.jpg?width=1920"
+  },
+  {
+   "id": "naf4a9947f5",
+   "topic": "ki",
+   "title": "Ai2 Molmo 3 erklärt Geräte direkt im Foto und schätzt Entfernungen besser als große Frontier-Modelle",
+   "text": "Das Allen Institute for AI hat mit Molmo 3 ein offenes Bildmodell veröffentlicht, das Szenen räumlich versteht – inklusive Entfernungen, Oberflächenausrichtung und 3D-Objekterkennung. Bei Tiefenschätzung schlägt das 4- bis 8-Milliarden-Parameter-Modell deutlich größere API-Modelle wie Gemini 4 Argon und GPT-6 Astra. …",
+   "link": "https://the-decoder.de/ai2-molmo-3-erklaert-geraete-direkt-im-foto-und-schaetzt-entfernungen-besser-als-grosse-frontier-modelle/",
+   "published": "2026-12-12T12:23:15+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-19T12:23:15+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/molmo-3-01-hero.jpg"
+  },
+  {
+   "id": "n774efb1383",
+   "topic": "politik",
+   "title": "Der Stuhl des Kanzlers wackelt nach der Abstimmung in Sachsen-Anhalt",
+   "text": "Es verändert sich gerade etwas in der Stimmung bei der CDU. Nach der Ministerpräsidentenwahl in Sachsen-Anhalt meinen viele, dass die Union mit Merz als Kanzler nicht mehr gut beraten ist. Von Kerstin Palzer.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/kanzler-merz-rueckhalt-cdu-csu-spd-100.html",
+   "published": "2026-12-12T12:10:28+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T12:10:28+00:00",
+   "img": "https://images.tagesschau.de/image/97cbadc0-41b6-45df-aaa7-1fcd40aeb304/AAABomWy4xY/AAABnSSvrFg/16x9-big/merz-1862.jpg?width=1920"
+  },
+  {
+   "id": "n60900c563c",
+   "topic": "politik",
+   "title": "SPD-Präsidium: Schwesig darf ihren Co-Chef selbst vorschlagen",
+   "text": "Die Chefsuche in der SPD geht weiter. Auch eine Sitzung des SPD-Präsidium brachte keine komplette Lösung. Allerdings wurde Manuela Schwesig nominiert und soll nun einen Vorschlag machen.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html",
+   "published": "2026-12-12T11:59:49+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T11:59:49+00:00",
+   "img": "https://images.tagesschau.de/image/4a6a575e-5a2e-4100-b5c1-773f1d54f594/AAABompflLY/AAABnSSvrFg/16x9-big/schwesig-430.jpg?width=1920"
+  },
+  {
+   "id": "n45b44ad489",
+   "topic": "welt",
+   "title": "Feuerpausen im Ukraine-Krieg rücken näher",
+   "text": "Russland wie auch die Ukraine zeigen sich offen, über die Festtage die Waffen schweigen zu lassen. Eine genaue Vereinbarung gibt es noch nicht. US-Präsident Trump hatte mit den Staatschefs beider Länder telefoniert.",
+   "link": "https://www.dw.com/de/feuerpausen-im-ukraine-krieg-rücken-näher/a-80207805?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-12T11:39:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-16T11:39:00+00:00",
+   "img": "https://static.dw.com/image/80164281_302.jpg",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Serbien - Mindestens elf Tote und Hunderte Verletzte bei Explosionen in Sprengstofffabrik nahe Belgrad - Regierung ordnet Staatstrauer an",
+     "link": "https://www.deutschlandfunk.de/mindestens-elf-tote-und-hunderte-verletzte-bei-explosionen-in-sprengstofffabrik-nahe-belgrad-regieru-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "title": "Serbien: Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik",
+     "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n6ffc9fff27",
+   "topic": "welt",
+   "title": "Spanien: Wer ist Vox-Chef Abascal?",
+   "text": "In Spanien könnte der Gründer der rechtsnationalen Partei Vox, Abascal, dem konservativen Wahlsieger Feijóo die Mehrheit sichern. Doch wer ist der Mann, der sich als Teil der internationalen Rechten begreift? Von Julia Macher.",
+   "link": "https://www.tagesschau.de/ausland/spanien-vox-abascal-100.html",
+   "published": "2026-12-12T11:16:37+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T11:16:37+00:00",
+   "img": "https://images.tagesschau.de/image/a0ae9ba2-adc4-42e2-8118-fa4d0fa76553/AAABomALanM/AAABnSSvrFg/16x9-big/abascal-108.jpg?width=1920"
+  },
+  {
+   "id": "naeb6b0087b",
+   "topic": "wirtschaft",
+   "title": "Viele Zugfahrten zwischen Hamburg und Berlin weiter unpünktlich",
+   "text": "Trotz Generalsanierung der Bahnstrecke zwischen Hamburg und Berlin kommt es weiter zu vielen Verspätungen. Noch immer ist fast jeder zweite Zug zwischen Hanse- und Hauptstadt unpünktlich. Allerdings ist das schon eine Verbesserung.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/bahn-puenktlichkeit-hamburg-berlin-100.html",
+   "published": "2026-12-12T11:01:59+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T11:01:59+00:00",
+   "img": "https://images.tagesschau.de/image/1df3f916-5ea5-49e3-9ffd-29bfe6ad17c9/AAABntTTUdg/AAABnSSvrFg/16x9-big/bahnstrecke-hamburg-berlin-106.jpg?width=1920"
+  },
+  {
+   "id": "nc9efa305c8",
+   "topic": "wissenschaft",
+   "title": "Warkus’ Welt: Was macht eine Frage zur Frage?",
+   "text": "Jeden Tag stellen wir Fragen, doch ihr Wesen ist überraschend schwer zu bestimmen. Die Sprachphilosophie ringt schon lange darum, was Fragen und Antworten eigentlich verbindet.",
+   "link": "https://www.spektrum.de/kolumne/was-ist-eine-frage-die-sprachphilosophie-eines-alltagsraetsels/2358406",
+   "published": "2026-12-12T11:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-26T11:00:00+00:00"
+  },
+  {
+   "id": "n64a2f245da",
+   "topic": "welt",
+   "title": "Britin Ethel Caterham: Ältester Mensch der Welt mit 117 Jahren gestorben",
+   "text": "Die Britin Ethel Caterham ist im Alter von 117 Jahren gestorben. Sie ist damit der älteste Mensch auf der Welt gewesen. Nach Angaben von LongeviQuest wurde Caterham genau 117 Jahre und 111 Tage alt.",
+   "link": "https://www.tagesschau.de/ausland/europa/aeltester-mensch-tot-100.html",
+   "published": "2026-12-12T10:47:04+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T10:47:04+00:00",
+   "img": "https://images.tagesschau.de/image/bad74186-674d-4dcc-9662-1a459e8724ae/AAABomnkmps/AAABnSSvrFg/16x9-big/ethel-caterham-104.jpg?width=1920"
+  },
+  {
+   "id": "n4e4faa23a7",
+   "topic": "welt",
+   "title": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
+   "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
+   "link": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
+   "published": "2026-12-12T10:32:55+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T10:32:55+00:00",
+   "img": "https://images.tagesschau.de/image/87446ebb-3fb9-47bd-9037-ce4606cd7186/AAABomnB94s/AAABnSSvrFg/16x9-big/woolworths-filiale-100.jpg?width=1920"
+  },
+  {
+   "id": "n4aa39c3924",
+   "topic": "welt",
+   "title": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
+   "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
+   "link": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
+   "published": "2026-12-12T10:21:24+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T10:21:24+00:00",
+   "img": "https://images.tagesschau.de/image/48d16429-0729-46ef-a434-953e4d1a9288/AAABomnFj1A/AAABnSSvrFg/16x9-big/putin-1612.jpg?width=1920"
+  },
+  {
+   "id": "ne4f6c49e35",
+   "topic": "wissenschaft",
+   "title": "Sabbatai Zwi: Der Messias der Endzeit-Ekstase",
+   "text": "In den 1660er-Jahren erklärte sich in Palästina ein jüdischer Mystiker zum Messias – und versetzte die Menschen in euphorischen Freudentaumel. Bis nach Hamburg. Was war geschehen?",
+   "link": "https://www.spektrum.de/news/sabbatai-zwi-messias-der-endzeit-ekstase/2283482",
+   "published": "2026-12-12T09:55:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2026-12-26T09:55:00+00:00",
+   "img": "https://static.spektrum.de/fm/912/thumbnails/B.52_0002Zuschnitt.jpg.8403085.jpg?f=1280x720"
+  },
+  {
+   "id": "n2e2133719f",
+   "topic": "welt",
+   "title": "News kompakt: Explosionen an Sprengstofffabrik in Serbien",
+   "text": "Mindestens 300 Menschen wurden nach Explosionen in der serbischen Kleinstadt Barič ins Krankenhaus gebracht. Russland und die Ukraine sind zu Feiertags-Feuerpausen bereit. Der DW-Nachrichtenüberblick.",
+   "link": "https://www.dw.com/de/news-kompakt-explosionen-an-sprengstofffabrik-in-serbien/a-80207094?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-12T08:20:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-16T08:20:00+00:00",
+   "img": "https://static.dw.com/image/80206928_302.jpg",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Serbien - Mindestens elf Tote und Hunderte Verletzte bei Explosionen in Sprengstofffabrik nahe Belgrad - Regierung ordnet Staatstrauer an",
+     "link": "https://www.deutschlandfunk.de/mindestens-elf-tote-und-hunderte-verletzte-bei-explosionen-in-sprengstofffabrik-nahe-belgrad-regieru-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "title": "Serbien: Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik",
+     "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
+    }
+   ]
+  },
+  {
+   "id": "nfbce4e575c",
+   "topic": "welt",
+   "title": "Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn",
+   "text": "US-Präsident Trump hatte im israelischen Wahlkampf noch Netanjahu unterstützt. Dessen Nachfolger Eisenkot hat Trump jetzt in die USA eingeladen. Wie gut verstehen sich die beiden? Von Anne Schneider.",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html",
+   "published": "2026-12-12T07:30:06+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T07:30:06+00:00",
+   "img": "https://images.tagesschau.de/image/7ca59bc5-53bc-4f09-af0d-0aac553ae4cc/AAABomlHZPU/AAABnSSvrFg/16x9-big/gadi-eisenkot-116.jpg?width=1920"
+  },
+  {
+   "id": "n1e9c4da034",
+   "topic": "wirtschaft",
+   "title": "Retouren werden zu \"Mystery Boxes\"",
+   "text": "Ein Smartphone, Parfum - oder Ramsch? Retouren-Automaten mit sogenannten Mystery Boxes versprechen Überraschungen zum kleinen Preis. Das Geschäft mit den geheimnisvollen Paketen boomt. Von Anke Heinhaus.",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/retouren-mystery-boxes-100.html",
+   "published": "2026-12-12T07:06:26+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T07:06:26+00:00",
+   "img": "https://images.tagesschau.de/image/dc061f8b-465f-42d5-840e-a399ac3f00d7/AAABomCpK-U/AAABnSSvrFg/16x9-big/sendungsbild-1840994.jpg?width=1920"
+  },
+  {
+   "id": "n1223e68b39",
+   "topic": "wirtschaft",
+   "title": "Was der digitale Euro bringen soll",
+   "text": "Die EU hat beschlossen, den digitalen Euro im Jahr 2029 einzuführen. Für die Umsetzung ist die EZB zuständig, die schon in den Startlöchern sitzt. Doch am Erfolg des Projektes gibt es auch Zweifel. Von Klaus-Rainer Jackisch.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
+   "published": "2026-12-12T06:48:12+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T06:48:12+00:00",
+   "img": "https://images.tagesschau.de/image/2af8e763-9b78-4b4d-98d0-4adf968a7245/AAABmhWmX2w/AAABnSSvrFg/16x9-big/bargeldlos-108.jpg?width=1920"
+  },
+  {
+   "id": "n9759a9e226",
+   "topic": "wirtschaft",
+   "title": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
+   "text": "Bei mehreren Fluggesellschaften kam es offenbar zu Cyberangriffen. Hunderttausende Kunden sind betroffen. Wizz Air fordert seine Kunden dazu auf, Passwörter zu ändern. Bei Ryanair und Jet2 ist ein Zahlungsdienstleister betroffen.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+   "published": "2026-12-12T04:00:25+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-15T04:00:25+00:00",
+   "img": "https://images.tagesschau.de/image/049c8073-fb53-4367-a121-052ecbb8b4cd/AAABomhW7xM/AAABnSSvrFg/16x9-big/wizzair-ryanair-100.jpg?width=1920"
+  },
   {
    "id": "n2f08e3559c",
    "topic": "politik",
@@ -64,9 +740,14 @@
    "img": "https://bilder.deutschlandfunk.de/38/aa/fd/f5/38aafdf5-1c6c-40ab-9ef1-65f76b64bbf2/russia-ukraine-war-100-768x768.jpg",
    "also": [
     {
+     "source": "Deutsche Welle",
+     "title": "Tote und Verletzte bei Explosionen in Munitionsfabrik in Serbien",
+     "link": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
      "source": "Tagesschau",
-     "title": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew",
-     "link": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html"
+     "title": "Serbien: Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik",
+     "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
     }
    ]
   },
@@ -465,18 +1146,11 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-14T16:43:06+00:00",
-   "img": "https://images.tagesschau.de/image/3a0b66e2-633f-4274-b4b1-032e0cec314a/AAABomX8qG0/AAABnSSvrFg/16x9-big/eisenkot-148.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Israel - Parlament entscheidet über Regierungswechsel",
-     "link": "https://www.deutschlandfunk.de/parlament-entscheidet-ueber-regierungswechsel-102.html"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/3a0b66e2-633f-4274-b4b1-032e0cec314a/AAABomX8qG0/AAABnSSvrFg/16x9-big/eisenkot-148.jpg?width=1920"
   },
   {
    "id": "n01c1a5d96e",
-   "topic": "wirtschaft",
+   "topic": "politik",
    "title": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll",
    "text": "Einige finanzielle Härten hatten Union und SPD noch abgemildert. Für Gutverdienende und Menschen ohne Kinder wird die Pflegeversicherung hingegen teurer. Und auch sonst soll sich einiges ändern. Was genau geplant ist.",
    "link": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
@@ -502,8 +1176,13 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Ukraine-Krieg - Kreml sagt befristete Feuerpausen zu - 25 Tote bei russischen Angriffen auf Nahverkehr in der Ukraine",
-     "link": "https://www.deutschlandfunk.de/kreml-sagt-befristete-feuerpausen-zu-25-tote-bei-russischen-angriffen-auf-nahverkehr-in-der-ukraine-104.html"
+     "title": "Serbien - Mindestens elf Tote und Hunderte Verletzte bei Explosionen in Sprengstofffabrik nahe Belgrad - Regierung ordnet Staatstrauer an",
+     "link": "https://www.deutschlandfunk.de/mindestens-elf-tote-und-hunderte-verletzte-bei-explosionen-in-sprengstofffabrik-nahe-belgrad-regieru-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Tote und Verletzte bei Explosionen in Munitionsfabrik in Serbien",
+     "link": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -769,14 +1448,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-13T09:10:54+00:00",
-   "img": "https://bilder.deutschlandfunk.de/82/9b/f8/be/829bf8be-e772-473d-be85-153ac1f68c85/israel-eiskot-vereidigung-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Neue Regierung Eisenkot: Israel zwischen \"Heilung\" und Kampfansage",
-     "link": "https://www.tagesschau.de/ausland/asien/israel-premierminister-eisenkot-100.html"
-    }
-   ]
+   "img": "https://bilder.deutschlandfunk.de/82/9b/f8/be/829bf8be-e772-473d-be85-153ac1f68c85/israel-eiskot-vereidigung-100-1920x1920.jpg"
   },
   {
    "id": "nf50d638bce",
@@ -792,9 +1464,14 @@
    "img": "https://bilder.deutschlandfunk.de/67/80/65/c2/678065c2-4712-4df2-bf2b-4004e033ca59/ukraine-russland-krieg-angriff-raketen-drohnen-dnipro-106-1280x1280.jpg",
    "also": [
     {
+     "source": "Deutsche Welle",
+     "title": "Tote und Verletzte bei Explosionen in Munitionsfabrik in Serbien",
+     "link": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
      "source": "Tagesschau",
-     "title": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew",
-     "link": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html"
+     "title": "Serbien: Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik",
+     "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
     }
    ]
   },
@@ -1007,7 +1684,19 @@
    "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
    "lang": "de",
    "expires": "2026-12-15T08:00:00+00:00",
-   "img": "https://static.dw.com/image/67500162_302.jpg"
+   "img": "https://static.dw.com/image/67500162_302.jpg",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Serbien - Mindestens elf Tote und Hunderte Verletzte bei Explosionen in Sprengstofffabrik nahe Belgrad - Regierung ordnet Staatstrauer an",
+     "link": "https://www.deutschlandfunk.de/mindestens-elf-tote-und-hunderte-verletzte-bei-explosionen-in-sprengstofffabrik-nahe-belgrad-regieru-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "title": "Serbien: Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik",
+     "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
+    }
+   ]
   },
   {
    "id": "na377a3047f",
@@ -1058,625 +1747,6 @@
    "lang": "en",
    "expires": "2026-12-16T07:11:55+00:00",
    "img": "https://media.zenfs.com/en/sb_nation_articles_115/19cc3fe061c399b9889f50e76dedd203.jpg"
-  },
-  {
-   "id": "n65f50083e3",
-   "topic": "welt",
-   "title": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
-   "text": "Erneut hat Russland vor allem die Infrastruktur in mehreren ukrainischen Regionen ins Visier genommen. In Kiew wurde die Südbrücke getroffen. Finnland verhängte vorübergehend Beschränkungen für den Luftraum.",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
-   "published": "2026-12-11T06:08:38+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-14T06:08:38+00:00",
-   "img": "https://images.tagesschau.de/image/1011d26e-21b3-451d-87bb-6711b1b7da26/AAABomO3xqo/AAABnSSvrFg/16x9-big/ukraine-krieg-kiew-132.jpg?width=1920"
-  },
-  {
-   "id": "n4c40be3d21",
-   "topic": "nfl",
-   "title": "Prisco's Week 14 NFL picks: Packers upset Bills, Chiefs over Bengals and more",
-   "text": "Pete Prisco reveals all of his Week 14 picks, including the Seahawks to roll over the Giants",
-   "link": "https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/",
-   "published": "2026-12-11T05:26:08+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-16T05:26:08+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/11/25/d6a2c5b9-51f8-4cc6-98e3-d3b8df43aac3/justin-jefferson-minnesota-vikings-imagn-images.jpg"
-  },
-  {
-   "id": "n88daf8df02",
-   "topic": "wirtschaft",
-   "title": "Produzieren unter Beschuss: Wirtschaft in der Ukraine",
-   "text": "Luftangriffe, Ausfall von Zulieferern, zerstörte Logistik: Unternehmen in der Ukraine mussten sich angesichts der Kriegsbedingungen neu aufstellen. Dazu zählt auch eine engere Kooperation miteinander. Von Florian Kellermann.",
-   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ukraine-unternehmen-aufrechterhaltung-produktion-100.html",
-   "published": "2026-12-11T04:15:57+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-14T04:15:57+00:00",
-   "img": "https://images.tagesschau.de/image/fc8766e8-e88a-474a-ba71-ce7be255990c/AAABomNQm7E/AAABnSSvrFg/16x9-big/arbeiter-ukraine-100.jpg?width=1920"
-  },
-  {
-   "id": "n4206b73a57",
-   "topic": "welt",
-   "title": "Neue Regierung Eisenkot: Israel zwischen \"Heilung\" und Kampfansage",
-   "text": "Der Machtwechsel in Israel ist historisch - und beginnt mit Tumulten im Parlament. Premier Eisenkot verspricht einen politischen Neuanfang, während Netanjahu sich mit der Oppositionsrolle nicht abfinden will. Von Bettina Meier.",
-   "link": "https://www.tagesschau.de/ausland/asien/israel-premierminister-eisenkot-100.html",
-   "published": "2026-12-11T04:15:44+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-14T04:15:44+00:00",
-   "img": "https://images.tagesschau.de/image/9515f520-e0a6-49e1-acc3-1cf623d0121d/AAABomOZiD8/AAABnSSvrFg/16x9-big/israel-1430.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Nahost - Eisenkot löst Netanjahu als israelischer Ministerpräsident ab",
-     "link": "https://www.deutschlandfunk.de/eisenkot-loest-netanjahu-als-israelischer-ministerpraesident-ab-104.html"
-    }
-   ]
-  },
-  {
-   "id": "n05d0d84f1b",
-   "topic": "politik",
-   "title": "Bundestag beschließt mehr Lärmschutz an Flughäfen",
-   "text": "Wer in der Nähe von Flughäfen wohnt, soll in Zukunft weniger durch den Lärm des Luftverkehrs beeinträchtigt werden. Das hat der Bundestag beschlossen. Airlines sollen etwa angehalten werden, leisere Flugzeuge anzuschaffen.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/schutz-fluglaerm-100.html",
-   "published": "2026-12-11T02:10:00+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-14T02:10:00+00:00",
-   "img": "https://images.tagesschau.de/image/678720f9-3034-4120-ac15-95a8b7e27ba4/AAABomLdTRo/AAABnSSvrFg/16x9-big/flugzeug-flughafen-frankfurt-100.jpg?width=1920"
-  },
-  {
-   "id": "n47b10e592e",
-   "topic": "nfl",
-   "title": "Jaguars' J.K. Dobbins breaks silence on Broncos suspension, release",
-   "text": "Dobbins pushed back on the narrative surrounding his exit from Denver",
-   "link": "https://www.cbssports.com/nfl/news/j-k-dobbins-denies-conduct-detrimental-to-team-broncos-suspension-release/",
-   "published": "2026-12-11T01:20:46+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-16T01:20:46+00:00"
-  },
-  {
-   "id": "n503c95eed8",
-   "topic": "welt",
-   "title": "Israel: Eisenkot löst Netanjahu als Regierungschef ab",
-   "text": "Gadi Eisenkot hat die Vertrauensabstimmung im israelischen Parlament mit 58 zu 50 Stimmen gewonnen. Der frühere Generalstabschef löst damit Benjamin Netanjahu als Premierminister ab.",
-   "link": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html",
-   "published": "2026-12-11T00:12:56+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-14T00:12:56+00:00",
-   "img": "https://images.tagesschau.de/image/52e3ed6a-5873-4db6-aff5-b22dfaade16e/AAABomOZbVc/AAABnSSvrFg/16x9-big/eisenkot-vertrauensfrage-100.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Nahost - Eisenkot löst Netanjahu als israelischer Ministerpräsident ab",
-     "link": "https://www.deutschlandfunk.de/eisenkot-loest-netanjahu-als-israelischer-ministerpraesident-ab-104.html"
-    }
-   ]
-  },
-  {
-   "id": "n0f4e5b8efb",
-   "topic": "welt",
-   "title": "Israels neue Regierung: Fünf Parteien, fünf politische Welten",
-   "text": "Die Knesset hat Gadi Eisenkots Regierung das Vertrauen ausgesprochen. Getragen wird der neue Premierminister von einem ungewöhnlich breiten Bündnis, das von der politischen Linken bis zu den Ultraorthodoxen reicht.",
-   "link": "https://www.dw.com/de/israels-neue-regierung-fünf-parteien-fünf-politische-welten/a-80193019?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-10T21:09:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-14T21:09:00+00:00",
-   "img": "https://static.dw.com/image/80195464_302.jpg"
-  },
-  {
-   "id": "ncbcb1029bf",
-   "topic": "politik",
-   "title": "Erste MPK mit AfD-Beteiligung: Bemühen um \"professionellen Umgang\" - und ein Disput",
-   "text": "Es sei eine \"unter schwierigen Umständen gute Ministerpräsidentenkonferenz\" gewesen, bilanzierte Kanzler Merz nach dem ersten Treffen in großer Runde mit AfD-Mann Siegmund. Nur bei einem Thema gab es Streit. Von Dagmar Pepping.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/kanzleramt-treffe-mit-siegmund-100.html",
-   "published": "2026-12-10T20:54:11+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-13T20:54:11+00:00",
-   "img": "https://images.tagesschau.de/image/23b8b03c-0386-43e1-a686-ef6065aeab22/AAABomGrAj0/AAABnSSvrFg/16x9-big/siegmund-284.jpg?width=1920"
-  },
-  {
-   "id": "ne138a69835",
-   "topic": "ki",
-   "title": "Gemini Transcribe 1 und Transcribe Live 1: Google macht seine Spracherkennungs-Modelle besser und günstiger",
-   "text": "Google veröffentlicht Gemini Transcribe 1 und Gemini Transcribe Live 1, zwei Text-zu-Sprache-Modelle, die genauer, schneller und bis zu 36 Prozent günstiger sind als die Vorgänger. Im Streaming-Ranking von Artificial Analysis erreicht die Live-Variante Platz drei, die Wortfehlerrate sinkt auf 2,58 Prozent. Der Artikel …",
-   "link": "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/",
-   "published": "2026-12-10T20:43:33+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-17T20:43:33+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/04/google_gemini_optical_trick.png"
-  },
-  {
-   "id": "n37313e68a2",
-   "topic": "welt",
-   "title": "Von der Leyen will 2029 als EU-Kommissionspräsidentin aufhören",
-   "text": "EU-Kommissionspräsidentin von der Leyen will nach eigener Aussage mehr Zeit mit ihren Kindern und Enkeln verbringen. Für eine dritte Amtszeit stehe sie nicht zur Verfügung, sagte sie. Dann wäre 2029 Schluss.",
-   "link": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html",
-   "published": "2026-12-10T20:43:01+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-13T20:43:01+00:00",
-   "img": "https://images.tagesschau.de/image/a2d40e90-34c9-4221-a31b-2142743e7bd7/AAABomF5oes/AAABnSSvrFg/16x9-big/von-der-leyen-764.jpg?width=1920"
-  },
-  {
-   "id": "n76260e6733",
-   "topic": "welt",
-   "title": "Bedroht durch die AfD: Menschen mit Behinderung, Migranten und Queere",
-   "text": "Migranten und Geflüchtete waren schon lange im Visier der extrem rechten AfD in Sachsen-Anhalt. Jetzt dürfte ihre Politik auch Kinder mit Behinderungen und die queere Community treffen.",
-   "link": "https://www.dw.com/de/bedroht-durch-die-afd-menschen-mit-behinderung-migranten-und-queere/a-80191177?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-10T20:35:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-14T20:35:00+00:00",
-   "img": "https://static.dw.com/image/80164626_302.jpg"
-  },
-  {
-   "id": "n59e3c192cf",
-   "topic": "ki",
-   "title": "Claude Duet startet offiziell: Anthropics neuer Arbeitsagent soll E-Mails, Kalender und Chats eigenständig im Blick behalten",
-   "text": "Anthropic hebt die Warteliste für seinen proaktiven KI-Arbeitsagenten Claude Duet auf und startet in mehr als 150 Ländern. Die App läuft auf Claude Opus 5.5, nutzt einen eigenen Cloud-Browser und greift auf über 15.000 Schnittstellen zu. Nutzer im Europäischen Wirtschaftsraum, in Großbritannien und der Schweiz gehen …",
-   "link": "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/",
-   "published": "2026-12-10T20:01:21+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-17T20:01:21+00:00"
-  },
-  {
-   "id": "nfe6bf8f540",
-   "topic": "politik",
-   "title": "Klingbeil will offenbar Bovenschulte als möglichen Nachfolger",
-   "text": "Lars Klingbeil erwägt nach Informationen des ARD-Hauptstadtstudios einen Rückzug vom SPD-Parteivorsitz und hat Bremens Bürgermeister Bovenschulte als möglichen Nachfolger angesprochen. Von Moritz Rödle.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html",
-   "published": "2026-12-10T19:37:24+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-13T19:37:24+00:00",
-   "img": "https://images.tagesschau.de/image/f4867a80-1d32-49b9-8246-6a99dccb7a9f/AAABomE9dZs/AAABnSSvrFg/16x9-big/klingbeil-486.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "ARD-Informationen - Klingbeil sucht offenbar Kandidaten für den SPD-Vorsitz - Lies: Schwesig ist gefragt",
-     "link": "https://www.deutschlandfunk.de/klingbeil-sucht-offenbar-kandidaten-fuer-den-spd-vorsitz-lies-schwesig-ist-gefragt-100.html"
-    }
-   ]
-  },
-  {
-   "id": "ne51261d157",
-   "topic": "ki",
-   "title": "Black Forest Labs überträgt sein Flux-Verfahren auf Text und zeigt erstes Sprachmodell",
-   "text": "Black Forest Labs veröffentlicht mit Flung 8B sein erstes Sprachmodell, aufgebaut wie ein Bildgenerator, der Text aus Rauschen formt, statt Wort für Wort zu schreiben. Das Freiburger Unternehmen erzeugt bis zu 6,5 Token pro Durchlauf und verliert dabei weniger Qualität als vergleichbare Diffusionsmodelle. Langfristig …",
-   "link": "https://the-decoder.de/black-forest-labs-uebertraegt-sein-flux-verfahren-auf-text-und-zeigt-erstes-sprachmodell/",
-   "published": "2026-12-10T19:08:48+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-17T19:08:48+00:00"
-  },
-  {
-   "id": "n0550a3cf5c",
-   "topic": "politik",
-   "title": "Schnieder warnt vor Normalisierung von AfD-Ministern",
-   "text": "Aus Sicht des rheinland-pfälzischen Landeschefs Schnieder sollten Ministerpräsidentenkonferenzen mit AfD-Beteiligung nicht normal werden. Deshalb müsse \"ordentliche Politik für die Menschen\" gemacht werden, fordert er in den tagesthemen.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/mpk-interview-schnieder-100.html",
-   "published": "2026-12-10T18:53:39+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-13T18:53:39+00:00",
-   "img": "https://images.tagesschau.de/image/95405236-5f8c-48aa-8a5f-7712d9ea7f9f/AAABomEuKpA/AAABnSSvrFg/16x9-big/sendungsbild-1841048.jpg?width=1920"
-  },
-  {
-   "id": "n245b16f6ad",
-   "topic": "wirtschaft",
-   "title": "Wirtschaft vor acht vom 10.12.2026",
-   "text": "Wirtschaft vor acht vom 10.12.2026",
-   "link": "https://www.tagesschau.de/video/video-1699178.html",
-   "published": "2026-12-10T18:43:47+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-13T18:43:47+00:00",
-   "img": "https://images.tagesschau.de/image/02d28d34-c945-49c3-b781-9feb37ae1678/AAABomFEqLY/AAABnSSvrFg/16x9-big/sendungsbild-1841064.jpg?width=1920"
-  },
-  {
-   "id": "nb0946e7641",
-   "topic": "wirtschaft",
-   "title": "\"Zukunftspaket\": Mercedes-Beschäftigte stimmen Lohnverzicht zu",
-   "text": "Die Mercedes-Beschäftigten haben dem \"Zukunftspaket\" zugestimmt. Auch der Aufsichtsrat gab sein \"Go\". Damit verabschiedet sich der Autobauer zumindest befristet von der 35-Stunden-Woche. Alle deutschen Werke sollen erhalten werden.",
-   "link": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/mercedes-gewerkschaft-tarifeinigung-100.html",
-   "published": "2026-12-10T18:33:30+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-13T18:33:30+00:00",
-   "img": "https://images.tagesschau.de/image/a1c69cbc-7a7c-413d-aae2-f16786e0d57e/AAABodDagME/AAABnSSvrFg/16x9-big/mercedes-montage-100.jpg?width=1920"
-  },
-  {
-   "id": "n82abc5fe95",
-   "topic": "wissenschaft",
-   "title": "Nobelpreise in Stockholm und Oslo verliehen - auch Deutsche geehrt",
-   "text": "In Stockholm und Oslo sind die diesjährigen Nobelpreise verliehen worden. Zu den Geehrten zählten auch zwei deutsche Forscher. Die Friedensnobelpreisträgerin Pillay äußerte bei der Verleihung Kritik an Israel und den USA.",
-   "link": "https://www.tagesschau.de/wissen/forschung/nobelpreise-in-stockholm-und-oslo-verliehen-100.html",
-   "published": "2026-12-10T18:26:09+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-24T18:26:09+00:00",
-   "img": "https://images.tagesschau.de/image/4a3583a2-9625-4fae-a17d-7cdaec283b1f/AAABomDuhgM/AAABnSSvrFg/16x9-big/nobelpreis-hegemann-100.jpg?width=1920"
-  },
-  {
-   "id": "n3acd6ffda0",
-   "topic": "politik",
-   "title": "Kann die AfD die Medienstaatsverträge kündigen?",
-   "text": "Die AfD-Fraktion in Sachsen-Anhalt hat beantragt, mehrere Staatsverträge zum Rundfunk zu kündigen. Ein Überblick über das mögliche Verfahren, Fristen und Grenzen. Von Frank Bräutigam.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/faq-kuendigung-staatsvertrag-100.html",
-   "published": "2026-12-10T18:20:12+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-13T18:20:12+00:00",
-   "img": "https://images.tagesschau.de/image/8c488c59-32a4-4e24-87ae-22aee112549a/AAABomEvMdk/AAABnSSvrFg/16x9-big/mdr-684.jpg?width=1920"
-  },
-  {
-   "id": "na2fca58a38",
-   "topic": "nfl",
-   "title": "South Carolina edge rusher Dylan Stewart declares for 2027 NFL Draft",
-   "text": "Stewart could be a top-10 pick this spring.",
-   "link": "https://sports.yahoo.com/college-football/breaking-news/article/south-carolina-edge-rusher-dylan-stewart-declares-for-2027-nfl-draft-180345746.html",
-   "published": "2026-12-10T18:03:45+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-15T18:03:45+00:00"
-  },
-  {
-   "id": "n1f75f682a9",
-   "topic": "nfl",
-   "title": "Ex-Jets Progress Report: Part V – Special Teams",
-   "text": "Catching up with some old friends",
-   "link": "https://sports.yahoo.com/nfl/articles/ex-jets-progress-report-part-180000668.html",
-   "published": "2026-12-10T18:00:00+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-15T18:00:00+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/7ffddbe559d05560719d469f8731de82.jpg"
-  },
-  {
-   "id": "nf48f45bf07",
-   "topic": "nfl",
-   "title": "2026 Walter Payton Man of the Year Award: Ravens' Derrick Henry, Packers' Jordan Love among NFL's nominees",
-   "text": "Quarterbacks Love, Caleb Williams and Bryce Young are among the winners representing their teams",
-   "link": "https://www.cbssports.com/nfl/news/nfl-team-winners-2026-walter-payton-nfl-man-of-the-year-award/",
-   "published": "2026-12-10T17:56:38+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-15T17:56:38+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/10/5d41b267-b6b1-4cc1-a7bb-d1455e1f52d6/bryce.jpg"
-  },
-  {
-   "id": "n86fbf514af",
-   "topic": "nfl",
-   "title": "Zay Flowers wants to 'wreck everyone else's season' down the stretch: Here's how the Ravens can do it",
-   "text": "The Ravens have a chance to significantly influence the playoff picture due to their schedule to end the season",
-   "link": "https://www.cbssports.com/nfl/news/zay-flowers-wreck-everyone-elses-season-heres-how-ravens-can-do-it/",
-   "published": "2026-12-10T17:54:21+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-15T17:54:21+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/11/29/c5bfb2ce-4253-423c-bd8c-392fb23cb2d8/imagn-zay-flowers-ravens-week-11.jpg"
-  },
-  {
-   "id": "nf01aac4520",
-   "topic": "politik",
-   "title": "Bundeswehr-Ausbau in Hessen: Friedberg wird Standort für Cyber-Verteidigung",
-   "text": "Die Bundeswehr rüstet auf. In ganz Deutschland werden Kasernen auf- oder ausgebaut. In Hessen sollen die Standorte Fritzlar und Stadtallendorf wachsen, in Friedberg soll eine Einheit für Cyber-Verteidigung stationiert werden.",
-   "link": "https://www.hessenschau.de/gesellschaft/bundeswehr-ausbau-in-hessen-friedberg-wird-standort-fuer-cyber-verteidigung-v1,bundeswehr-ausbau-hessen-100.html",
-   "published": "2026-12-10T17:53:33+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-14T17:53:33+00:00",
-   "img": "https://www.hr.de/app/news/tagesschau/tagesschau-image-157830~_t-1790752502927_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n2f6207c8b2",
-   "topic": "it",
-   "title": "EU-Notifizierungsverfahren: Telekom kritisiert unbegründete Sicherheitseinstufung von ...",
-   "text": "Erstmals sind Stellungnahmen der Telekommunikationsbranche zum neuen Sicherheitskatalog der Bundesnetzagentur öffentlich geworden. ( Telekom , Huawei )",
-   "link": "https://www.golem.de/news/eu-notifizierungsverfahren-telekom-kritisiert-unbegruendete-sicherheitseinstufung-von-mobilfunk-antennen-2612-216252.html",
-   "published": "2026-12-10T17:52:01+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-15T17:52:01+00:00",
-   "img": "https://www.golem.de/2612/216252-613438-613436_rc.jpg"
-  },
-  {
-   "id": "n692ce25e82",
-   "topic": "it",
-   "title": "DHL meldet illegalen Zugriff auf interne Systeme",
-   "text": "Pakete und Dienstleistungen sind weitergelaufen, doch Unbefugte haben auf interne Daten zugegriffen. Das Unternehmen hat den Zugriff gestoppt.",
-   "link": "https://www.heise.de/news/DHL-meldet-illegalen-Zugriff-auf-interne-Systeme-11556848.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-10T17:52:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-15T17:52:00+00:00"
-  },
-  {
-   "id": "ne8596e85c0",
-   "topic": "it",
-   "title": "Kunden- und Bezahldaten abgeflossen: Neues Leck beim Portal NIUS",
-   "text": "Mehrere tausend Datensätze zu Kunden, dazu Kontonummern und Verträge, finden sich im Leck. Womöglich griffen Aktivisten über eine alte Sicherheitslücke an.",
-   "link": "https://www.heise.de/news/Neues-Leck-beim-Portal-NIUS-Kunden-und-Bezahldaten-abgeflossen-11556766.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-10T17:36:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-15T17:36:00+00:00"
-  },
-  {
-   "id": "nb36f2a2af0",
-   "topic": "it",
-   "title": "25 Milliarden Euro: Deutsche Firma plant 1-Gigawatt-KI-Fabrik in Bulgarien",
-   "text": "Ein Münchner Unternehmen treibt ein KI-Megaprojekt auf dem Balkan voran. Hinter dem 25-Milliarden-Euro-Vorhaben steht der Neuling Brinell Compute. ( Rechenzentrum , Telekommunikation )",
-   "link": "https://www.golem.de/news/ki-infrastruktur-deutsche-firma-plant-1-gigawatt-ki-fabrik-in-bulgarien-2612-216251.html",
-   "published": "2026-12-10T17:25:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-15T17:25:02+00:00",
-   "img": "https://www.golem.de/2612/216251-613434-613432_rc.jpg"
-  },
-  {
-   "id": "n533679d5a1",
-   "topic": "politik",
-   "title": "Israel - Parlament entscheidet über Regierungswechsel",
-   "text": "Israel könnte heute eine neue Regierung bekommen. Die Knesset in Jerusalem ist zusammengekommen, um über die Billigung einer Minderheitsregierung unter Führung des Oppositionspolitikers Eisenkot abzustimmen. Er forderte in seiner Rede einen grundlegenden politischen Wandel.",
-   "link": "https://www.deutschlandfunk.de/parlament-entscheidet-ueber-regierungswechsel-102.html",
-   "published": "2026-12-10T17:22:58+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T17:22:58+00:00",
-   "img": "https://bilder.deutschlandfunk.de/19/bf/b7/e7/19bfb7e7-728d-42a7-81d0-f88a2ff5a4ee/knesset-israel-eisenkot-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Regierungswechsel in Israel: Ein anderer Ton, aber noch keine Wende",
-     "link": "https://www.tagesschau.de/ausland/europa/israel-regierungsbildung-analyse-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n69e8151f7d",
-   "topic": "politik",
-   "title": "Berlin - Ministerpräsidentenkonferenz: Länder schließen Zusammenarbeit mit AfD-Regierung Sachsen-Anhalts aus",
-   "text": "Nach dem Machtwechsel in Sachsen-Anhalt haben die Ministerpräsidenten der anderen Länder eine politische Zusammenarbeit mit der dortigen AfD-Landesregierung ausgeschlossen. Der niedersächsische Regierungschef Lies sagte nach der Ministerpräsidenten-Konferenz in Berlin, dass ein Amtskollege einer gesichert …",
-   "link": "https://www.deutschlandfunk.de/ministerpraesidentenkonferenz-laender-schliessen-zusammenarbeit-mit-afd-regierung-sachsen-anhalts-au-102.html",
-   "published": "2026-12-10T17:22:58+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T17:22:58+00:00",
-   "img": "https://bilder.deutschlandfunk.de/f5/14/57/59/f5145759-86b6-4ccb-b52c-e022ecaa0a95/ministerpraesidenten-konferenz-ulrich-siegmund-sachsen-anhalt-regierungschefs-100-1920x1920.jpg"
-  },
-  {
-   "id": "n76ced2dea9",
-   "topic": "politik",
-   "title": "Sachsen-Anhalt - AfD-Fraktion reicht Antrag zur Kündigung von Rundfunkstaatsverträgen ein - Haushaltsperre verhängt",
-   "text": "Im Landtag Sachsen-Anhalts hat die AfD-Fraktion einen Antrag auf Kündigung der Rundfunkstaatsverträge für Ende 2029 eingereicht. Dieser solle in der kommenden Woche im Parlament in Magdeburg behandelt werden, teilte die Fraktion mit.",
-   "link": "https://www.deutschlandfunk.de/afd-fraktion-reicht-antrag-zur-kuendigung-von-rundfunkstaatsvertraegen-ein-haushaltsperre-verhaengt-100.html",
-   "published": "2026-12-10T17:22:58+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T17:22:58+00:00"
-  },
-  {
-   "id": "nee0726176c",
-   "topic": "politik",
-   "title": "Bundestag - Reform der Ökostromförderung und Netzpaket sowie neues Baurecht gebilligt",
-   "text": "Der Bundestag hat die ‌Reform der ⁠Ökostromförderung beschlossen. ⁠Die Koalition ⁠aus ⁠Union ⁠und SPD hatte die ursprünglichen ⁠Pläne von ⁠Wirtschaftsministerin ‌Reiche nach monatelangem Streit deutlich abgeschwächt.",
-   "link": "https://www.deutschlandfunk.de/reform-der-oekostromfoerderung-und-netzpaket-sowie-neues-baurecht-gebilligt-100.html",
-   "published": "2026-12-10T17:22:58+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T17:22:58+00:00",
-   "img": "https://bilder.deutschlandfunk.de/47/8e/e0/c8/478ee0c8-afb2-434a-896a-8ff8083bf1e9/offshore-windpark-108-1920x1920.jpg"
-  },
-  {
-   "id": "nc58b94ea75",
-   "topic": "politik",
-   "title": "Landgericht München - Wirecard-Prozess: Anklage fordert 13 Jahre Haft für Ex-Vorstandschef Braun",
-   "text": "Im Prozess um die Insolvenz des Zahlungsdienstleisters Wirecard hat die Anklage für den früheren Konzernchef Braun 13 Jahre Haft gefordert.",
-   "link": "https://www.deutschlandfunk.de/wirecard-prozess-anklage-fordert-13-jahre-haft-fuer-ex-vorstandschef-braun-100.html",
-   "published": "2026-12-10T17:22:58+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T17:22:58+00:00",
-   "img": "https://bilder.deutschlandfunk.de/8d/e0/d8/98/8de0d898-76cd-401c-a181-f3eac7d71a32/braun-wirecard-prozess-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Anklage fordert 13 Jahre für Ex-Manager Braun im Wirecard-Prozess",
-     "link": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html"
-    }
-   ]
-  },
-  {
-   "id": "n3c0cf882fa",
-   "topic": "politik",
-   "title": "Organisation \"Transport & Environment\" - Städte-Ranking: Luftqualität in deutschen Großstädten im EU-Vergleich nur im Mittelfeld",
-   "text": "Die Luftqualität in deutschen Großstädten ist im EU-Vergleich laut einer Studie offenbar nur mittelmäßig. Das legt ein Ranking der Kampagne \"Clean Cities\" von der Organisation \"Transport & Environment\" nahe.",
-   "link": "https://www.deutschlandfunk.de/staedte-ranking-luftqualitaet-in-deutschen-grossstaedten-im-eu-vergleich-nur-im-mittelfeld-102.html",
-   "published": "2026-12-10T17:22:58+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-12T17:22:58+00:00",
-   "img": "https://bilder.deutschlandfunk.de/FI/LE/_7/89/FILE_7895eb1ce24e67958d80f8cef314ab3d/234560236-jpg-100-768x768.jpg"
-  },
-  {
-   "id": "ndc2f7685ac",
-   "topic": "it",
-   "title": "Studie: Abschwächung des Golfstroms wird nur Teile Europas im Klimawandel kühlen",
-   "text": "Wegen des Golfstroms ist es in Europa mild, er schwächt sich aber ab. Das reicht nicht, um die Folgen der Klimaerwärmung auf dem Kontinent auszugleichen.",
-   "link": "https://www.heise.de/news/Studie-Abschwaechung-des-Golfstroms-wird-nur-Teile-Europas-im-Klimawandel-kuehlen-11556222.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-10T17:18:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-15T17:18:00+00:00"
-  },
-  {
-   "id": "nf20df621e0",
-   "topic": "wirtschaft",
-   "title": "Marktbericht: Anleger scheuen weitere Risiken",
-   "text": "Der DAX tut sich schwer damit, die runde Marke von 26.000 Punkten nachhaltig zu überwinden. Nach der US-Zinserhöhung am Vortag nahmen die Anleger heute wieder Gewinne mit.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html",
-   "published": "2026-12-10T17:10:21+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-13T17:10:21+00:00",
-   "img": "https://images.tagesschau.de/image/a021b8c8-10c0-4683-a7e8-c41b7264fd73/AAABlep15Cg/AAABnSSvrFg/16x9-big/boerse-frankfurt-176.jpg?width=1920"
-  },
-  {
-   "id": "n2ae935c5ff",
-   "topic": "welt",
-   "title": "Menschenrechte in Deutschland: Es steht viel auf dem Spiel",
-   "text": "Verschärftes Asylrecht, mehr Überwachung durch Sicherheitsbehörden - wie steht es um Freiheits- und Bürgerrechte? Das Deutsche Institut für Menschenrechte hat darauf eine klare Antwort.",
-   "link": "https://www.dw.com/de/menschenrechte-in-deutschland-es-steht-viel-auf-dem-spiel/a-80193264?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-10T17:10:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-14T17:10:00+00:00",
-   "img": "https://static.dw.com/image/71598732_302.jpg"
-  },
-  {
-   "id": "nd1e59f70e4",
-   "topic": "wissenschaft",
-   "title": "Medizin-Nobelpreis geht auch an zwei deutsche Wissenschaftler",
-   "text": "Medizin-Nobelpreis geht auch an zwei deutsche Wissenschaftler",
-   "link": "https://www.tagesschau.de/video/video-1699056.html",
-   "published": "2026-12-10T16:36:33+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-24T16:36:33+00:00",
-   "img": "https://images.tagesschau.de/image/06a3a36a-7202-4296-b632-3fd6446fb1d4/AAABomDQL8o/AAABnSSvrFg/16x9-big/sendungsbild-1841010.jpg?width=1920"
-  },
-  {
-   "id": "n8a6a6995e1",
-   "topic": "welt",
-   "title": "Westsahara: Frieden ohne die UNO?",
-   "text": "30 Jahre lang half die UNO, einen fragilen Frieden in der Westsahara zu sichern. Nun endet ihre Mission. Droht dem umstrittenen Gebiet ein neues Aufflammen des Konflikts oder gibt es Hoffnung auf eine politische Lösung?",
-   "link": "https://www.dw.com/de/westsahara-frieden-ohne-die-uno/a-80177332?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-10T16:35:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-14T16:35:00+00:00",
-   "img": "https://static.dw.com/image/74579919_302.jpg"
-  },
-  {
-   "id": "n0ed0220763",
-   "topic": "wirtschaft",
-   "title": "Anklage fordert 13 Jahre für Ex-Manager Braun im Wirecard-Prozess",
-   "text": "Im Wirecard-Prozess fordert die Staatsanwaltschaft eine Haftstrafe von 13 Jahren für den früheren Vorstandschef Braun. Die beiden Mitangeklagten sollen ebenfalls für mehrere Jahre hinter Gitter.",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/wirecard-braun-112.html",
-   "published": "2026-12-10T16:29:28+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-13T16:29:28+00:00",
-   "img": "https://images.tagesschau.de/image/9baaa4e9-7deb-4479-bae7-edebee83d21b/AAABomDJzts/AAABnSSvrFg/16x9-big/markus-braun-118.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Landgericht München - Wirecard-Prozess: Anklage fordert 13 Jahre Haft für Ex-Vorstandschef Braun",
-     "link": "https://www.deutschlandfunk.de/wirecard-prozess-anklage-fordert-13-jahre-haft-fuer-ex-vorstandschef-braun-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n5ccc32a39d",
-   "topic": "ki",
-   "title": "Forscher findet mit Claudes Hilfe in nur fünf Stunden einen neuen Zwergplaneten-Kandidaten in öffentlichen Daten",
-   "text": "Ein Forscher entdeckte mithilfe von Anthropics Claude Fable 5.2 in unter fünf Stunden einen Zwergplaneten-Kandidaten in öffentlichen Astronomie-Archiven. Das Objekt misst geschätzt 700 bis 900 Kilometer, etwa ein Drittel von Pluto, und wurde unabhängig von einem MIT-Team bestätigt. In bestehenden Datenarchiven dürften …",
-   "link": "https://the-decoder.de/forscher-findet-mit-claudes-hilfe-in-nur-fuenf-stunden-einen-neuen-zwergplaneten-kandidaten-in-oeffentlichen-daten/",
-   "published": "2026-12-10T16:28:07+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-17T16:28:07+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/12/claude_dwarf_planet.jpg"
-  },
-  {
-   "id": "nf28e8f1271",
-   "topic": "politik",
-   "title": "Sachsen-Anhalt : AfD will Medienstaatsverträge kündigen",
-   "text": "Der Landtag in Magdeburg befasst sich kommende Woche mit der Kündigung der Medienstaatsverträge. Dazu hat die AfD jetzt wie angekündigt einen Antrag eingereicht. MDR und DJV kritisierten den Schritt scharf.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html",
-   "published": "2026-12-10T16:11:44+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-13T16:11:44+00:00",
-   "img": "https://images.tagesschau.de/image/121a9af1-2b73-4962-9993-6cc6247fe1af/AAABomBvhaY/AAABnSSvrFg/16x9-big/rundfunkbeitrag-154.jpg?width=1920"
-  },
-  {
-   "id": "n4ad0456e95",
-   "topic": "welt",
-   "title": "UN-Konferenz: Mehr sauberes Wasser - auch dank KI?",
-   "text": "Zugang zu sauberem Wasser - viele Staaten sind von diesem Ziel noch weit entfernt. Auf der UN-Konferenz in Abu Dhabi drängte Generalsekretär Guterres auf schnellere Fortschritte. Ein Debattenthema dabei: Hilft oder schadet KI hier? Von M. Behrendt.",
-   "link": "https://www.tagesschau.de/ausland/asien/un-wasserkonferenz-106.html",
-   "published": "2026-12-10T16:11:10+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-13T16:11:10+00:00",
-   "img": "https://images.tagesschau.de/image/6dc3936d-521f-4ff7-aef1-ce244d0e23b4/AAABomCHjpQ/AAABnSSvrFg/16x9-big/un-wasserkonferenz-110.jpg?width=1920"
-  },
-  {
-   "id": "nf93b31b9fa",
-   "topic": "wissenschaft",
-   "title": "Erschreckende Anthropic-Untersuchung: KI erfindet Geheimsprache, um ihre Gedanken zu verbergen",
-   "text": "Ein KI-Modell erkennt, dass es überwacht wird – und erfindet die Geheimsprache »Gaberil«. Eine Studie zeigt, wie tief problematische Verhaltensweisen in KI verwurzelt sind.",
-   "link": "https://www.spektrum.de/news/anthropic-ki-erfindet-geheimsprache-um-ihre-gedanken-zu-verbergen/2358374",
-   "published": "2026-12-10T16:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-24T16:00:00+00:00"
   }
  ]
 }
