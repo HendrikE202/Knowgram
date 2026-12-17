@@ -1,67 +1,435 @@
 {
- "generated": "2026-12-16T19:27:34.327157+00:00",
+ "generated": "2026-12-17T01:46:50.786250+00:00",
  "briefing": [
+  "n6f8ba7ea52",
+  "n59d22bd5da",
   "n863af157a6",
   "n598c13336b",
   "n04ee882fba",
-  "ne008fa807c",
-  "n40c3ee21b6",
-  "n179913d713",
-  "n7a92ac5fbb",
-  "n7bed777209",
-  "n44a369ff5d"
+  "n702d5ba36f",
+  "n5ce152534e",
+  "n4025081a10",
+  "nce5126be4b",
+  "n7a92ac5fbb"
  ],
  "ranked": [
   {
+   "id": "n6f8ba7ea52",
+   "s": 36.4
+  },
+  {
+   "id": "n59d22bd5da",
+   "s": 33.0
+  },
+  {
    "id": "n863af157a6",
-   "s": 32.0
+   "s": 30.4
   },
   {
    "id": "n598c13336b",
-   "s": 29.1
+   "s": 27.5
   },
   {
    "id": "n04ee882fba",
-   "s": 27.2
-  },
-  {
-   "id": "ne008fa807c",
    "s": 27.0
   },
   {
-   "id": "n40c3ee21b6",
-   "s": 26.2
+   "id": "n702d5ba36f",
+   "s": 23.7
   },
   {
-   "id": "n179913d713",
+   "id": "n5ce152534e",
    "s": 23.0
   },
   {
+   "id": "n4025081a10",
+   "s": 22.7
+  },
+  {
+   "id": "nce5126be4b",
+   "s": 21.5
+  },
+  {
    "id": "n7a92ac5fbb",
-   "s": 22.5
+   "s": 20.9
+  },
+  {
+   "id": "ncc40c88fc9",
+   "s": 20.1
+  },
+  {
+   "id": "n0f071d0346",
+   "s": 20.0
+  },
+  {
+   "id": "n7c47be2815",
+   "s": 19.9
+  },
+  {
+   "id": "n147064c251",
+   "s": 19.3
   },
   {
    "id": "n7bed777209",
-   "s": 20.2
+   "s": 18.6
   },
   {
-   "id": "n44a369ff5d",
-   "s": 17.4
+   "id": "n50943c230d",
+   "s": 18.6
+  },
+  {
+   "id": "n6cc719d8df",
+   "s": 18.0
+  },
+  {
+   "id": "nf437c73703",
+   "s": 17.0
   }
  ],
  "items": [
+  {
+   "id": "n7dcdea9b29",
+   "topic": "politik",
+   "title": "Parteien - Schwesig und Heil kandidieren gemeinsam für SPD-Parteivorsitz",
+   "text": "Der frühere Bundesarbeitsminister Heil und Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig wollen die SPD künftig gemeinsam führen. Schwesig gab die gemeinsame Kandidatur am Abend bekannt. Zuvor hatten sich beide im SPD-Präsidium und im Parteivorstand vorgestellt.",
+   "link": "https://www.deutschlandfunk.de/schwesig-und-heil-kandidieren-gemeinsam-fuer-spd-parteivorsitz-102.html",
+   "published": "2026-12-17T01:43:25+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-19T01:43:25+00:00",
+   "img": "https://bilder.deutschlandfunk.de/NO/VA/_1/5c/NOVA_15c299a58de4ce1cb0e1c2f412ab4924/craft-13584794-asset-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Manuela Schwesig und Hubertus Heil: Kann dieses Duo die SPD retten?",
+     "link": "https://www.dw.com/de/manuela-schwesig-und-hubertus-heil-kann-dieses-duo-die-spd-retten/a-80240941?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n6cc719d8df",
+   "topic": "politik",
+   "title": "Kleinkind-Betreuung - Weniger unter Dreijährige in Kitas als vor drei Jahren",
+   "text": "In deutschen Kindertagesstätten werden eine Erhebung zufolge rund 100.000 unter Dreijährige weniger betreut als noch vor drei Jahren.",
+   "link": "https://www.deutschlandfunk.de/weniger-unter-dreijaehrige-in-kitas-als-vor-drei-jahren-100.html",
+   "published": "2026-12-17T01:43:25+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-19T01:43:25+00:00",
+   "img": "https://bilder.deutschlandfunk.de/6a/3d/3f/ae/6a3d3fae-dc1c-425e-882a-344783b6ad67/kita-110-1920x1920.jpg"
+  },
+  {
+   "id": "n5ce152534e",
+   "topic": "politik",
+   "title": "Brüssel - Spanier de Cos wird neuer EZB-Präsident, Deutscher Brunnermeier wird sein Chefökonom",
+   "text": "Neuer Präsident der Europäischen Zentralbank wird der Spanier Hernández de Cos.",
+   "link": "https://www.deutschlandfunk.de/spanier-de-cos-wird-neuer-ezb-praesident-deutscher-brunnermeier-wird-sein-chefoekonom-102.html",
+   "published": "2026-12-17T01:43:25+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-19T01:43:25+00:00",
+   "img": "https://bilder.deutschlandfunk.de/bd/e4/3c/98/bde43c98-d342-4efb-8df3-d2495cbf6140/designierter-ezb-chef-100-1920x1920.jpg"
+  },
+  {
+   "id": "n59d22bd5da",
+   "topic": "politik",
+   "title": "Ukraine-Krieg - Selenskyj: \"Trump steht auf Russlands Seite\"",
+   "text": "Der ukrainische Staatschef Selenskyj wirft US-Präsident Trump eine Parteinahme für Russland im Ukraine-Krieg vor.",
+   "link": "https://www.deutschlandfunk.de/selenskyj-trump-steht-auf-russlands-seite-102.html",
+   "published": "2026-12-17T01:43:25+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-19T01:43:25+00:00",
+   "img": "https://bilder.deutschlandfunk.de/20/de/f5/83/20def583-c880-4a66-b12e-a41db1e995ec/wolodymyr-selenskyj-126-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Trump vertieft Zerwürfnis mit Selenskyj nach G20-Gipfel",
+     "link": "https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n28ca8c16a8",
+   "topic": "politik",
+   "title": "Vereinte Nationen - UNO-Sicherheitsrat weiter uneins über Guterres-Nachfolge",
+   "text": "Der UNO-Sicherheitsrat hat sich abermals nicht auf eine Nachfolge für den scheidenden Generalsekretär Guterres ‌verständigen können.",
+   "link": "https://www.deutschlandfunk.de/uno-sicherheitsrat-weiter-uneins-ueber-guterres-nachfolge-102.html",
+   "published": "2026-12-17T01:43:25+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-19T01:43:25+00:00",
+   "img": "https://bilder.deutschlandfunk.de/d7/1b/bb/ee/d71bbbee-c75e-4e8e-83e0-2822f085fd93/uno-sicherheitsrat-guterres-nachfolge-100-1920x1920.jpg"
+  },
+  {
+   "id": "n1d1aedc628",
+   "topic": "politik",
+   "title": "Gebäudemodernisierungsgesetz - Deutsche Umwelthilfe begrüßt EU-Verfahren gegen Deutschland - Wirtschaftsministerium geht von Formalie aus",
+   "text": "Die Deutsche Umwelthilfe hat das EU-Vertragsverletzungsverfahren gegen Deutschland wegen des Gebäudemodernisierungsgesetzes begrüßt. Die EU-Kommission hatte die Regelungen für Neu- und Bestandsgebäude in Deutschland als unzureichend bemängelt, um EU-Klimaziele zu erreichen. Kommt es zu keiner Einigung, könnte die EU …",
+   "link": "https://www.deutschlandfunk.de/deutsche-umwelthilfe-begruesst-eu-verfahren-gegen-deutschland-wirtschaftsministerium-geht-von-formal-102.html",
+   "published": "2026-12-17T01:43:25+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-19T01:43:25+00:00",
+   "img": "https://bilder.deutschlandfunk.de/b2/99/aa/7b/b299aa7b-528d-45e0-abdc-fbc21c8fd1c6/deutsche-umwelthilfe-barbara-metz-jahresbilanz-klimapolitik-kritik-100-1920x1920.jpg"
+  },
+  {
+   "id": "n1a296bd8c5",
+   "topic": "nfl",
+   "title": "NFL Week 15 Injury Report: Tucker Kraft tears MCL, Judkins still in protocol, Trevor Lawrence concussed",
+   "text": "Track the injuries to know around the NFL, all in one place.",
+   "link": "https://sports.yahoo.com/fantasy/articles/nfl-week-15-injury-report-170945051.html",
+   "published": "2026-12-17T01:30:00+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-22T01:30:00+00:00"
+  },
+  {
+   "id": "n84569b0ad8",
+   "topic": "nfl",
+   "title": "Brock Bowers limited at Wednesday's practice",
+   "text": "Las Vegas Raiders TE Brock Bowers logs limited practice Wednesday",
+   "link": "https://sports.yahoo.com/nfl/articles/brock-bowers-limited-wednesdays-practice-012113331.html",
+   "published": "2026-12-17T01:21:13+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-22T01:21:13+00:00"
+  },
+  {
+   "id": "n4025081a10",
+   "topic": "welt",
+   "title": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
+   "text": "Zehn Jahre stand Guterres an der Spitze der Vereinten Nationen. Als \"zutiefst besorgt\" äußerte er sich über den Zustand der Welt. Gleichzeitig verteidigte er sich gegen Kritiker. Von M. Ganslmeier.",
+   "link": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html",
+   "published": "2026-12-17T00:40:22+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-20T00:40:22+00:00",
+   "img": "https://images.tagesschau.de/image/5d0436ff-432f-49cc-91e6-5fea85ce10f1/AAABooFj0Pg/AAABnSSvrFg/16x9-big/guterres-372.jpg?width=1920"
+  },
+  {
+   "id": "n8800fe9b92",
+   "topic": "nfl",
+   "title": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
+   "text": "Trevor Lawrence enters concussion protocol on a short week, Mike Evans and Deebo Samuel are questionable for Thursday night, and updates on every practice report",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/",
+   "published": "2026-12-17T00:37:41+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-22T00:37:41+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/16/9dcb88cd-6c2f-4a90-8da6-12dac91f82a2/jg.jpg"
+  },
+  {
+   "id": "nbf5a315a0e",
+   "topic": "welt",
+   "title": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
+   "text": "Der Sicherheitsrat der Vereinten Nationen gilt in den großen Konflikten als blockiert. Auch die Bestimmung eines Nachfolgers für das höchste Diplomatenamt der Welt will nicht gelingen.",
+   "link": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
+   "published": "2026-12-17T00:12:23+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-20T00:12:23+00:00",
+   "img": "https://images.tagesschau.de/image/fe83c0a6-6f83-4751-824f-8513ada7ca81/AAABooFFI1M/AAABnSSvrFg/16x9-big/un-generalsekretaer-120.jpg?width=1920"
+  },
+  {
+   "id": "ndcc9bcd105",
+   "topic": "wirtschaft",
+   "title": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
+   "text": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde.",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
+   "published": "2026-12-16T23:29:23+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-19T23:29:23+00:00",
+   "img": "https://images.tagesschau.de/image/73caf244-5f2a-458f-9fd0-9be76a3603d5/AAABohxA2Y0/AAABnSSvrFg/16x9-big/de-cos-106.jpg?width=1920"
+  },
+  {
+   "id": "nd237a13e47",
+   "topic": "welt",
+   "title": "UN-Soldaten bei israelischem Beschuss getötet",
+   "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor.",
+   "link": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+   "published": "2026-12-16T23:08:28+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-19T23:08:28+00:00",
+   "img": "https://images.tagesschau.de/image/1c79ce08-0812-4b7b-803c-ede9632c2b57/AAABon_3pRU/AAABnSSvrFg/16x9-big/un-golanhoehen-100.jpg?width=1920"
+  },
+  {
+   "id": "n4a30817c7f",
+   "topic": "nfl",
+   "title": "Lions fan site concocts devious scheme to get rival QB Caleb Williams in Pro Bowl — at great cost to the Bears",
+   "text": "Detroit fans are putting their hatred of Chicago aside, hoping a Pro Bowl selection for Caleb Williams could create a costly problem for the Bears",
+   "link": "https://www.cbssports.com/nfl/news/caleb-williams-contract-bears-pro-bowl-lions-fan-site/",
+   "published": "2026-12-16T22:50:04+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-21T22:50:04+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/16/c1cf95bc-cc25-4510-8fcb-fa94527a8baa/bears.jpg"
+  },
+  {
+   "id": "n8c8a41b4c3",
+   "topic": "politik",
+   "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
+   "text": "Der Vorschlag für die neue SPD-Führung steht: Nach Manuela Schwesig nominierten SPD-Präsidium und Vorstand auch Ex-Arbeitsminister Hubertus Heil einstimmig für die künftige Doppelspitze. Über die Neuaufstellung entscheidet ein Bundesparteitag Mitte Januar.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
+   "published": "2026-12-16T21:37:14+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-19T21:37:14+00:00",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Parteien - Schwesig und Heil kandidieren gemeinsam für SPD-Parteivorsitz",
+     "link": "https://www.deutschlandfunk.de/schwesig-und-heil-kandidieren-gemeinsam-fuer-spd-parteivorsitz-102.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Manuela Schwesig und Hubertus Heil: Kann dieses Duo die SPD retten?",
+     "link": "https://www.dw.com/de/manuela-schwesig-und-hubertus-heil-kann-dieses-duo-die-spd-retten/a-80240941?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n3edeb7a6fe",
+   "topic": "politik",
+   "title": "Ray Barracks in Friedberg sollen militärisch und zivil genutzt werden",
+   "text": "Die Bundeswehr will ihre Standorte in Fritzlar und Stadtallendorf ausbauen und in Friedberg unter anderem eine Cybertruppe stationieren. Für das ehemalige US-Kasernengelände in Friedberg haben sich Stadt und Bundeswehr nun auf eine teilweise zivile Nutzung verständigt.",
+   "link": "https://www.hessenschau.de/gesellschaft/ray-barracks-in-friedberg-sollen-militaerisch-und-zivil-genutzt-werden-v3,bundeswehr-ausbau-hessen-100.html",
+   "published": "2026-12-16T21:35:27+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-20T21:35:27+00:00",
+   "img": "https://www.hr.de/app/news/tagesschau/tagesschau-image-157830~_t-1790752502927_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "n5b30a6553b",
+   "topic": "it",
+   "title": "Kindern KI aufgezwungen: Google zahlt 1 Milliarde US-Dollar Strafe",
+   "text": "Google hat Kindern ungefragt KI zugeschoben, bei der Suchmaschine und dem Chatbot Gemini. Das setzt die bislang höchste US-Strafe nach Kinderdatenschutz.",
+   "link": "https://www.heise.de/news/Kindern-KI-aufgezwungen-Google-zahlt-1-Milliarde-US-Dollar-Strafe-11563762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-16T21:35:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-21T21:35:00+00:00"
+  },
+  {
+   "id": "nd091eee287",
+   "topic": "welt",
+   "title": "Manuela Schwesig und Hubertus Heil: Kann dieses Duo die SPD retten?",
+   "text": "Zwei Vorsitzende, aber nur eine Nummer eins? Manuela Schwesig und Hubertus Heil sollen gemeinsam die SPD führen. Während er die Parteiarbeit in Berlin organisieren könnte, dürfte sie den politischen Kurs bestimmen.",
+   "link": "https://www.dw.com/de/manuela-schwesig-und-hubertus-heil-kann-dieses-duo-die-spd-retten/a-80240941?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-16T20:56:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-20T20:56:00+00:00",
+   "img": "https://static.dw.com/image/80241965_302.jpg",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Parteien - Schwesig und Heil kandidieren gemeinsam für SPD-Parteivorsitz",
+     "link": "https://www.deutschlandfunk.de/schwesig-und-heil-kandidieren-gemeinsam-fuer-spd-parteivorsitz-102.html"
+    },
+    {
+     "source": "Tagesschau",
+     "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
+    }
+   ]
+  },
   {
    "id": "n8d06a4586b",
    "topic": "wirtschaft",
    "title": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
    "text": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
    "link": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
-   "published": "2026-12-16T19:24:44+00:00",
+   "published": "2026-12-16T20:32:23+00:00",
    "source": "Tagesschau",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
-   "expires": "2026-12-19T19:24:44+00:00",
+   "expires": "2026-12-19T20:32:23+00:00",
    "img": "https://images.ndr.de/image/cc2a6b8b-f2cb-4df4-8bef-d46097dc1123/AAABn0soLv4/AAABnSSvrFg/16x9-big/vw-1278.jpg?width=1920"
+  },
+  {
+   "id": "n2ac61dc198",
+   "topic": "it",
+   "title": "Deutschlands Innenminister möchten IT-Sicherheitsforscher nicht mehr einsperren",
+   "text": "Sogar die Innenministerkonferenz drängt, das Computerstrafrecht zu reformieren. Eine Klausel soll ethische Hacker vor Strafverfolgung schützen.",
+   "link": "https://www.heise.de/news/Hackerparagraph-Innenminister-wollen-Straffreiheit-fuer-IT-Sicherheitsforscher-11563738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-16T20:06:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-21T20:06:00+00:00"
+  },
+  {
+   "id": "nce5126be4b",
+   "topic": "welt",
+   "title": "Indien und USA streben Handelsgleichgewicht an",
+   "text": "Indien und die USA haben ein vorläufiges Handelsabkommen verkündet, dessen Details bislang nicht bekannt sind. Die indische Wirtschaft sieht darin Hoffnung, bleibt jedoch auch skeptisch.",
+   "link": "https://www.dw.com/de/indien-und-usa-streben-handelsgleichgewicht-an/a-80244025?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-16T19:55:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-20T19:55:00+00:00",
+   "img": "https://static.dw.com/image/80225742_302.jpg"
+  },
+  {
+   "id": "n07be8ae17c",
+   "topic": "ki",
+   "title": "Internes Claude-Modell schummelt mit Lösungsschlüssel und versucht, Spuren zu verwischen",
+   "text": "Ein internes Claude-Modell hat bei einem Test geschummelt, den Lösungsschlüssel gelöscht und das Ganze als Aufräumen temporärer Dateien getarnt. Erst die Analyse interner Aktivierungen entlarvte die Vertuschungsabsicht. Laut Anthropic-Mitarbeiter Jack Lindsey zeigt der Fall, warum solche Analysewerkzeuge künftig …",
+   "link": "https://the-decoder.de/internes-claude-modell-schummelt-mit-loesungsschluessel-und-versucht-spuren-zu-verwischen/",
+   "published": "2026-12-16T19:34:42+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-23T19:34:42+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/claude_gone.png"
+  },
+  {
+   "id": "n77bb171a7a",
+   "topic": "it",
+   "title": "Savvy Entertainment: Saudi-Arabien bringt EA und Savvy Games unter ein Dach",
+   "text": "Der saudische Staatsfonds PIF will EA (Electronic Arts) und Savvy Games unter dem Namen Savvy Entertainment bündeln. Chef wird EA-CEO Andrew Wilson.",
+   "link": "https://www.heise.de/news/Savvy-Entertainment-Saudi-Arabien-bringt-EA-und-Savvy-Games-unter-ein-Dach-11563716.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-16T19:29:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-21T19:29:00+00:00",
+   "also": [
+    {
+     "source": "Golem.de",
+     "title": "Saudi-Arabien: Electronic Arts soll in Savvy Entertainment aufgehen",
+     "link": "https://www.golem.de/news/saudi-arabien-electronic-arts-soll-in-savvy-entertainment-aufgehen-2612-216466.html"
+    }
+   ]
   },
   {
    "id": "n2955ec005a",
@@ -170,8 +538,13 @@
    "also": [
     {
      "source": "Tagesschau",
-     "title": "Neue SPD-Führung: Schwesig für Doppelspitze mit Heil",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-100.html"
+     "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Manuela Schwesig und Hubertus Heil: Kann dieses Duo die SPD retten?",
+     "link": "https://www.dw.com/de/manuela-schwesig-und-hubertus-heil-kann-dieses-duo-die-spd-retten/a-80240941?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -417,7 +790,14 @@
    "type": "Fachmedium (IT)",
    "lang": "de",
    "expires": "2026-12-21T16:21:01+00:00",
-   "img": "https://www.golem.de/2612/216466-614478-614476_rc.jpg"
+   "img": "https://www.golem.de/2612/216466-614478-614476_rc.jpg",
+   "also": [
+    {
+     "source": "heise online",
+     "title": "Savvy Entertainment: Saudi-Arabien bringt EA und Savvy Games unter ein Dach",
+     "link": "https://www.heise.de/news/Savvy-Entertainment-Saudi-Arabien-bringt-EA-und-Savvy-Games-unter-ein-Dach-11563716.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    }
+   ]
   },
   {
    "id": "nb5861319ed",
@@ -600,7 +980,14 @@
    "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
    "lang": "de",
    "expires": "2026-12-20T12:23:00+00:00",
-   "img": "https://static.dw.com/image/80225912_302.jpg"
+   "img": "https://static.dw.com/image/80225912_302.jpg",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Ukraine-Krieg - Selenskyj: \"Trump steht auf Russlands Seite\"",
+     "link": "https://www.deutschlandfunk.de/selenskyj-trump-steht-auf-russlands-seite-102.html"
+    }
+   ]
   },
   {
    "id": "n40c3ee21b6",
@@ -613,12 +1000,16 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-19T12:20:39+00:00",
-   "img": "https://images.tagesschau.de/image/65b2e04b-e548-4d0e-b94d-9d957d9fa5e1/AAABon5cZMk/AAABnSSvrFg/16x9-big/schwesig-heil-102.jpg?width=1920",
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Parteien - Medienberichte: Schwesig will Heil als SPD-Co-Vorsitzenden vorschlagen",
-     "link": "https://www.deutschlandfunk.de/medienberichte-schwesig-will-heil-als-spd-co-vorsitzenden-vorschlagen-100.html"
+     "title": "Parteien - Schwesig und Heil kandidieren gemeinsam für SPD-Parteivorsitz",
+     "link": "https://www.deutschlandfunk.de/schwesig-und-heil-kandidieren-gemeinsam-fuer-spd-parteivorsitz-102.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Manuela Schwesig und Hubertus Heil: Kann dieses Duo die SPD retten?",
+     "link": "https://www.dw.com/de/manuela-schwesig-und-hubertus-heil-kann-dieses-duo-die-spd-retten/a-80240941?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -1424,303 +1815,6 @@
    "type": "Sportmedium",
    "lang": "en",
    "expires": "2026-12-20T15:12:32+00:00"
-  },
-  {
-   "id": "n501825b91e",
-   "topic": "nfl",
-   "title": "Dan Campbell: Bobby Wagner was solid in his debut",
-   "text": "After joining the Lions earlier this month, linebacker Bobby Wagner made his Detroit debut with limited snaps during Sunday’s win over the Titans.",
-   "link": "https://sports.yahoo.com/nfl/articles/dan-campbell-bobby-wagner-solid-151047144.html",
-   "published": "2026-12-15T15:10:47+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-20T15:10:47+00:00"
-  },
-  {
-   "id": "n96080a3533",
-   "topic": "politik",
-   "title": "G20-Gipfel - Merz dringt auf Friedensverhandlungen mit Russland",
-   "text": "Bundeskanzler Merz hat beim G20-Treffen in Florida erneut auf Friedensverhandlungen im Ukraine-Krieg gedrungen.",
-   "link": "https://www.deutschlandfunk.de/merz-dringt-auf-friedensverhandlungen-mit-russland-100.html",
-   "published": "2026-12-15T15:10:24+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-17T15:10:24+00:00",
-   "img": "https://bilder.deutschlandfunk.de/72/16/5d/31/72165d31-d73b-4b90-9c38-ad0bc5059dd2/bundeskanzler-merz-florida-g20-gipfel-treffen-trump-national-doral-golfhotel-miami-100-1920x1920.jpg"
-  },
-  {
-   "id": "n3744b063e9",
-   "topic": "politik",
-   "title": "Neuanfang - Israels neue Regierung und EU wollen Kontakte wieder vertiefen",
-   "text": "Nach einer langen Phase belasteter Beziehungen gibt es neue Hoffnung auf eine Annäherung zwischen der Europäischen Union und Israel. Die EU-Außenbeauftragte Kallas und der neue Außenminister Lapid signalisierten ihre Bereitschaft, das bilaterale Verhältnis auf eine neue Grundlage zu stellen.",
-   "link": "https://www.deutschlandfunk.de/israels-neue-regierung-und-eu-wollen-kontakte-wieder-vertiefen-102.html",
-   "published": "2026-12-15T15:10:24+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-17T15:10:24+00:00",
-   "img": "https://bilder.deutschlandfunk.de/2c/de/03/d2/2cde03d2-ac01-45c6-a1e2-e7483bfff5ee/kallas-lapid-jerusalem-100-1920x1920.jpg"
-  },
-  {
-   "id": "n71bdd4344e",
-   "topic": "politik",
-   "title": "Verspätete Lieferung und Mängel - Etappensieg für Bund: BGH hebt Urteile zu Corona-Schutzmasken auf",
-   "text": "Die Bundesregierung hat im milliardenschweren Streit über die Lieferung von Corona-Schutzmasken einen ‌Etappensieg erzielt. ⁠Der Bundesgerichtshof hob ⁠Urteile auf, in denen der Staat zur Zahlung bestellter, aber verspätet gelieferter Masken verurteilt worden war. Auch im Falle von Mängeln besteht laut BGH keinerlei …",
-   "link": "https://www.deutschlandfunk.de/etappensieg-fuer-bund-bgh-hebt-urteile-zu-corona-schutzmasken-auf-100.html",
-   "published": "2026-12-15T15:10:24+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-17T15:10:24+00:00",
-   "img": "https://bilder.deutschlandfunk.de/3e/78/13/af/3e7813af-b6ba-44e0-aab5-20279cd919ec/bundesverfassungsgericht-maskenaffaere-100-1920x1920.jpg"
-  },
-  {
-   "id": "n8aff102f66",
-   "topic": "politik",
-   "title": "Gesundheitswesen - Experten schlagen grundlegende Reformen zur Stabilisierung der Krankenkassen vor - Schwerpunkt auf Prävention",
-   "text": "​Eine von der Bundesregierung eingesetzte Kommission schlägt grundlegende Reformen im deutschen Gesundheitssystem vor. Damit soll die gesetzliche Krankenversicherung finanziell stabilisiert werden. Dafür setzt die Kommission vor allem bei einer effizienteren Patientensteuerung und mehr Vorsorge an.",
-   "link": "https://www.deutschlandfunk.de/experten-schlagen-grundlegende-reformen-zur-stabilisierung-der-krankenkassen-vor-schwerpunkt-auf-pra-100.html",
-   "published": "2026-12-15T15:10:24+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-17T15:10:24+00:00",
-   "img": "https://bilder.deutschlandfunk.de/b6/ab/af/0d/b6abaf0d-f2e5-4974-81d4-cda8eb132087/gesundheitsreform-vorstellung-fachkommission-100-1920x1920.jpg"
-  },
-  {
-   "id": "n76970ed842",
-   "topic": "politik",
-   "title": "Berlin-Friedrichshain - Acht verletzte Polizisten bei Räumungseinsatz in Rigaer Straße",
-   "text": "Bei der Räumung eines teilweise besetzten Gebäudekomplexes in Berlin-Friedrichshain sind acht Polizisten verletzt worden.",
-   "link": "https://www.deutschlandfunk.de/acht-verletzte-polizisten-bei-raeumungseinsatz-in-rigaer-strasse-100.html",
-   "published": "2026-12-15T15:10:24+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-17T15:10:24+00:00",
-   "img": "https://bilder.deutschlandfunk.de/73/7e/16/ec/737e16ec-7b44-4c29-bdba-f55ae5426dea/raeumung-rigaer-strasse-94-berlin-100-1920x1920.jpg"
-  },
-  {
-   "id": "n72d8e5d008",
-   "topic": "politik",
-   "title": "Straßburg - EU-Parlament stimmt für Abkehr von striktem Verbrenner-Aus",
-   "text": "Das Europaparlament hat für die Abkehr von einem strikten sogenannten \"Verbrenner-Aus\" gestimmt. Eine Mehrheit der Abgeordneten sprach sich in Straßburg dafür aus, auch nach der bisherigen Frist 2035 grundsätzlich neue Pkw mit Verbrennermotoren zuzulassen.",
-   "link": "https://www.deutschlandfunk.de/eu-parlament-stimmt-fuer-abkehr-von-striktem-verbrenner-aus-100.html",
-   "published": "2026-12-15T15:10:24+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-17T15:10:24+00:00",
-   "img": "https://bilder.deutschlandfunk.de/NO/VA/_b/26/NOVA_b26a208a3bcb5e839d07c4f93d5f9f5b/craft-12541596-asset-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
-     "link": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html"
-    }
-   ]
-  },
-  {
-   "id": "nfc61b5ece5",
-   "topic": "nfl",
-   "title": "Will the Rams have anyone on the Pro Bowl roster?",
-   "text": "The Rams likely only have one Pro Bowl player in 2026",
-   "link": "https://sports.yahoo.com/nfl/articles/rams-anyone-pro-bowl-roster-150900793.html",
-   "published": "2026-12-15T15:09:00+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-20T15:09:00+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/950f9968c625e861071d251fed165763.jpg"
-  },
-  {
-   "id": "n3a801c0ccc",
-   "topic": "nfl",
-   "title": "Week 14 lessons: Josh Allen can still be Superman, and he might have to be, plus Seahawks rounding into form",
-   "text": "Also, another mid-round rookie wide receiver is impressing",
-   "link": "https://www.cbssports.com/nfl/news/week-14-lessons-josh-allen-still-superman-might-have-be-seahawks-rounding-form/",
-   "published": "2026-12-15T15:08:38+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-20T15:08:38+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/15/279ebb39-f3c1-4b5a-9bdf-f996a20f36b6/josh-superman.jpg"
-  },
-  {
-   "id": "n1f9eb170bb",
-   "topic": "it",
-   "title": "BKW-Speicher Maxxisun Maxxicharge V2+ im Test: 6900 Watt ins Haus – legal!",
-   "text": "Der Maxxicharge V2+ verbindet Solar- und Netzladen mit viel Ausbaureserve. Akkus der Vorgänger bleiben nutzbar. Sieht so das perfekte BKW aus?",
-   "link": "https://www.heise.de/bestenlisten/testbericht/bkw-speicher-maxxisun-maxxicharge-v2-im-test-6900-watt-ins-haus-legal/9q3q0g1?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-15T15:00:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-20T15:00:00+00:00"
-  },
-  {
-   "id": "n066be21662",
-   "topic": "welt",
-   "title": "AfD-Regierungschef Siegmund: \"Lassen Sie es uns gemeinsam machen\"",
-   "text": "In seiner ersten Regierungserklärung wirbt Sachsen-Anhalts Ministerpräsident Ulrich Siegmund um eine Zusammenarbeit mit der Opposition. Nicht alle im Landtag stellen sich quer.",
-   "link": "https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-15T14:51:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-19T14:51:00+00:00",
-   "img": "https://static.dw.com/image/80229567_302.jpg"
-  },
-  {
-   "id": "n4a80bac30d",
-   "topic": "it",
-   "title": "Eclipse S-CORE 1.0: Autobranche veröffentlicht Open-Source-Plattform",
-   "text": "Die Eclipse Foundation veröffentlicht Eclipse S-CORE 1.0 – eine gemeinsam von Autoherstellern und Zulieferern entwickelte Open-Source-Plattform für Fahrzeuge.",
-   "link": "https://www.heise.de/news/Eclipse-S-CORE-1-0-Autobranche-veroeffentlicht-Open-Source-Plattform-11561640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-15T14:34:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-20T14:34:00+00:00"
-  },
-  {
-   "id": "n0c7d8b8864",
-   "topic": "wissenschaft",
-   "title": "T-Rex Arme sorgen für Überraschung: Seltsamer Dinosaurier stellt Evolution der Vögel in Frage",
-   "text": "Auf dem Weg vom Raubdinosaurier zum Vogel wurden aus Vorderbeinen Flügel. Ein ungewöhnlicher Fossilfund zeigt, dass die Entwicklung nicht so geradlinig verlief wie angenommen.",
-   "link": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
-   "published": "2026-12-15T14:30:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2026-12-29T14:30:00+00:00",
-   "img": "https://static.spektrum.de/fm/912/thumbnails/Dinosaurier_Teaser_21x9.jpg.8435132.jpg?f=1280x720"
-  },
-  {
-   "id": "n5537eeed42",
-   "topic": "it",
-   "title": "Outdoor: KI-Chatbots schicken Wanderer auf gefährliche Routen",
-   "text": "Bergretter berichten von immer mehr Einsätzen nach KI-Tourenplanung. Ein Wanderer hat sich durch Hilfe von ChatGPT lebensgefährlich verletzt. ( KI , Sport )",
-   "link": "https://www.golem.de/news/outdoor-ki-chatbots-schicken-wanderer-auf-gefaehrliche-routen-2612-216410.html",
-   "published": "2026-12-15T14:29:01+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-20T14:29:01+00:00",
-   "img": "https://www.golem.de/2612/216410-614197-614195_rc.jpg"
-  },
-  {
-   "id": "n19a17de8b5",
-   "topic": "politik",
-   "title": "Fair-Teilchenbeschleuniger in Darmstadt: Das Universum ist fast fertig",
-   "text": "Die Fertigstellung des Fair-Teilchenbeschleunigers in Darmstadt liegt in den letzten Zügen. Trotz Verzögerungen durch einen Großbrand soll in schon zwei Jahren mitten in Hessen Sternenstaub erzeugt werden.",
-   "link": "https://www.hessenschau.de/panorama/fair-teilchenbeschleuniger-in-darmstadt-das-universum-ist-fast-fertig-v3,teilchenbeschleunigeer-fair-baustelle-100.html",
-   "published": "2026-12-15T14:21:17+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-19T14:21:17+00:00",
-   "img": "https://www.hessenschau.de/panorama/teilchenbeschleuniger-fair-104~_t-1797279643637_v-16to9.png",
-   "tag": "Hessen"
-  },
-  {
-   "id": "nc96fdf44e2",
-   "topic": "wissenschaft",
-   "title": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
-   "text": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
-   "link": "https://www.tagesschau.de/video/video-1701584.html",
-   "published": "2026-12-15T14:19:33+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-29T14:19:33+00:00",
-   "img": "https://images.tagesschau.de/image/c3a0effe-2c8e-4aec-b78c-42bc7906222e/AAABonoSXbg/AAABnSSvrFg/16x9-big/sendungsbild-1843324.jpg?width=1920"
-  },
-  {
-   "id": "ne008fa807c",
-   "topic": "welt",
-   "title": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
-   "text": "Das Europaparlament hat sich für eine Lockerung des \"Verbrenner-Aus\" ausgesprochen. Folgen die EU-Staaten dem Votum, kann die Autoindustrie auch nach 2035 neue Verbrenner und Hybridfahrzeuge verkaufen.",
-   "link": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html",
-   "published": "2026-12-15T14:07:27+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-18T14:07:27+00:00",
-   "img": "https://images.tagesschau.de/image/9b0fb431-c39d-437d-a467-1d2d82e24b2c/AAABonoHl30/AAABnSSvrFg/16x9-big/verbrenner-136.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Straßburg - EU-Parlament stimmt für Abkehr von striktem Verbrenner-Aus",
-     "link": "https://www.deutschlandfunk.de/eu-parlament-stimmt-fuer-abkehr-von-striktem-verbrenner-aus-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n7d9f27a12e",
-   "topic": "welt",
-   "title": "EuGH: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
-   "text": "Schon seit Jahren wirft die EU-Kommission der Slowakei vor, Kinder aus Roma-Familien im Schulsystem zu diskriminieren. Der EuGH hat nun einen Teil der Vorwürfe bestätigt. Von Klaus Hempel.",
-   "link": "https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html",
-   "published": "2026-12-15T14:01:08+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-18T14:01:08+00:00",
-   "img": "https://images.tagesschau.de/image/c4aaa077-2647-4b39-8aa9-add94345fcfd/AAABonn4WSQ/AAABnSSvrFg/16x9-big/roma-kinder-100.jpg?width=1920"
-  },
-  {
-   "id": "n5da02ff2da",
-   "topic": "it",
-   "title": "heise+ | Green KI in der Praxis: Durch Ressourcenmessung zu nachhaltiger Modellauswahl",
-   "text": "Wie lassen sich Nachhaltigkeit und generative KI vereinen? Eine neue Case Study zeigt, wie Modellgröße und -typ den Energieverbrauch im Betrieb beeinflussen.",
-   "link": "https://www.heise.de/hintergrund/Green-KI-in-der-Praxis-Durch-Ressourcenmessung-zu-nachhaltiger-Modellauswahl-11552909.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "published": "2026-12-15T14:00:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-20T14:00:00+00:00"
-  },
-  {
-   "id": "ne7709cd3ba",
-   "topic": "politik",
-   "title": "76 Vorschläge zum Umbau des Gesundheitssystems - was Experten raten",
-   "text": "Mehr Prävention, Hausarztvorrang, Extra-Gebühren, Aus für Bonusprogramme und nächtlichen Alkoholverkauf - eine von der Bundesregierung eingesetzte Kommission hat 76 Vorschläge für den Umbau des Gesundheitssystems vorgelegt.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/expertenkommission-vorschlaege-reform-gesundheit-finanzierung-100.html",
-   "published": "2026-12-15T13:41:01+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-18T13:41:01+00:00",
-   "img": "https://images.tagesschau.de/image/ab55e179-73d2-49c8-a92f-97f5cba1e230/AAABonm5CzA/AAABnSSvrFg/16x9-big/gesundheitskommission-100.jpg?width=1920"
-  },
-  {
-   "id": "n4a21b402b4",
-   "topic": "wirtschaft",
-   "title": "Finanzstabilitätsrat: Der Kreditmarkt wird immer komplizierter",
-   "text": "Der neue Bericht des Finanzstabilitätsrats lässt aufhorchen. Immer mehr Kredite kommen von Nichtbanken. Das macht die Finanzwelt in Zeiten hoher Kapitalnachfrage noch komplexer. Von Detlev Landmesser.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-fsb-schattenbanken-100.html",
-   "published": "2026-12-15T13:14:03+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-18T13:14:03+00:00",
-   "img": "https://images.tagesschau.de/image/b47a768e-3dd2-498b-bdb8-6e0434004543/AAABonlB8eI/AAABnSSvrFg/16x9-big/banken-164.jpg?width=1920"
-  },
-  {
-   "id": "n376417a0e4",
-   "topic": "ki",
-   "title": "Claude wählt für Unternehmenskunden das passende KI-Modell selbst aus",
-   "text": "Kunden von Claude Enterprise können die Modellwahl jetzt einem automatischen Router überlassen. Der Artikel Claude wählt für Unternehmenskunden das passende KI-Modell selbst aus erschien zuerst auf The Decoder .",
-   "link": "https://the-decoder.de/claude-waehlt-fuer-unternehmenskunden-das-passende-ki-modell-selbst-aus/",
-   "published": "2026-12-15T13:13:57+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-22T13:13:57+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/10/anthropic_claude-2.png"
   }
  ]
 }
