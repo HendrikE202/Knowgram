@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T22:06:03.271897+00:00",
+ "generated": "2026-12-18T05:24:29.945266+00:00",
  "briefing": [
   "nea74a92f85",
-  "n8c8a41b4c3",
   "n35e9e5dfe5",
   "n08d4624dbd",
   "n2546b8cd66",
   "n25e8423030",
+  "ne8533b8fb0",
   "nb9bf497a0e",
   "n024317c995",
   "n0417c10a32"
@@ -14,42 +14,312 @@
  "ranked": [
   {
    "id": "nea74a92f85",
-   "s": 40.0
-  },
-  {
-   "id": "n8c8a41b4c3",
-   "s": 32.0
+   "s": 38.1
   },
   {
    "id": "n35e9e5dfe5",
-   "s": 31.9
+   "s": 30.1
   },
   {
    "id": "n08d4624dbd",
-   "s": 31.1
+   "s": 29.3
   },
   {
    "id": "n2546b8cd66",
-   "s": 30.7
+   "s": 28.8
   },
   {
    "id": "n25e8423030",
-   "s": 30.0
+   "s": 28.2
+  },
+  {
+   "id": "ne8533b8fb0",
+   "s": 27.9
   },
   {
    "id": "nb9bf497a0e",
-   "s": 21.2
+   "s": 19.4
   },
   {
    "id": "n024317c995",
-   "s": 21.1
+   "s": 19.3
   },
   {
    "id": "n0417c10a32",
-   "s": 20.3
+   "s": 18.5
   }
  ],
  "items": [
+  {
+   "id": "nf4ebf1753c",
+   "topic": "politik",
+   "title": "Washington - Auch US-Senat überstimmt Trumps Veto zu Epstein-Gesetz",
+   "text": "In den USA haben sowohl der Senat als auch das Repräsentantenhaus das Veto von US-Präsident Trump zu den Epstein-Akten überstimmt. In beiden Kammern kam die nötige Zwei-Drittel-Mehrheit zustande.",
+   "link": "https://www.deutschlandfunk.de/auch-us-senat-ueberstimmt-trumps-veto-zu-epstein-gesetz-100.html",
+   "published": "2026-12-18T05:21:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-20T05:21:33+00:00",
+   "img": "https://bilder.deutschlandfunk.de/d7/c4/78/16/d7c47816-207e-43fd-921d-b08f9707d643/donald-trump-262-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Auch US-Senat überstimmt Trumps Epstein-Veto",
+     "link": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Trump scheitert mit Veto gegen Epstein-Gesetz",
+     "link": "https://www.dw.com/de/trump-scheitert-mit-veto-gegen-epstein-gesetz/a-80247769?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "nc5af28d4bf",
+   "topic": "politik",
+   "title": "Rechtsextremismus - Dobrindt legt in AfD-Verbotsdebatte Alternativvorschlag vor - Bundesrat entscheidet heute über Prüfung",
+   "text": "Kurz vor der Entscheidung des Bundesrats zur Prüfung eines AfD-Verbotsverfahrens hat Innenminister Dobrindt einen Alternativ-Vorschlag vorgelegt. Laut dem Papier, das auch unserem Hauptstadtstudio vorliegt, soll ein unabhängiges Expertengremium die Verfassungstreue von Parteien prüfen.",
+   "link": "https://www.deutschlandfunk.de/dobrindt-legt-in-afd-verbotsdebatte-alternativvorschlag-vor-bundesrat-entscheidet-heute-ueber-pruefu-100.html",
+   "published": "2026-12-18T05:21:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-20T05:21:33+00:00",
+   "img": "https://bilder.deutschlandfunk.de/1b/c0/04/9d/1bc0049d-cd64-4c2a-a640-ee0f3a6a3a9f/alexander-dobrindt-gesetz-vergesellschaftung-100-1920x1920.jpg"
+  },
+  {
+   "id": "n2d78fbd278",
+   "topic": "politik",
+   "title": "Reformpolitik - Designierte SPD-Parteichefin Schwesig pocht auf Erhalt der Rente nach 45 Beitragsjahren",
+   "text": "Die designierte SPD-Chefin Schwesig hat ihre Forderung bekräftigt, die abschlagsfreie Rente nach 45 Beitragsjahren beizubehalten.",
+   "link": "https://www.deutschlandfunk.de/designierte-spd-parteichefin-schwesig-pocht-auf-erhalt-der-rente-nach-45-beitragsjahren-100.html",
+   "published": "2026-12-18T05:21:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-20T05:21:33+00:00",
+   "img": "https://bilder.deutschlandfunk.de/1a/77/ae/76/1a77ae76-1ac8-4584-b9ee-54b4ce004427/manuela-schwesig-120-1920x1920.jpg"
+  },
+  {
+   "id": "na6c17b54b3",
+   "topic": "politik",
+   "title": "Berlin - Bundestag stimmt für Reservestärkung und Änderung beim Allgemeinen Gleichstellungsgesetz",
+   "text": "Der Bundestag hat für das Reservestärkungsgesetz gestimmt, das für die Landes- und Bündnisverteidigung mehr Unterstützung vorsieht.",
+   "link": "https://www.deutschlandfunk.de/bundestag-stimmt-fuer-reservestaerkung-und-aenderung-beim-allgemeinen-gleichstellungsgesetz-104.html",
+   "published": "2026-12-18T05:21:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-20T05:21:33+00:00",
+   "img": "https://bilder.deutschlandfunk.de/d3/60/06/2b/d360062b-c4b2-46dc-804e-dd520052f9e2/bundestag-164-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Bundestag beschließt Investitionspflicht für Streamingdienste",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html"
+    }
+   ]
+  },
+  {
+   "id": "neb1b09e47c",
+   "topic": "politik",
+   "title": "Neues Gesetz - Autobahn GmbH darf erstmals Kredite aufnehmen - Kritik von Grünen und AfD",
+   "text": "Der Bundestag hat mit Stimmen von Union und SPD ein Gesetz beschlossen, das die Finanzierung der Autobahnen auf eine neue Grundlage stellt.",
+   "link": "https://www.deutschlandfunk.de/autobahn-gmbh-darf-erstmals-kredite-aufnehmen-kritik-von-gruenen-und-afd-100.html",
+   "published": "2026-12-18T05:21:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-20T05:21:33+00:00"
+  },
+  {
+   "id": "n0e0b6d60d0",
+   "topic": "politik",
+   "title": "Berlin - Nagelstudios, Baugewerbe, Prostitution: Bundestag beschließt neue Maßnahmen gegen Menschenhandel",
+   "text": "Der Bundestag hat ein Gesetz beschlossen, um stärker gegen Menschenhandel in Deutschland vorzugehen.",
+   "link": "https://www.deutschlandfunk.de/nagelstudios-baugewerbe-prostitution-bundestag-beschliesst-neue-massnahmen-gegen-menschenhandel-100.html",
+   "published": "2026-12-18T05:21:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-20T05:21:33+00:00",
+   "img": "https://bilder.deutschlandfunk.de/NO/VA/_7/59/NOVA_759ba1c02e79c2f71c1d4337fb244f2d/craft-12540307-asset-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Bundestag beschließt Investitionspflicht für Streamingdienste",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n3992a4bd0f",
+   "topic": "it",
+   "title": "Freitag: Google beschränkt Suchergebnisse, US-Senat lädt Nvidia-Vorstände vor",
+   "text": "Googeln mit nur 30 Treffern + Vorladung wegen Chipschmuggel + Datenlecks etlicher Plattformen + Teenager-Limits bei IG & Facebook + Verbraucherschutz-Podcast",
+   "link": "https://www.heise.de/news/Freitag-Google-beschraenkt-Suchergebnisse-US-Senat-laedt-Nvidia-Vorstaende-vor-11565396.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-18T05:15:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-23T05:15:00+00:00"
+  },
+  {
+   "id": "n5a0cd5b96e",
+   "topic": "politik",
+   "title": "Hessen am Morgen: Die Nachrichten im Ticker vom 18.12.2026",
+   "text": "Jetzt live: Was in der Nacht passiert ist, was heute wichtig wird – und alles, was Hessen bewegt. Wir starten mit Ihnen in den Freitag.",
+   "link": "https://www.hessenschau.de/hessen-am-morgen/feuerwehr-rettet-drei-menschen-aus-brennendem-haus--hessen-am-morgen-news-im-ticker,hessen-am-morgen-freitag-1068.html",
+   "published": "2026-12-18T05:11:35+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T05:11:35+00:00",
+   "img": "https://www.hessenschau.de/panorama/sperrung-hbf-100~_t-1797569776335_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "n431451dbfc",
+   "topic": "nfl",
+   "title": "2027 NFL Draft: Top 50 Big Board features 6 QBs, including a pair in the top 10",
+   "text": "Oklahoma State's Drew Mestemaker and Missouri's Austin Simmons headline the list as the two most likely recipients of QB1 honors.",
+   "link": "https://sports.yahoo.com/nfl/article/2027-nfl-draft-top-50-big-board-features-6-qbs-including-a-pair-in-the-top-10-050911091.html",
+   "published": "2026-12-18T05:09:11+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-23T05:09:11+00:00",
+   "img": "https://d29szjachogqwa.cloudfront.net/images/2026-12/d20420d0-fc07-485a-9b78-dbadb63557d5"
+  },
+  {
+   "id": "n3591cd2439",
+   "topic": "wirtschaft",
+   "title": "Börsenskandale: Was können die Anleger daraus lernen?",
+   "text": "Falsche Zahlen, falsche Versprechen: Nicht immer geht in den börsennotierten Unternehmen alles mit rechten Dingen zu. Für die geschädigten Anleger geht es darum, den Verlust möglichst gering zu halten. Von Sebastian Schreiber.",
+   "link": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
+   "published": "2026-12-18T05:08:12+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T05:08:12+00:00",
+   "img": "https://images.tagesschau.de/image/df045155-5838-4a01-9742-57add1fa8dc0/AAABooRRokA/AAABnSSvrFg/16x9-big/schwarzbuch-boerse-100.jpg?width=1920"
+  },
+  {
+   "id": "ne0f5b6526b",
+   "topic": "nfl",
+   "title": "NFL Week 15 picks against the spread: Experts disagree on Bears-Bills, predict Chiefs rebound",
+   "text": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-experts-bears-bills-chiefs-2026/",
+   "published": "2026-12-18T05:04:54+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-23T05:04:54+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/04/47164056-5915-433b-b5ec-1a4e013e0083/patrick-mahomes-chiefs.jpg"
+  },
+  {
+   "id": "n4f800c4a16",
+   "topic": "it",
+   "title": "Heimkino-Jahresrückblick: Diese Filme klangen 2026 am besten",
+   "text": "Walgeräusche, Hyperakusis, Breitwand-Surround aus den 70ern: Diese Filme brachten 2026 den besten Sound ins Wohnzimmer.",
+   "link": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Diese-Filme-klangen-2026-am-besten-11563487.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-18T05:02:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-23T05:02:00+00:00"
+  },
+  {
+   "id": "n0d70c2ee83",
+   "topic": "it",
+   "title": "Vorsicht, Kunde: Rechte bei Produktrückrufen kennen und durchsetzen",
+   "text": "Ruft ein Hersteller ein Produkt zurück, muss er die Mängel kostenlos beheben. Wer organisiert und zahlt den Transport, und wann gibt es Ersatz oder Geld zurück?",
+   "link": "https://www.heise.de/news/Vorsicht-Kunde-Rechte-bei-Produktrueckrufen-kennen-und-durchsetzen-11563734.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-18T05:00:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-23T05:00:00+00:00"
+  },
+  {
+   "id": "ne2c3250f5c",
+   "topic": "nfl",
+   "title": "Mike Evans injury update: WR injures Achilles, 49ers to 'wait and see' on severity",
+   "text": "Evans dealt with Achilles tendinitis in his other leg earlier in the season",
+   "link": "https://www.cbssports.com/nfl/news/49ers-mike-evans-suffers-injury-update-achilles-chargers/",
+   "published": "2026-12-18T04:53:33+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-23T04:53:33+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/18/6ff6d0a3-03c8-4984-b4b1-d230df89a82e/mike-evans-49ers.jpg"
+  },
+  {
+   "id": "n46890c0a2e",
+   "topic": "nfl",
+   "title": "49ers were brilliant yet maddening in win over Chargers",
+   "text": "The 49ers improved to 13-1 with a lopsided road win against the Chargers on Thursday night, but it wasn’t quite as impressive as the score would indicate. The NFC West...",
+   "link": "https://sports.yahoo.com/nfl/articles/49ers-were-brilliant-yet-maddening-044636402.html",
+   "published": "2026-12-18T04:46:36+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-23T04:46:36+00:00",
+   "img": "https://media.zenfs.com/en/ny_post_sports_articles_389/bb2f8deb5be1e34483756e1fd18711e4.jpg"
+  },
+  {
+   "id": "ne0c7acfb4c",
+   "topic": "welt",
+   "title": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
+   "text": "Das US-Präsidenten-Veto wurde überwältigend überstimmt, bei zusammen nur sechs Gegenstimmen. Das zweite Epstein-Transparenz-Gesetz ist damit in Kraft. Seine Republikaner marschieren offenbar nicht mehr im Gleichschritt hinter ihm her. Von C. Kühntopp.",
+   "link": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
+   "published": "2026-12-18T04:00:39+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T04:00:39+00:00",
+   "img": "https://images.tagesschau.de/image/ea8cd65f-7783-43e9-9a68-c40cfd947488/AAABoocyu0U/AAABnSSvrFg/16x9-big/trump-5488.jpg?width=1920"
+  },
+  {
+   "id": "n7a7229273b",
+   "topic": "politik",
+   "title": "Bundestag schließt Lücke bei Rentenausgleich nach Scheidung",
+   "text": "Eine Lücke beim Rentenausgleich zwischen geschiedenen Eheleuten wurde vom Bundestag geschlossen. Zukünftig werden auch nachträgliche Korrekturen berücksichtigt. Altersarmut, insbesondere bei Frauen, soll damit bekämpft werden.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/rentenausgleich-scheidung-bundestag-100.html",
+   "published": "2026-12-18T03:51:55+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T03:51:55+00:00",
+   "img": "https://images.tagesschau.de/image/6129f3e6-9ae0-4413-ba57-2a7322fd2873/AAABoocEgW0/AAABnSSvrFg/16x9-big/bundestag-1534.jpg?width=1920"
+  },
+  {
+   "id": "n8bd8ccce2f",
+   "topic": "politik",
+   "title": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren",
+   "text": "Der Bundesrat diskutiert heute über eine Initiative zur Prüfung der Chancen für ein AfD-Verbot. Zehn Bundesländer sprechen sich dafür aus, eine Arbeitsgruppe mit dem Bund einzurichten. Bundesinnenminister Dobrindt hat einen Gegenvorschlag.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html",
+   "published": "2026-12-18T02:03:27+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T02:03:27+00:00",
+   "img": "https://images.tagesschau.de/image/ecbe9d19-8ec5-4676-aba8-0275bb2cb1e9/AAABooboGGY/AAABnSSvrFg/16x9-big/bundesrat-496.jpg?width=1920"
+  },
+  {
+   "id": "n15ef646b0a",
+   "topic": "politik",
+   "title": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
+   "text": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zusätzlich soll die Reserve bis 2033 mindestens 200.000 Menschen aufgestockt werden.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
+   "published": "2026-12-18T00:07:46+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T00:07:46+00:00",
+   "img": "https://images.tagesschau.de/image/bb1651ca-5e39-4621-830a-0671a8b37d6c/AAABooZQcpY/AAABnSSvrFg/16x9-big/reservisten-124.jpg?width=1920"
+  },
   {
    "id": "n0b596205b1",
    "topic": "nfl",
@@ -300,8 +570,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Washington - Nach Repräsentantenhaus überstimmt auch US-Senat Trumps Veto zu Epstein-Gesetz",
-     "link": "https://www.deutschlandfunk.de/nach-repraesentantenhaus-ueberstimmt-auch-us-senat-trumps-veto-zu-epstein-gesetz-100.html"
+     "title": "Washington - Auch US-Senat überstimmt Trumps Veto zu Epstein-Gesetz",
+     "link": "https://www.deutschlandfunk.de/auch-us-senat-ueberstimmt-trumps-veto-zu-epstein-gesetz-100.html"
     },
     {
      "source": "Deutsche Welle",
@@ -338,8 +608,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Washington - Nach Repräsentantenhaus überstimmt auch US-Senat Trumps Veto zu Epstein-Gesetz",
-     "link": "https://www.deutschlandfunk.de/nach-repraesentantenhaus-ueberstimmt-auch-us-senat-trumps-veto-zu-epstein-gesetz-100.html"
+     "title": "Washington - Auch US-Senat überstimmt Trumps Veto zu Epstein-Gesetz",
+     "link": "https://www.deutschlandfunk.de/auch-us-senat-ueberstimmt-trumps-veto-zu-epstein-gesetz-100.html"
     },
     {
      "source": "Tagesschau",
@@ -390,8 +660,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Änderung Allgemeines Gleichstellungsgesetz - Bundestag beschließt besseren Schutz vor Diskriminierung im Alltag",
-     "link": "https://www.deutschlandfunk.de/bundestag-beschliesst-besseren-schutz-vor-diskriminierung-im-alltag-102.html"
+     "title": "Berlin - Bundestag stimmt für Reservestärkung und Änderung beim Allgemeinen Gleichstellungsgesetz",
+     "link": "https://www.deutschlandfunk.de/bundestag-stimmt-fuer-reservestaerkung-und-aenderung-beim-allgemeinen-gleichstellungsgesetz-104.html"
     }
    ]
   },
@@ -705,8 +975,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Washington - Nach Repräsentantenhaus überstimmt auch US-Senat Trumps Veto zu Epstein-Gesetz",
-     "link": "https://www.deutschlandfunk.de/nach-repraesentantenhaus-ueberstimmt-auch-us-senat-trumps-veto-zu-epstein-gesetz-100.html"
+     "title": "Washington - Auch US-Senat überstimmt Trumps Veto zu Epstein-Gesetz",
+     "link": "https://www.deutschlandfunk.de/auch-us-senat-ueberstimmt-trumps-veto-zu-epstein-gesetz-100.html"
     },
     {
      "source": "Deutsche Welle",
@@ -963,8 +1233,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Änderung Allgemeines Gleichstellungsgesetz - Bundestag beschließt besseren Schutz vor Diskriminierung im Alltag",
-     "link": "https://www.deutschlandfunk.de/bundestag-beschliesst-besseren-schutz-vor-diskriminierung-im-alltag-102.html"
+     "title": "Berlin - Bundestag stimmt für Reservestärkung und Änderung beim Allgemeinen Gleichstellungsgesetz",
+     "link": "https://www.deutschlandfunk.de/bundestag-stimmt-fuer-reservestaerkung-und-aenderung-beim-allgemeinen-gleichstellungsgesetz-104.html"
     }
    ]
   },
@@ -1081,8 +1351,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Washington - Nach Repräsentantenhaus überstimmt auch US-Senat Trumps Veto zu Epstein-Gesetz",
-     "link": "https://www.deutschlandfunk.de/nach-repraesentantenhaus-ueberstimmt-auch-us-senat-trumps-veto-zu-epstein-gesetz-100.html"
+     "title": "Washington - Auch US-Senat überstimmt Trumps Veto zu Epstein-Gesetz",
+     "link": "https://www.deutschlandfunk.de/auch-us-senat-ueberstimmt-trumps-veto-zu-epstein-gesetz-100.html"
     },
     {
      "source": "Deutsche Welle",
@@ -1141,19 +1411,7 @@
    "source": "Deutschlandfunk",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
-   "expires": "2026-12-19T09:47:35+00:00",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Manuela Schwesig und Hubertus Heil: Kann dieses Duo die SPD retten?",
-     "link": "https://www.dw.com/de/manuela-schwesig-und-hubertus-heil-kann-dieses-duo-die-spd-retten/a-80240941?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
+   "expires": "2026-12-19T09:47:35+00:00"
   },
   {
    "id": "n92d20c4dba",
@@ -1215,8 +1473,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Washington - Nach Repräsentantenhaus überstimmt auch US-Senat Trumps Veto zu Epstein-Gesetz",
-     "link": "https://www.deutschlandfunk.de/nach-repraesentantenhaus-ueberstimmt-auch-us-senat-trumps-veto-zu-epstein-gesetz-100.html"
+     "title": "Washington - Auch US-Senat überstimmt Trumps Veto zu Epstein-Gesetz",
+     "link": "https://www.deutschlandfunk.de/auch-us-senat-ueberstimmt-trumps-veto-zu-epstein-gesetz-100.html"
     },
     {
      "source": "Tagesschau",
@@ -1552,286 +1810,6 @@
    "lang": "de",
    "expires": "2026-12-20T04:41:32+00:00",
    "img": "https://images.tagesschau.de/image/23fbd9be-88e5-4908-8806-5b424da8e2e8/AAABooGahqQ/AAABnSSvrFg/16x9-big/ukraine-eu-128.jpg?width=1920"
-  },
-  {
-   "id": "n7dcdea9b29",
-   "topic": "politik",
-   "title": "Parteien - Schwesig und Heil kandidieren gemeinsam für SPD-Parteivorsitz",
-   "text": "Der frühere Bundesarbeitsminister Heil und Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig wollen die SPD künftig gemeinsam führen. Schwesig gab die gemeinsame Kandidatur am Abend bekannt. Zuvor hatten sich beide im SPD-Präsidium und im Parteivorstand vorgestellt.",
-   "link": "https://www.deutschlandfunk.de/schwesig-und-heil-kandidieren-gemeinsam-fuer-spd-parteivorsitz-102.html",
-   "published": "2026-12-17T01:43:25+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-19T01:43:25+00:00",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Manuela Schwesig und Hubertus Heil: Kann dieses Duo die SPD retten?",
-     "link": "https://www.dw.com/de/manuela-schwesig-und-hubertus-heil-kann-dieses-duo-die-spd-retten/a-80240941?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n6cc719d8df",
-   "topic": "politik",
-   "title": "Kleinkind-Betreuung - Weniger unter Dreijährige in Kitas als vor drei Jahren",
-   "text": "In deutschen Kindertagesstätten werden eine Erhebung zufolge rund 100.000 unter Dreijährige weniger betreut als noch vor drei Jahren.",
-   "link": "https://www.deutschlandfunk.de/weniger-unter-dreijaehrige-in-kitas-als-vor-drei-jahren-100.html",
-   "published": "2026-12-17T01:43:25+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-19T01:43:25+00:00",
-   "img": "https://bilder.deutschlandfunk.de/6a/3d/3f/ae/6a3d3fae-dc1c-425e-882a-344783b6ad67/kita-110-1920x1920.jpg"
-  },
-  {
-   "id": "n5ce152534e",
-   "topic": "politik",
-   "title": "Brüssel - Spanier de Cos wird neuer EZB-Präsident, Deutscher Brunnermeier wird sein Chefökonom",
-   "text": "Neuer Präsident der Europäischen Zentralbank wird der Spanier Hernández de Cos.",
-   "link": "https://www.deutschlandfunk.de/spanier-de-cos-wird-neuer-ezb-praesident-deutscher-brunnermeier-wird-sein-chefoekonom-102.html",
-   "published": "2026-12-17T01:43:25+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-19T01:43:25+00:00",
-   "img": "https://bilder.deutschlandfunk.de/bd/e4/3c/98/bde43c98-d342-4efb-8df3-d2495cbf6140/designierter-ezb-chef-100-1920x1920.jpg"
-  },
-  {
-   "id": "n59d22bd5da",
-   "topic": "politik",
-   "title": "Ukraine-Krieg - Selenskyj: \"Trump steht auf Russlands Seite\"",
-   "text": "Der ukrainische Staatschef Selenskyj wirft US-Präsident Trump eine Parteinahme für Russland im Ukraine-Krieg vor.",
-   "link": "https://www.deutschlandfunk.de/selenskyj-trump-steht-auf-russlands-seite-102.html",
-   "published": "2026-12-17T01:43:25+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-19T01:43:25+00:00",
-   "img": "https://bilder.deutschlandfunk.de/20/de/f5/83/20def583-c880-4a66-b12e-a41db1e995ec/wolodymyr-selenskyj-126-1920x1920.jpg"
-  },
-  {
-   "id": "n28ca8c16a8",
-   "topic": "politik",
-   "title": "Vereinte Nationen - UNO-Sicherheitsrat weiter uneins über Guterres-Nachfolge",
-   "text": "Der UNO-Sicherheitsrat hat sich abermals nicht auf eine Nachfolge für den scheidenden Generalsekretär Guterres ‌verständigen können.",
-   "link": "https://www.deutschlandfunk.de/uno-sicherheitsrat-weiter-uneins-ueber-guterres-nachfolge-102.html",
-   "published": "2026-12-17T01:43:25+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-19T01:43:25+00:00",
-   "img": "https://bilder.deutschlandfunk.de/d7/1b/bb/ee/d71bbbee-c75e-4e8e-83e0-2822f085fd93/uno-sicherheitsrat-guterres-nachfolge-100-1920x1920.jpg"
-  },
-  {
-   "id": "n1d1aedc628",
-   "topic": "politik",
-   "title": "Gebäudemodernisierungsgesetz - Deutsche Umwelthilfe begrüßt EU-Verfahren gegen Deutschland - Wirtschaftsministerium geht von Formalie aus",
-   "text": "Die Deutsche Umwelthilfe hat das EU-Vertragsverletzungsverfahren gegen Deutschland wegen des Gebäudemodernisierungsgesetzes begrüßt. Die EU-Kommission hatte die Regelungen für Neu- und Bestandsgebäude in Deutschland als unzureichend bemängelt, um EU-Klimaziele zu erreichen. Kommt es zu keiner Einigung, könnte die EU …",
-   "link": "https://www.deutschlandfunk.de/deutsche-umwelthilfe-begruesst-eu-verfahren-gegen-deutschland-wirtschaftsministerium-geht-von-formal-102.html",
-   "published": "2026-12-17T01:43:25+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-19T01:43:25+00:00",
-   "img": "https://bilder.deutschlandfunk.de/b2/99/aa/7b/b299aa7b-528d-45e0-abdc-fbc21c8fd1c6/deutsche-umwelthilfe-barbara-metz-jahresbilanz-klimapolitik-kritik-100-1920x1920.jpg"
-  },
-  {
-   "id": "n1a296bd8c5",
-   "topic": "nfl",
-   "title": "NFL Week 15 Injury Report: Tucker Kraft tears MCL, Judkins still in protocol, Trevor Lawrence concussed",
-   "text": "Track the injuries to know around the NFL, all in one place.",
-   "link": "https://sports.yahoo.com/fantasy/articles/nfl-week-15-injury-report-170945051.html",
-   "published": "2026-12-17T01:30:00+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-22T01:30:00+00:00"
-  },
-  {
-   "id": "n84569b0ad8",
-   "topic": "nfl",
-   "title": "Brock Bowers limited at Wednesday's practice",
-   "text": "Las Vegas Raiders TE Brock Bowers logs limited practice Wednesday",
-   "link": "https://sports.yahoo.com/nfl/articles/brock-bowers-limited-wednesdays-practice-012113331.html",
-   "published": "2026-12-17T01:21:13+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-22T01:21:13+00:00"
-  },
-  {
-   "id": "n4025081a10",
-   "topic": "welt",
-   "title": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
-   "text": "Zehn Jahre stand Guterres an der Spitze der Vereinten Nationen. Als \"zutiefst besorgt\" äußerte er sich über den Zustand der Welt. Gleichzeitig verteidigte er sich gegen Kritiker. Von M. Ganslmeier.",
-   "link": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html",
-   "published": "2026-12-17T00:40:22+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T00:40:22+00:00",
-   "img": "https://images.tagesschau.de/image/5d0436ff-432f-49cc-91e6-5fea85ce10f1/AAABooFj0Pg/AAABnSSvrFg/16x9-big/guterres-372.jpg?width=1920"
-  },
-  {
-   "id": "n8800fe9b92",
-   "topic": "nfl",
-   "title": "NFL Week 15 injuries: Lions licking wounds; Bucky Irving excused from practice by Bucs",
-   "text": "Trevor Lawrence enters concussion protocol on a short week, Mike Evans and Deebo Samuel are questionable for Thursday night, and updates on every practice report",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-injuries-lions-bucky-irving-excused-from-practice/",
-   "published": "2026-12-17T00:37:41+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-22T00:37:41+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/16/9dcb88cd-6c2f-4a90-8da6-12dac91f82a2/jg.jpg"
-  },
-  {
-   "id": "nbf5a315a0e",
-   "topic": "welt",
-   "title": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
-   "text": "Der Sicherheitsrat der Vereinten Nationen gilt in den großen Konflikten als blockiert. Auch auf die Nachfolge für den UN-Spitzenposten kann sich das Gremium weiterhin nicht einigen.",
-   "link": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
-   "published": "2026-12-17T00:12:23+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T00:12:23+00:00",
-   "img": "https://images.tagesschau.de/image/7e646128-3ceb-4bbc-980f-60e90d84db17/AAABooLkiAM/AAABnSSvrFg/16x9-big/guterres-374.jpg?width=1920"
-  },
-  {
-   "id": "ndcc9bcd105",
-   "topic": "wirtschaft",
-   "title": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
-   "text": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde.",
-   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
-   "published": "2026-12-16T23:29:23+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-19T23:29:23+00:00",
-   "img": "https://images.tagesschau.de/image/73caf244-5f2a-458f-9fd0-9be76a3603d5/AAABohxA2Y0/AAABnSSvrFg/16x9-big/de-cos-106.jpg?width=1920"
-  },
-  {
-   "id": "nd237a13e47",
-   "topic": "welt",
-   "title": "UN-Soldaten bei israelischem Beschuss getötet",
-   "text": "In Syrien sind vier UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor.",
-   "link": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
-   "published": "2026-12-16T23:08:28+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-19T23:08:28+00:00",
-   "img": "https://images.tagesschau.de/image/1c79ce08-0812-4b7b-803c-ede9632c2b57/AAABon_3pRU/AAABnSSvrFg/16x9-big/un-golanhoehen-100.jpg?width=1920"
-  },
-  {
-   "id": "n4a30817c7f",
-   "topic": "nfl",
-   "title": "Lions fan site concocts devious scheme to get rival QB Caleb Williams in Pro Bowl — at great cost to the Bears",
-   "text": "Detroit fans are putting their hatred of Chicago aside, hoping a Pro Bowl selection for Caleb Williams could create a costly problem for the Bears",
-   "link": "https://www.cbssports.com/nfl/news/caleb-williams-contract-bears-pro-bowl-lions-fan-site/",
-   "published": "2026-12-16T22:50:04+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-21T22:50:04+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/16/c1cf95bc-cc25-4510-8fcb-fa94527a8baa/bears.jpg"
-  },
-  {
-   "id": "n8c8a41b4c3",
-   "topic": "politik",
-   "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
-   "text": "Der Vorschlag für die neue SPD-Führung steht: Nach Manuela Schwesig nominierten SPD-Präsidium und Vorstand auch Ex-Arbeitsminister Hubertus Heil einstimmig für die künftige Doppelspitze. Über die Neuaufstellung entscheidet ein Bundesparteitag Mitte Januar.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
-   "published": "2026-12-16T21:37:14+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-19T21:37:14+00:00",
-   "img": "https://images.tagesschau.de/image/65b2e04b-e548-4d0e-b94d-9d957d9fa5e1/AAABon5cZMk/AAABnSSvrFg/16x9-big/schwesig-heil-102.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Neue Parteispitze - SPD-Politiker signalisieren Unterstützung für Heil und Schwesig - Union fordert Kompromissbereitschaft",
-     "link": "https://www.deutschlandfunk.de/spd-politiker-signalisieren-unterstuetzung-fuer-heil-und-schwesig-union-fordert-kompromissbereitscha-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Manuela Schwesig und Hubertus Heil: Kann dieses Duo die SPD retten?",
-     "link": "https://www.dw.com/de/manuela-schwesig-und-hubertus-heil-kann-dieses-duo-die-spd-retten/a-80240941?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n3edeb7a6fe",
-   "topic": "politik",
-   "title": "Ray Barracks in Friedberg sollen militärisch und zivil genutzt werden",
-   "text": "Die Bundeswehr will ihre Standorte in Fritzlar und Stadtallendorf ausbauen und in Friedberg unter anderem eine Cybertruppe stationieren. Für das ehemalige US-Kasernengelände in Friedberg haben sich Stadt und Bundeswehr nun auf eine teilweise zivile Nutzung verständigt.",
-   "link": "https://www.hessenschau.de/gesellschaft/ray-barracks-in-friedberg-sollen-militaerisch-und-zivil-genutzt-werden-v3,bundeswehr-ausbau-hessen-100.html",
-   "published": "2026-12-16T21:35:27+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T21:35:27+00:00",
-   "img": "https://www.hr.de/app/news/tagesschau/tagesschau-image-157830~_t-1790752502927_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n5b30a6553b",
-   "topic": "it",
-   "title": "Kindern KI aufgezwungen: Google zahlt 1 Milliarde US-Dollar Strafe",
-   "text": "Google hat Kindern ungefragt KI zugeschoben, bei der Suchmaschine und dem Chatbot Gemini. Das setzt die bislang höchste US-Strafe nach Kinderdatenschutz.",
-   "link": "https://www.heise.de/news/Kindern-KI-aufgezwungen-Google-zahlt-1-Milliarde-US-Dollar-Strafe-11563762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-16T21:35:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-21T21:35:00+00:00"
-  },
-  {
-   "id": "nd091eee287",
-   "topic": "welt",
-   "title": "Manuela Schwesig und Hubertus Heil: Kann dieses Duo die SPD retten?",
-   "text": "Zwei Vorsitzende, aber nur eine Nummer eins? Manuela Schwesig und Hubertus Heil sollen gemeinsam die SPD führen. Während er die Parteiarbeit in Berlin organisieren könnte, dürfte sie den politischen Kurs bestimmen.",
-   "link": "https://www.dw.com/de/manuela-schwesig-und-hubertus-heil-kann-dieses-duo-die-spd-retten/a-80240941?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-16T20:56:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-20T20:56:00+00:00",
-   "img": "https://static.dw.com/image/80241965_302.jpg",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Neue Parteispitze - SPD-Politiker signalisieren Unterstützung für Heil und Schwesig - Union fordert Kompromissbereitschaft",
-     "link": "https://www.deutschlandfunk.de/spd-politiker-signalisieren-unterstuetzung-fuer-heil-und-schwesig-union-fordert-kompromissbereitscha-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"
-    }
-   ]
-  },
-  {
-   "id": "n8d06a4586b",
-   "topic": "wirtschaft",
-   "title": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
-   "text": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
-   "link": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
-   "published": "2026-12-16T20:32:23+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-19T20:32:23+00:00",
-   "img": "https://images.ndr.de/image/cc2a6b8b-f2cb-4df4-8bef-d46097dc1123/AAABn0soLv4/AAABnSSvrFg/16x9-big/vw-1278.jpg?width=1920"
   }
  ]
 }
