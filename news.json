@@ -1,50 +1,315 @@
 {
- "generated": "2026-12-19T15:01:03.081176+00:00",
+ "generated": "2026-12-19T19:07:01.979480+00:00",
  "briefing": [
-  "n015a39cda7",
   "n486d269db4",
   "naaa80cf4b7",
+  "n1656fd6d89",
+  "n4c529dd76a",
   "n41267e9a6c",
+  "ne1b074da3e",
   "nc02c0d910c",
   "n6745647bfc",
-  "n7d901b25b0",
-  "nca4fa4ac9c"
+  "n7d901b25b0"
  ],
  "ranked": [
   {
-   "id": "n015a39cda7",
-   "s": 32.7
-  },
-  {
    "id": "n486d269db4",
-   "s": 32.3
+   "s": 31.3
   },
   {
    "id": "naaa80cf4b7",
-   "s": 30.2
+   "s": 29.2
+  },
+  {
+   "id": "n1656fd6d89",
+   "s": 23.0
+  },
+  {
+   "id": "n4c529dd76a",
+   "s": 22.7
   },
   {
    "id": "n41267e9a6c",
-   "s": 23.1
+   "s": 22.1
+  },
+  {
+   "id": "ne1b074da3e",
+   "s": 22.0
   },
   {
    "id": "nc02c0d910c",
-   "s": 22.9
+   "s": 21.9
   },
   {
    "id": "n6745647bfc",
-   "s": 22.9
+   "s": 21.9
   },
   {
    "id": "n7d901b25b0",
-   "s": 22.8
-  },
-  {
-   "id": "nca4fa4ac9c",
-   "s": 22.2
+   "s": 21.8
   }
  ],
  "items": [
+  {
+   "id": "n037c69e4a8",
+   "topic": "nfl",
+   "title": "Agent's Take: The economic fallout of a potential Bucky Irving retirement",
+   "text": "The fallout and potential retirement from the Bucky Irving situation could have financial implications for the Buccaneers going forward.",
+   "link": "https://www.cbssports.com/nfl/news/agents-take-economic-fallout-potential-bucky-irving-retirement/",
+   "published": "2026-12-19T19:05:25+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-24T19:05:25+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/18/f87d2d05-87c6-4b3a-bd31-4518f8c53a73/bucky-irving.jpg"
+  },
+  {
+   "id": "n6fe5f5a3c5",
+   "topic": "politik",
+   "title": "Erinnerung an Breitscheidplatz-Attentat - Steinmeier beklagt Versagen des Staates",
+   "text": "Bundespräsident Steinmeier hat bei der Gedenkfeier für die Opfer des Breitscheidplatz-Attentates in Berlin ein Versagen des Staates beklagt. Steinmeier sagte, den Angehörigen sei zu ihrem Verlust und ihren Traumata auch noch der Kampf um Hilfe und Anerkennung abverlangt worden. Der Staat habe sein Versprechen von …",
+   "link": "https://www.deutschlandfunk.de/steinmeier-beklagt-versagen-des-staates-100.html",
+   "published": "2026-12-19T19:03:15+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T19:03:15+00:00",
+   "img": "https://bilder.deutschlandfunk.de/68/c9/5f/2f/68c95f2f-f05a-45d1-9380-ea8b20f2d2a6/breitscheidplatz-berlin-steinmeier-100-1920x1920.jpg"
+  },
+  {
+   "id": "n3d92797872",
+   "topic": "politik",
+   "title": "Großeinsatz der Polizei - 370 Festnahmen bei erneuten Protesten in Frankreich",
+   "text": "Bei erneuten Protesten in Frankreich gegen die hohen Lebenshaltungskosten hat die Polizei 370 Menschen festgenommen.",
+   "link": "https://www.deutschlandfunk.de/370-festnahmen-bei-erneuten-protesten-in-frankreich-100.html",
+   "published": "2026-12-19T19:03:15+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T19:03:15+00:00",
+   "img": "https://bilder.deutschlandfunk.de/3d/a7/83/d0/3da783d0-2430-4c42-af13-222b3b4c6545/paris-proteste-frankreich-100-1920x1920.jpg"
+  },
+  {
+   "id": "ncc2124bca3",
+   "topic": "politik",
+   "title": "Nach Schwesig und Heil - SPD-Vorstand nominiert auch stellvertretende Parteivorsitzende",
+   "text": "Bei der SPD sind nach den beiden Kandidaten für die Doppelspitze, Schwesig und Heil, nun auch deren Stellvertreterinnen und Stellvertreter nominiert worden.",
+   "link": "https://www.deutschlandfunk.de/spd-vorstand-nominiert-auch-stellvertretende-parteivorsitzende-102.html",
+   "published": "2026-12-19T19:03:15+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T19:03:15+00:00",
+   "img": "https://bilder.deutschlandfunk.de/39/ef/b3/42/39efb342-737d-43d8-860a-a8a08c001571/schwesig-heil-102-1920x1920.jpg"
+  },
+  {
+   "id": "n6299b14508",
+   "topic": "politik",
+   "title": "Nach Tod Aiwangers - Freie Wähler in Bayern: Mehring und Rahm als neue Landesvorsitzende gewählt",
+   "text": "Die Freien Wähler in Bayern haben den Landesdigitalminister Mehring und die Landrätin von Rhön-Grabfeld, Rahm, als künftige Ko-Vorsitzende bestimmt.",
+   "link": "https://www.deutschlandfunk.de/freie-waehler-in-bayern-mehring-und-rahm-als-neue-landesvorsitzende-gewaehlt-104.html",
+   "published": "2026-12-19T19:03:15+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T19:03:15+00:00",
+   "img": "https://bilder.deutschlandfunk.de/56/19/5a/bb/56195abb-6c95-4f99-aee6-aa6d4c6f50d4/fabian-mehring-freie-waehler-102-1920x1920.jpg"
+  },
+  {
+   "id": "neb61847fc5",
+   "topic": "politik",
+   "title": "Prüfung von AfD-Verbotsverfahren - Kritik an ablehnender Haltung von Innenminister Dobrindt",
+   "text": "Die ablehnende Haltung von Bundesinnenminister Dobrindt gegenüber einer vom Bundesrat beschlossenen Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens stößt auf Kritik. Bremens Bürgermeister Bovenschulte von der SPD sagte der \"Bild\"-Zeitung, der Kampf gegen Verfassungsfeinde ergebe sich als klarer Auftrag aus dem …",
+   "link": "https://www.deutschlandfunk.de/kritik-an-ablehnender-haltung-von-innenminister-dobrindt-100.html",
+   "published": "2026-12-19T19:03:15+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T19:03:15+00:00",
+   "img": "https://bilder.deutschlandfunk.de/57/ee/3a/9b/57ee3a9b-2edc-4154-8abf-2a36b0bba4b9/alexander-dobrindt-120-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
+    }
+   ]
+  },
+  {
+   "id": "n1656fd6d89",
+   "topic": "politik",
+   "title": "Nach Regierungswechsel - Zehntausende zu neuen Protesten gegen Eisenkots Regierung erwartet",
+   "text": "Die Polizei in Israel bereitet sich mit einem Großaufgebot auf neue Proteste des rechten Lagers vor.",
+   "link": "https://www.deutschlandfunk.de/zehntausende-zu-neuen-protesten-gegen-eisenkots-regierung-erwartet-100.html",
+   "published": "2026-12-19T19:03:15+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T19:03:15+00:00",
+   "img": "https://bilder.deutschlandfunk.de/05/c8/4e/34/05c84e34-cb80-4194-9bc1-aed8bcbddc8c/gadi-eisenkot-jerusalem-israel-100-1920x1920.jpg"
+  },
+  {
+   "id": "n99b54e0814",
+   "topic": "it",
+   "title": "Top 10: Die beste Dockingstation im Test – Strom, Bild & Daten über ein Kabel",
+   "text": "Egal, ob Macbook oder Windows-Laptop: Anschlüsse für LAN, USB-A oder HDMI sind Mangelware. Wir zeigen die zehn besten USB-C-Dockingstations.",
+   "link": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-dockingstation-im-test-strom-bild-und-daten-per-usb-c/nvxfwxg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-19T19:00:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-24T19:00:00+00:00"
+  },
+  {
+   "id": "nfda791e7df",
+   "topic": "nfl",
+   "title": "Malik Willis activated from IR and is already expected to start vs. Packers",
+   "text": "Malik Willis was able to practice in a limited capacity this week, and he is expected to take over as the Dolphins’ starter.",
+   "link": "https://sports.yahoo.com/nfl/articles/malik-willis-activated-ir-already-185751293.html",
+   "published": "2026-12-19T18:57:51+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-24T18:57:51+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/e858cf72519809f6422c7ed3f27447c5.jpg"
+  },
+  {
+   "id": "n1c3622901c",
+   "topic": "nfl",
+   "title": "Dolphins activate Malik Willis for Sunday vs. Packers",
+   "text": "Willis will be active against his former team on Sunday.",
+   "link": "https://sports.yahoo.com/nfl/articles/dolphins-activate-malik-willis-sunday-185114862.html",
+   "published": "2026-12-19T18:51:14+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-24T18:51:14+00:00"
+  },
+  {
+   "id": "nef3b745528",
+   "topic": "politik",
+   "title": "Zehntausende singen sich im Frankfurter Waldstadion in Weihnachtsstimmung",
+   "text": "35.000 Kehlen, 700 Musiker und mittendrin \"The BossHoss\": Beim hr3 Weihnachtssingen wurde das Frankfurter Waldstadion zur gigantischen Kulisse für Hessens größten Weihnachts-Chor.",
+   "link": "https://www.hessenschau.de/panorama/zehntausende-singen-sich-im-frankfurter-waldstadion-in-weihnachtsstimmung-v1,weihnachtssingen-waldstadion-100.html",
+   "published": "2026-12-19T18:48:32+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-23T18:48:32+00:00",
+   "img": "https://www.hessenschau.de/panorama/weihnachtssingen-112~_t-1797701029052_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "n61c2aa09f6",
+   "topic": "nfl",
+   "title": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense",
+   "text": "Injuries on the Lions' offensive line tilt the AFC North showdown in the Vikings' favor, but Jahmyr Gibbs will be back in action",
+   "link": "https://www.cbssports.com/nfl/news/vikings-vs-lions-minnesota-clinch-playoff-berth-ailing-detroit-offense/",
+   "published": "2026-12-19T18:45:35+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-24T18:45:35+00:00"
+  },
+  {
+   "id": "nc87812fd80",
+   "topic": "ki",
+   "title": "KI-Agenten treffen immer mehr Entscheidungen und OpenAI-Forscher merken es kaum",
+   "text": "OpenAIs KI-System Codex traf zwischen April und November sechzehnmal mehr Designentscheidungen als zuvor und legte nur knapp die Hälfte davon offen. In Tests erkannten 94 Forscher die wichtigsten Entscheidungen nur in 51 Prozent der Fälle. OpenAI betont zwar den Willen zur menschlichen Kontrolle, die eigenen Daten …",
+   "link": "https://the-decoder.de/ki-agenten-treffen-immer-mehr-entscheidungen-und-openai-forscher-merken-es-kaum/",
+   "published": "2026-12-19T18:33:35+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-26T18:33:35+00:00"
+  },
+  {
+   "id": "n4c529dd76a",
+   "topic": "welt",
+   "title": "Steinmeier nach Breitscheidplatz-Anschlag: Der Staat hat versagt",
+   "text": "Beim Gedenken an das Berliner Attentat vor zehn Jahren zieht der Bundespräsident eine kritische Bilanz. Wo der Staat Fehler gemacht habe, müsse er sie korrigieren, \"wo er Lücken gelassen hat, muss er sie schließen.\"",
+   "link": "https://www.dw.com/de/steinmeier-nach-breitscheidplatz-anschlag-der-staat-hat-versagt/a-80266524?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-19T18:05:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-23T18:05:00+00:00",
+   "img": "https://static.dw.com/image/80169569_302.jpg"
+  },
+  {
+   "id": "n4bd8b2e164",
+   "topic": "it",
+   "title": "Baugenehmigung für Gigawatt-Batteriespeicher in Baden-Württemberg erteilt",
+   "text": "Ein gigantischer Batteriespeicher bei Pulverdingen soll eine Strommenge vorhalten, die dem Tagesstromverbrauch hunderttausender Einfamilienhäuser entspricht.",
+   "link": "https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-19T16:54:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-24T16:54:00+00:00"
+  },
+  {
+   "id": "n06f931c203",
+   "topic": "it",
+   "title": "Student rekonstruiert mit GPT 6.3 geschredderte Dokumente zu 90 Prozent",
+   "text": "Ein Stanford-Student hat einen Teil der öffentlichen Epstein-Akten aus einem PDF des FBI zu weiten Teilen lesbar gemacht. Sie sind weiterhin geschwärzt.",
+   "link": "https://www.heise.de/news/Student-rekonstruiert-mit-GPT-6-3-geschredderte-Dokumente-zu-90-Prozent-11567040.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-19T16:47:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-24T16:47:00+00:00"
+  },
+  {
+   "id": "ndd5363c334",
+   "topic": "politik",
+   "title": "SPD-Präsidium einig bei weiterem Spitzenpersonal",
+   "text": "Die SPD soll mit Schwesig und Heil eine neue Führung bekommen. Aber wer wird künftig hinter dieser Doppelspitze stehen? Die Plätze im Präsidium sind umkämpft, es gab Unstimmigkeiten. Jetzt wurde ein Personalpaket zusammengestellt. Von Moritz Rödle.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html",
+   "published": "2026-12-19T16:08:54+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T16:08:54+00:00"
+  },
+  {
+   "id": "n5e6c21edd5",
+   "topic": "welt",
+   "title": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
+   "text": "Die Sicherheitsvorkehrungen sind immens: In Frankreich sind wegen neuer Proteste gegen soziale Ungleichheit und hohe Preise 70.000 Polizisten im Einsatz. An den Demonstrationen beteiligen sich bislang aber nur wenige Menschen.",
+   "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
+   "published": "2026-12-19T15:53:12+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T15:53:12+00:00",
+   "img": "https://images.tagesschau.de/image/b0d1782f-d166-4389-b3ba-196b09ab2a84/AAABoo75hz4/AAABnSSvrFg/16x9-big/paris-demonstration-polizei-100.jpg?width=1920"
+  },
+  {
+   "id": "n35cab88998",
+   "topic": "politik",
+   "title": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
+   "text": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
+   "published": "2026-12-19T15:33:42+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T15:33:42+00:00",
+   "img": "https://images.tagesschau.de/image/3df344b2-0241-4d35-8973-0770907f2b77/AAABoo7v_lE/AAABnSSvrFg/16x9-big/festnahme-194.jpg?width=1920"
+  },
+  {
+   "id": "n8d0d9f476b",
+   "topic": "wissenschaft",
+   "title": "Zuckerersatz: Machen Süßstoffe süchtig?",
+   "text": "Süßungsmittel stecken in vielen Softdrinks und Süßigkeiten. Sie sollen den ungesunden Zucker ersetzen – stehen aber im Verdacht, die Lust auf Süßes erst recht anzuheizen.",
+   "link": "https://www.spektrum.de/frage/zuckerersatz-machen-suessstoffe-suechtig/2357497",
+   "published": "2026-12-19T15:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-02T15:00:00+00:00"
+  },
   {
    "id": "nf0976aff47",
    "topic": "welt",
@@ -1061,8 +1326,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Bundesinnenminister - Dobrindt offenbar gegen Arbeitsgruppe zu AfD-Verbotsantrag, Kanzleramt kündigt Beratungen an",
-     "link": "https://www.deutschlandfunk.de/dobrindt-offenbar-gegen-arbeitsgruppe-zu-afd-verbotsantrag-kanzleramt-kuendigt-beratungen-an-102.html"
+     "title": "Prüfung von AfD-Verbotsverfahren - Kritik an ablehnender Haltung von Innenminister Dobrindt",
+     "link": "https://www.deutschlandfunk.de/kritik-an-ablehnender-haltung-von-innenminister-dobrindt-100.html"
     }
    ]
   },
@@ -1183,19 +1448,7 @@
    "source": "Tagesschau",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
-   "expires": "2026-12-21T17:54:31+00:00",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren",
-     "link": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Antrag von zehn Ländern - Bundesrat beschließt Prüfung von Chancen eines AfD-Verbotsverfahrens",
-     "link": "https://www.deutschlandfunk.de/bundesrat-beschliesst-pruefung-von-chancen-eines-afd-verbotsverfahrens-100.html"
-    }
-   ]
+   "expires": "2026-12-21T17:54:31+00:00"
   },
   {
    "id": "n015a39cda7",
@@ -1208,19 +1461,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-21T17:54:31+00:00",
-   "img": "https://images.tagesschau.de/image/bf0b993e-19f1-4666-a916-f64a41a9ca4f/AAABoopKjAE/AAABnSSvrFg/16x9-big/bundesrat-afd-104.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren",
-     "link": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Antrag von zehn Ländern - Bundesrat beschließt Prüfung von Chancen eines AfD-Verbotsverfahrens",
-     "link": "https://www.deutschlandfunk.de/bundesrat-beschliesst-pruefung-von-chancen-eines-afd-verbotsverfahrens-100.html"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/bf0b993e-19f1-4666-a916-f64a41a9ca4f/AAABoopKjAE/AAABnSSvrFg/16x9-big/bundesrat-afd-104.jpg?width=1920"
   },
   {
    "id": "n96e7054592",
@@ -1423,286 +1664,6 @@
    "lang": "de",
    "expires": "2026-12-21T14:30:40+00:00",
    "img": "https://images.tagesschau.de/image/9808c4b7-82ab-432c-b60e-cf1f943cc900/AAABonTury8/AAABnSSvrFg/16x9-big/schroeder-462.jpg?width=1920"
-  },
-  {
-   "id": "n414004299e",
-   "topic": "welt",
-   "title": "Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren",
-   "text": "Der Bundesrat besteht darauf, den Umgang mit der in Teilen rechtsextremen AfD prüfen zu lassen. Zwölf von 16 Landesregierungen votierten dafür, dazu eine Arbeitsgruppe von Bund und Ländern einzurichten.",
-   "link": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-18T14:24:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-22T14:24:00+00:00",
-   "img": "https://static.dw.com/image/63890280_302.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
-     "link": "https://www.tagesschau.de/inland/afd-pruefverfahren-100.html"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Antrag von zehn Ländern - Bundesrat beschließt Prüfung von Chancen eines AfD-Verbotsverfahrens",
-     "link": "https://www.deutschlandfunk.de/bundesrat-beschliesst-pruefung-von-chancen-eines-afd-verbotsverfahrens-100.html"
-    }
-   ]
-  },
-  {
-   "id": "na9a65b726d",
-   "topic": "welt",
-   "title": "Als Deutschland noch nicht Deutschland war",
-   "text": "Jahrhundertelang war Deutschland ein Flickenteppich zahlreicher Kleinstaaten. Das änderte sich erst mit der Reichsgründung 1871. Das Erbe dieser Geschichte ist noch heute in der Bundesrepublik spürbar.",
-   "link": "https://www.dw.com/de/als-deutschland-noch-nicht-deutschland-war/a-80182052?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-18T14:12:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-22T14:12:00+00:00"
-  },
-  {
-   "id": "na8477d08c7",
-   "topic": "welt",
-   "title": "40 Staatsgrenzen: Als Deutschland noch nicht Deutschland war",
-   "text": "Jahrhundertelang war Deutschland ein Flickenteppich zahlreicher Kleinstaaten. Das änderte sich erst mit der Reichsgründung 1871. Das Erbe dieser Geschichte ist noch heute in der Bundesrepublik spürbar.",
-   "link": "https://www.dw.com/de/40-staatsgrenzen-als-deutschland-noch-nicht-deutschland-war/a-80182052?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-18T14:12:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-22T14:12:00+00:00"
-  },
-  {
-   "id": "n48665150c1",
-   "topic": "wirtschaft",
-   "title": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
-   "text": "Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China.",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
-   "published": "2026-12-18T14:09:48+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T14:09:48+00:00",
-   "img": "https://images.tagesschau.de/image/e84d4333-8dc6-4708-897a-170c86810086/AAABookzDaw/AAABnSSvrFg/16x9-big/byd-148.jpg?width=1920"
-  },
-  {
-   "id": "nfe4924bac1",
-   "topic": "politik",
-   "title": "Wehrpflichtgesetz geändert: Neue Regel für Auslandsaufenthalte",
-   "text": "Müssen sich junge Männer wegen des Wehrpflichtgesetzes längere Reisen ins Ausland genehmigen lassen? Diese Frage hatte im Frühjahr die Gemüter erhitzt. Nun wurde das Gesetz geändert und klargestellt, dass das nur im Spannungs- und Verteidigungsfall gilt.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
-   "published": "2026-12-18T14:05:26+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T14:05:26+00:00",
-   "img": "https://images.tagesschau.de/image/1865ff9e-2e3c-4ab7-b019-02dc3cee7b9d/AAABkdzPUEc/AAABnSSvrFg/16x9-big/bild-schild-100.jpg?width=1920"
-  },
-  {
-   "id": "n1ad4a08f3e",
-   "topic": "wissenschaft",
-   "title": "120 neuentdeckte Zeilen: Babylons zweitwichtigstes Epos liest sich plötzlich ganz anders",
-   "text": "Das Erra-Epos erzählt von der Zerstörung Babylons durch einen Kriegsgott. Nur fehlte ein ganz erheblicher Teil des »babylonischen Gegenstücks zur Ilias«. Nun wurde er gefunden.",
-   "link": "https://www.spektrum.de/news/babylons-zweitwichtigstes-epos-liest-sich-ploetzlich-ganz-anders/2359459",
-   "published": "2026-12-18T14:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-01T14:00:00+00:00",
-   "img": "https://static.spektrum.de/fm/912/thumbnails/Tontafeln_21zu9.jpg.8435968.jpg?f=1280x720"
-  },
-  {
-   "id": "na987e57ac8",
-   "topic": "welt",
-   "title": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
-   "text": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
-   "link": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-18T13:51:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-22T13:51:00+00:00",
-   "img": "https://static.dw.com/image/80236991_302.jpg"
-  },
-  {
-   "id": "na140bb8c0e",
-   "topic": "welt",
-   "title": "Netanjahu-Lager mobilisiert nach Krawallen gegen Eisenkot",
-   "text": "Israels rechte Opposition will am Samstag erneut gegen die neue Regierung von Premier Eisenkot auf die Straße gehen. Am Donnerstag kam es bei Protesten zu gewaltsamen Ausschreitungen. Dutzende Menschen wurden festgenommen.",
-   "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-eisenkot-100.html",
-   "published": "2026-12-18T13:45:53+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T13:45:53+00:00",
-   "img": "https://images.tagesschau.de/image/a7d9ddc7-29f7-4d48-a5a9-56818278a78c/AAABookomQ8/AAABnSSvrFg/16x9-big/proteste-israel-190.jpg?width=1920"
-  },
-  {
-   "id": "n1d5bfc9442",
-   "topic": "welt",
-   "title": "Kokain für alle? Warum der Konsum weltweit immer weiter wächst",
-   "text": "Noch nie wurde weltweit so viel Kokain produziert, konsumiert und konfisziert. Europas Großstädte kämpfen mit wachsendem Drogenkonsum und offenem Drogenhandel - und die Politik ringt um Antworten.",
-   "link": "https://www.dw.com/de/kokain-für-alle-warum-der-konsum-weltweit-immer-weiter-wächst/a-80223894?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-18T13:40:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-22T13:40:00+00:00",
-   "img": "https://static.dw.com/image/77654452_302.jpg"
-  },
-  {
-   "id": "na9916a32f4",
-   "topic": "wirtschaft",
-   "title": "Marktbericht: EZB bleibt beim Zinsausblick vorsichtig",
-   "text": "Die EZB erwartet weiter eine hartnäckige Inflation und fährt dabei auf Sicht. Entsprechend dürfte im kommenden Jahr mit einem weiteren Zinsschritt zu rechnen sein.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
-   "published": "2026-12-18T13:15:30+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T13:15:30+00:00",
-   "img": "https://images.tagesschau.de/image/f081e973-e1bf-4775-8a3e-01de28b5aaaf/AAABooLzGSA/AAABnSSvrFg/16x9-big/ezb-574.jpg?width=1920"
-  },
-  {
-   "id": "n251e270eab",
-   "topic": "politik",
-   "title": "Antrag von zehn Ländern - Bundesrat beschließt Prüfung von Chancen eines AfD-Verbotsverfahrens",
-   "text": "Der Bundesrat hat für die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung der Erfolgsaussichten eines AfD-Verbotsverfahrens gestimmt. Die Arbeitsgruppe soll bis November kommenden Jahres untersuchen, ob die Voraussetzungen für ein Verbot der AfD oder einen Ausschluss von der staatlichen Parteienfinanzierung …",
-   "link": "https://www.deutschlandfunk.de/bundesrat-beschliesst-pruefung-von-chancen-eines-afd-verbotsverfahrens-100.html",
-   "published": "2026-12-18T12:40:06+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T12:40:06+00:00",
-   "img": "https://bilder.deutschlandfunk.de/8f/9e/d2/9c/8f9ed29c-e516-4c7d-a62a-a4ba535aad3c/ulrich-siegmund-afd-ministerpraesident-sachsen-anhalt-felix-willer-bundesrat-pruefung-verbotverfahren-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
-     "link": "https://www.tagesschau.de/inland/afd-pruefverfahren-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren",
-     "link": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n6f05840e43",
-   "topic": "politik",
-   "title": "Parteien - Linke will Anwältin Basay-Yildiz als Bundespräsidentin",
-   "text": "Die Linke schlägt die Frankfurter Anwältin Seda Basay-Yildiz als Bundespräsidentin vor. Sie soll in der Bundesversammlung am 30. Januar als Kandidatin antreten. Parteichef Pantisano sagte, Basay-Yildiz kämpfe mit ihrem Leben für ein faires Land für alle.",
-   "link": "https://www.deutschlandfunk.de/linke-will-anwaeltin-basay-yildiz-als-bundespraesidentin-102.html",
-   "published": "2026-12-18T12:40:06+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T12:40:06+00:00",
-   "img": "https://bilder.deutschlandfunk.de/ac/13/e8/7f/ac13e87f-158d-424b-83b8-f07985bb9801/rechtsanwaeltin-seda-basay-yildiz-die-linke-aufstellung-bundespraesidentin-100-1920x1920.jpg"
-  },
-  {
-   "id": "n7b15e3c751",
-   "topic": "politik",
-   "title": "Kein Sparappell beim Heizen - Reiche (CDU): Bürger haben sich längst auf Energiesparen eingerichtet",
-   "text": "Bundeswirtschaftsministerin Reiche hält zusätzliche Sparappelle beim Heizen derzeit für unnötig. Nach ihrer Beobachtung sowie den Aussagen von Stadtwerken und Versorgern hätten sich die Bürger schon jetzt aufgrund der hohen Energiepreise auf Energiesparen eingerichtet, sagte sie der dpa.",
-   "link": "https://www.deutschlandfunk.de/reiche-cdu-buerger-haben-sich-laengst-auf-energiesparen-eingerichtet-100.html",
-   "published": "2026-12-18T12:40:06+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T12:40:06+00:00",
-   "img": "https://bilder.deutschlandfunk.de/99/2a/5f/4f/992a5f4f-e62f-4ee6-bd69-7dabbbb73945/bundeswirtschaftsministerin-reiche-102-1920x1920.jpg"
-  },
-  {
-   "id": "nfb700b8fb3",
-   "topic": "politik",
-   "title": "Bundesrat - Spritpreisdeckel soll erstmals am 6. Januar greifen",
-   "text": "Der so genannte Spritpreisdeckel soll erstmals am 6. Januar ‌greifen. Das ist eine der zahlreichen Entscheidungen, die der Bundesrat heute getroffen hat. Weitere Beschlüsse betreffen etwa die Bonpflicht und den Tierschutz.",
-   "link": "https://www.deutschlandfunk.de/spritpreisdeckel-soll-erstmals-am-6-januar-greifen-102.html",
-   "published": "2026-12-18T12:40:06+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T12:40:06+00:00",
-   "img": "https://bilder.deutschlandfunk.de/f7/9b/6b/d5/f79b6bd5-088e-46b3-a7f9-532567077c68/benzinpreise-106-1920x1920.jpg"
-  },
-  {
-   "id": "n1870c0ca4d",
-   "topic": "politik",
-   "title": "Berlin - Pistorius: AfD-Aussagen zu jüdischem Leben sind Lüge und Heuchelei",
-   "text": "Bundesverteidigungsminister Pistorius hat Aussagen von AfD-Chefin Weidel zu jüdischem Leben in Deutschland als verlogen und niederträchtig bezeichnet.",
-   "link": "https://www.deutschlandfunk.de/pistorius-afd-aussagen-zu-juedischem-leben-sind-luege-und-heuchelei-100.html",
-   "published": "2026-12-18T12:40:06+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T12:40:06+00:00",
-   "img": "https://bilder.deutschlandfunk.de/83/2e/c9/c2/832ec9c2-b8d3-40be-a71c-ff77ce98e08e/bundesverteidigungsminister-pistorius-weidel-afd-zentralrat-der-juden-gemeindetag-100-1920x1920.jpg"
-  },
-  {
-   "id": "ne1001dcfb4",
-   "topic": "politik",
-   "title": "Potsdam - Brandenburger Landtag lehnt Kündigung von Rundfunkstaatsverträgen nach Vorbild Sachsen-Anhalts ab",
-   "text": "Der Brandenburger Landtag hat gegen eine Kündigung der Rundfunk- und Medienstaatsverträge nach dem Vorbild von Sachsen-Anhalt gestimmt.",
-   "link": "https://www.deutschlandfunk.de/brandenburger-landtag-lehnt-kuendigung-von-rundfunkstaatsvertraegen-nach-vorbild-sachsen-anhalts-ab-100.html",
-   "published": "2026-12-18T12:40:06+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T12:40:06+00:00"
-  },
-  {
-   "id": "n918861bb55",
-   "topic": "nfl",
-   "title": "Miami Dolphins news roundup: Ollie Gordon injury update, mock draft, Jacob Rodriguez on Texas Tech vs. Miami",
-   "text": "A collection of Miami Dolphins news from around the web, including Ollie Gordon II returning to practice, a 2027 NFL Mock Draft, and Jacob Rodriguez weighing in on the Texas Tech-Miami game.",
-   "link": "https://sports.yahoo.com/nfl/articles/miami-dolphins-news-roundup-ollie-123012979.html",
-   "published": "2026-12-18T12:30:12+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-23T12:30:12+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/e98aa76084d88bf6691ae49a13e01bb4.jpg"
-  },
-  {
-   "id": "nfc99148348",
-   "topic": "it",
-   "title": "(g+) Die Bausteine künstlicher Intelligenz: Wie KI mit Tokens arbeitet",
-   "text": "Tokens sind die Bausteine, mit der die meisten KI-Systeme rechnen. Wer versteht, wie KI-Modelle Texte und Bilder zerlegen, kann deren Schwächen besser einschätzen und gezielter prompten. Von Tim Elsner ( LLM , KI )",
-   "link": "https://www.golem.de/news/die-bausteine-kuenstlicher-intelligenz-wie-ki-mit-tokens-arbeitet-2612-216040.html",
-   "published": "2026-12-18T12:30:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-23T12:30:02+00:00",
-   "img": "https://www.golem.de/2612/216040-614634-614632_rc.jpg"
-  },
-  {
-   "id": "ne7b7396b27",
-   "topic": "it",
-   "title": "heise+ | Günstige Mini-PCs im Test: Asus NUC 16 gegen lüfterlose Zotac ZBox CI451 nano",
-   "text": "Mini-PCs mit Wildcat-Lake-CPUs bieten Wi-Fi 7 und Thunderbolt 4 zum moderaten Preis. Wir prüfen zwei davon auf Leistung, Lautstärke und Linux-Tauglichkeit.",
-   "link": "https://www.heise.de/tests/Guenstige-Mini-PCs-im-Test-Asus-NUC-16-gegen-luefterlose-Zotac-ZBox-CI451-nano-11515439.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "published": "2026-12-18T12:30:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-23T12:30:00+00:00"
-  },
-  {
-   "id": "na0cc76c308",
-   "topic": "welt",
-   "title": "\"Meister müssen aufsteigen\" - DFB beschließt Regionalliga-Reform",
-   "text": "Nach jahrelangem Streit stellt der Deutsche Fußball-Bund die vierthöchste Fußballliga in Deutschland neu auf. Eine zentrale Forderung vieler Klubs wird endlich erhört.",
-   "link": "https://www.dw.com/de/meister-müssen-aufsteigen-dfb-beschließt-regionalliga-reform/a-80261447?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-18T12:28:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-22T12:28:00+00:00",
-   "img": "https://static.dw.com/image/80261585_302.jpeg"
   }
  ]
 }
