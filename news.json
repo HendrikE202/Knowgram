@@ -1,50 +1,414 @@
 {
- "generated": "2026-12-19T00:30:32.448267+00:00",
+ "generated": "2026-12-19T09:14:54.025433+00:00",
  "briefing": [
   "nf5145bc404",
+  "nc30b79d561",
+  "naaa80cf4b7",
   "n7a6a28fffa",
-  "n8bd8ccce2f",
   "n3098579bc6",
-  "n9275dc1843",
-  "n70e3981943",
-  "n393f1ad9ab",
+  "nad86669ce6",
+  "n8e514138cb",
+  "n5da83dad38",
   "n3ead817ab6"
  ],
  "ranked": [
   {
    "id": "nf5145bc404",
-   "s": 40.0
+   "s": 37.8
+  },
+  {
+   "id": "nc30b79d561",
+   "s": 37.3
+  },
+  {
+   "id": "naaa80cf4b7",
+   "s": 31.7
   },
   {
    "id": "n7a6a28fffa",
-   "s": 39.3
-  },
-  {
-   "id": "n8bd8ccce2f",
-   "s": 32.4
+   "s": 27.1
   },
   {
    "id": "n3098579bc6",
-   "s": 29.2
+   "s": 27.0
   },
   {
-   "id": "n9275dc1843",
-   "s": 27.9
+   "id": "nad86669ce6",
+   "s": 23.0
   },
   {
-   "id": "n70e3981943",
-   "s": 22.9
+   "id": "n8e514138cb",
+   "s": 23.0
   },
   {
-   "id": "n393f1ad9ab",
-   "s": 21.7
+   "id": "n5da83dad38",
+   "s": 17.7
   },
   {
    "id": "n3ead817ab6",
-   "s": 19.6
+   "s": 17.4
   }
  ],
  "items": [
+  {
+   "id": "n50e9cb4041",
+   "topic": "politik",
+   "title": "\"Offene Flanken\" - Passauer Bischof Oster wünscht sich Brandmauer der Kirche auch nach links",
+   "text": "Der Passauer Bischof Oster fordert eine Abgrenzung der katholischen Kirche nicht nur zur AfD, sondern auch nach links.",
+   "link": "https://www.deutschlandfunk.de/passauer-bischof-oster-wuenscht-sich-brandmauer-der-kirche-auch-nach-links-100.html",
+   "published": "2026-12-19T09:12:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T09:12:53+00:00",
+   "img": "https://bilder.deutschlandfunk.de/55/69/38/e0/556938e0-e7d1-441b-90ef-e248f801a6ed/oster-passau-bischof-100-1920x1920.jpg"
+  },
+  {
+   "id": "na69df5916e",
+   "topic": "politik",
+   "title": "Historie - Indischer Bundesstaat Goa feiert 65. Jahrestag des Endes der Kolonialzeit",
+   "text": "Der westindische Bundesstaat Goa begeht heute den 65. Jahrestag seiner Befreiung von der portugiesischen Kolonialherrschaft.",
+   "link": "https://www.deutschlandfunk.de/indischer-bundesstaat-goa-feiert-65-jahrestag-des-endes-der-kolonialzeit-100.html",
+   "published": "2026-12-19T09:12:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T09:12:53+00:00"
+  },
+  {
+   "id": "n51e2364e94",
+   "topic": "politik",
+   "title": "USA - Mord an Versicherungsmanager in New York: Täter zu mehr als 35 Jahren Haft verurteilt",
+   "text": "Zwei Jahre nach dem Mord am Vorstandschef des größten Krankenversicherungskonzerns in den USA hat ein Bundesgericht in New York den Täter zu mehr als 35 Jahren Haft verurteilt.",
+   "link": "https://www.deutschlandfunk.de/mord-an-versicherungsmanager-in-new-york-taeter-zu-mehr-als-35-jahren-haft-verurteilt-110.html",
+   "published": "2026-12-19T09:12:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T09:12:53+00:00",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
+     "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html"
+    }
+   ]
+  },
+  {
+   "id": "nad86669ce6",
+   "topic": "politik",
+   "title": "Iran - Gasmangel im Land: Studenten müssen vorerst zu Hause bleiben",
+   "text": "Im Iran findet an den Universitäten bis Mitte Januar wegen Gasknappheit kein Präsenzunterricht mehr statt.",
+   "link": "https://www.deutschlandfunk.de/gasmangel-im-land-studenten-muessen-vorerst-zu-hause-bleiben-100.html",
+   "published": "2026-12-19T09:12:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T09:12:53+00:00",
+   "img": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg"
+  },
+  {
+   "id": "n2e6ef87fbd",
+   "topic": "politik",
+   "title": "Militär - Türkei will russische Raketenabwehr zugunsten von US-Kampfjets aufgeben",
+   "text": "Die Türkei will ihre russischen Raketenabwehrsysteme vom Typ S-400 ‌aufgeben, um ⁠moderne US-Kampfflugzeuge kaufen ⁠zu können.",
+   "link": "https://www.deutschlandfunk.de/tuerkei-will-russische-raketenabwehr-zugunsten-von-us-kampfjets-aufgeben-104.html",
+   "published": "2026-12-19T09:12:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T09:12:53+00:00",
+   "img": "https://bilder.deutschlandfunk.de/5a/22/c1/38/5a22c138-f502-4420-80ed-0aa3eecb6c6c/erdogan-autokratie-akp-100-1920x1920.jpg"
+  },
+  {
+   "id": "n8e514138cb",
+   "topic": "politik",
+   "title": "Rumänische Behörden - Drei Handelsschiffe im Schwarzen Meer von Drohnen getroffen - Kapitän vermisst",
+   "text": "Im Schwarzen Meer sind nach rumänischen Angaben drei Handelsschiffe von Drohnen getroffen worden.",
+   "link": "https://www.deutschlandfunk.de/drei-handelsschiffe-im-schwarzen-meer-von-drohnen-getroffen-kapitaen-vermisst-100.html",
+   "published": "2026-12-19T09:12:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-21T09:12:53+00:00",
+   "img": "https://bilder.deutschlandfunk.de/b2/e4/3c/f4/b2e43cf4-d5f0-4e15-9122-03c6426223fc/ukraine-russland-krieg-tanker-schwarzes-meer-angriff-100-1920x1920.jpg"
+  },
+  {
+   "id": "n9f40703ade",
+   "topic": "it",
+   "title": "(g+) Smart Home mit Go: Bewegungsdaten im Pacman-Stil animieren",
+   "text": "Strategisch positionierte Bewegungsmelder liefern Signale, die Mike Schilli mit einer Go-Terminal-App im Pacman-Look aufpoliert, um zu sehen, wer wo im Haus entlanggelaufen ist. Eine Anleitung von Michael Schilli ( Smart Home , Softwareentwicklung )",
+   "link": "https://www.golem.de/news/smart-home-mit-go-bewegungsdaten-im-pacman-stil-animieren-2612-216547.html",
+   "published": "2026-12-19T09:00:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-24T09:00:02+00:00",
+   "img": "https://www.golem.de/2612/216547-614871-614869_rc.jpg"
+  },
+  {
+   "id": "n5b0a00ed08",
+   "topic": "it",
+   "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
+   "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
+   "link": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-19T09:00:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-24T09:00:00+00:00"
+  },
+  {
+   "id": "n774181f6b5",
+   "topic": "politik",
+   "title": "News zu Eintracht Frankfurt",
+   "text": "Hier bekommen Sie immer die neuesten Nachrichten über Eintracht Frankfurt.",
+   "link": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/news-zu-eintracht-frankfurt--eintracht-in-leverkusen-gefordert,bundesliga-ticker-104.html",
+   "published": "2026-12-19T08:45:57+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-23T08:45:57+00:00",
+   "img": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/imago-huetter-burkardt-102~_t-1795790164209_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "n4d22ef1fb5",
+   "topic": "it",
+   "title": "Bundestag: IP-Adressen: drei Monate auf Vorrat",
+   "text": "Provider müssen IP-Adressen künftig drei Monate lang speichern, auch ohne Verdacht. Der Bundesdatenschutzbeauftragte hält das für zu lange. ( Vorratsdatenspeicherung , Datenschutz )",
+   "link": "https://www.golem.de/news/bundestag-ip-adressen-drei-monate-auf-vorrat-2612-216565.html",
+   "published": "2026-12-19T08:35:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-24T08:35:02+00:00",
+   "img": "https://www.golem.de/2612/216565-614957-614955_rc.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html"
+    },
+    {
+     "source": "heise online",
+     "title": "Vorratsdatenspeicherung: Bundestag beschließt Speicherpflicht für IP-Adressen",
+     "link": "https://www.heise.de/news/Vorratsdatenspeicherung-Bundestag-beschliesst-Speicherpflicht-fuer-IP-Adressen-11566043.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    }
+   ]
+  },
+  {
+   "id": "n486d269db4",
+   "topic": "welt",
+   "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+   "text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
+   "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+   "published": "2026-12-19T08:27:03+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T08:27:03+00:00",
+   "img": "https://images.tagesschau.de/image/114c531f-0c56-4653-afa9-3956597e1b73/AAABoo1Xi3o/AAABnSSvrFg/16x9-big/rumaenien-366.jpg?width=1920"
+  },
+  {
+   "id": "nf358600b85",
+   "topic": "welt",
+   "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
+   "text": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
+   "published": "2026-12-19T08:21:55+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T08:21:55+00:00",
+   "img": "https://images.tagesschau.de/image/7776bee1-cf2b-4960-b428-079e26737d5f/AAABoo1kr4Y/AAABnSSvrFg/16x9-big/chuck-schumer-126.jpg?width=1920"
+  },
+  {
+   "id": "n5da83dad38",
+   "topic": "welt",
+   "title": "News kompakt: Pariser Stadtrat billigt extreme Parkgebühren",
+   "text": "In Paris steigen die Parkgebühren für Besucher drastisch an. Ein US-Elitesoldat verdiente mit Wetten auf Maduros Sturz mehr als 400.000 Dollar und wurde nun wegen Betrugs schuldig gesprochen. Der DW-Nachrichtenüberblick.",
+   "link": "https://www.dw.com/de/news-kompakt-pariser-stadtrat-billigt-extreme-parkgebühren/a-80265503?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-19T08:00:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-23T08:00:00+00:00",
+   "img": "https://static.dw.com/image/68154851_302.jpg"
+  },
+  {
+   "id": "n3279e12c01",
+   "topic": "wissenschaft",
+   "title": "Veganer vs. Fleischesser: Wer scheidet mehr AGEs aus? | Stefanie Kowar",
+   "text": "Low Carb, High Protein, Ayurveda, Pegan oder gar Pudding-Vegetarier? Im Dschungel der modernen Ernährungsempfehlungen blickt kaum noch jemand durch. Stefanie Ko",
+   "link": "https://www.spektrum.de/video/veganer-vs-fleischesser-wer-scheidet-mehr-ages-aus-stefanie-kowar/2359564",
+   "published": "2026-12-19T07:16:25+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-02T07:16:25+00:00"
+  },
+  {
+   "id": "n77438ad41c",
+   "topic": "wissenschaft",
+   "title": "Welche Zahl ist gesucht?",
+   "text": "Welche vierstellige natürliche Zahl hat eine Gemeinsamkeit mit diesen Zahlen?",
+   "link": "https://www.spektrum.de/raetsel/welche-zahl-ist-gesucht/2356475",
+   "published": "2026-12-19T07:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-02T07:00:00+00:00"
+  },
+  {
+   "id": "na9ab8bb988",
+   "topic": "wissenschaft",
+   "title": "Zu Ehren von Carl Sagan: Der Kosmos für alle",
+   "text": "Am 20. Dezember 1996 starb der Astronom, Kommunikator und TV-Moderator Carl Sagan mit nur 62 Jahren. Eine Würdigung zum 30. Todestag.",
+   "link": "https://www.spektrum.de/news/carl-sagan-eine-wuerdigung-zum-todestag/2355886",
+   "published": "2026-12-19T07:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-02T07:00:00+00:00",
+   "img": "https://static.spektrum.de/fm/912/thumbnails/ssc2009-04a.jpg.8434690.jpg?f=1280x720"
+  },
+  {
+   "id": "n36a1447a21",
+   "topic": "it",
+   "title": "Licht und Farben halten inne: Die Bilder der Woche 51",
+   "text": "Bilder, die die Zeit anhalten: Die Auswahl dieser Woche zeigt stille Momente zwischen winterlichen Gipfeln, Wäldern und Wasser.",
+   "link": "https://www.heise.de/news/Licht-und-Farben-halten-inne-Die-Bilder-der-Woche-51-11565724.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-19T07:00:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-24T07:00:00+00:00",
+   "also": [
+    {
+     "source": "Spektrum der Wissenschaft",
+     "title": "Bilder der Woche: Schnecken, die sich Schmuck auf die Schale kleben",
+     "link": "https://www.spektrum.de/alias/bilder-der-woche/verhaltensbiologie-schnecken-die-sich-schmuck-auf-die-schale-kleben/2359318"
+    }
+   ]
+  },
+  {
+   "id": "nf8a691f0ff",
+   "topic": "it",
+   "title": "Kommentar: Wer programmiert hier wen arbeitslos?",
+   "text": "Ein Informatikstudium galt lange als Jobgarantie. Mit dem Siegeszug der KI ist diese Gewissheit dahin, meint Oliver Diedrich.",
+   "link": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-19T06:00:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-24T06:00:00+00:00"
+  },
+  {
+   "id": "nb841793f0b",
+   "topic": "nfl",
+   "title": "Week 15 ATS picks, best bets: Caleb Williams bests Josh Allen, Commanders keep rolling in NFC East",
+   "text": "Jordan Dajani gives his picks for this week's slate, including who takes Bengals at Panthers",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-odds-best-bets-caleb-williams-josh-allen-commanders/",
+   "published": "2026-12-19T05:40:20+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-24T05:40:20+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/17/e055afc0-475a-4aaf-8c27-e76f53d5b68f/caleb.jpg"
+  },
+  {
+   "id": "n2f9b3dded9",
+   "topic": "nfl",
+   "title": "Magicians at work: Josh Allen, Caleb Williams meet in showcase of NFL's most elusive star QBs",
+   "text": "Allen and Williams are as threatening with their legs as their arms, and Saturday's winner will take a step toward his first Super Bowl",
+   "link": "https://www.cbssports.com/nfl/news/josh-allen-caleb-williams-bears-bills-showcase-of-nfls-most-elusive-star-qbs/",
+   "published": "2026-12-19T05:39:42+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-24T05:39:42+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/16/e52b9008-96c8-4179-a99e-00c02f294a17/joshallencalebwilliams.jpg"
+  },
+  {
+   "id": "n9fd7c74134",
+   "topic": "nfl",
+   "title": "NFL predictions: New York Jets face the Arizona Cardinals as another lost season winds down",
+   "text": "The Jets are on the road against the Arizona Cardinals on Sunday",
+   "link": "https://sports.yahoo.com/nfl/articles/nfl-predictions-york-jets-face-051844437.html",
+   "published": "2026-12-19T05:18:44+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-24T05:18:44+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/59c04a382ea3eaebf7bfd75dcd81c07f.jpg"
+  },
+  {
+   "id": "n0e4b7dc06f",
+   "topic": "welt",
+   "title": "Jüdischer Gemeindetag in Berlin: Sorge vor Antisemitismus wächst",
+   "text": "Der Jüdische Gemeindetag ist das größte Treffen der Jüdinnen und Juden in Deutschland. Viele von ihnen haben Erfahrungen mit Judenhass gemacht.",
+   "link": "https://www.dw.com/de/jüdischer-gemeindetag-in-berlin-sorge-vor-antisemitismus-wächst/a-80262390?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-19T05:14:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-23T05:14:00+00:00",
+   "img": "https://static.dw.com/image/80261699_302.jpeg"
+  },
+  {
+   "id": "n159463ca7f",
+   "topic": "nfl",
+   "title": "Giants debuting injury-necessitated offensive line shake-up against Browns",
+   "text": "One major change to the continuity on the Giants offensive line was going to be challenging enough.",
+   "link": "https://sports.yahoo.com/nfl/articles/giants-debuting-injury-necessitated-offensive-040958981.html",
+   "published": "2026-12-19T04:09:58+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-24T04:09:58+00:00",
+   "img": "https://media.zenfs.com/en/ny_post_sports_articles_389/9ebc4374af224d32ac1005810329b485.jpg"
+  },
+  {
+   "id": "naaa80cf4b7",
+   "topic": "politik",
+   "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+   "text": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
+   "link": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
+   "published": "2026-12-19T04:00:25+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T04:00:25+00:00",
+   "img": "https://images.tagesschau.de/image/b421c218-3d84-491a-a503-f8a7659bd6fe/AAABooqaN8o/AAABnSSvrFg/16x9-big/breitscheidplatz-156.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Weihnachtsmarkt-Attentat 2016 in Berlin: zehn Jahre Trauer",
+     "link": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n9275dc1843",
+   "topic": "welt",
+   "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
+   "text": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. Von M. Ganslmeier.",
+   "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
+   "published": "2026-12-19T01:06:33+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T01:06:33+00:00",
+   "img": "https://images.tagesschau.de/image/a08e0095-2c12-4806-84cd-c76eb4088c50/AAABootLF_0/AAABnSSvrFg/16x9-big/mangione-102.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "USA - Mord an Versicherungsmanager in New York: Täter zu mehr als 35 Jahren Haft verurteilt",
+     "link": "https://www.deutschlandfunk.de/mord-an-versicherungsmanager-in-new-york-taeter-zu-mehr-als-35-jahren-haft-verurteilt-110.html"
+    }
+   ]
+  },
   {
    "id": "n6c824be841",
    "topic": "politik",
@@ -89,7 +453,6 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-21T00:15:48+00:00",
-   "img": "https://bilder.deutschlandfunk.de/71/87/ef/7e/7187ef7e-efa0-4e57-8205-fef345c8041e/united-healthcare-mord-luigi-m-100-1920x1920.jpg",
    "also": [
     {
      "source": "Tagesschau",
@@ -109,19 +472,6 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-21T00:15:48+00:00"
-  },
-  {
-   "id": "n50e9cb4041",
-   "topic": "politik",
-   "title": "\"Offene Flanken\" - Passauer Bischof Oster wünscht sich Brandmauer der Kirche auch nach links",
-   "text": "Der Passauer Bischof Oster fordert eine Abgrenzung der katholischen Kirche nicht nur zur AfD, sondern auch nach links.",
-   "link": "https://www.deutschlandfunk.de/passauer-bischof-oster-wuenscht-sich-brandmauer-der-kirche-auch-nach-links-100.html",
-   "published": "2026-12-19T00:15:48+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T00:15:48+00:00",
-   "img": "https://bilder.deutschlandfunk.de/55/69/38/e0/556938e0-e7d1-441b-90ef-e248f801a6ed/oster-passau-bischof-100-1920x1920.jpg"
   },
   {
    "id": "n1851707ba5",
@@ -169,37 +519,17 @@
    "expires": "2026-12-24T00:08:24+00:00"
   },
   {
-   "id": "n9275dc1843",
-   "topic": "welt",
-   "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
-   "text": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. Von M. Ganslmeier.",
-   "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
-   "published": "2026-12-19T00:01:32+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T00:01:32+00:00",
-   "img": "https://images.tagesschau.de/image/a08e0095-2c12-4806-84cd-c76eb4088c50/AAABootLF_0/AAABnSSvrFg/16x9-big/mangione-102.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "USA - Mord an Versicherungsmanager in New York: Täter zu mehr als 35 Jahren Haft verurteilt",
-     "link": "https://www.deutschlandfunk.de/mord-an-versicherungsmanager-in-new-york-taeter-zu-mehr-als-35-jahren-haft-verurteilt-102.html"
-    }
-   ]
-  },
-  {
    "id": "n8d245ad58f",
    "topic": "politik",
    "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
-   "text": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte Tschentscher in den tagesthemen.",
+   "text": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
    "link": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
    "published": "2026-12-18T23:02:23+00:00",
    "source": "Tagesschau",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-21T23:02:23+00:00",
-   "img": "https://images.tagesschau.de/image/d028ea39-d8a7-4fb5-9eea-e7bcdbec369d/AAABoosGW4s/AAABnSSvrFg/16x9-big/sendungsbild-1845168.jpg?width=1920"
+   "img": "https://images.tagesschau.de/image/d028ea39-d8a7-4fb5-9eea-e7bcdbec369d/AAABooymq_U/AAABnSSvrFg/16x9-big/sendungsbild-1845168.jpg?width=1920"
   },
   {
    "id": "ne6ff07478a",
@@ -250,7 +580,14 @@
    "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
    "lang": "de",
    "expires": "2026-12-22T20:51:00+00:00",
-   "img": "https://static.dw.com/image/71115253_302.jpg"
+   "img": "https://static.dw.com/image/71115253_302.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+     "link": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
+    }
+   ]
   },
   {
    "id": "n49a5a8064e",
@@ -517,6 +854,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-21T17:54:31+00:00",
+   "img": "https://images.tagesschau.de/image/bf0b993e-19f1-4666-a916-f64a41a9ca4f/AAABoopKjAE/AAABnSSvrFg/16x9-big/bundesrat-afd-104.jpg?width=1920",
    "also": [
     {
      "source": "Deutsche Welle",
@@ -697,11 +1035,6 @@
      "source": "Tagesschau",
      "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
      "link": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Washington - Auch US-Senat überstimmt Trumps Veto zu Epstein-Gesetz",
-     "link": "https://www.deutschlandfunk.de/auch-us-senat-ueberstimmt-trumps-veto-zu-epstein-gesetz-100.html"
     }
    ]
   },
@@ -729,7 +1062,14 @@
    "type": "Wissenschaftsmagazin",
    "lang": "de",
    "expires": "2027-01-01T15:00:00+00:00",
-   "img": "https://static.spektrum.de/fm/912/thumbnails/fit-check-how-the-carrier-snail-carefully-dresses-itself-Xenophoridae-Family-Portrait-One-per-Species_-YKT-1.jpg.8436058.jpg?f=1280x720"
+   "img": "https://static.spektrum.de/fm/912/thumbnails/fit-check-how-the-carrier-snail-carefully-dresses-itself-Xenophoridae-Family-Portrait-One-per-Species_-YKT-1.jpg.8436058.jpg?f=1280x720",
+   "also": [
+    {
+     "source": "heise online",
+     "title": "Licht und Farben halten inne: Die Bilder der Woche 51",
+     "link": "https://www.heise.de/news/Licht-und-Farben-halten-inne-Die-Bilder-der-Woche-51-11565724.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    }
+   ]
   },
   {
    "id": "na40c2f1f2a",
@@ -779,8 +1119,19 @@
    "source": "Deutsche Welle",
    "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
    "lang": "de",
-   "expires": "2026-12-22T14:12:00+00:00",
-   "img": "https://static.dw.com/image/80190085_302.jpg"
+   "expires": "2026-12-22T14:12:00+00:00"
+  },
+  {
+   "id": "na8477d08c7",
+   "topic": "welt",
+   "title": "40 Staatsgrenzen: Als Deutschland noch nicht Deutschland war",
+   "text": "Jahrhundertelang war Deutschland ein Flickenteppich zahlreicher Kleinstaaten. Das änderte sich erst mit der Reichsgründung 1871. Das Erbe dieser Geschichte ist noch heute in der Bundesrepublik spürbar.",
+   "link": "https://www.dw.com/de/40-staatsgrenzen-als-deutschland-noch-nicht-deutschland-war/a-80182052?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-18T14:12:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-22T14:12:00+00:00"
   },
   {
    "id": "n48665150c1",
@@ -1090,14 +1441,14 @@
    "img": "https://images.tagesschau.de/image/82ae20f8-7cac-45b3-9164-047e05758e94/AAABookaHDk/AAABnSSvrFg/16x9-big/rechenzentrum-232.jpg?width=1920",
    "also": [
     {
+     "source": "Golem.de",
+     "title": "Bundestag: IP-Adressen: drei Monate auf Vorrat",
+     "link": "https://www.golem.de/news/bundestag-ip-adressen-drei-monate-auf-vorrat-2612-216565.html"
+    },
+    {
      "source": "heise online",
      "title": "Vorratsdatenspeicherung: Bundestag beschließt Speicherpflicht für IP-Adressen",
      "link": "https://www.heise.de/news/Vorratsdatenspeicherung-Bundestag-beschliesst-Speicherpflicht-fuer-IP-Adressen-11566043.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Berlin - Nagelstudios, Baugewerbe, Prostitution: Bundestag beschließt neue Maßnahmen gegen Menschenhandel",
-     "link": "https://www.deutschlandfunk.de/nagelstudios-baugewerbe-prostitution-bundestag-beschliesst-neue-massnahmen-gegen-menschenhandel-100.html"
     }
    ]
   },
@@ -1128,14 +1479,14 @@
    "expires": "2026-12-23T12:11:00+00:00",
    "also": [
     {
+     "source": "Golem.de",
+     "title": "Bundestag: IP-Adressen: drei Monate auf Vorrat",
+     "link": "https://www.golem.de/news/bundestag-ip-adressen-drei-monate-auf-vorrat-2612-216565.html"
+    },
+    {
      "source": "Tagesschau",
      "title": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen",
      "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Berlin - Nagelstudios, Baugewerbe, Prostitution: Bundestag beschließt neue Maßnahmen gegen Menschenhandel",
-     "link": "https://www.deutschlandfunk.de/nagelstudios-baugewerbe-prostitution-bundestag-beschliesst-neue-massnahmen-gegen-menschenhandel-100.html"
     }
    ]
   },
@@ -1150,7 +1501,14 @@
    "type": "Wissenschaftsmagazin",
    "lang": "de",
    "expires": "2027-01-01T12:00:00+00:00",
-   "img": "https://static.spektrum.de/fm/912/thumbnails/newsimage431540.jpg.8435674.jpg?f=1280x720"
+   "img": "https://static.spektrum.de/fm/912/thumbnails/newsimage431540.jpg.8435674.jpg?f=1280x720",
+   "also": [
+    {
+     "source": "heise online",
+     "title": "Licht und Farben halten inne: Die Bilder der Woche 51",
+     "link": "https://www.heise.de/news/Licht-und-Farben-halten-inne-Die-Bilder-der-Woche-51-11565724.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    }
+   ]
   },
   {
    "id": "nd0147ecd65",
@@ -1328,7 +1686,14 @@
    "type": "Wissenschaftsmagazin",
    "lang": "de",
    "expires": "2027-01-01T10:00:00+00:00",
-   "img": "https://static.spektrum.de/fm/912/thumbnails/Der_Krater_Aram_Chaos_auf_dem_Mars.jpg.8435828.jpg?f=1280x720"
+   "img": "https://static.spektrum.de/fm/912/thumbnails/Der_Krater_Aram_Chaos_auf_dem_Mars.jpg.8435828.jpg?f=1280x720",
+   "also": [
+    {
+     "source": "heise online",
+     "title": "Licht und Farben halten inne: Die Bilder der Woche 51",
+     "link": "https://www.heise.de/news/Licht-und-Farben-halten-inne-Die-Bilder-der-Woche-51-11565724.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    }
+   ]
   },
   {
    "id": "n1038ec34ff",
@@ -1341,19 +1706,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-21T09:49:53+00:00",
-   "img": "https://images.tagesschau.de/image/84d3f0fe-050f-45ad-976e-cf0e59fb0d84/AAABm_7gEkw/AAABnSSvrFg/16x9-big/dobrindt-400.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren",
-     "link": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Antrag von zehn Ländern - Bundesrat beschließt Prüfung von Chancen eines AfD-Verbotsverfahrens",
-     "link": "https://www.deutschlandfunk.de/bundesrat-beschliesst-pruefung-von-chancen-eines-afd-verbotsverfahrens-100.html"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/84d3f0fe-050f-45ad-976e-cf0e59fb0d84/AAABm_7gEkw/AAABnSSvrFg/16x9-big/dobrindt-400.jpg?width=1920"
   },
   {
    "id": "n7a6a28fffa",
@@ -1372,11 +1725,6 @@
      "source": "Deutsche Welle",
      "title": "Trumps Veto gekippt: Was nun mit den Epstein-Files passiert",
      "link": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Washington - Auch US-Senat überstimmt Trumps Veto zu Epstein-Gesetz",
-     "link": "https://www.deutschlandfunk.de/auch-us-senat-ueberstimmt-trumps-veto-zu-epstein-gesetz-100.html"
     }
    ]
   },
@@ -1484,360 +1832,6 @@
    "lang": "de",
    "expires": "2026-12-21T07:53:06+00:00",
    "img": "https://images.tagesschau.de/image/05317718-cae9-4204-a2c1-ae0d504932c8/AAABoogj8Lo/AAABnSSvrFg/16x9-big/peru-erdrutsch-100.jpg?width=1920"
-  },
-  {
-   "id": "n95f9f15bdb",
-   "topic": "politik",
-   "title": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt",
-   "text": "Die Deutsche Bahn steckt Milliarden ins marode Schienennetz. Die Generalsanierung kommt nur schleppend voran. 11KM über das Grundsatzproblem hinter Zugausfällen und Verspätungen.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-bahn-generalsanierung-100.html",
-   "published": "2026-12-18T06:32:50+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T06:32:50+00:00",
-   "img": "https://images.tagesschau.de/image/7fbea5d4-17e3-4009-a8fd-e087d76ceec2/AAABoofadUU/AAABnSSvrFg/16x9-big/11km-bahn-100.jpg?width=1920"
-  },
-  {
-   "id": "n67d0a98174",
-   "topic": "politik",
-   "title": "NSU-Opfer-Anwältin Basay-Yıldız kandidiert für Steinmeier-Nachfolge",
-   "text": "Seda Başay-Yıldız wurde als Anwältin der NSU-Opfer bekannt. Nun nominiert Die Linke die Hessin als Kandidatin für das Amt der Bundespräsidentin. In der ARD spricht sie über ihre Kandidatur. Von Alexander Budweg.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-nachfolge-nsu-anwaeltin-linkspartei-100.html",
-   "published": "2026-12-18T06:19:15+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T06:19:15+00:00",
-   "img": "https://images.tagesschau.de/image/916192a4-aa36-49a4-89c3-73622ffb7ba9/AAABoojj_pY/AAABnSSvrFg/16x9-big/seda-basay-yildiz-103.jpg?width=1920"
-  },
-  {
-   "id": "nf4ebf1753c",
-   "topic": "politik",
-   "title": "Washington - Auch US-Senat überstimmt Trumps Veto zu Epstein-Gesetz",
-   "text": "In den USA haben sowohl der Senat als auch das Repräsentantenhaus das Veto von US-Präsident Trump zu den Epstein-Akten überstimmt. In beiden Kammern kam die nötige Zwei-Drittel-Mehrheit zustande.",
-   "link": "https://www.deutschlandfunk.de/auch-us-senat-ueberstimmt-trumps-veto-zu-epstein-gesetz-100.html",
-   "published": "2026-12-18T05:21:33+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T05:21:33+00:00",
-   "img": "https://bilder.deutschlandfunk.de/d7/c4/78/16/d7c47816-207e-43fd-921d-b08f9707d643/donald-trump-262-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Trumps Veto gekippt: Was nun mit den Epstein-Files passiert",
-     "link": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
-     "link": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html"
-    }
-   ]
-  },
-  {
-   "id": "nc5af28d4bf",
-   "topic": "politik",
-   "title": "Rechtsextremismus - Dobrindt legt in AfD-Verbotsdebatte Alternativvorschlag vor - Bundesrat entscheidet heute über Prüfung",
-   "text": "Kurz vor der Entscheidung des Bundesrats zur Prüfung eines AfD-Verbotsverfahrens hat Innenminister Dobrindt einen Alternativ-Vorschlag vorgelegt. Laut dem Papier, das auch unserem Hauptstadtstudio vorliegt, soll ein unabhängiges Expertengremium die Verfassungstreue von Parteien prüfen.",
-   "link": "https://www.deutschlandfunk.de/dobrindt-legt-in-afd-verbotsdebatte-alternativvorschlag-vor-bundesrat-entscheidet-heute-ueber-pruefu-100.html",
-   "published": "2026-12-18T05:21:33+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T05:21:33+00:00",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
-     "link": "https://www.tagesschau.de/inland/afd-pruefverfahren-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren",
-     "link": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n2d78fbd278",
-   "topic": "politik",
-   "title": "Reformpolitik - Designierte SPD-Parteichefin Schwesig pocht auf Erhalt der Rente nach 45 Beitragsjahren",
-   "text": "Die designierte SPD-Chefin Schwesig hat ihre Forderung bekräftigt, die abschlagsfreie Rente nach 45 Beitragsjahren beizubehalten.",
-   "link": "https://www.deutschlandfunk.de/designierte-spd-parteichefin-schwesig-pocht-auf-erhalt-der-rente-nach-45-beitragsjahren-100.html",
-   "published": "2026-12-18T05:21:33+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T05:21:33+00:00",
-   "img": "https://bilder.deutschlandfunk.de/1a/77/ae/76/1a77ae76-1ac8-4584-b9ee-54b4ce004427/manuela-schwesig-120-1920x1920.jpg"
-  },
-  {
-   "id": "na6c17b54b3",
-   "topic": "politik",
-   "title": "Berlin - Bundestag stimmt für Reservestärkung und Änderung beim Allgemeinen Gleichstellungsgesetz",
-   "text": "Der Bundestag hat für das Reservestärkungsgesetz gestimmt, das für die Landes- und Bündnisverteidigung mehr Unterstützung vorsieht.",
-   "link": "https://www.deutschlandfunk.de/bundestag-stimmt-fuer-reservestaerkung-und-aenderung-beim-allgemeinen-gleichstellungsgesetz-104.html",
-   "published": "2026-12-18T05:21:33+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T05:21:33+00:00",
-   "img": "https://bilder.deutschlandfunk.de/d3/60/06/2b/d360062b-c4b2-46dc-804e-dd520052f9e2/bundestag-164-1920x1920.jpg"
-  },
-  {
-   "id": "neb1b09e47c",
-   "topic": "politik",
-   "title": "Neues Gesetz - Autobahn GmbH darf erstmals Kredite aufnehmen - Kritik von Grünen und AfD",
-   "text": "Der Bundestag hat mit Stimmen von Union und SPD ein Gesetz beschlossen, das die Finanzierung der Autobahnen auf eine neue Grundlage stellt.",
-   "link": "https://www.deutschlandfunk.de/autobahn-gmbh-darf-erstmals-kredite-aufnehmen-kritik-von-gruenen-und-afd-100.html",
-   "published": "2026-12-18T05:21:33+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T05:21:33+00:00"
-  },
-  {
-   "id": "n0e0b6d60d0",
-   "topic": "politik",
-   "title": "Berlin - Nagelstudios, Baugewerbe, Prostitution: Bundestag beschließt neue Maßnahmen gegen Menschenhandel",
-   "text": "Der Bundestag hat ein Gesetz beschlossen, um stärker gegen Menschenhandel in Deutschland vorzugehen.",
-   "link": "https://www.deutschlandfunk.de/nagelstudios-baugewerbe-prostitution-bundestag-beschliesst-neue-massnahmen-gegen-menschenhandel-100.html",
-   "published": "2026-12-18T05:21:33+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T05:21:33+00:00",
-   "img": "https://bilder.deutschlandfunk.de/NO/VA/_7/59/NOVA_759ba1c02e79c2f71c1d4337fb244f2d/craft-12540307-asset-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html"
-    },
-    {
-     "source": "heise online",
-     "title": "Vorratsdatenspeicherung: Bundestag beschließt Speicherpflicht für IP-Adressen",
-     "link": "https://www.heise.de/news/Vorratsdatenspeicherung-Bundestag-beschliesst-Speicherpflicht-fuer-IP-Adressen-11566043.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    }
-   ]
-  },
-  {
-   "id": "n3992a4bd0f",
-   "topic": "it",
-   "title": "Freitag: Google beschränkt Suchergebnisse, US-Senat lädt Nvidia-Vorstände vor",
-   "text": "Googeln mit nur 30 Treffern + Vorladung wegen Chipschmuggel + Datenlecks etlicher Plattformen + Teenager-Limits bei IG & Facebook + Verbraucherschutz-Podcast",
-   "link": "https://www.heise.de/news/Freitag-Google-beschraenkt-Suchergebnisse-US-Senat-laedt-Nvidia-Vorstaende-vor-11565396.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-18T05:15:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-23T05:15:00+00:00"
-  },
-  {
-   "id": "n5a0cd5b96e",
-   "topic": "politik",
-   "title": "Hessen am Morgen: Die Nachrichten im Ticker vom 18.12.2026",
-   "text": "Jetzt live: Was in der Nacht passiert ist, was heute wichtig wird – und alles, was Hessen bewegt. Wir starten mit Ihnen in den Freitag.",
-   "link": "https://www.hessenschau.de/hessen-am-morgen/feuerwehr-rettet-drei-menschen-aus-brennendem-haus--hessen-am-morgen-news-im-ticker,hessen-am-morgen-freitag-1068.html",
-   "published": "2026-12-18T05:11:35+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T05:11:35+00:00",
-   "img": "https://www.hessenschau.de/panorama/sperrung-hbf-100~_t-1797569776335_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n431451dbfc",
-   "topic": "nfl",
-   "title": "2027 NFL Draft: Top 50 Big Board features 6 QBs, including a pair in the top 10",
-   "text": "Oklahoma State's Drew Mestemaker and Missouri's Austin Simmons headline the list as the two most likely recipients of QB1 honors.",
-   "link": "https://sports.yahoo.com/nfl/article/2027-nfl-draft-top-50-big-board-features-6-qbs-including-a-pair-in-the-top-10-050911091.html",
-   "published": "2026-12-18T05:09:11+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-23T05:09:11+00:00",
-   "img": "https://d29szjachogqwa.cloudfront.net/images/2026-12/d20420d0-fc07-485a-9b78-dbadb63557d5"
-  },
-  {
-   "id": "n3591cd2439",
-   "topic": "wirtschaft",
-   "title": "Börsenskandale: Was können die Anleger daraus lernen?",
-   "text": "Falsche Zahlen, falsche Versprechen: Nicht immer geht in den börsennotierten Unternehmen alles mit rechten Dingen zu. Für die geschädigten Anleger geht es darum, den Verlust möglichst gering zu halten. Von Sebastian Schreiber.",
-   "link": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
-   "published": "2026-12-18T05:08:12+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T05:08:12+00:00",
-   "img": "https://images.tagesschau.de/image/df045155-5838-4a01-9742-57add1fa8dc0/AAABooRRokA/AAABnSSvrFg/16x9-big/schwarzbuch-boerse-100.jpg?width=1920"
-  },
-  {
-   "id": "ne0f5b6526b",
-   "topic": "nfl",
-   "title": "NFL Week 15 picks against the spread: Experts disagree on Bears-Bills, predict Chiefs rebound",
-   "text": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-experts-bears-bills-chiefs-2026/",
-   "published": "2026-12-18T05:04:54+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-23T05:04:54+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/04/47164056-5915-433b-b5ec-1a4e013e0083/patrick-mahomes-chiefs.jpg"
-  },
-  {
-   "id": "n4f800c4a16",
-   "topic": "it",
-   "title": "Heimkino-Jahresrückblick: Diese Filme klangen 2026 am besten",
-   "text": "Walgeräusche, Hyperakusis, Breitwand-Surround aus den 70ern: Diese Filme brachten 2026 den besten Sound ins Wohnzimmer.",
-   "link": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Diese-Filme-klangen-2026-am-besten-11563487.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-18T05:02:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-23T05:02:00+00:00"
-  },
-  {
-   "id": "n0d70c2ee83",
-   "topic": "it",
-   "title": "Vorsicht, Kunde: Rechte bei Produktrückrufen kennen und durchsetzen",
-   "text": "Ruft ein Hersteller ein Produkt zurück, muss er die Mängel kostenlos beheben. Wer organisiert und zahlt den Transport, und wann gibt es Ersatz oder Geld zurück?",
-   "link": "https://www.heise.de/news/Vorsicht-Kunde-Rechte-bei-Produktrueckrufen-kennen-und-durchsetzen-11563734.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-18T05:00:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-23T05:00:00+00:00"
-  },
-  {
-   "id": "ne2c3250f5c",
-   "topic": "nfl",
-   "title": "Mike Evans injury update: WR injures Achilles, 49ers to 'wait and see' on severity",
-   "text": "Evans dealt with Achilles tendinitis in his other leg earlier in the season",
-   "link": "https://www.cbssports.com/nfl/news/49ers-mike-evans-suffers-injury-update-achilles-chargers/",
-   "published": "2026-12-18T04:53:33+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-23T04:53:33+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/18/6ff6d0a3-03c8-4984-b4b1-d230df89a82e/mike-evans-49ers.jpg"
-  },
-  {
-   "id": "n46890c0a2e",
-   "topic": "nfl",
-   "title": "49ers were brilliant yet maddening in win over Chargers",
-   "text": "The 49ers improved to 13-1 with a lopsided road win against the Chargers on Thursday night, but it wasn’t quite as impressive as the score would indicate. The NFC West...",
-   "link": "https://sports.yahoo.com/nfl/articles/49ers-were-brilliant-yet-maddening-044636402.html",
-   "published": "2026-12-18T04:46:36+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-23T04:46:36+00:00",
-   "img": "https://media.zenfs.com/en/ny_post_sports_articles_389/bb2f8deb5be1e34483756e1fd18711e4.jpg"
-  },
-  {
-   "id": "ne0c7acfb4c",
-   "topic": "welt",
-   "title": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
-   "text": "Das US-Präsidenten-Veto wurde überwältigend überstimmt, bei zusammen nur sechs Gegenstimmen. Das zweite Epstein-Transparenz-Gesetz ist damit in Kraft. Seine Republikaner marschieren offenbar nicht mehr im Gleichschritt hinter ihm her. Von C. Kühntopp.",
-   "link": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
-   "published": "2026-12-18T04:00:39+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T04:00:39+00:00",
-   "img": "https://images.tagesschau.de/image/ea8cd65f-7783-43e9-9a68-c40cfd947488/AAABoocyu0U/AAABnSSvrFg/16x9-big/trump-5488.jpg?width=1920"
-  },
-  {
-   "id": "n7a7229273b",
-   "topic": "politik",
-   "title": "Bundestag schließt Lücke bei Rentenausgleich nach Scheidung",
-   "text": "Eine Lücke beim Rentenausgleich zwischen geschiedenen Eheleuten wurde vom Bundestag geschlossen. Zukünftig werden auch nachträgliche Korrekturen berücksichtigt. Altersarmut, insbesondere bei Frauen, soll damit bekämpft werden.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/rentenausgleich-scheidung-bundestag-100.html",
-   "published": "2026-12-18T03:51:55+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T03:51:55+00:00",
-   "img": "https://images.tagesschau.de/image/6129f3e6-9ae0-4413-ba57-2a7322fd2873/AAABoocEgW0/AAABnSSvrFg/16x9-big/bundestag-1534.jpg?width=1920"
-  },
-  {
-   "id": "n8bd8ccce2f",
-   "topic": "politik",
-   "title": "Initiative von zehn Bundesländern: Bundesrat berät über AfD-Prüfverfahren",
-   "text": "Der Bundesrat diskutiert heute über eine Initiative zur Prüfung der Chancen für ein AfD-Verbot. Zehn Bundesländer sprechen sich dafür aus, eine Arbeitsgruppe mit dem Bund einzurichten. Bundesinnenminister Dobrindt hat einen Gegenvorschlag.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html",
-   "published": "2026-12-18T02:03:27+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T02:03:27+00:00",
-   "img": "https://images.tagesschau.de/image/ecbe9d19-8ec5-4676-aba8-0275bb2cb1e9/AAABooboGGY/AAABnSSvrFg/16x9-big/bundesrat-496.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren",
-     "link": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Antrag von zehn Ländern - Bundesrat beschließt Prüfung von Chancen eines AfD-Verbotsverfahrens",
-     "link": "https://www.deutschlandfunk.de/bundesrat-beschliesst-pruefung-von-chancen-eines-afd-verbotsverfahrens-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n15ef646b0a",
-   "topic": "politik",
-   "title": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
-   "text": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zusätzlich soll die Reserve bis 2033 mindestens 200.000 Menschen aufgestockt werden.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
-   "published": "2026-12-18T00:07:46+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T00:07:46+00:00",
-   "img": "https://images.tagesschau.de/image/bb1651ca-5e39-4621-830a-0671a8b37d6c/AAABooZQcpY/AAABnSSvrFg/16x9-big/reservisten-124.jpg?width=1920"
-  },
-  {
-   "id": "n0b596205b1",
-   "topic": "nfl",
-   "title": "Jahmyr Gibbs limited again in Thursday practice, says ankle feels \"really good\"",
-   "text": "Lions running back Jahmyr Gibbs missed a game for the first time since his rookie season when the Lions defeated the Titans last weekend.",
-   "link": "https://sports.yahoo.com/nfl/articles/jahmyr-gibbs-limited-again-thursday-215416138.html",
-   "published": "2026-12-17T21:54:16+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-22T21:54:16+00:00"
-  },
-  {
-   "id": "n21b6058546",
-   "topic": "nfl",
-   "title": "Center Bryan Hudson out for season with ankle injury",
-   "text": "New York loses another starter to injury.",
-   "link": "https://sports.yahoo.com/nfl/articles/center-bryan-hudson-season-ankle-190048647.html",
-   "published": "2026-12-17T21:52:02+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-22T21:52:02+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/cd6aa7457884df57f8c15a04b584ba0f.jpg"
-  },
-  {
-   "id": "n85b69fd1e0",
-   "topic": "it",
-   "title": "Datenlecks bei Flaconi, Douglas, Hostelworld und weiteren",
-   "text": "Mehrere Firmen melden Datenlecks: Flaconi beim Dienstleister Yotpo, Douglas in seiner Kundendatenplattform, Hostelworld durch eine Sicherheitslücke.",
-   "link": "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-17T21:47:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-22T21:47:00+00:00"
   }
  ]
 }
