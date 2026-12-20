@@ -1,50 +1,522 @@
 {
- "generated": "2026-12-20T05:01:25.007761+00:00",
+ "generated": "2026-12-20T12:18:10.209701+00:00",
  "briefing": [
   "n94f297a9c6",
+  "n88003a7b91",
+  "n622ac23466",
   "n486d269db4",
-  "naaa80cf4b7",
   "n2ea0bbf1b3",
-  "n67f875895d",
-  "n76a11f3e4d",
-  "n8bf1df4882",
-  "nb7a829b477"
+  "n5ce9dccc0b",
+  "n78266dda3a",
+  "n0a486617c1",
+  "n4bba739726"
  ],
  "ranked": [
   {
    "id": "n94f297a9c6",
-   "s": 32.4
+   "s": 40.6
+  },
+  {
+   "id": "n88003a7b91",
+   "s": 29.6
+  },
+  {
+   "id": "n622ac23466",
+   "s": 27.8
   },
   {
    "id": "n486d269db4",
-   "s": 28.8
-  },
-  {
-   "id": "naaa80cf4b7",
    "s": 27.0
   },
   {
    "id": "n2ea0bbf1b3",
-   "s": 25.8
+   "s": 24.0
   },
   {
-   "id": "n67f875895d",
-   "s": 22.5
+   "id": "n5ce9dccc0b",
+   "s": 22.8
   },
   {
-   "id": "n76a11f3e4d",
-   "s": 22.5
+   "id": "n78266dda3a",
+   "s": 22.8
   },
   {
-   "id": "n8bf1df4882",
-   "s": 22.5
+   "id": "n0a486617c1",
+   "s": 22.7
   },
   {
-   "id": "nb7a829b477",
-   "s": 22.0
+   "id": "n4bba739726",
+   "s": 22.6
   }
  ],
  "items": [
+  {
+   "id": "n36969ee88b",
+   "topic": "politik",
+   "title": "Haus in Homberg (Ohm) eingestürzt",
+   "text": "In Homberg (Ohm) ist ein Wohnhaus am Sonntagmorgen fast komplett zerstört worden. Zwei Bewohner wurden verletzt. Laut Polizei hatten sie dennoch großes Glück. Zur Ursache gibt es zumindest eine Vermutung.",
+   "link": "https://www.hessenschau.de/panorama/haus-in-homberg-ohm-eingestuerzt-v2,haus-eingestuerzt-100.html",
+   "published": "2026-12-20T12:10:50+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-24T12:10:50+00:00",
+   "img": "https://www.hessenschau.de/panorama/haus-126~_t-1797763811392_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "n508095c5e5",
+   "topic": "nfl",
+   "title": "Cleveland Browns vs. New York Giants: How to watch today's NFL game, TV channel, where to stream and more",
+   "text": "Find out how to watch the Cleveland Browns vs. New York Giants game this Sunday.",
+   "link": "https://sports.yahoo.com/nfl/article/cleveland-browns-vs-new-york-giants-how-to-watch-todays-nfl-game-tv-channel-where-to-stream-and-more-120000792.html",
+   "published": "2026-12-20T12:00:00+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-25T12:00:00+00:00"
+  },
+  {
+   "id": "n7fb4cef928",
+   "topic": "nfl",
+   "title": "Browns-Giants fantasy and prop bets: Bet on Raheim Sanders",
+   "text": "We have three bets you can make in the Browns-Giants game.",
+   "link": "https://sports.yahoo.com/fantasy/articles/browns-giants-fantasy-prop-bets-120000657.html",
+   "published": "2026-12-20T12:00:00+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-25T12:00:00+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/98b715fb06dc652d1e87bc91bd3562f0.jpg"
+  },
+  {
+   "id": "n3d7a0127ad",
+   "topic": "it",
+   "title": "Batteriespeicher: Speicherboom in den USA vorhergesagt",
+   "text": "Immer mehr Batteriespeicher an Rechenzentren und Umspannwerken dürften in den kommenden fünf Jahren zusammen fast eine Terawattstunde erreichen. ( Energiewende , Rechenzentrum )",
+   "link": "https://www.golem.de/news/batteriespeicher-speicherboom-in-den-usa-vorhergesagt-2612-216581.html",
+   "published": "2026-12-20T11:52:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-25T11:52:02+00:00",
+   "img": "https://www.golem.de/2612/216581-615057-615055_rc.jpg"
+  },
+  {
+   "id": "n1b00f28547",
+   "topic": "ki",
+   "title": "KI-Professor Neil Lawrence: Maschinen haben Menschen beim abstrakten Denken abgehängt",
+   "text": "Cambridge-KI-Forscher Neil Lawrence zieht Bilanz: Maschinen könnten heute fast jeden abstrakten, logischen Denkprozess übernehmen. Die eigentliche Herausforderung sei soziale Intelligenz und die Frage, wie KI in Gesundheit, Bildung und Pflege konkret helfe. Statt realer Probleme pflegten Regierungen laut Lawrence …",
+   "link": "https://the-decoder.de/ki-professor-neil-lawrence-maschinen-haben-menschen-beim-abstrakten-denken-abgehaengt/",
+   "published": "2026-12-20T11:42:11+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-27T11:42:11+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/lawrence_Cambridge-University.png"
+  },
+  {
+   "id": "n49bd53c6f7",
+   "topic": "politik",
+   "title": "Brandenburg - Tesla plant Tausende neue Mitarbeiter für Werksausbau in Grünheide",
+   "text": "Der US-Elektroautokonzern Tesla plant, für den Ausbau seines Werks im brandenburgischen Grünheide Tausende Mitarbeiter neu einzustellen. Werksleiter Thierig sagte der Deutschen Presse-Agentur, er gehe davon aus, dass zu den derzeit rund 13.000 Beschäftigten eine vierstellige Anzahl an Arbeitern hinzukomme.",
+   "link": "https://www.deutschlandfunk.de/tesla-plant-tausende-neue-mitarbeiter-fuer-werksausbau-in-gruenheide-100.html",
+   "published": "2026-12-20T11:38:08+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T11:38:08+00:00",
+   "img": "https://bilder.deutschlandfunk.de/0f/e4/b4/b8/0fe4b4b8-7002-44e0-b3e3-0fc0f7232cb3/tesla-fabrik-gruenheide-werk-teil-genehmigung-werksausbau-100-1920x1920.jpg"
+  },
+  {
+   "id": "n98cf11f35f",
+   "topic": "politik",
+   "title": "Nach Bundesratsbeschluss - AfD-Verbotsverfahren: Wüst (CDU) ruft Bund und Länder zu Kompromissbereitschaft auf",
+   "text": "In der Diskussion über die Prüfung eines AfD-Verbotsverfahrens hat der nordrhein-westfälische Ministerpräsident Wüst einen Kompromiss zwischen Bund und Ländern angemahnt. Der CDU-Politiker sagte der \"Rheinischen Post\", die Vorschläge von Bundesinnenminister Dobrindt könnten eine gute Brücke zu einem gemeinsamen Weg …",
+   "link": "https://www.deutschlandfunk.de/afd-verbotsverfahren-wuest-cdu-ruft-bund-und-laender-zu-kompromissbereitschaft-auf-100.html",
+   "published": "2026-12-20T11:38:08+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T11:38:08+00:00",
+   "img": "https://bilder.deutschlandfunk.de/d5/99/6f/6d/d5996f6d-8690-40d0-8282-de3f8c04e2c9/nordrhein-westfalen-ministerpraesident-hendrik-wuest-cdu-evonik-basf-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n29641c7e3a",
+   "topic": "politik",
+   "title": "Nach Wahlniederlage - CDU-Kommission in Sachsen-Anhalt soll ab Januar über Umgang mit AfD beraten",
+   "text": "Eine Kommission der CDU in Sachsen-Anhalt soll ab Januar über den künftigen Umgang mit der AfD beraten. Der designierte Leiter der Kommission, der ehemalige Landesinnenminister Stahlknecht, forderte im Magazin \"Stern\" eine Anpassung des CDU-Kurses gegenüber der AfD.",
+   "link": "https://www.deutschlandfunk.de/cdu-kommission-in-sachsen-anhalt-soll-ab-januar-ueber-umgang-mit-afd-beraten-106.html",
+   "published": "2026-12-20T11:38:08+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T11:38:08+00:00"
+  },
+  {
+   "id": "n5ce9dccc0b",
+   "topic": "politik",
+   "title": "Terrorismusvorwürfe - US-Regierung ermöglicht Abschiebungen von Somaliern ohne dauerhafte Aufenthaltserlaubnis",
+   "text": "Die US-Regierung hat den Weg für die Abschiebung somalischer Flüchtlinge ohne dauerhaften Aufenthaltsstatus geebnet.",
+   "link": "https://www.deutschlandfunk.de/us-regierung-ermoeglicht-abschiebungen-von-somaliern-ohne-dauerhafte-aufenthaltserlaubnis-104.html",
+   "published": "2026-12-20T11:38:08+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T11:38:08+00:00",
+   "img": "https://bilder.deutschlandfunk.de/7c/13/44/ae/7c1344ae-0c67-4a34-83cc-0ae1a1e0e43c/somaliland-militaerbasen-usa-israel-100-1920x1920.jpg"
+  },
+  {
+   "id": "n78266dda3a",
+   "topic": "politik",
+   "title": "Russische Behördenangaben - Ukraine greift erneut Krim-Brücke an",
+   "text": "Die Ukraine hat nach russischen Behördenangaben erneut die Krim-Brücke angegriffen. Dabei seien mehr als 200 Drohnen und Raketen eingesetzt worden, teilte der von Moskau eingesetzte Gouverneur Aksjonow mit. Der Zugverkehr sei eingestellt worden.",
+   "link": "https://www.deutschlandfunk.de/ukraine-greift-erneut-krim-bruecke-an-110.html",
+   "published": "2026-12-20T11:38:08+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T11:38:08+00:00",
+   "img": "https://bilder.deutschlandfunk.de/fa/fc/3c/47/fafc3c47-21cc-40f7-8837-eaabe2e521c7/633778861-100-1920x1920.jpg"
+  },
+  {
+   "id": "n41716cb09a",
+   "topic": "politik",
+   "title": "Libanon - Tausende Hisbollah-Anhänger folgen Protestaufruf in Beirut",
+   "text": "In Beirut hat die Hisbollah zu einer Großkundgebung gegen die Regierung aufgerufen.",
+   "link": "https://www.deutschlandfunk.de/tausende-hisbollah-anhaenger-folgen-protestaufruf-in-beirut-100.html",
+   "published": "2026-12-20T11:38:08+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T11:38:08+00:00",
+   "img": "https://bilder.deutschlandfunk.de/94/ef/f7/44/94eff744-ce05-4227-a8d0-616d9fc096c7/hisbollah-beirut-100-1280x1280.jpg"
+  },
+  {
+   "id": "n622ac23466",
+   "topic": "politik",
+   "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
+   "text": "Nachdem der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremste Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Und Ministerpräsident Wüst ruft zum Kompromiss auf.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
+   "published": "2026-12-20T11:36:08+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-23T11:36:08+00:00",
+   "img": "https://images.tagesschau.de/image/4b3cf55b-794a-498e-b14a-be3a6d9ee9a6/AAABopGLlcQ/AAABnSSvrFg/16x9-big/oezdemir-304.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Nach Bundesratsbeschluss - AfD-Verbotsverfahren: Wüst (CDU) ruft Bund und Länder zu Kompromissbereitschaft auf",
+     "link": "https://www.deutschlandfunk.de/afd-verbotsverfahren-wuest-cdu-ruft-bund-und-laender-zu-kompromissbereitschaft-auf-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n99c22ccce1",
+   "topic": "it",
+   "title": "Booking.com warnt Kunden vor Datenleck bei Dienstleister",
+   "text": "Bei einem Partner von Booking.com könnten Ausweisdaten in fremde Hände gelangt sein. Betroffene sollten auf Phishing- und Betrugsversuche achten.",
+   "link": "https://www.heise.de/news/Booking-com-warnt-Kunden-vor-Datenleck-bei-Dienstleister-11567156.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-20T11:31:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-25T11:31:00+00:00"
+  },
+  {
+   "id": "n4fac0be8fe",
+   "topic": "ki",
+   "title": "Weniger ist mehr bei KI-Agenten: Ein einzelnes Modell schlägt im Test ganze Agententeams",
+   "text": "Forscher der University of Cambridge und von Google Cloud AI Research stellen Multi-Agenten-Systeme auf den Prüfstand: Auf Claude Sonnet 5 und Gemini 3.8 Flash erreichen oder übertreffen optimierte Einzelagenten jedes getestete Agententeam. Zugleich arbeiten sie meist bis zu dreimal günstiger und schneller. Entwickler …",
+   "link": "https://the-decoder.de/weniger-ist-mehr-bei-ki-agenten-ein-einzelnes-modell-schlaegt-im-test-ganze-agententeams/",
+   "published": "2026-12-20T11:27:42+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-27T11:27:42+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/agent_mess_single_agent.png"
+  },
+  {
+   "id": "nf11fb04026",
+   "topic": "welt",
+   "title": "Israel: Gewaltsame Proteste - Netanjahu fordert Sturz der Regierung",
+   "text": "In Israel sind die Proteste gegen das neue Kabinett von Ministerpräsident Eisenkot eskaliert. Dieser ermahnt die Opposition, während Ex-Premier Netanjahu weiter gegen die Regierung hetzt.",
+   "link": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-20T11:26:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-24T11:26:00+00:00",
+   "img": "https://static.dw.com/image/80267561_302.jpeg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
+     "link": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "title": "Ausschreitungen in Israel - Polizisten bei Protest gegen Eisenkot-Regierung verletzt",
+     "link": "https://www.deutschlandfunk.de/polizisten-bei-protest-gegen-eisenkot-regierung-verletzt-102.html"
+    }
+   ]
+  },
+  {
+   "id": "n9f3c776804",
+   "topic": "it",
+   "title": "Datenrettung nach Insolvenz: US-Sender sichert wertvolles Archiv",
+   "text": "50 Terabyte historischer TV-Daten waren durch die Pleite eines Cloudanbieters in Gefahr. Ein US-Sender konnte sie retten – mit großem Aufwand.",
+   "link": "https://www.heise.de/news/Datenrettung-nach-Insolvenz-US-Sender-sichert-wertvolles-Archiv-11567182.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-20T11:26:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-25T11:26:00+00:00"
+  },
+  {
+   "id": "n42b208e9e4",
+   "topic": "welt",
+   "title": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
+   "text": "Bei Protesten der rechten Opposition ist es in Israel erneut zu schweren Ausschreitungen gekommen. Der frühere Premier Netanjahu heizt diese an. Experten warnen vor einer Gefahr für die Stabilität des Landes.",
+   "link": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html",
+   "published": "2026-12-20T11:20:24+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-23T11:20:24+00:00",
+   "img": "https://images.tagesschau.de/image/3e2b9d69-4e1a-4f87-a65c-53c1c62d2c2a/AAABopMuc7A/AAABnSSvrFg/16x9-big/proteste-israel-194.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Israel: Gewaltsame Proteste - Netanjahu fordert Sturz der Regierung",
+     "link": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "title": "Ausschreitungen in Israel - Polizisten bei Protest gegen Eisenkot-Regierung verletzt",
+     "link": "https://www.deutschlandfunk.de/polizisten-bei-protest-gegen-eisenkot-regierung-verletzt-102.html"
+    }
+   ]
+  },
+  {
+   "id": "n0a486617c1",
+   "topic": "welt",
+   "title": "Australien meldet Hackerangriff auf Innenministerium",
+   "text": "In Australien wird ausgerechnet das Innenministerium Ziel einer Hackerattacke. Die Behörde ist federführend bei der nationalen Cybersicherheitspolitik.",
+   "link": "https://www.dw.com/de/australien-meldet-hackerangriff-auf-innenministerium/a-80267671?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-20T11:16:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-24T11:16:00+00:00",
+   "img": "https://static.dw.com/image/80267391_302.jpeg"
+  },
+  {
+   "id": "n3e01fa5c40",
+   "topic": "it",
+   "title": "KI-Sicherheit: Anthropic bremst Claude aus",
+   "text": "Aus Sorge vor dem Entstehen neuer, mächtiger KI von Dritten sperrt Anthropic Claude für Teile der KI-Forschung aus. ( Anthropic , Google )",
+   "link": "https://www.golem.de/news/ki-sicherheit-anthropic-bremst-claude-aus-2612-216575.html",
+   "published": "2026-12-20T11:04:01+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-25T11:04:01+00:00",
+   "img": "https://www.golem.de/2612/216575-615015-615013_rc.jpg"
+  },
+  {
+   "id": "nfe968f07de",
+   "topic": "wissenschaft",
+   "title": "Freistetters Formelwelt: Das verblüffende Geheimnis unendlicher Wurzeln",
+   "text": "Unendlich viele verschachtelte Wurzeln können einfache Ergebnisse liefern. Dahinter steckt eine mathematische Welt voller Überraschungen, die von π bis zu Fraktalen reicht.",
+   "link": "https://www.spektrum.de/kolumne/wenn-unendlich-viele-wurzeln-eine-ganze-zahl-ergeben/2359214",
+   "published": "2026-12-20T11:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-03T11:00:00+00:00"
+  },
+  {
+   "id": "nbc1d73cd6c",
+   "topic": "ki",
+   "title": "OpenAI will ein weiteres großes ungelöstes Rätsel der Mathematik geknackt haben",
+   "text": "Ein internes KI-Modell von OpenAI hat laut Unternehmensangaben einen Beweis für die schwache Version der Vermutung von Birch und Swinnerton-Dyer vorgelegt, ein seit über 60 Jahren ungelöstes Millennium-Problem. Eine Lean-Formalisierung und ein Beweis in natürlicher Sprache stehen auf GitHub, ein Peer-Review fehlt …",
+   "link": "https://the-decoder.de/openai-will-ein-weiteres-grosses-ungeloestes-raetsel-der-mathematik-geknackt-haben/",
+   "published": "2026-12-20T10:56:08+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-27T10:56:08+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/07/chatgpt_math_classroom.png"
+  },
+  {
+   "id": "n4bba739726",
+   "topic": "wirtschaft",
+   "title": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
+   "text": "Glühwein, Lebkuchen und Bratwurst lassen auf Weihnachtsmärkten die Kassen klingeln. Doch die Gewinnmargen schrumpfen. Wie rentabel ist das Geschäft noch? Von Oliver Bemelmann und Christoph Mautes.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html",
+   "published": "2026-12-20T10:42:44+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-23T10:42:44+00:00",
+   "img": "https://images.tagesschau.de/image/a6da8b21-bf33-4ca1-be72-18eaa36c5c8e/AAABomXRrs4/AAABnSSvrFg/16x9-big/weihnachtsmarkt-koeln-100.jpg?width=1920"
+  },
+  {
+   "id": "n3defb6c5b4",
+   "topic": "it",
+   "title": "Raspberry Pi Store schließt: Pop-up-Stores sollen die Lücke füllen",
+   "text": "Abschied von einem Techniktreffpunkt: Der Raspberry Pi Store in Cambridge schließt. Pop-up-Stores sollen die Community weiterhin unterstützen.",
+   "link": "https://www.heise.de/news/Raspberry-Pi-Store-schliesst-Pop-up-Stores-sollen-die-Luecke-fuellen-11567152.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-20T10:20:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-25T10:20:00+00:00"
+  },
+  {
+   "id": "ndcf2668ee1",
+   "topic": "politik",
+   "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
+   "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
+   "published": "2026-12-20T09:57:16+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-23T09:57:16+00:00",
+   "img": "https://images.tagesschau.de/image/0d4ca62b-abdb-4a3f-8e18-3a30a7541c14/AAABopLiVAU/AAABnSSvrFg/16x9-big/ticketschranke-104.jpg?width=1920"
+  },
+  {
+   "id": "nf2a8e36440",
+   "topic": "welt",
+   "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+   "text": "Das Prestige-Projekt von Kremlchef Putin ist offenbar erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
+   "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+   "published": "2026-12-20T09:43:35+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-23T09:43:35+00:00",
+   "img": "https://images.tagesschau.de/image/eb9678c3-0be9-4281-afee-c51e794904de/AAABopL7P94/AAABnSSvrFg/16x9-big/kerch-bruecke-krim-100.jpg?width=1920"
+  },
+  {
+   "id": "ncade538153",
+   "topic": "welt",
+   "title": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
+   "text": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
+   "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
+   "published": "2026-12-20T09:35:21+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-23T09:35:21+00:00",
+   "img": "https://images.tagesschau.de/image/c4ec899f-6026-41ef-aefc-814447f9f7c8/AAABopLOQzU/AAABnSSvrFg/16x9-big/us-marines-jet-100.jpg?width=1920"
+  },
+  {
+   "id": "n57fff26076",
+   "topic": "welt",
+   "title": "USA vermuten Moskau hinter Explosionskatastrophe in Serbien",
+   "text": "US-Geheimdienste gehen einem Medienbericht zufolge davon aus, dass Russland hinter der Explosionskatastrophe in Serbien vor einer Woche steckt. Das russische Außenministerium spricht von \"Russophobie\".",
+   "link": "https://www.dw.com/de/usa-vermuten-moskau-hinter-explosionskatastrophe-in-serbien/a-80267405?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-20T08:34:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-24T08:34:00+00:00",
+   "img": "https://static.dw.com/image/80216874_302.jpg",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "\"New York Times\" - US-Geheimdienste vermuten Russland hinter Explosionskatastrophe in serbischer Sprengstoff-Fabrik",
+     "link": "https://www.deutschlandfunk.de/us-geheimdienste-vermuten-russland-hinter-explosionskatastrophe-in-serbischer-sprengstoff-fabrik-102.html"
+    }
+   ]
+  },
+  {
+   "id": "n8c050e0415",
+   "topic": "welt",
+   "title": "Neue Welle von Cyberangriffen in Australien",
+   "text": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
+   "link": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
+   "published": "2026-12-20T08:17:01+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-23T08:17:01+00:00",
+   "img": "https://images.tagesschau.de/image/3efc61c2-6295-4214-80ae-88ba4558d293/AAABopKGjhU/AAABnSSvrFg/16x9-big/australien-hackerangriff-100.jpg?width=1920"
+  },
+  {
+   "id": "n2b86e9de79",
+   "topic": "wissenschaft",
+   "title": "Ein fast magisches Quadrat: Die rätselhaften Zahlen der Sagrada Família",
+   "text": "In der bekannten Kirche gibt es ein Zahlenmuster, das mathematisch nicht aufgehen dürfte: Zwei Zahlen fehlen, zwei kommen doppelt vor. Trotzdem fügt sich alles perfekt zusammen.",
+   "link": "https://www.spektrum.de/news/mathematik-in-der-sagrada-familia-der-bildhauer-und-der-solver/2342936",
+   "published": "2026-12-20T08:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-03T08:00:00+00:00"
+  },
+  {
+   "id": "n08d3f00cd2",
+   "topic": "welt",
+   "title": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
+   "text": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
+   "link": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html",
+   "published": "2026-12-20T07:46:03+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-23T07:46:03+00:00",
+   "img": "https://images.tagesschau.de/image/e17e04e9-2e40-4c45-8968-db16726b264c/AAABopJqND8/AAABnSSvrFg/16x9-big/hafen-manta-ecuador-100.jpg?width=1920"
+  },
+  {
+   "id": "nf53c75c4d9",
+   "topic": "wissenschaft",
+   "title": "Wie viele verschiedene Wege gibt es?",
+   "text": "Wie viele unterschiedliche Wege durch das Labyrinth kann man finden?",
+   "link": "https://www.spektrum.de/raetsel/wie-viele-verschiedene-wege-gibt-es/2264921",
+   "published": "2026-12-20T07:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-03T07:00:00+00:00"
+  },
+  {
+   "id": "nf06eeaed74",
+   "topic": "nfl",
+   "title": "Prisco's Week 15 NFL picks: Vikings tackle Lions in NFC North showdown, Rams edge Cowboys",
+   "text": "Pete Prisco reveals all of his Week 15 picks, including the Broncos to roll over the Raiders",
+   "link": "https://www.cbssports.com/nfl/news/priscos-week-15-nfl-picks-bills-bears-vikings-lions/",
+   "published": "2026-12-20T06:00:17+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-25T06:00:17+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/17/1a7d8fbf-b759-4f78-af81-c73b0b42cd31/kirk-cousins-minnesota-vikings-2.jpg"
+  },
+  {
+   "id": "n9f89f8496e",
+   "topic": "nfl",
+   "title": "NFL Week 15 expert picks, best bets, odds: Will Vikings get revenge vs. Lions? Take Browns over Giants?",
+   "text": "CBS Sports and SportsLine experts break down every single NFL game in Week 15 table",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks/",
+   "published": "2026-12-20T05:00:47+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-25T05:00:47+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/17/16f35994-1a13-482d-a5e7-46738521e929/justin-jefferson-vikings-5.jpg"
+  },
   {
    "id": "n35cab88998",
    "topic": "politik",
@@ -69,26 +541,6 @@
    "type": "Sportmedium",
    "lang": "en",
    "expires": "2026-12-25T04:47:45+00:00"
-  },
-  {
-   "id": "n622ac23466",
-   "topic": "politik",
-   "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
-   "text": "Nachdem der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremste Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Auch die SPD meldet sich zu Wort.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
-   "published": "2026-12-20T04:40:12+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T04:40:12+00:00",
-   "img": "https://images.tagesschau.de/image/4b3cf55b-794a-498e-b14a-be3a6d9ee9a6/AAABopGLlcQ/AAABnSSvrFg/16x9-big/oezdemir-304.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "AfD-Verbotsverfahren - Özdemir appelliert an Bund und Länder",
-     "link": "https://www.deutschlandfunk.de/oezdemir-appelliert-an-bund-und-laender-102.html"
-    }
-   ]
   },
   {
    "id": "na16c615d73",
@@ -127,7 +579,14 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-22T03:04:18+00:00",
-   "img": "https://bilder.deutschlandfunk.de/0b/14/96/9b/0b14969b-0716-4bdf-a238-4a79ff3b10a5/explosion-sprengstofffabrik-baric-serbien-100-1920x1920.jpg"
+   "img": "https://bilder.deutschlandfunk.de/0b/14/96/9b/0b14969b-0716-4bdf-a238-4a79ff3b10a5/explosion-sprengstofffabrik-baric-serbien-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "USA vermuten Moskau hinter Explosionskatastrophe in Serbien",
+     "link": "https://www.dw.com/de/usa-vermuten-moskau-hinter-explosionskatastrophe-in-serbien/a-80267405?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
   },
   {
    "id": "nc32a015203",
@@ -159,8 +618,7 @@
    "source": "Deutschlandfunk",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
-   "expires": "2026-12-22T03:04:18+00:00",
-   "img": "https://bilder.deutschlandfunk.de/FI/LE/_6/c2/FILE_6c2bfa1e2a733fa2c4412e01112be63e/imago0105665109h-jpg-100-768x768.jpg"
+   "expires": "2026-12-22T03:04:18+00:00"
   },
   {
    "id": "n76a11f3e4d",
@@ -173,7 +631,19 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-22T03:04:18+00:00",
-   "img": "https://bilder.deutschlandfunk.de/35/04/53/2e/3504532e-7ecb-491e-93b3-5e76847b95f2/ausschreitungen-demonstartion-tel-aviv-eisenkot-100-1920x1920.jpg"
+   "img": "https://bilder.deutschlandfunk.de/35/04/53/2e/3504532e-7ecb-491e-93b3-5e76847b95f2/ausschreitungen-demonstartion-tel-aviv-eisenkot-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Israel: Gewaltsame Proteste - Netanjahu fordert Sturz der Regierung",
+     "link": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+     "source": "Tagesschau",
+     "title": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
+     "link": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html"
+    }
+   ]
   },
   {
    "id": "n8bf1df4882",
@@ -202,9 +672,14 @@
    "img": "https://images.tagesschau.de/image/cf8cfeca-91f5-44c8-b163-b55298f15401/AAABopCSFbM/AAABnSSvrFg/16x9-big/israel-protest-150.jpg?width=1920",
    "also": [
     {
+     "source": "Deutsche Welle",
+     "title": "Israel: Gewaltsame Proteste - Netanjahu fordert Sturz der Regierung",
+     "link": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
      "source": "Deutschlandfunk",
-     "title": "Israel - Zehntausende demonstrieren erneut gegen neue Regierung von Premier Eisenkot",
-     "link": "https://www.deutschlandfunk.de/zehntausende-demonstrieren-erneut-gegen-neue-regierung-von-premier-eisenkot-102.html"
+     "title": "Ausschreitungen in Israel - Polizisten bei Protest gegen Eisenkot-Regierung verletzt",
+     "link": "https://www.deutschlandfunk.de/polizisten-bei-protest-gegen-eisenkot-regierung-verletzt-102.html"
     }
    ]
   },
@@ -299,9 +774,14 @@
    "img": "https://bilder.deutschlandfunk.de/60/96/00/29/60960029-f5d4-42d8-9764-c3a0f2cf728b/israel-demonstration-kundgebung-protest-demonstranten-eisenkot-netanjahu-regierung-tel-aviv-100-1920x1920.jpg",
    "also": [
     {
+     "source": "Deutsche Welle",
+     "title": "Israel: Gewaltsame Proteste - Netanjahu fordert Sturz der Regierung",
+     "link": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
      "source": "Tagesschau",
-     "title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
-     "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
+     "title": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
+     "link": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html"
     }
    ]
   },
@@ -316,7 +796,14 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-21T22:33:17+00:00",
-   "img": "https://bilder.deutschlandfunk.de/62/cc/0d/71/62cc0d71-f17d-4bbe-a244-eaf4637afc03/serbien-baric-explosion-sprengstofffabrik-100-1920x1920.jpg"
+   "img": "https://bilder.deutschlandfunk.de/62/cc/0d/71/62cc0d71-f17d-4bbe-a244-eaf4637afc03/serbien-baric-explosion-sprengstofffabrik-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "USA vermuten Moskau hinter Explosionskatastrophe in Serbien",
+     "link": "https://www.dw.com/de/usa-vermuten-moskau-hinter-explosionskatastrophe-in-serbien/a-80267405?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
   },
   {
    "id": "ncdfcf5fba9",
@@ -375,14 +862,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-22T20:06:45+00:00",
-   "img": "https://images.tagesschau.de/image/5354c1bb-22c0-477a-88f6-7e986fe51711/AAABoo_p-Ok/AAABnSSvrFg/16x9-big/breitscheidplatz-gedenken-104.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Weihnachtsmarkt-Attentat 2016 in Berlin: zehn Jahre Trauer",
-     "link": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/5354c1bb-22c0-477a-88f6-7e986fe51711/AAABoo_p-Ok/AAABnSSvrFg/16x9-big/breitscheidplatz-gedenken-104.jpg?width=1920"
   },
   {
    "id": "na6186332fe",
@@ -506,14 +986,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-21T19:03:15+00:00",
-   "img": "https://bilder.deutschlandfunk.de/57/ee/3a/9b/57ee3a9b-2edc-4154-8abf-2a36b0bba4b9/alexander-dobrindt-120-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
-    }
-   ]
+   "img": "https://bilder.deutschlandfunk.de/57/ee/3a/9b/57ee3a9b-2edc-4154-8abf-2a36b0bba4b9/alexander-dobrindt-120-1920x1920.jpg"
   },
   {
    "id": "n1656fd6d89",
@@ -614,7 +1087,7 @@
    "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
    "lang": "de",
    "expires": "2026-12-23T18:05:00+00:00",
-   "img": "https://static.dw.com/image/80169569_302.jpg"
+   "img": "https://static.dw.com/image/80267483_302.jpeg"
   },
   {
    "id": "n4bd8b2e164",
@@ -1240,449 +1713,6 @@
    "type": "Wissenschaftsmagazin",
    "lang": "de",
    "expires": "2027-01-02T07:16:25+00:00"
-  },
-  {
-   "id": "n77438ad41c",
-   "topic": "wissenschaft",
-   "title": "Welche Zahl ist gesucht?",
-   "text": "Welche vierstellige natürliche Zahl hat eine Gemeinsamkeit mit diesen Zahlen?",
-   "link": "https://www.spektrum.de/raetsel/welche-zahl-ist-gesucht/2356475",
-   "published": "2026-12-19T07:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-02T07:00:00+00:00"
-  },
-  {
-   "id": "na9ab8bb988",
-   "topic": "wissenschaft",
-   "title": "Zu Ehren von Carl Sagan: Der Kosmos für alle",
-   "text": "Am 20. Dezember 1996 starb der Astronom, Kommunikator und TV-Moderator Carl Sagan mit nur 62 Jahren. Eine Würdigung zum 30. Todestag.",
-   "link": "https://www.spektrum.de/news/carl-sagan-eine-wuerdigung-zum-todestag/2355886",
-   "published": "2026-12-19T07:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-02T07:00:00+00:00",
-   "img": "https://static.spektrum.de/fm/912/thumbnails/ssc2009-04a.jpg.8434690.jpg?f=1280x720"
-  },
-  {
-   "id": "n36a1447a21",
-   "topic": "it",
-   "title": "Licht und Farben halten inne: Die Bilder der Woche 51",
-   "text": "Bilder, die die Zeit anhalten: Die Auswahl dieser Woche zeigt stille Momente zwischen winterlichen Gipfeln, Wäldern und Wasser.",
-   "link": "https://www.heise.de/news/Licht-und-Farben-halten-inne-Die-Bilder-der-Woche-51-11565724.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-19T07:00:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-24T07:00:00+00:00"
-  },
-  {
-   "id": "nf8a691f0ff",
-   "topic": "it",
-   "title": "Kommentar: Wer programmiert hier wen arbeitslos?",
-   "text": "Ein Informatikstudium galt lange als Jobgarantie. Mit dem Siegeszug der KI ist diese Gewissheit dahin, meint Oliver Diedrich.",
-   "link": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-19T06:00:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-24T06:00:00+00:00"
-  },
-  {
-   "id": "nb841793f0b",
-   "topic": "nfl",
-   "title": "Week 15 ATS picks, best bets: Caleb Williams bests Josh Allen, Commanders keep rolling in NFC East",
-   "text": "Jordan Dajani gives his picks for this week's slate, including who takes Bengals at Panthers",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-odds-best-bets-caleb-williams-josh-allen-commanders/",
-   "published": "2026-12-19T05:40:20+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-24T05:40:20+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/17/e055afc0-475a-4aaf-8c27-e76f53d5b68f/caleb.jpg"
-  },
-  {
-   "id": "n2f9b3dded9",
-   "topic": "nfl",
-   "title": "Magicians at work: Josh Allen, Caleb Williams meet in showcase of NFL's most elusive star QBs",
-   "text": "Allen and Williams are as threatening with their legs as their arms, and Saturday's winner will take a step toward his first Super Bowl",
-   "link": "https://www.cbssports.com/nfl/news/josh-allen-caleb-williams-bears-bills-showcase-of-nfls-most-elusive-star-qbs/",
-   "published": "2026-12-19T05:39:42+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-24T05:39:42+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/16/e52b9008-96c8-4179-a99e-00c02f294a17/joshallencalebwilliams.jpg"
-  },
-  {
-   "id": "n9fd7c74134",
-   "topic": "nfl",
-   "title": "NFL predictions: New York Jets face the Arizona Cardinals as another lost season winds down",
-   "text": "The Jets are on the road against the Arizona Cardinals on Sunday",
-   "link": "https://sports.yahoo.com/nfl/articles/nfl-predictions-york-jets-face-051844437.html",
-   "published": "2026-12-19T05:18:44+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-24T05:18:44+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/59c04a382ea3eaebf7bfd75dcd81c07f.jpg"
-  },
-  {
-   "id": "n0e4b7dc06f",
-   "topic": "welt",
-   "title": "Jüdischer Gemeindetag in Berlin: Sorge vor Antisemitismus wächst",
-   "text": "Der Jüdische Gemeindetag ist das größte Treffen der Jüdinnen und Juden in Deutschland. Viele von ihnen haben Erfahrungen mit Judenhass gemacht.",
-   "link": "https://www.dw.com/de/jüdischer-gemeindetag-in-berlin-sorge-vor-antisemitismus-wächst/a-80262390?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-19T05:14:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-23T05:14:00+00:00",
-   "img": "https://static.dw.com/image/80261699_302.jpeg"
-  },
-  {
-   "id": "n159463ca7f",
-   "topic": "nfl",
-   "title": "Giants debuting injury-necessitated offensive line shake-up against Browns",
-   "text": "One major change to the continuity on the Giants offensive line was going to be challenging enough.",
-   "link": "https://sports.yahoo.com/nfl/articles/giants-debuting-injury-necessitated-offensive-040958981.html",
-   "published": "2026-12-19T04:09:58+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-24T04:09:58+00:00",
-   "img": "https://media.zenfs.com/en/ny_post_sports_articles_389/9ebc4374af224d32ac1005810329b485.jpg"
-  },
-  {
-   "id": "naaa80cf4b7",
-   "topic": "politik",
-   "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
-   "text": "Der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt jährt sich zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer darauf zurück? Von E. Neumeier und K. Moeck.",
-   "link": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
-   "published": "2026-12-19T04:00:25+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T04:00:25+00:00",
-   "img": "https://images.tagesschau.de/image/b421c218-3d84-491a-a503-f8a7659bd6fe/AAABooqaN8o/AAABnSSvrFg/16x9-big/breitscheidplatz-156.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Weihnachtsmarkt-Attentat 2016 in Berlin: zehn Jahre Trauer",
-     "link": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n9275dc1843",
-   "topic": "welt",
-   "title": "Erschossener US-Krankenversicherungschef: Mehr als 35 Jahre Haft für Luigi Mangione",
-   "text": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. Von M. Ganslmeier.",
-   "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
-   "published": "2026-12-19T01:06:33+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T01:06:33+00:00",
-   "img": "https://images.tagesschau.de/image/a08e0095-2c12-4806-84cd-c76eb4088c50/AAABootLF_0/AAABnSSvrFg/16x9-big/mangione-102.jpg?width=1920"
-  },
-  {
-   "id": "n6c824be841",
-   "topic": "politik",
-   "title": "Bundesinnenminister - Dobrindt offenbar gegen Arbeitsgruppe zu AfD-Verbotsantrag, Kanzleramt kündigt Beratungen an",
-   "text": "Bundesinnenminister Dobrindt will die vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens laut einem Pressebericht nicht einberufen. Die \"Bild\"-Zeitung schreibt unter Berufung auf Regierungskreise, Dobrindt halte das Gremium für den falschen Weg, da in der Arbeitsgruppe auch das …",
-   "link": "https://www.deutschlandfunk.de/dobrindt-offenbar-gegen-arbeitsgruppe-zu-afd-verbotsantrag-kanzleramt-kuendigt-beratungen-an-102.html",
-   "published": "2026-12-19T00:15:48+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T00:15:48+00:00",
-   "img": "https://bilder.deutschlandfunk.de/1b/c0/04/9d/1bc0049d-cd64-4c2a-a640-ee0f3a6a3a9f/alexander-dobrindt-gesetz-vergesellschaftung-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n70e3981943",
-   "topic": "politik",
-   "title": "Regierung übersteht Misstrauensvoten - Frankreich hat einen Haushalt für 2027",
-   "text": "In Frankreich ist der Staatshaushalt für das kommende Jahr beschlossen worden.",
-   "link": "https://www.deutschlandfunk.de/frankreich-hat-einen-haushalt-fuer-102.html",
-   "published": "2026-12-19T00:15:48+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T00:15:48+00:00",
-   "img": "https://bilder.deutschlandfunk.de/62/4a/39/bc/624a39bc-9a4b-492e-bcd5-58296dd3b807/frankreich-nationalversammlung-tagung-misstrauensantraege-premierminister-lecornu-100-1920x1920.jpg"
-  },
-  {
-   "id": "nd803f6089d",
-   "topic": "politik",
-   "title": "USA - Mord an Versicherungsmanager in New York: Täter zu mehr als 35 Jahren Haft verurteilt",
-   "text": "Im Prozess um die tödlichen Schüsse auf einen Versicherungsmanager vor rund zwei Jahren in New York ist der Täter zu 35 Jahren Haft verurteilt worden.",
-   "link": "https://www.deutschlandfunk.de/mord-an-versicherungsmanager-in-new-york-taeter-zu-mehr-als-35-jahren-haft-verurteilt-102.html",
-   "published": "2026-12-19T00:15:48+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T00:15:48+00:00"
-  },
-  {
-   "id": "n06e5379a73",
-   "topic": "politik",
-   "title": "Leistungsempfänger - Nullrunde bei Grundsicherung bis Mitte 2028",
-   "text": "Für Empfängerinnen und Empfänger von Grundsicherung sollen die Leistungssätze bis Mitte 2028 eingefrorenen werden.",
-   "link": "https://www.deutschlandfunk.de/nullrunde-bei-grundsicherung-bis-mitte-104.html",
-   "published": "2026-12-19T00:15:48+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T00:15:48+00:00"
-  },
-  {
-   "id": "n1851707ba5",
-   "topic": "politik",
-   "title": "Rüstungsindustrie - Bund steigt mit 50 Prozent bei Panzerschmiede KNDS ein",
-   "text": "Der Bund steigt beim Rüstungskonzern KNDS ein.",
-   "link": "https://www.deutschlandfunk.de/bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein-104.html",
-   "published": "2026-12-19T00:15:48+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T00:15:48+00:00",
-   "img": "https://bilder.deutschlandfunk.de/42/11/08/bb/421108bb-e26c-4d05-804e-142e4580de98/panzer-leopard-2a7-bild-klangkunst-100-1920x1920.jpg"
-  },
-  {
-   "id": "n4eeb33772f",
-   "topic": "nfl",
-   "title": "313-pound Jowon Briggs is the latest standout on Jets defense",
-   "text": "Only four NFL teams have recorded more sacks than the Jets’ 37 this season, and rookie quarterback hunter David Bailey is not the only reason.",
-   "link": "https://sports.yahoo.com/nfl/articles/313-pound-jowon-briggs-latest-001148938.html",
-   "published": "2026-12-19T00:11:48+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-24T00:11:48+00:00",
-   "img": "https://media.zenfs.com/en/ny_post_sports_articles_389/3db32c5e139e41982a65b55ba46240c8.jpg"
-  },
-  {
-   "id": "n400909516c",
-   "topic": "nfl",
-   "title": "NFL unveils Super Bowl 61 Girls High School Flag Football Showcase roster",
-   "text": "The NFL, in collaboration with USA TODAY Sports, has selected 40 girls flag football standouts for its Super Bowl 61 high school showcase.",
-   "link": "https://sports.yahoo.com/high-school-sports/articles/nfl-unveils-super-bowl-61-000824933.html",
-   "published": "2026-12-19T00:08:24+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-24T00:08:24+00:00"
-  },
-  {
-   "id": "n8d245ad58f",
-   "topic": "politik",
-   "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
-   "text": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
-   "published": "2026-12-18T23:02:23+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T23:02:23+00:00",
-   "img": "https://images.tagesschau.de/image/d028ea39-d8a7-4fb5-9eea-e7bcdbec369d/AAABooymq_U/AAABnSSvrFg/16x9-big/sendungsbild-1845168.jpg?width=1920"
-  },
-  {
-   "id": "ne6ff07478a",
-   "topic": "nfl",
-   "title": "Eagles vs. Seahawks where to watch: TV channel, live stream, prediction as Seattle looks to stay hot",
-   "text": "Seattle looks to make it three straight wins despite a short week and a cross-country flight",
-   "link": "https://www.cbssports.com/nfl/news/eagles-vs-seahawks-where-to-watch-tv-channel-live-stream-prediction-2026/",
-   "published": "2026-12-18T23:00:19+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-23T23:00:19+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/18/c0016bbb-541a-4711-9617-96a3ae22b4e8/jaxon-smith-njigba-seahawks-5.jpg"
-  },
-  {
-   "id": "n8bd6a71a32",
-   "topic": "nfl",
-   "title": "Should Dak Prescott consider his future with the Cowboys? What potential trades, landing spots look like",
-   "text": "Would Prescott consider following in Stafford's footsteps at 33-years-old? It would be his choice alone since Dallas doesn't want to ever deal their star QB",
-   "link": "https://www.cbssports.com/nfl/news/should-dak-prescott-consider-future-with-cowboys-potential-trades-landing-spots/",
-   "published": "2026-12-18T22:22:49+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-23T22:22:49+00:00"
-  },
-  {
-   "id": "n62e00b9925",
-   "topic": "politik",
-   "title": "Wie die AfD NGOs auch in Hessen in den Fokus nimmt",
-   "text": "Die AfD plant strategisch ihr Vorgehen gegen Nichtregierungsorganisationen. Im Fokus stehen vor allem Vereine, die sich der Demokratie und der Bekämpfung des Rechtsextremismus verschrieben haben. Der Verein \"Fulda stellt sich quer\" erlebt seit Jahren, was das bedeutet. Eher konservative NGO-Kritiker sprechen hingegen …",
-   "link": "https://www.hessenschau.de/politik/wie-die-afd-ngos-auch-in-hessen-in-den-fokus-nimmt-v1,afd-zivilgesellschaft-100.html",
-   "published": "2026-12-18T21:16:06+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T21:16:06+00:00",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n9a18028b1b",
-   "topic": "welt",
-   "title": "Weihnachtsmarkt-Attentat 2016 in Berlin: zehn Jahre Trauer",
-   "text": "Tote: 13. Verletzte: 67. Tatwaffe: ein gestohlener Lastwagen. Ort: ein Weihnachtsmarkt. Täter: ein Islamist. Die Folgen des Anschlags auf dem Breitscheidplatz sind noch immer zu spüren.",
-   "link": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-18T20:51:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-22T20:51:00+00:00",
-   "img": "https://static.dw.com/image/71115253_302.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
-     "link": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n49a5a8064e",
-   "topic": "nfl",
-   "title": "The Chiefs could still go back to Harrison Butker if Justin Tucker fails",
-   "text": "Kansas City’s options at kicker still include the man who was benched this season.",
-   "link": "https://sports.yahoo.com/nfl/articles/chiefs-could-still-back-harrison-193000813.html",
-   "published": "2026-12-18T19:30:00+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-23T19:30:00+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/f28764bd89913c376411ea81e19955a5.jpg"
-  },
-  {
-   "id": "nb8e01467ed",
-   "topic": "politik",
-   "title": "Bundesinnenminister - Dobrindt offenbar gegen Arbeitsgruppe zu AfD-Verbotsantrag, Kanzleramt kündigt Beratungen an",
-   "text": "Bundesinnenminister Dobrindt will die vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens laut einem Pressebericht nicht einberufen. Die \"Bild\"-Zeitung schreibt unter Berufung auf Regierungskreise, Dobrindt halte das Gremium für den falschen Weg, da in der Arbeitsgruppe auch das …",
-   "link": "https://www.deutschlandfunk.de/dobrindt-offenbar-gegen-arbeitsgruppe-zu-afd-verbotsantrag-kanzleramt-kuendigt-beratungen-an-100.html",
-   "published": "2026-12-18T19:28:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T19:28:42+00:00",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n6381502106",
-   "topic": "politik",
-   "title": "Leistungsempfänger - Nullrunde bei Grundsicherung bis Mitte 2028",
-   "text": "Für Empfängerinnen und Empfänger der Grundsicherung sollen die Leistungssätze bis Mitte 2028 eingefrorenen werden.",
-   "link": "https://www.deutschlandfunk.de/nullrunde-bei-grundsicherung-bis-mitte-100.html",
-   "published": "2026-12-18T19:28:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T19:28:42+00:00"
-  },
-  {
-   "id": "n393f1ad9ab",
-   "topic": "politik",
-   "title": "Designierte SPD-Vorsitzende - Schwesig und Heil bekennen sich zur Bundesregierung: \"Gemeinsame Verantwortung\"",
-   "text": "Die designierten SPD-Vorsitzenden Schwesig und Heil haben sich zur Koalition mit der Union bekannt. Beide äußerten sich in Berlin auf einer gemeinsamen Pressekonferenz. Neben der Bundesregierung äußerten sie sich auch zur Rolle des scheidenden Parteivorsitzenden Klingbeil.",
-   "link": "https://www.deutschlandfunk.de/schwesig-und-heil-bekennen-sich-zur-bundesregierung-gemeinsame-verantwortung-100.html",
-   "published": "2026-12-18T19:28:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T19:28:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/1e/d0/60/3b/1ed0603b-1b31-4485-ab10-c0928e1b466d/schwesig-heil-spd-vorstellung-100-1920x1920.jpg"
-  },
-  {
-   "id": "n077bffd2c7",
-   "topic": "politik",
-   "title": "Trotz Haushaltssperre - AfD-Regierung will Frauenhäuser in Sachsen-Anhalt weiter finanzieren",
-   "text": "In Sachsen-Anhalt will die neue AfD-Regierung Frauenhäuser von der Haushaltssperre ausnehmen.",
-   "link": "https://www.deutschlandfunk.de/afd-regierung-will-frauenhaeuser-in-sachsen-anhalt-weiter-finanzieren-100.html",
-   "published": "2026-12-18T19:28:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T19:28:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/76/1c/71/f2/761c71f2-f5a0-48cd-b616-f710660d9eee/frauenhaus-104-1920x1920.jpg"
-  },
-  {
-   "id": "neb700ccc29",
-   "topic": "politik",
-   "title": "Außenminister-Treffen - Wadephul: \"Deutschland bereit, zur Sicherung der freien Schifffahrt in der Straße von Hormus beizutragen\"",
-   "text": "Nach einem Treffen mit sieben internationalen Amtskollegen hat Bundesaußenminister Wadephul die Bereitschaft Deutschlands bekräftigt, einen Beitrag zur Sicherung der freien Schifffahrt in der Straße von Hormus zu leisten.",
-   "link": "https://www.deutschlandfunk.de/wadephul-deutschland-bereit-zur-sicherung-der-freien-schifffahrt-in-der-strasse-von-hormus-beizutrag-100.html",
-   "published": "2026-12-18T19:28:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T19:28:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/17/63/0e/76/17630e76-9760-4bfd-97ee-d4176e45573f/aussenminister-treffen-in-berlin-100-1920x1920.jpg"
-  },
-  {
-   "id": "nb3c0da11b2",
-   "topic": "politik",
-   "title": "Ukraine-Krieg - Putin ordnet erneut Aufstockung der russischen Armee an",
-   "text": "Der russische Präsident Putin hat zum fünften Mal in diesem Jahr eine Aufstockung der Armee verfügt.",
-   "link": "https://www.deutschlandfunk.de/putin-ordnet-erneut-aufstockung-der-russischen-armee-an-100.html",
-   "published": "2026-12-18T19:28:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-20T19:28:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/4e/53/c8/7d/4e53c87d-155f-4c68-8573-3ae6a1acf18d/soldaten-russland-100-1920x1920.jpg"
-  },
-  {
-   "id": "n2544ca3c3a",
-   "topic": "politik",
-   "title": "Stadt Gießen untersagt Nutzung von geplanter Methadonpraxis",
-   "text": "Der geplante Umzug einer Methadonpraxis neben einen Kinderspielplatz in Gießen sorgt für Diskussionen. Jetzt hat die Stadt die Nutzung der neuen Räume untersagt. Doch das muss die Eröffnung zum Jahreswechsel nicht verhindern.",
-   "link": "https://www.hessenschau.de/gesellschaft/stadt-giessen-untersagt-nutzung-von-geplanter-methadonpraxis-v1,giessen-arztpraxis-100.html",
-   "published": "2026-12-18T19:28:10+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T19:28:10+00:00",
-   "img": "https://www.hessenschau.de/gesellschaft/giessen-methadon-106~_t-1797324934175_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n41267e9a6c",
-   "topic": "politik",
-   "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
-   "text": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
-   "published": "2026-12-18T19:25:47+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T19:25:47+00:00",
-   "img": "https://images.tagesschau.de/image/c3907391-f9b2-4709-a2f9-2395d2869aed/AAABooqeG6s/AAABnSSvrFg/16x9-big/dobrindt-600.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "AfD-Verbotsverfahren - Özdemir appelliert an Bund und Länder",
-     "link": "https://www.deutschlandfunk.de/oezdemir-appelliert-an-bund-und-laender-102.html"
-    }
-   ]
   }
  ]
 }
