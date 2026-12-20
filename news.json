@@ -1,55 +1,415 @@
 {
- "generated": "2026-12-20T12:18:10.209701+00:00",
+ "generated": "2026-12-20T19:20:04.278060+00:00",
  "briefing": [
   "n94f297a9c6",
+  "n49bd53c6f7",
   "n88003a7b91",
   "n622ac23466",
-  "n486d269db4",
-  "n2ea0bbf1b3",
+  "nf2a8e36440",
+  "ne23f220730",
+  "ndf0b90e9a0",
   "n5ce9dccc0b",
-  "n78266dda3a",
-  "n0a486617c1",
   "n4bba739726"
  ],
  "ranked": [
   {
    "id": "n94f297a9c6",
-   "s": 40.6
+   "s": 38.8
+  },
+  {
+   "id": "n49bd53c6f7",
+   "s": 28.0
   },
   {
    "id": "n88003a7b91",
-   "s": 29.6
-  },
-  {
-   "id": "n622ac23466",
    "s": 27.8
   },
   {
-   "id": "n486d269db4",
-   "s": 27.0
+   "id": "n622ac23466",
+   "s": 26.1
   },
   {
-   "id": "n2ea0bbf1b3",
-   "s": 24.0
-  },
-  {
-   "id": "n5ce9dccc0b",
-   "s": 22.8
-  },
-  {
-   "id": "n78266dda3a",
-   "s": 22.8
-  },
-  {
-   "id": "n0a486617c1",
+   "id": "nf2a8e36440",
    "s": 22.7
   },
   {
+   "id": "ne23f220730",
+   "s": 22.4
+  },
+  {
+   "id": "ndf0b90e9a0",
+   "s": 22.2
+  },
+  {
+   "id": "n5ce9dccc0b",
+   "s": 21.1
+  },
+  {
    "id": "n4bba739726",
-   "s": 22.6
+   "s": 20.8
   }
  ],
  "items": [
+  {
+   "id": "n49bd53c6f7",
+   "topic": "politik",
+   "title": "Brandenburg - Tesla plant Tausende neue Mitarbeiter für Werksausbau in Grünheide",
+   "text": "Der US-Elektroautokonzern Tesla plant, für den Ausbau seines Werks im brandenburgischen Grünheide Tausende Mitarbeiter neu einzustellen. Werksleiter Thierig sagte der Deutschen Presse-Agentur, er gehe davon aus, dass zu den derzeit rund 13.000 Beschäftigten eine vierstellige Anzahl an Arbeitern hinzukomme.",
+   "link": "https://www.deutschlandfunk.de/tesla-plant-tausende-neue-mitarbeiter-fuer-werksausbau-in-gruenheide-100.html",
+   "published": "2026-12-20T19:17:46+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T19:17:46+00:00",
+   "img": "https://bilder.deutschlandfunk.de/0f/e4/b4/b8/0fe4b4b8-7002-44e0-b3e3-0fc0f7232cb3/tesla-fabrik-gruenheide-werk-teil-genehmigung-werksausbau-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Golem.de",
+     "title": "Grünheide: Tesla plant Tausende neue Jobs für Robotaxi-Produktion",
+     "link": "https://www.golem.de/news/gruenheide-tesla-plant-tausende-neue-jobs-fuer-robotaxi-produktion-2612-216580.html"
+    }
+   ]
+  },
+  {
+   "id": "ncc47867362",
+   "topic": "politik",
+   "title": "Europameisterschaft - Deutsche Handballerinnen verlieren EM-Finale gegen Frankreich mit 18:28",
+   "text": "Deutschlands Handballerinnen haben den ersten EM-Titel verpasst. Sie unterlagen im Finale der Europameisterschaft in Kattowitz gegen Frankreich mit 18:28. Für das deutsche Team war es die erste Niederlage bei dieser EM nach zuvor acht Siegen.",
+   "link": "https://www.deutschlandfunk.de/deutsche-handballerinnen-verlieren-em-finale-gegen-frankreich-mit-18-100.html",
+   "published": "2026-12-20T19:17:46+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T19:17:46+00:00",
+   "img": "https://bilder.deutschlandfunk.de/1a/0b/1c/07/1a0b1c07-bef0-4a69-9ae5-3c5bdbac5715/handball-frauen-deutschland-niederlage-100-1920x1920.jpg"
+  },
+  {
+   "id": "n0287067abf",
+   "topic": "politik",
+   "title": "Magdeburg - Gedenken an Opfer des Weihnachtsmarkt-Anschlags 2024",
+   "text": "In Magdeburg ist an die Opfer des Anschlags auf den Weihnachtsmarkt vor zwei Jahren erinnert worden. An einem Gedenkgottesdienst in der Johanniskirche nahmen auch Ministerpräsident Siegmund und Oberbürgermeisterin Borris teil.",
+   "link": "https://www.deutschlandfunk.de/gedenken-an-opfer-des-weihnachtsmarkt-anschlags-100.html",
+   "published": "2026-12-20T19:17:46+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T19:17:46+00:00",
+   "img": "https://bilder.deutschlandfunk.de/ce/25/60/f3/ce2560f3-284d-4471-8f68-bdbe0a0ab5a2/magdeburg-kirche-gedenken-100-1920x1920.jpg"
+  },
+  {
+   "id": "n0397a81274",
+   "topic": "politik",
+   "title": "Ringen um AfD-Prüfverfahren - Mehrere Ministerpräsidenten drängen auf Bund-Länder-Kompromiss",
+   "text": "Nach dem Beschluss des Bundesrats zur Prüfung der Chancen eines AfD-Verbotsverfahrens ringen Länder und Bund um das weitere Vorgehen.",
+   "link": "https://www.deutschlandfunk.de/mehrere-ministerpraesidenten-draengen-auf-bund-laender-kompromiss-100.html",
+   "published": "2026-12-20T19:17:46+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T19:17:46+00:00",
+   "img": "https://bilder.deutschlandfunk.de/f9/68/6f/a9/f9686fa9-bb79-497a-bb81-285c9a186b1c/pruef-bundesrat-afd-verbotsverfahren-100-1920x1920.jpg"
+  },
+  {
+   "id": "n23632a0bff",
+   "topic": "politik",
+   "title": "Potsdam - Deutsche Bahn rechnet nach ICE-Unfall mit tagelangen Reparaturen an der Strecke",
+   "text": "Nach dem ICE-Unfall bei Potsdam sind nach Angaben der Deutschen Bahn Reparaturarbeiten an der Unfallstelle nötig.",
+   "link": "https://www.deutschlandfunk.de/deutsche-bahn-rechnet-nach-ice-unfall-mit-tagelangen-reparaturen-an-der-strecke-100.html",
+   "published": "2026-12-20T19:17:46+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T19:17:46+00:00",
+   "img": "https://bilder.deutschlandfunk.de/c1/1c/26/56/c11c2656-3f73-44d3-8a6b-73f4bb31d415/ice-unfall-104-1920x1920.jpg"
+  },
+  {
+   "id": "n4067bc6fa6",
+   "topic": "politik",
+   "title": "Libanon - Zehntausende Hisbollah-Anhänger demonstrieren in Beirut - Zwei Tote und mehrere Verletzte durch Schüsse",
+   "text": "In der libanesischen Hauptstadt Beirut haben rund 200.000 Anhänger der Hisbollah gegen die Entscheidung der libanesischen Regierung demonstriert, die vom Iran unterstützte Hisbollah zu entwaffnen. Bei Schüssen wurden nach Behördenangaben zwei Menschen getötet und fünf verletzt. Der mutmaßliche Schütze wurde …",
+   "link": "https://www.deutschlandfunk.de/zehntausende-hisbollah-anhaenger-demonstrieren-in-beirut-zwei-tote-und-mehrere-verletzte-durch-schue-100.html",
+   "published": "2026-12-20T19:17:46+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-22T19:17:46+00:00"
+  },
+  {
+   "id": "n525395151a",
+   "topic": "nfl",
+   "title": "NY Giants vs. Cleveland Browns, Week 15: Live updates, discussion, highlights, news",
+   "text": "Follow and discuss Sunday’s Giants-Brown action right here.",
+   "link": "https://sports.yahoo.com/nfl/articles/ny-giants-vs-cleveland-browns-152714418.html",
+   "published": "2026-12-20T19:11:46+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-25T19:11:46+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/69a724407620a8c649655639dbd42663.jpg"
+  },
+  {
+   "id": "n30d07101be",
+   "topic": "nfl",
+   "title": "Steelers received trade offer for Mason Rudolph",
+   "text": "Steelers received trade calls for QB Mason Rudolph.",
+   "link": "https://sports.yahoo.com/nfl/articles/steelers-received-trade-offer-mason-190643680.html",
+   "published": "2026-12-20T19:06:43+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-25T19:06:43+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/e767d53fe5983d6f485da1348329da7c.jpg"
+  },
+  {
+   "id": "nc39a1801ed",
+   "topic": "politik",
+   "title": "HSG Wetzlar gewinnt wichtigen Keller-Krimi",
+   "text": "Sieg gegen den Tabellennachbarn: Die HSG Wetzlar hat im Tabellenkeller einen ganz wichtigen Sieg gefeiert. Gegen den Bergischen HC war es dabei sehr lange sehr spannend.",
+   "link": "https://www.hessenschau.de/sport/handball/hsg-wetzlar/hsg-wetzlar-gewinnt-wichtigen-keller-krimi-v1,hsg-bhc-112.html",
+   "published": "2026-12-20T19:00:48+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-24T19:00:48+00:00",
+   "img": "https://www.hessenschau.de/sport/handball/hsg-wetzlar/hsg-bhc-110~_t-1797789575123_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "nbfb726d22c",
+   "topic": "it",
+   "title": "Top 10: Die beste Powerstation im Test – Energie für Stromausfall & Camping",
+   "text": "Mobile Solargeneratoren liefern netzunabhängig Strom – unterwegs oder daheim. Wir zeigen die besten zehn Powerstations aus über 60 Tests.",
+   "link": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-powerstation-im-test-energie-fuer-stromausfall-und-camping/1f379f0?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-20T19:00:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-25T19:00:00+00:00"
+  },
+  {
+   "id": "n73510bc48e",
+   "topic": "nfl",
+   "title": "Titans' Carnell Tate heads to locker room after suffering ankle injury in first quarter vs. Colts",
+   "text": "The Offensive Rookie of the Year favorite walked to the locker room after catching three passes for 21 yards, leaving Tennessee without the NFL's rookie receiving leader",
+   "link": "https://www.cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts/",
+   "published": "2026-12-20T18:53:25+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-25T18:53:25+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/20/77edad93-d169-43b3-a708-65b297e3dccf/tate.jpg"
+  },
+  {
+   "id": "n9f89f8496e",
+   "topic": "nfl",
+   "title": "NFL Week 15 expert picks, best bets, odds: Vikings to get revenge vs. Lions? Take Browns over Giants?",
+   "text": "CBS Sports and SportsLine experts break down every single NFL game in Week 15 table",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks/",
+   "published": "2026-12-20T18:26:38+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-25T18:26:38+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/17/16f35994-1a13-482d-a5e7-46738521e929/justin-jefferson-vikings-5.jpg"
+  },
+  {
+   "id": "nf2a8e36440",
+   "topic": "welt",
+   "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+   "text": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
+   "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+   "published": "2026-12-20T17:56:12+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-23T17:56:12+00:00",
+   "img": "https://images.tagesschau.de/image/eb9678c3-0be9-4281-afee-c51e794904de/AAABopL7P94/AAABnSSvrFg/16x9-big/kerch-bruecke-krim-100.jpg?width=1920"
+  },
+  {
+   "id": "ne23f220730",
+   "topic": "welt",
+   "title": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
+   "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
+   "link": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
+   "published": "2026-12-20T17:01:32+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-23T17:01:32+00:00",
+   "img": "https://images.tagesschau.de/image/1631399e-0b3b-4c1b-959b-d075d59a8c7f/AAABopRcJfQ/AAABnSSvrFg/16x9-big/serbien-fabrik-explosion-satellitenfoto-100.jpg?width=1920"
+  },
+  {
+   "id": "n1b4f11bfec",
+   "topic": "it",
+   "title": "„Fast Tech“ als Weihnachtsgeschenk – die versteckten Risiken",
+   "text": "Kleine LED-Leselampen, elektrische Handwärmer oder blinkende Leuchtdeko: Viele solcher Gadgets haben einen unsichtbaren Preis.",
+   "link": "https://www.heise.de/news/Fast-Tech-als-Weihnachtsgeschenk-die-versteckten-Risiken-11567324.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-20T17:01:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-25T17:01:00+00:00"
+  },
+  {
+   "id": "nc9cfb1d675",
+   "topic": "it",
+   "title": "Meta Muse Glimmer 1.5: Neues offenes KI-Modell für Coding",
+   "text": "Metas neues KI-Modell Muse Glimmer 1.5 läuft lokal und überzeugt beim Coden. Bei reinem Faktenwissen zeigt es jedoch Schwächen.",
+   "link": "https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-20T16:35:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-25T16:35:00+00:00"
+  },
+  {
+   "id": "n447dfe041c",
+   "topic": "ki",
+   "title": "Microsoft-Chef Nadella: KI-Labore legen Brände und verkaufen dann die Feuerlöscher",
+   "text": "Microsoft-Chef Satya Nadella gibt JPMorgan-Boss Jamie Dimon recht, der KI-Labore mit Brandstiftern verglich, die gleichzeitig Feuerlöscher verkaufen. Nadella fordert unter anderem Vorab-Zugang zu neuen Modellen für Abwehrteams und Schutzsysteme zu reinen Rechenkosten. Derweil werden frei verfügbare chinesische Modelle …",
+   "link": "https://the-decoder.de/microsoft-chef-nadella-ki-labore-legen-braende-und-verkaufen-dann-die-feuerloescher/",
+   "published": "2026-12-20T16:27:16+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-27T16:27:16+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/fire_defense_cyberscurity.png"
+  },
+  {
+   "id": "ndf0b90e9a0",
+   "topic": "welt",
+   "title": "Wie ein deutscher Notfallsanitäter Kinder aus der Ukraine evakuiert",
+   "text": "Notfallsanitäter Marc Friedrich hatte einen guten Job in Deutschland. Nach Beginn des Einmarsches Russlands in die Ukraine änderte er sein Leben und ging nach Kyjiw, um ukrainischen Kindern zu helfen.",
+   "link": "https://www.dw.com/de/wie-ein-deutscher-notfallsanitäter-kinder-aus-der-ukraine-evakuiert/a-80134172?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-20T16:19:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-24T16:19:00+00:00",
+   "img": "https://static.dw.com/image/79798768_302.jpg"
+  },
+  {
+   "id": "n6f02689cdc",
+   "topic": "ki",
+   "title": "Geldgeber werden nervös: OpenAI bekommt Geld nur noch zu härteren Bedingungen",
+   "text": "OpenAIs Kreditgeber drängen auf kürzere Laufzeiten von drei statt fünf Jahren und verlangen die volle Schuldenrückzahlung bis zum Ende der Leasingverträge. Ohne Rating großer Agenturen bleibt dem Unternehmen der Anleihenmarkt verschlossen. Laut Berichten verbrennt OpenAI 2026 und 2027 zusammen rund 85 Milliarden …",
+   "link": "https://the-decoder.de/geldgeber-werden-nervoes-openai-bekommt-geld-nur-noch-zu-haerteren-bedingungen/",
+   "published": "2026-12-20T15:38:37+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-27T15:38:37+00:00"
+  },
+  {
+   "id": "n40c3735fb9",
+   "topic": "ki",
+   "title": "OpenAI, Oracle, Nvidia: Wie Nutzungsbedingungen unabhängige KI-Forschung ausbremsen",
+   "text": "Stanford-Forscher haben über 30.000 Nutzungsbedingungen von Technologieunternehmen ausgewertet und festgestellt, dass der Anteil vertraglicher Testbeschränkungen zwischen 2019 und 2026 um rund 70 Prozent gestiegen ist. Besonders betroffen: Software-Firmen mit über einer Milliarde Dollar Umsatz. Die Klauseln können …",
+   "link": "https://the-decoder.de/openai-oracle-nvidia-wie-nutzungsbedingungen-unabhaengige-ki-forschung-ausbremsen/",
+   "published": "2026-12-20T15:31:23+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-27T15:31:23+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/benchmark_gag_clauses.jpg"
+  },
+  {
+   "id": "n1bc15a5673",
+   "topic": "it",
+   "title": "Siri: Apple sucht Forscher für KI-Agenten auf dem iPhone",
+   "text": "Apple entwickelt offenbar KI-Agenten, die Aufgaben direkt auf dem iPhone erledigen. ( Siri , Apple )",
+   "link": "https://www.golem.de/news/siri-apple-sucht-forscher-fuer-ki-agenten-auf-dem-iphone-2612-216584.html",
+   "published": "2026-12-20T15:03:01+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-25T15:03:01+00:00",
+   "img": "https://www.golem.de/2612/216584-615071-615069_rc.jpg"
+  },
+  {
+   "id": "n820942573c",
+   "topic": "it",
+   "title": "Grünheide: Tesla plant Tausende neue Jobs für Robotaxi-Produktion",
+   "text": "Tesla will sein Werk in Grünheide für den Bau autonomer Cybercabs erweitern. Zugleich sind Tausende zusätzliche Stellen geplant. ( Gigafactory Berlin , Elektroauto )",
+   "link": "https://www.golem.de/news/gruenheide-tesla-plant-tausende-neue-jobs-fuer-robotaxi-produktion-2612-216580.html",
+   "published": "2026-12-20T14:33:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-25T14:33:02+00:00",
+   "img": "https://www.golem.de/2612/216580-615053-615051_rc.jpg",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Brandenburg - Tesla plant Tausende neue Mitarbeiter für Werksausbau in Grünheide",
+     "link": "https://www.deutschlandfunk.de/tesla-plant-tausende-neue-mitarbeiter-fuer-werksausbau-in-gruenheide-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n06d9af357a",
+   "topic": "wirtschaft",
+   "title": "Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?",
+   "text": "Mehr als 850 Netzbetreiber bringen in Deutschland den Strom in jeden Haushalt - historisch gewachsen und oft ineffizient. Kooperationen und Fusionen könnten die Kosten für Verbraucher senken. Doch es gibt auch Bedenken. Von Steffen Clement.",
+   "link": "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html",
+   "published": "2026-12-20T14:23:16+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-23T14:23:16+00:00",
+   "img": "https://images.tagesschau.de/image/aee50d2b-d23e-4283-9887-1cfe35979490/AAABolUn5ks/AAABnSSvrFg/16x9-big/smartmeter-116.jpg?width=1920"
+  },
+  {
+   "id": "ne9d9328889",
+   "topic": "politik",
+   "title": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
+   "text": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden in Deutschland sein? Von Gabor Halasz.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
+   "published": "2026-12-20T14:15:49+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-23T14:15:49+00:00",
+   "img": "https://images.tagesschau.de/image/aec76f93-0524-4174-864b-f6ce1d1d6c6c/AAABopPUZq8/AAABnSSvrFg/16x9-big/knobloch-108.jpg?width=1920"
+  },
+  {
+   "id": "n7b28b12929",
+   "topic": "wissenschaft",
+   "title": "Singen: Wohltat aus der Kehle",
+   "text": "Ob allein oder im Chor, in der Weihnachtszeit oder während des restlichen Jahres: Singen tut Menschen gut – körperlich und seelisch.",
+   "link": "https://www.spektrum.de/news/singen-multivitamin-aus-der-kehle/2352156",
+   "published": "2026-12-20T13:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-03T13:00:00+00:00"
+  },
+  {
+   "id": "nafbc63e801",
+   "topic": "welt",
+   "title": "USA: Schule der Weihnachtsmänner",
+   "text": "Einen richtigen Weihnachtsmann zu spielen, verlangt mehr, als nur ein Kostüm überzuziehen. In den USA wird das seit 90 Jahren an einer Schule gelehrt - und auf dem Lehrplan steht nicht nur die richtige Art, \"Ho, Ho, Ho\" zu sagen. Von T. Börgers.",
+   "link": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html",
+   "published": "2026-12-20T12:38:56+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-23T12:38:56+00:00",
+   "img": "https://images.tagesschau.de/image/6a9d6be1-39bb-4138-a28b-0c5246561f1f/AAABok-RY4g/AAABnSSvrFg/16x9-big/santa-school-102.jpg?width=1920"
+  },
+  {
+   "id": "n200ba6f9b9",
+   "topic": "wirtschaft",
+   "title": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut",
+   "text": "Für den Einzelhandel ist es die wichtigste Zeit im Jahr - aber auch diesmal sind viele Händler vom Weihnachtsgeschäft enttäuscht. Einige von ihnen hoffen allerdings noch auf Käufe in letzter Minute.",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html",
+   "published": "2026-12-20T12:21:16+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-23T12:21:16+00:00",
+   "img": "https://images.tagesschau.de/image/27008c38-26f9-49b1-a826-9cc788d8639c/AAABopNmLQo/AAABnSSvrFg/16x9-big/einzelhandel-weihnachten-112.jpg?width=1920"
+  },
   {
    "id": "n36969ee88b",
    "topic": "politik",
@@ -114,19 +474,6 @@
    "lang": "de",
    "expires": "2026-12-27T11:42:11+00:00",
    "img": "https://the-decoder.de/wp-content/uploads/2026/12/lawrence_Cambridge-University.png"
-  },
-  {
-   "id": "n49bd53c6f7",
-   "topic": "politik",
-   "title": "Brandenburg - Tesla plant Tausende neue Mitarbeiter für Werksausbau in Grünheide",
-   "text": "Der US-Elektroautokonzern Tesla plant, für den Ausbau seines Werks im brandenburgischen Grünheide Tausende Mitarbeiter neu einzustellen. Werksleiter Thierig sagte der Deutschen Presse-Agentur, er gehe davon aus, dass zu den derzeit rund 13.000 Beschäftigten eine vierstellige Anzahl an Arbeitern hinzukomme.",
-   "link": "https://www.deutschlandfunk.de/tesla-plant-tausende-neue-mitarbeiter-fuer-werksausbau-in-gruenheide-100.html",
-   "published": "2026-12-20T11:38:08+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T11:38:08+00:00",
-   "img": "https://bilder.deutschlandfunk.de/0f/e4/b4/b8/0fe4b4b8-7002-44e0-b3e3-0fc0f7232cb3/tesla-fabrik-gruenheide-werk-teil-genehmigung-werksausbau-100-1920x1920.jpg"
   },
   {
    "id": "n98cf11f35f",
@@ -196,14 +543,13 @@
    "source": "Deutschlandfunk",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
-   "expires": "2026-12-22T11:38:08+00:00",
-   "img": "https://bilder.deutschlandfunk.de/94/ef/f7/44/94eff744-ce05-4227-a8d0-616d9fc096c7/hisbollah-beirut-100-1280x1280.jpg"
+   "expires": "2026-12-22T11:38:08+00:00"
   },
   {
    "id": "n622ac23466",
    "topic": "politik",
    "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
-   "text": "Nachdem der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremste Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Und Ministerpräsident Wüst ruft zum Kompromiss auf.",
+   "text": "Seit der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremst Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Und Ministerpräsident Wüst ruft zum Kompromiss auf.",
    "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
    "published": "2026-12-20T11:36:08+00:00",
    "source": "Tagesschau",
@@ -396,19 +742,6 @@
    "img": "https://images.tagesschau.de/image/0d4ca62b-abdb-4a3f-8e18-3a30a7541c14/AAABopLiVAU/AAABnSSvrFg/16x9-big/ticketschranke-104.jpg?width=1920"
   },
   {
-   "id": "nf2a8e36440",
-   "topic": "welt",
-   "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
-   "text": "Das Prestige-Projekt von Kremlchef Putin ist offenbar erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
-   "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
-   "published": "2026-12-20T09:43:35+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T09:43:35+00:00",
-   "img": "https://images.tagesschau.de/image/eb9678c3-0be9-4281-afee-c51e794904de/AAABopL7P94/AAABnSSvrFg/16x9-big/kerch-bruecke-krim-100.jpg?width=1920"
-  },
-  {
    "id": "ncade538153",
    "topic": "welt",
    "title": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
@@ -503,19 +836,6 @@
    "lang": "en",
    "expires": "2026-12-25T06:00:17+00:00",
    "img": "https://sportshub.cbsistatic.com/i/2026/12/17/1a7d8fbf-b759-4f78-af81-c73b0b42cd31/kirk-cousins-minnesota-vikings-2.jpg"
-  },
-  {
-   "id": "n9f89f8496e",
-   "topic": "nfl",
-   "title": "NFL Week 15 expert picks, best bets, odds: Will Vikings get revenge vs. Lions? Take Browns over Giants?",
-   "text": "CBS Sports and SportsLine experts break down every single NFL game in Week 15 table",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks/",
-   "published": "2026-12-20T05:00:47+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-25T05:00:47+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/17/16f35994-1a13-482d-a5e7-46738521e929/justin-jefferson-vikings-5.jpg"
   },
   {
    "id": "n35cab88998",
@@ -1174,14 +1494,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-21T14:46:21+00:00",
-   "img": "https://bilder.deutschlandfunk.de/ce/5d/41/55/ce5d4155-d763-4d2c-bb87-d35abc7a7b6c/f-16-rumaenien-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-     "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
-    }
-   ]
+   "img": "https://bilder.deutschlandfunk.de/ce/5d/41/55/ce5d4155-d763-4d2c-bb87-d35abc7a7b6c/f-16-rumaenien-100-1920x1920.jpg"
   },
   {
    "id": "n2f3d13aedb",
@@ -1401,318 +1714,6 @@
    "lang": "de",
    "expires": "2026-12-26T12:35:20+00:00",
    "img": "https://the-decoder.de/wp-content/uploads/2026/12/revelen.jpg"
-  },
-  {
-   "id": "n486d269db4",
-   "topic": "welt",
-   "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-   "text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
-   "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
-   "published": "2026-12-19T12:25:03+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T12:25:03+00:00",
-   "img": "https://images.tagesschau.de/image/114c531f-0c56-4653-afa9-3956597e1b73/AAABoo1Xi3o/AAABnSSvrFg/16x9-big/rumaenien-366.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Schwarzes Meer - Rumänien macht Russland für Drohnenangriffe auf Handelsschiffe verantwortlich",
-     "link": "https://www.deutschlandfunk.de/rumaenien-macht-russland-fuer-drohnenangriffe-auf-handelsschiffe-verantwortlich-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n65c8090d56",
-   "topic": "it",
-   "title": "FAA: Flugsicherung in den USA bereitet offenbar umfassenden KI-Einsatz vor",
-   "text": "Die FAA plant, in der Flugsicherung umfangreich KI einzusetzen. Dabei sollen Menschen nur noch in Notfällen eingreifen. ( Luftfahrt , KI )",
-   "link": "https://www.golem.de/news/faa-flugsicherung-in-den-usa-bereitet-offenbar-umfassenden-ki-einsatz-vor-2612-216571.html",
-   "published": "2026-12-19T12:17:01+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-24T12:17:01+00:00",
-   "img": "https://www.golem.de/2612/216571-614990-614985_rc.jpg"
-  },
-  {
-   "id": "nb7dd4d5572",
-   "topic": "welt",
-   "title": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
-   "text": "Jedermann kann mithilfe von KI entwickelte Biowaffen bestellen - davor warnt ein KI-Unternehmen aus Ghana. In einem Experiment konnte sein eigenes Modell in kurzer Zeit eigenständig Tausende neuer Substanzen entwickeln. Von Georg Restle.",
-   "link": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
-   "published": "2026-12-19T12:09:38+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T12:09:38+00:00",
-   "img": "https://images.tagesschau.de/image/93759dd0-7675-4776-ae8d-585fd7565310/AAABoo4lcY8/AAABnSSvrFg/16x9-big/sendungsbild-1845320.jpg?width=1920"
-  },
-  {
-   "id": "nca4fa4ac9c",
-   "topic": "welt",
-   "title": "USA verkaufen Israel Waffen im Milliarden-Wert",
-   "text": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
-   "link": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-19T11:57:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-23T11:57:00+00:00",
-   "img": "https://static.dw.com/image/76510534_302.jpg"
-  },
-  {
-   "id": "n8d7a1ac6e3",
-   "topic": "it",
-   "title": "Nvidia-Affäre: USA bereiten Anklage gegen Alice Huang vor",
-   "text": "US-Handelsminister Howard Lutnick wurde im US-Senat zum Schmuggel von Nvidia-Chips nach China befragt. Zum Auftakt gab es eine überraschende Ankündigung.",
-   "link": "https://www.heise.de/news/Nvidia-Affaere-USA-bereiten-Anklage-gegen-Alice-Huang-vor-11566956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-19T11:56:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-24T11:56:00+00:00"
-  },
-  {
-   "id": "nedcdc0fb20",
-   "topic": "it",
-   "title": "Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall",
-   "text": "Wer die Shelly Cloud etwa zur Fernsteuerung der Heimautomatisierung nutzt, muss wegen eines IT-Vorfalls neue Zugangsdaten erstellen.",
-   "link": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-19T11:49:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-24T11:49:00+00:00"
-  },
-  {
-   "id": "n1e312338a5",
-   "topic": "welt",
-   "title": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
-   "text": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen. Arabische Israelis leben in ständiger Angst vor Gewalt. Von F. Boeselager.",
-   "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
-   "published": "2026-12-19T11:12:25+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T11:12:25+00:00",
-   "img": "https://images.tagesschau.de/image/cc1463d6-d6eb-45bd-8115-482b4b7dd718/AAABoo3q96w/AAABnSSvrFg/16x9-big/israel-protest-feuer-fahne-100.jpg?width=1920"
-  },
-  {
-   "id": "n02c0066b13",
-   "topic": "welt",
-   "title": "Präsident Trump droht Südkorea mit US-Truppenabzug",
-   "text": "In seinem Handelsstreit mit zahlreichen Ländern nimmt der US-Präsident jetzt Südkorea ins Visier. Vor Journalisten richtet Trump an den wichtigen Verbündeten markige Worte.",
-   "link": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-19T11:11:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-23T11:11:00+00:00",
-   "img": "https://static.dw.com/image/80265385_302.jpeg"
-  },
-  {
-   "id": "n4f40e37cec",
-   "topic": "wissenschaft",
-   "title": "Vorsicht, Denkfalle! : Warum das Singuläre oft in die Irre führt",
-   "text": "Allzu oft genügen wenige Beispiele, damit wir einen Trend sehen, den es gar nicht gibt. Unser Psychologie-Kolumnist klärt auf.",
-   "link": "https://www.spektrum.de/kolumne/repraesentativitaetsbias-warum-wir-trends-sehen-die-es-nicht-gibt/2349419",
-   "published": "2026-12-19T11:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-02T11:00:00+00:00"
-  },
-  {
-   "id": "n868e2d71a4",
-   "topic": "wirtschaft",
-   "title": "Wie die VW-Krise Beschäftigten auch eine Chance bieten kann",
-   "text": "Die Autobranche steckt in der Krise. Niedersachsen ist mit dem angeschlagenen VW-Konzern besonders betroffen. Doch für manche Beschäftigte liegt in der Krise auch eine Chance. Von Helmut Eickhoff.",
-   "link": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
-   "published": "2026-12-19T09:53:39+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T09:53:39+00:00",
-   "img": "https://images.tagesschau.de/image/74aadf4e-3b65-40df-b495-d2c6cbc36d0f/AAABomWT1SQ/AAABnSSvrFg/16x9-big/dogan-104.jpg?width=1920"
-  },
-  {
-   "id": "ncf3a0718f4",
-   "topic": "welt",
-   "title": "US-Soldat wegen Insiderwette vor Maduro-Sturz verurteilt",
-   "text": "Der Angehörige einer US-Spezialeinheit war selbst an dem Einsatz beteiligt, der zur Gefangennahme des venezolanischen Präsidenten führte. Er hatte zuvor vertrauliche Informationen erhalten.",
-   "link": "https://www.dw.com/de/us-soldat-wegen-insiderwette-vor-maduro-sturz-verurteilt/a-80265674?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-19T09:40:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-23T09:40:00+00:00",
-   "img": "https://static.dw.com/image/76724077_302.jpg"
-  },
-  {
-   "id": "n50e9cb4041",
-   "topic": "politik",
-   "title": "\"Offene Flanken\" - Passauer Bischof Oster wünscht sich Brandmauer der Kirche auch nach links",
-   "text": "Der Passauer Bischof Oster fordert eine Abgrenzung der katholischen Kirche nicht nur zur AfD, sondern auch nach links.",
-   "link": "https://www.deutschlandfunk.de/passauer-bischof-oster-wuenscht-sich-brandmauer-der-kirche-auch-nach-links-100.html",
-   "published": "2026-12-19T09:12:53+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T09:12:53+00:00",
-   "img": "https://bilder.deutschlandfunk.de/55/69/38/e0/556938e0-e7d1-441b-90ef-e248f801a6ed/oster-passau-bischof-100-1920x1920.jpg"
-  },
-  {
-   "id": "na69df5916e",
-   "topic": "politik",
-   "title": "Historie - Indischer Bundesstaat Goa feiert 65. Jahrestag des Endes der Kolonialzeit",
-   "text": "Der westindische Bundesstaat Goa begeht heute den 65. Jahrestag seiner Befreiung von der portugiesischen Kolonialherrschaft.",
-   "link": "https://www.deutschlandfunk.de/indischer-bundesstaat-goa-feiert-65-jahrestag-des-endes-der-kolonialzeit-100.html",
-   "published": "2026-12-19T09:12:53+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T09:12:53+00:00"
-  },
-  {
-   "id": "n51e2364e94",
-   "topic": "politik",
-   "title": "USA - Mord an Versicherungsmanager in New York: Täter zu mehr als 35 Jahren Haft verurteilt",
-   "text": "Zwei Jahre nach dem Mord am Vorstandschef des größten Krankenversicherungskonzerns in den USA hat ein Bundesgericht in New York den Täter zu mehr als 35 Jahren Haft verurteilt.",
-   "link": "https://www.deutschlandfunk.de/mord-an-versicherungsmanager-in-new-york-taeter-zu-mehr-als-35-jahren-haft-verurteilt-110.html",
-   "published": "2026-12-19T09:12:53+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T09:12:53+00:00"
-  },
-  {
-   "id": "nad86669ce6",
-   "topic": "politik",
-   "title": "Iran - Gasmangel im Land: Studenten müssen vorerst zu Hause bleiben",
-   "text": "Im Iran findet an den Universitäten bis Mitte Januar wegen Gasknappheit kein Präsenzunterricht mehr statt.",
-   "link": "https://www.deutschlandfunk.de/gasmangel-im-land-studenten-muessen-vorerst-zu-hause-bleiben-100.html",
-   "published": "2026-12-19T09:12:53+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T09:12:53+00:00"
-  },
-  {
-   "id": "n2e6ef87fbd",
-   "topic": "politik",
-   "title": "Militär - Türkei will russische Raketenabwehr zugunsten von US-Kampfjets aufgeben",
-   "text": "Die Türkei will ihre russischen Raketenabwehrsysteme vom Typ S-400 ‌aufgeben, um ⁠moderne US-Kampfflugzeuge kaufen ⁠zu können.",
-   "link": "https://www.deutschlandfunk.de/tuerkei-will-russische-raketenabwehr-zugunsten-von-us-kampfjets-aufgeben-104.html",
-   "published": "2026-12-19T09:12:53+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T09:12:53+00:00",
-   "img": "https://bilder.deutschlandfunk.de/5a/22/c1/38/5a22c138-f502-4420-80ed-0aa3eecb6c6c/erdogan-autokratie-akp-100-1920x1920.jpg"
-  },
-  {
-   "id": "n8e514138cb",
-   "topic": "politik",
-   "title": "Rumänische Behörden - Drei Handelsschiffe im Schwarzen Meer von Drohnen getroffen - Kapitän vermisst",
-   "text": "Im Schwarzen Meer sind nach rumänischen Angaben drei Handelsschiffe von Drohnen getroffen worden.",
-   "link": "https://www.deutschlandfunk.de/drei-handelsschiffe-im-schwarzen-meer-von-drohnen-getroffen-kapitaen-vermisst-100.html",
-   "published": "2026-12-19T09:12:53+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-21T09:12:53+00:00",
-   "img": "https://bilder.deutschlandfunk.de/b2/e4/3c/f4/b2e43cf4-d5f0-4e15-9122-03c6426223fc/ukraine-russland-krieg-tanker-schwarzes-meer-angriff-100-1920x1920.jpg"
-  },
-  {
-   "id": "n9f40703ade",
-   "topic": "it",
-   "title": "(g+) Smart Home mit Go: Bewegungsdaten im Pacman-Stil animieren",
-   "text": "Strategisch positionierte Bewegungsmelder liefern Signale, die Mike Schilli mit einer Go-Terminal-App im Pacman-Look aufpoliert, um zu sehen, wer wo im Haus entlanggelaufen ist. Eine Anleitung von Michael Schilli ( Smart Home , Softwareentwicklung )",
-   "link": "https://www.golem.de/news/smart-home-mit-go-bewegungsdaten-im-pacman-stil-animieren-2612-216547.html",
-   "published": "2026-12-19T09:00:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-24T09:00:02+00:00",
-   "img": "https://www.golem.de/2612/216547-614871-614869_rc.jpg"
-  },
-  {
-   "id": "n5b0a00ed08",
-   "topic": "it",
-   "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
-   "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
-   "link": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-19T09:00:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-24T09:00:00+00:00"
-  },
-  {
-   "id": "n774181f6b5",
-   "topic": "politik",
-   "title": "News zu Eintracht Frankfurt",
-   "text": "Hier bekommen Sie immer die neuesten Nachrichten über Eintracht Frankfurt.",
-   "link": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/news-zu-eintracht-frankfurt--eintracht-in-leverkusen-gefordert,bundesliga-ticker-104.html",
-   "published": "2026-12-19T08:45:57+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T08:45:57+00:00",
-   "img": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/imago-huetter-burkardt-102~_t-1795790164209_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n4d22ef1fb5",
-   "topic": "it",
-   "title": "Bundestag: IP-Adressen: drei Monate auf Vorrat",
-   "text": "Provider müssen IP-Adressen künftig drei Monate lang speichern, auch ohne Verdacht. Der Bundesdatenschutzbeauftragte hält das für zu lange. ( Vorratsdatenspeicherung , Datenschutz )",
-   "link": "https://www.golem.de/news/bundestag-ip-adressen-drei-monate-auf-vorrat-2612-216565.html",
-   "published": "2026-12-19T08:35:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-24T08:35:02+00:00",
-   "img": "https://www.golem.de/2612/216565-614957-614955_rc.jpg"
-  },
-  {
-   "id": "nf358600b85",
-   "topic": "welt",
-   "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
-   "text": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
-   "published": "2026-12-19T08:21:55+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T08:21:55+00:00",
-   "img": "https://images.tagesschau.de/image/7776bee1-cf2b-4960-b428-079e26737d5f/AAABoo1kr4Y/AAABnSSvrFg/16x9-big/chuck-schumer-126.jpg?width=1920"
-  },
-  {
-   "id": "n5da83dad38",
-   "topic": "welt",
-   "title": "News kompakt: Pariser Stadtrat billigt extreme Parkgebühren",
-   "text": "In Paris steigen die Parkgebühren für Besucher drastisch an. Ein US-Elitesoldat verdiente mit Wetten auf Maduros Sturz mehr als 400.000 Dollar und wurde nun wegen Betrugs schuldig gesprochen. Der DW-Nachrichtenüberblick.",
-   "link": "https://www.dw.com/de/news-kompakt-pariser-stadtrat-billigt-extreme-parkgebühren/a-80265503?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-19T08:00:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-23T08:00:00+00:00",
-   "img": "https://static.dw.com/image/68154851_302.jpg"
-  },
-  {
-   "id": "n3279e12c01",
-   "topic": "wissenschaft",
-   "title": "Veganer vs. Fleischesser: Wer scheidet mehr AGEs aus? | Stefanie Kowar",
-   "text": "Low Carb, High Protein, Ayurveda, Pegan oder gar Pudding-Vegetarier? Im Dschungel der modernen Ernährungsempfehlungen blickt kaum noch jemand durch. Stefanie Ko",
-   "link": "https://www.spektrum.de/video/veganer-vs-fleischesser-wer-scheidet-mehr-ages-aus-stefanie-kowar/2359564",
-   "published": "2026-12-19T07:16:25+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-02T07:16:25+00:00"
   }
  ]
 }
