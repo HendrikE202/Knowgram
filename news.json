@@ -1,55 +1,539 @@
 {
- "generated": "2026-12-22T02:40:44.460861+00:00",
+ "generated": "2026-12-22T10:15:05.653077+00:00",
  "briefing": [
   "n445b0d37a3",
   "nbdb5cd2ac2",
   "ndf7fc3a197",
+  "n570c1e1363",
   "na8933e1185",
-  "na4da43ff17",
-  "nb59915837e",
+  "n8b862e5c37",
+  "n627ee52b63",
   "ndb2313f787",
-  "n5b629a6344",
-  "ndea8dbae34"
+  "n7141d200c5"
  ],
  "ranked": [
   {
    "id": "n445b0d37a3",
-   "s": 32.7
+   "s": 32.1
   },
   {
    "id": "nbdb5cd2ac2",
-   "s": 31.5
+   "s": 29.7
   },
   {
    "id": "ndf7fc3a197",
-   "s": 30.2
+   "s": 28.3
+  },
+  {
+   "id": "n570c1e1363",
+   "s": 27.7
   },
   {
    "id": "na8933e1185",
-   "s": 26.8
+   "s": 24.9
   },
   {
-   "id": "na4da43ff17",
-   "s": 25.7
+   "id": "n8b862e5c37",
+   "s": 22.7
   },
   {
-   "id": "nb59915837e",
-   "s": 23.7
+   "id": "n627ee52b63",
+   "s": 22.7
   },
   {
    "id": "ndb2313f787",
-   "s": 22.9
+   "s": 21.0
   },
   {
-   "id": "n5b629a6344",
-   "s": 22.9
-  },
-  {
-   "id": "ndea8dbae34",
-   "s": 21.6
+   "id": "n7141d200c5",
+   "s": 19.6
   }
  ],
  "items": [
+  {
+   "id": "n65b28f66c4",
+   "topic": "wissenschaft",
+   "title": "Ersticken wir bald in Solarmodul-Müll?",
+   "text": "Giftiger Müllberg oder Rohstoffschatz? In Deutschland sind rund 5 Millionen Photovoltaikanlagen installiert und viele Module werden in den kommenden Jahren ausgetauscht.",
+   "link": "https://www.spektrum.de/video/doktor-whatson-ersticken-wir-bald-in-solarmodul-muell/2359817",
+   "published": "2026-12-22T10:14:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-05T10:14:00+00:00"
+  },
+  {
+   "id": "n9b1994d0ae",
+   "topic": "it",
+   "title": "GPS-Spoofing: Ukraine lässt russische Drohnen glauben, sie seien in Peru",
+   "text": "Das Störsystem Lima soll Tausende Drohnen abgelenkt haben. Unabhängig belegt ist das nicht, in Kyjiw spinnen aber die Navis. ( Drohne , GPS )",
+   "link": "https://www.golem.de/news/gps-spoofing-ukraine-laesst-russische-drohnen-glauben-sie-seien-in-peru-2612-216644.html",
+   "published": "2026-12-22T10:12:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-27T10:12:02+00:00",
+   "img": "https://www.golem.de/2612/216644-615354-615352_rc.jpg"
+  },
+  {
+   "id": "n6d0b94a7a7",
+   "topic": "it",
+   "title": "Mac, Windows, Android: Arc-Browser wird heute deaktiviert",
+   "text": "Am heutigen Dienstag ist endgültig Schluss mit dem einst beliebten Browser der Browser Company of New York. Die Accounts werden abgedreht.",
+   "link": "https://www.heise.de/news/Mac-Windows-Android-Arc-Browser-wird-heute-deaktiviert-11568904.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-22T10:11:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-27T10:11:00+00:00"
+  },
+  {
+   "id": "nbaae49931c",
+   "topic": "nfl",
+   "title": "Golden Nuggets: We’re on to Kansas City",
+   "text": "Your daily San Francisco 49ers news for Tuesday, December 22nd, 2026",
+   "link": "https://sports.yahoo.com/nfl/articles/golden-nuggets-kansas-city-100600029.html",
+   "published": "2026-12-22T10:06:00+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-27T10:06:00+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/c959638f6905309e1d2772fedd036d6b.jpg"
+  },
+  {
+   "id": "n70bdf264aa",
+   "topic": "nfl",
+   "title": "8 winners and losers from the Patriots’ win over the Chiefs",
+   "text": "Hunter Henry, Rhamondre Stevenson, and other noteworthy players from Week 15.",
+   "link": "https://sports.yahoo.com/nfl/articles/8-winners-losers-patriots-win-100000050.html",
+   "published": "2026-12-22T10:00:00+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-27T10:00:00+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/58c4ae7e5218f303363d510c369e749b.jpg"
+  },
+  {
+   "id": "n6f7562227e",
+   "topic": "it",
+   "title": "Kernel-Release: Linux 7.4 bringt HDMI 2.1 für AMD-GPUs, Zen6- und M4-Support",
+   "text": "Der neue Linux-Kernel bringt umfassende Neuerungen und Unterstützung für AMD- und Apple-CPUs. Die nächste LTS-Version wird er aber wohl nicht. ( Linux , Apple )",
+   "link": "https://www.golem.de/news/kernel-release-linux-7-4-bringt-hdmi-2-1-fuer-amd-gpus-zen6-und-m4-support-2612-216635.html",
+   "published": "2026-12-22T09:56:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-27T09:56:02+00:00",
+   "img": "https://www.golem.de/2612/216635-615350-615348_rc.jpg"
+  },
+  {
+   "id": "n9a0615a5f3",
+   "topic": "it",
+   "title": "LLMs im Browser – Teil 2: Fehler vermeiden und Performance optimieren",
+   "text": "Wer LLMs im Browser betreibt, muss Modellformat, Quantisierung, Caching und Speicherbudget im Griff haben – sonst drohen Wartezeiten und Abbrüche.",
+   "link": "https://www.heise.de/hintergrund/LLMs-im-Browser-Teil-2-Fehler-vermeiden-und-Performance-optimieren-11567850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-22T09:48:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-27T09:48:00+00:00"
+  },
+  {
+   "id": "n91753e01cf",
+   "topic": "politik",
+   "title": "News zu Eintracht Frankfurt",
+   "text": "Hier bekommen Sie immer die neuesten Nachrichten über Eintracht Frankfurt.",
+   "link": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/news-zu-eintracht-frankfurt--zwangspause-fuer-fantreff-waldstadion,bundesliga-ticker-104.html",
+   "published": "2026-12-22T09:35:27+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-26T09:35:27+00:00",
+   "img": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/fantreff-waldstadion-100~_t-1797933848836_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "n4a9fca1da0",
+   "topic": "ki",
+   "title": "Anthropics Prompting-Tipps für Opus 5.6 setzen auf klare Ziele und offene Lösungswege",
+   "text": "Anthropic veröffentlicht einen Leitfaden für Claude Opus 5.6, das mehr Tests durchführt als sein Vorgänger und dadurch bei kleinen Aufgaben unnötig Zeit verliert. Regeln in der CLAUDE.md und Zeitvorgaben sollen das Verhalten steuern. Für große Agententeams bleibt das teuerste Claude Fable 5.2 erste Wahl. Der Artikel …",
+   "link": "https://the-decoder.de/anthropics-prompting-tipps-fuer-opus-5-6-setzen-auf-klare-ziele-und-offene-loesungswege/",
+   "published": "2026-12-22T09:33:55+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-29T09:33:55+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2024/11/Claude-Prompt-Optimization-title-scaled.webp"
+  },
+  {
+   "id": "n62557bc7dd",
+   "topic": "it",
+   "title": "heise+ | Zirkulationspumpe smart steuern mit ESP32-S3",
+   "text": "Mit Temperaturfühlern und einem ESP32-S3-Controller lernt diese Zirkulationspumpe den Tagesrhythmus, nach etwa zwei Wochen steht ein brauchbares Wochenprofil.",
+   "link": "https://www.heise.de/ratgeber/Zirkulationspumpe-smart-steuern-mit-ESP32-S3-11534864.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "published": "2026-12-22T09:30:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-27T09:30:00+00:00"
+  },
+  {
+   "id": "n570c1e1363",
+   "topic": "politik",
+   "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
+   "text": "Der Bundesrat will bei der Prüfung eines möglichen AfD-Verbotsverfahrens auf eine Arbeitsgruppe setzen. Von Kanzler Merz kommt dazu nun ein deutliches Nein. Auch andere Stimmen aus der Union sehen darin den falschen Weg im Umgang mit der AfD.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
+   "published": "2026-12-22T09:14:24+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T09:14:24+00:00",
+   "img": "https://images.tagesschau.de/image/e72850f1-6d14-400f-8158-6fe44067c4c9/AAABopyQ18U/AAABnSSvrFg/16x9-big/cdu-merz-134.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Bundesratsbeschluss - Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren ab",
+     "link": "https://www.deutschlandfunk.de/bundeskanzler-merz-lehnt-bund-laender-arbeitsgruppe-zu-afd-verbotsverfahren-ab-100.html"
+    }
+   ]
+  },
+  {
+   "id": "nc853d0e51a",
+   "topic": "welt",
+   "title": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
+   "text": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
+   "link": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
+   "published": "2026-12-22T09:05:03+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T09:05:03+00:00",
+   "img": "https://images.tagesschau.de/image/35cfb3fd-21f2-4583-bab7-e50d7d61a3f3/AAABopz_Puk/AAABnSSvrFg/16x9-big/moskau-436.jpg?width=1920"
+  },
+  {
+   "id": "nf680b9e8a6",
+   "topic": "wirtschaft",
+   "title": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
+   "text": "Kurz vor den Feiertagen springt der DAX nach oben, zeitweise sogar über die Marke von 26.000 Punkten. Doch die Sorgen in der KI-Welt wegen der neuen US-Exportkontrollen für Chips werden größer.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
+   "published": "2026-12-22T09:02:41+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T09:02:41+00:00",
+   "img": "https://images.tagesschau.de/image/ba26179d-2848-4711-999c-e9717f687202/AAABoc9s7Gc/AAABnSSvrFg/16x9-big/boerse-574.jpg?width=1920"
+  },
+  {
+   "id": "n8b862e5c37",
+   "topic": "politik",
+   "title": "Nach Regierungsübernahme - Sternsinger kommen nicht in Staatskanzlei von AfD-Landesregierung in Sachsen-Anhalt",
+   "text": "Die Sternsinger verzichten im kommenden Jahr darauf, den Segen in die Staatskanzlei der AfD-Landesregierung in Magdeburg zu bringen.",
+   "link": "https://www.deutschlandfunk.de/sternsinger-kommen-nicht-in-staatskanzlei-von-afd-landesregierung-in-sachsen-anhalt-100.html",
+   "published": "2026-12-22T09:02:05+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-24T09:02:05+00:00",
+   "img": "https://bilder.deutschlandfunk.de/95/29/9d/46/95299d46-06a5-4628-ab3a-2314e1e1abd9/aussendung-sternsinger-100-1920x1920.jpg"
+  },
+  {
+   "id": "nfd1cfbe3fd",
+   "topic": "politik",
+   "title": "Studie - Kaum noch bezahlbarer Wohnraum für Singles in Großstädten - Mietbelastung insgesamt stabil",
+   "text": "In deutschen Großstädten gibt es insbesondere für Alleinerziehende und Singles kaum mehr bezahlbaren Wohnraum. In den acht größten Städten war im Jahr 2024 weniger als jede dritte verfügbare Wohnung mit einem Medianeinkommen finanzierbar. Das geht aus einer Studie des Kieler Instituts für Weltwirtschaft hervor.",
+   "link": "https://www.deutschlandfunk.de/kaum-noch-bezahlbarer-wohnraum-fuer-singles-in-grossstaedten-mietbelastung-insgesamt-stabil-100.html",
+   "published": "2026-12-22T09:02:05+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-24T09:02:05+00:00",
+   "img": "https://bilder.deutschlandfunk.de/db/40/4e/8f/db404e8f-228a-4067-8eb9-9fbe89bd8b7f/wohnungssuche-mietwohnung-angebot-100-1920x1920.jpg"
+  },
+  {
+   "id": "n063dada4d0",
+   "topic": "politik",
+   "title": "Beschlüsse der Koalition - Kassenärzte kritisieren andauernde Unklarheit bei Regelung zu Krankschreibungen",
+   "text": "Der Vorstandsvorsitzende der Kassenärztlichen Bundesvereinigung, Gassen, hat vor Unsicherheiten bei Attesten im neuen Jahr gewarnt.",
+   "link": "https://www.deutschlandfunk.de/kassenaerzte-kritisieren-andauernde-unklarheit-bei-regelung-zu-krankschreibungen-100.html",
+   "published": "2026-12-22T09:02:05+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-24T09:02:05+00:00",
+   "img": "https://bilder.deutschlandfunk.de/NO/VA/_7/e9/NOVA_7e9b95fe7a4e4ff9b7da14c8d3fb399a/craft-12827267-asset-100-1920x1920.jpg"
+  },
+  {
+   "id": "n2f9a409cd4",
+   "topic": "politik",
+   "title": "Bundesratsbeschluss - Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren ab",
+   "text": "Bundeskanzler Merz hat einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens eine Absage erteilt. Es werde eine solche gemeinsame Arbeitsgruppe nicht geben, sagte der CDU-Vorsitzende im Podcast \"Machtwechsel\". Merz stellt sich damit gegen den Koalitionspartner SPD.",
+   "link": "https://www.deutschlandfunk.de/bundeskanzler-merz-lehnt-bund-laender-arbeitsgruppe-zu-afd-verbotsverfahren-ab-100.html",
+   "published": "2026-12-22T09:02:05+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-24T09:02:05+00:00",
+   "img": "https://bilder.deutschlandfunk.de/cc/c8/09/09/ccc80909-f971-40aa-bbcb-08807134709c/merz-bundestag-106-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
+    }
+   ]
+  },
+  {
+   "id": "nb0e88d2f08",
+   "topic": "politik",
+   "title": "Statistik - An Weihnachten werden weniger Babys geboren als an anderen Tagen",
+   "text": "An Heiligabend und an den Weihnachtsfeiertagen werden so wenige Kinder geboren wie zu keiner anderen Zeit des Jahres.",
+   "link": "https://www.deutschlandfunk.de/an-weihnachten-werden-weniger-babys-geboren-als-an-anderen-tagen-102.html",
+   "published": "2026-12-22T09:02:05+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-24T09:02:05+00:00",
+   "img": "https://bilder.deutschlandfunk.de/1c/e8/be/16/1ce8be16-a38b-4f2b-ab6f-a7666100ffef/kreissaal-storch-geburt-100-1920x1920.jpg"
+  },
+  {
+   "id": "n627ee52b63",
+   "topic": "politik",
+   "title": "Bonn - Cyberangriff auf Deutschen Akademischen Austauschdienst - Daten abgeflossen",
+   "text": "Der Deutsche Akademische Austauschdienst ist nach eigenen Angaben zum Ziel eines Cyberangriffs geworden.",
+   "link": "https://www.deutschlandfunk.de/cyberangriff-auf-deutschen-akademischen-austauschdienst-daten-abgeflossen-100.html",
+   "published": "2026-12-22T09:02:05+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-24T09:02:05+00:00",
+   "img": "https://bilder.deutschlandfunk.de/FI/LE/_2/0b/FILE_20bf80c55c9cd2d8e58cbaa9f92fb265/daad-15319914-jpg-100-1920x1920.jpg"
+  },
+  {
+   "id": "n88bb993833",
+   "topic": "nfl",
+   "title": "Prisco's NFL Week 16 Power Rankings: Lions could make noise in playoffs thanks to improved defense",
+   "text": "Pete Prisco shares his Week 16 Power Rankings for the 2026 NFL season, including the Panthers moving up six spots",
+   "link": "https://www.cbssports.com/nfl/news/priscos-nfl-week-16-power-rankings-lions-defense-playoffs/",
+   "published": "2026-12-22T09:00:20+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-27T09:00:20+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2025/01/07/ffc8ca57-97a7-44f8-b7e5-5a227409d6f4/power-rankings-lions.jpg"
+  },
+  {
+   "id": "naefc5add03",
+   "topic": "welt",
+   "title": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+   "text": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustimmen.",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
+   "published": "2026-12-22T08:59:05+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T08:59:05+00:00",
+   "img": "https://images.tagesschau.de/image/68bcb8ae-d4fd-47b3-849f-d46facb34fce/AAABopu9hRM/AAABnSSvrFg/16x9-big/us-kongress-178.jpg?width=1920"
+  },
+  {
+   "id": "nfd5aae401d",
+   "topic": "ki",
+   "title": "100 Prozent KI-Code: Claude-Code-Erfinder Boris Cherny sieht die \"Software-Singularität\" erreicht",
+   "text": "Bei Anthropic schreibt KI inzwischen nahezu 100 Prozent des Programmcodes, langfristige Produktpläne wurden komplett abgeschafft. Claude-Code-Erfinder Boris Cherny sieht die \"Software-Singularität\" erreicht: Ein Produktentwickler schaffe heute so viel wie 10 bis 100 vor wenigen Jahren. Nicht mehr der Code sei die …",
+   "link": "https://the-decoder.de/100-prozent-ki-code-claude-code-erfinder-boris-cherny-sieht-die-software-singularitaet-erreicht/",
+   "published": "2026-12-22T08:59:04+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-29T08:59:04+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/cherny_anthropc_head.png"
+  },
+  {
+   "id": "n17374cc1c0",
+   "topic": "wirtschaft",
+   "title": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
+   "text": "Im Übernahmekampf mit UniCredit haben vier Vorstände der Commerzbank die Unterzeichnung von Aufhebungsverträgen angeboten. Damit wurde eine weitere Eskalation auf der Hauptversammlung verhindert.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
+   "published": "2026-12-22T08:30:37+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T08:30:37+00:00",
+   "img": "https://images.tagesschau.de/image/4d016729-110c-4b92-91e0-e45337c82b3b/AAABopxtS1s/AAABnSSvrFg/16x9-big/bettina-orlopp-116.jpg?width=1920"
+  },
+  {
+   "id": "na9ab9e15d5",
+   "topic": "welt",
+   "title": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
+   "text": "Rund 100 Millionen ausländische Besucher kamen in diesem Jahr nach Spanien. Vermutlich löst Spanien damit Frankreich als meistbesuchtes Land der Welt ab. Der Erfolg hat unterschiedliche Gründe. Von Sebastian Kisters.",
+   "link": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
+   "published": "2026-12-22T08:29:09+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T08:29:09+00:00",
+   "img": "https://images.tagesschau.de/image/b37da6ee-a949-4a4d-bc21-a9c28c3a3af2/AAABoIasZTg/AAABnSSvrFg/16x9-big/madrid-touristen-koffer-100.jpg?width=1920"
+  },
+  {
+   "id": "n37aeba3280",
+   "topic": "wirtschaft",
+   "title": "Frühstartrente für Kinder: Worauf Eltern achten sollten",
+   "text": "Ab Januar zahlt der Staat Kindern zehn Euro monatlich in ein Altersvorsorge-Depot. Verbraucherschützer raten, die Kosten genau zu prüfen. Denn die sind entscheidend für den Erfolg. Von Heidi Radvilas.",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html",
+   "published": "2026-12-22T08:17:52+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T08:17:52+00:00",
+   "img": "https://images.tagesschau.de/image/db57eb6c-d220-45c5-bb1e-fbb00383286a/AAABol8f8vc/AAABnSSvrFg/16x9-big/kinder-476.jpg?width=1920"
+  },
+  {
+   "id": "n96ab9fe7b9",
+   "topic": "ki",
+   "title": "Rund 9.100 manipulierte Skills schleusen Schadsoftware in KI-Agenten ein",
+   "text": "Eine großangelegte Schadsoftware-Kampagne hat das KI-Agenten-Verzeichnis skills.sh unterwandert: Laut JFrog schleusen Angreifer rund 9.100 manipulierte Skills ein und pushen sie mit gefälschten Installationszahlen in die Trending-Listen. Nach der Installation stiehlt ein Windows-Infostealer Browser-Passwörter, Cookies …",
+   "link": "https://the-decoder.de/rund-9-100-manipulierte-skills-schleusen-schadsoftware-in-ki-agenten-ein/",
+   "published": "2026-12-22T08:10:23+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-29T08:10:23+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/11/cybersecurity_data_leak.png"
+  },
+  {
+   "id": "n0c8d273d55",
+   "topic": "welt",
+   "title": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+   "text": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
+   "link": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
+   "published": "2026-12-22T08:09:53+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T08:09:53+00:00",
+   "img": "https://images.tagesschau.de/image/977330a7-7030-4a37-bc7b-e959dbad49e0/AAABopyzH-U/AAABnSSvrFg/16x9-big/irans-rakete-kuwait-100.jpg?width=1920"
+  },
+  {
+   "id": "n705a0becd5",
+   "topic": "politik",
+   "title": "Mit Roboterhunden gegen den Stress für Kinder im Krankenhaus",
+   "text": "Krankenhausaufenthalte sind für Kinder oft beängstigend. Sie bekommen schmerzhafte Behandlungen, sind in ihrer Bewegung eingeschränkt und müssen oft lange warten. Um ihnen beizustehen, erprobt eine Klinik den Einsatz von Roboterhunden. Von Anke Hahn.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/roboter-hunde-fuer-kranke-kinder-100.html",
+   "published": "2026-12-22T08:06:00+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T08:06:00+00:00",
+   "img": "https://images.tagesschau.de/image/8e5bc34b-bb21-4769-8213-e5eb6833b61a/AAABopjX-1k/AAABnSSvrFg/16x9-big/hedi-robodog-100.jpg?width=1920"
+  },
+  {
+   "id": "nd5b02e436d",
+   "topic": "welt",
+   "title": "News kompakt: UN finden Guterres-Nachfolgerin auf Zeit",
+   "text": "Die Suche nach einem dauerhaften Nachfolger für UN-Generalsekretär António Guterres bleibt festgefahren. Die geplanten US-Exportbeschränkungen für KI-Chips stoßen auch in Europa auf Kritik. Der DW-Nachrichtenüberblick.",
+   "link": "https://www.dw.com/de/news-kompakt-un-finden-guterres-nachfolgerin-auf-zeit/a-80273415?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-22T08:01:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-26T08:01:00+00:00",
+   "img": "https://static.dw.com/image/80273211_302.jpeg"
+  },
+  {
+   "id": "n7c6f124fb1",
+   "topic": "wissenschaft",
+   "title": "Loslassen: Die Kraft der Vergebung",
+   "text": "Vergebung gilt als heilsam, kann Menschen aber auch in schädlichen Beziehungen festhalten. Wann Vergeben entlastet, wie es gelingt – und warum es nicht immer der richtige Weg ist.",
+   "link": "https://www.spektrum.de/news/psychologie-der-vergebung-wann-sie-hilft-und-wann-nicht/2337771",
+   "published": "2026-12-22T08:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-05T08:00:00+00:00"
+  },
+  {
+   "id": "nefe77af85c",
+   "topic": "wissenschaft",
+   "title": "Persönlichkeitsprofile: Was Filme über ihr Publikum verraten",
+   "text": "Fantasy, Horror, Sciencefiction: Jedes Genre hat ein eigenes Publikum. Doch Vorlieben für Filme mit bestimmten Figuren und Motiven sagen noch mehr über die Persönlichkeit aus.",
+   "link": "https://www.spektrum.de/news/persoenlichkeitsprofile-was-filme-ueber-ihr-publikum-verraten/2359886",
+   "published": "2026-12-22T07:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-05T07:00:00+00:00"
+  },
+  {
+   "id": "n445b0d37a3",
+   "topic": "welt",
+   "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+   "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+   "published": "2026-12-22T06:42:13+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T06:42:13+00:00",
+   "img": "https://images.tagesschau.de/image/0baaa4be-255b-4223-8988-a57e5c260535/AAABopsVHnI/AAABnSSvrFg/16x9-big/containerschiff-180.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Handel - US-Kongress verschärft Gesetze zu Chiplieferungen nach China - Kritik aus der EU",
+     "link": "https://www.deutschlandfunk.de/us-kongress-verschaerft-gesetze-zu-chiplieferungen-nach-china-kritik-aus-der-eu-100.html"
+    }
+   ]
+  },
+  {
+   "id": "nbcb05a1d9b",
+   "topic": "wirtschaft",
+   "title": "Wirtschaft vor acht vom 21.12.2026",
+   "text": "Wirtschaft vor acht vom 21.12.2026",
+   "link": "https://www.tagesschau.de/video/video-1705268.html",
+   "published": "2026-12-22T06:38:43+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T06:38:43+00:00",
+   "img": "https://images.tagesschau.de/image/7ca69821-85d5-436f-9c69-14aa7e4368c4/AAABopx5HGI/AAABnSSvrFg/16x9-big/sendungsbild-1846432.jpg?width=1920"
+  },
+  {
+   "id": "n6059d23e98",
+   "topic": "welt",
+   "title": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
+   "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
+   "link": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
+   "published": "2026-12-22T06:11:22+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T06:11:22+00:00",
+   "img": "https://images.tagesschau.de/image/4ca10c88-ffb4-42c4-b75d-8de18fbc6982/AAABopk3GD0/AAABnSSvrFg/16x9-big/flughafen-rom-fiumicino-104.jpg?width=1920"
+  },
+  {
+   "id": "ne09236c5d8",
+   "topic": "welt",
+   "title": "Lachs und Antibiotika: Was nicht auf der Verpackung steht",
+   "text": "Lachs ist nicht gleich Lachs. Ob Chile oder Norwegen, manche Fischfarmen verabreichen deutlich mehr Antibiotika als andere. Was man beim Kauf beachten sollte und warum El Niño die Fische krank macht.",
+   "link": "https://www.dw.com/de/lachs-und-antibiotika-was-nicht-auf-der-verpackung-steht/a-80260986?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-22T05:10:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-26T05:10:00+00:00",
+   "img": "https://static.dw.com/image/56260726_302.jpg"
+  },
+  {
+   "id": "nf5064c4ae3",
+   "topic": "nfl",
+   "title": "NFL Week 15 grades for every team: Patriots earn 'A' for stunning win over Chiefs, Bengals fail badly",
+   "text": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
+   "published": "2026-12-22T04:59:47+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-27T04:59:47+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/20/35cda02c-514e-49a0-916e-e75966e7d367/panthers-bengals.jpg"
+  },
   {
    "id": "nfaa9ba8a3e",
    "topic": "politik",
@@ -166,26 +650,6 @@
    "lang": "en",
    "expires": "2026-12-27T01:52:27+00:00",
    "img": "https://media.zenfs.com/en/sb_nation_articles_115/1813b24b242ee0a220a3e1bd4c5fb604.jpg"
-  },
-  {
-   "id": "n445b0d37a3",
-   "topic": "welt",
-   "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
-   "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
-   "published": "2026-12-22T01:36:04+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-25T01:36:04+00:00",
-   "img": "https://images.tagesschau.de/image/0baaa4be-255b-4223-8988-a57e5c260535/AAABopsVHnI/AAABnSSvrFg/16x9-big/containerschiff-180.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Handel - US-Kongress verschärft Gesetze zu Chiplieferungen nach China - Kritik aus der EU",
-     "link": "https://www.deutschlandfunk.de/us-kongress-verschaerft-gesetze-zu-chiplieferungen-nach-china-kritik-aus-der-eu-100.html"
-    }
-   ]
   },
   {
    "id": "na21ae9beb0",
@@ -1084,14 +1548,7 @@
    "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
    "lang": "de",
    "expires": "2026-12-25T09:25:00+00:00",
-   "img": "https://static.dw.com/image/80268017_302.jpeg",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Libanon - Zehntausende Hisbollah-Anhänger demonstrieren in Beirut - Zwei Tote und mehrere Verletzte durch Schüsse",
-     "link": "https://www.deutschlandfunk.de/zehntausende-hisbollah-anhaenger-demonstrieren-in-beirut-zwei-tote-und-mehrere-verletzte-durch-schue-100.html"
-    }
-   ]
+   "img": "https://static.dw.com/image/80268017_302.jpeg"
   },
   {
    "id": "nb9c799d806",
@@ -1223,19 +1680,6 @@
    "img": "https://images.tagesschau.de/image/6765d794-bfc3-4715-a298-799bc3500eda/AAABmiSQJIw/AAABnSSvrFg/16x9-big/boerse-456.jpg?width=1920"
   },
   {
-   "id": "nf5064c4ae3",
-   "topic": "nfl",
-   "title": "NFL Week 15 grades for every team: Bengals fail badly against Panthers, Steelers struggle in ugly tie with",
-   "text": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
-   "published": "2026-12-21T04:38:24+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-26T04:38:24+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/20/35cda02c-514e-49a0-916e-e75966e7d367/panthers-bengals.jpg"
-  },
-  {
    "id": "na0e904e0f8",
    "topic": "politik",
    "title": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
@@ -1254,452 +1698,6 @@
      "link": "https://www.deutschlandfunk.de/roewekamp-fordert-gemeinsames-lagezentrum-der-sicherheitsbehoerden-100.html"
     }
    ]
-  },
-  {
-   "id": "n778abf4eb0",
-   "topic": "politik",
-   "title": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt",
-   "text": "Viele Beobachter haben ein Déjà-vu: Wie bei der Rente hält die schwarz-rote Koalition auch bei der Einkommensteuerreform ihren Zeitplan nicht ein. Sie schafft es nicht, ein Paket zu schnüren, das für Union und SPD etwas enthält. Von J. Mayr.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html",
-   "published": "2026-12-21T03:21:00+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-24T03:21:00+00:00",
-   "img": "https://images.tagesschau.de/image/4987374a-423c-47dd-8e04-7ec1b9180357/AAABopad5o0/AAABnSSvrFg/16x9-big/steuerreform-110.jpg?width=1920"
-  },
-  {
-   "id": "ndd217568c1",
-   "topic": "welt",
-   "title": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
-   "text": "Die Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artilleriegeschosse gebraucht. Nach der Explosion in Serbien hat Polen den Schutz der Fabrik verstärkt. Von Palina Milling.",
-   "link": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
-   "published": "2026-12-21T02:27:05+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-24T02:27:05+00:00",
-   "img": "https://images.tagesschau.de/image/8628b251-8a45-42dd-b42e-946d19983b0c/AAABopeRpJM/AAABnSSvrFg/16x9-big/sendungsbild-1845978.jpg?width=1920"
-  },
-  {
-   "id": "n3dfd00b08e",
-   "topic": "welt",
-   "title": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
-   "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meier.",
-   "link": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
-   "published": "2026-12-21T01:15:00+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-24T01:15:00+00:00",
-   "img": "https://images.tagesschau.de/image/c57c7d25-f5fb-4dec-8485-9c62dd60600d/AAABopXKQCg/AAABnSSvrFg/16x9-big/nova-104.jpg?width=1920"
-  },
-  {
-   "id": "n0a579b54dc",
-   "topic": "welt",
-   "title": "Brisante Wende im griechischen Abhörskandal",
-   "text": "Politiker, Journalisten und Militärs sind in Griechenland Opfer von Abhör-Aktionen mit der Spähsoftware Predator geworden. Die Regierung hat eine staatliche Beteiligung stets bestritten. Nun gibt es eine brisante Wende. Von Moritz Pompl.",
-   "link": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
-   "published": "2026-12-21T00:58:49+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-24T00:58:49+00:00",
-   "img": "https://images.tagesschau.de/image/f47946fe-797c-4ba7-9d9d-5dbe53be72ac/AAABopfVXJQ/AAABnSSvrFg/16x9-big/tal-dilian-100.jpg?width=1920"
-  },
-  {
-   "id": "nac2c9de541",
-   "topic": "politik",
-   "title": "Generalsekretär - UNO-Sicherheitsrat berät heute über Übergangslösung für Guterres-Nachfolge",
-   "text": "Der Sicherheitsrat der Vereinten Nationen will heute in New York über eine Übergangslösung für die Nachfolge von UNO-Generalsekretär Guterres beraten.",
-   "link": "https://www.deutschlandfunk.de/uno-sicherheitsrat-beraet-heute-ueber-uebergangsloesung-fuer-guterres-nachfolge-100.html",
-   "published": "2026-12-21T00:17:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T00:17:51+00:00",
-   "img": "https://bilder.deutschlandfunk.de/3b/39/9e/3e/3b399e3e-88e4-4863-a05f-4b43ac97a45a/antonio-guterres-uno-100-768x768.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
-     "link": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html"
-    }
-   ]
-  },
-  {
-   "id": "nd8c847ab7a",
-   "topic": "politik",
-   "title": "Energie-Knappheit: Iran schließt für einen Tag Behörden und Schulen",
-   "text": "Der Iran hat angesichts anhaltender Engpässe bei der Energieversorgung eine eintägige Schließung aller Regierungseinrichtungen und Behörden sowie der Schulen angekündigt.",
-   "link": "https://www.deutschlandfunk.de/energie-knappheit-iran-schliesst-fuer-einen-tag-behoerden-und-schulen-100.html",
-   "published": "2026-12-21T00:17:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T00:17:51+00:00"
-  },
-  {
-   "id": "n1e08fcc425",
-   "topic": "politik",
-   "title": "Interview - Bundeswehr-General Vetter: Truppe soll unabhängiger von US-Technologie werden",
-   "text": "Die Bundeswehr will bei der militärischen KI und bei der Datenanalyse unabhängiger von US-amerikanischen Technologieanbietern werden.",
-   "link": "https://www.deutschlandfunk.de/bundeswehr-general-vetter-truppe-soll-unabhaengiger-von-us-technologie-werden-102.html",
-   "published": "2026-12-21T00:17:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T00:17:51+00:00"
-  },
-  {
-   "id": "n3f23d66da1",
-   "topic": "politik",
-   "title": "Nach Verschmutzung eines Flusses durch Bergbau - Chile ruft gesundheitlichen und landwirtschaftlichen Notstand aus",
-   "text": "In Chile hat die Regierung nach der wiederholten Verschmutzung des Flusses Mapocho durch ein Bergbauunternehmen den Notstand ausgerufen.",
-   "link": "https://www.deutschlandfunk.de/chile-ruft-gesundheitlichen-und-landwirtschaftlichen-notstand-aus-100.html",
-   "published": "2026-12-21T00:17:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T00:17:51+00:00"
-  },
-  {
-   "id": "n9a8772c0c8",
-   "topic": "politik",
-   "title": "Technologiekonzern - Google-Mutterkonzern \"Alphabet\" zahlt in EU außerhalb Irlands kaum Steuern",
-   "text": "​Der Google-Mutterkonzern Alphabet hat im Jahr 2025 in der Europäischen Union außerhalb ‌Irlands lediglich ⁠362 Millionen ⁠Dollar an Ertragsteuern gezahlt.",
-   "link": "https://www.deutschlandfunk.de/google-mutterkonzern-alphabet-zahlt-in-eu-ausserhalb-irlands-kaum-steuern-102.html",
-   "published": "2026-12-21T00:17:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T00:17:51+00:00"
-  },
-  {
-   "id": "ndd70e1c88b",
-   "topic": "nfl",
-   "title": "Jets stomp Cardinals 35-14 for third straight road win",
-   "text": "Geno Smith threw a pair of touchdowns as the Jets improved to 5-9.",
-   "link": "https://sports.yahoo.com/nfl/articles/jets-stomp-cardinals-35-14-001225017.html",
-   "published": "2026-12-21T00:12:25+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-26T00:12:25+00:00"
-  },
-  {
-   "id": "n61c2aa09f6",
-   "topic": "nfl",
-   "title": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense",
-   "text": "Injuries on the Lions' offensive line tilt the AFC North showdown in the Vikings' favor, but Jahmyr Gibbs will be back in action",
-   "link": "https://www.cbssports.com/nfl/news/vikings-vs-lions-minnesota-clinch-playoff-berth-ailing-detroit-offense/",
-   "published": "2026-12-21T00:08:11+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-26T00:08:11+00:00"
-  },
-  {
-   "id": "n5accb92350",
-   "topic": "nfl",
-   "title": "Mason Rudolph's status for Week 16 is undetermined",
-   "text": "Steelers quarterback Mason Rudolph pulled a hamstring during Sunday's overtime tie with the Ravens.",
-   "link": "https://sports.yahoo.com/nfl/articles/mason-rudolphs-status-week-16-000635084.html",
-   "published": "2026-12-21T00:06:35+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-26T00:06:35+00:00"
-  },
-  {
-   "id": "n9b4d674bae",
-   "topic": "politik",
-   "title": "DEL: Löwen Frankfurt bezwingen Wolfsburg im Penalty-Schießen",
-   "text": "Die Löwen Frankfurt haben einen Heimsieg gefeiert - einen sehr wichtigen obendrauf. Die Entscheidung fiel dabei erst spät. In der Tabelle kommen die Hessen aber nicht vom Fleck.",
-   "link": "https://www.hessenschau.de/sport/eishockey/del-loewen-frankfurt-bezwingen-wolfsburg-im-penalty-schiessen-v1,loewen-wolfsburg-126.html",
-   "published": "2026-12-20T21:02:56+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-24T21:02:56+00:00",
-   "img": "https://www.hessenschau.de/sport/eishockey/loewen-280~_t-1797797253140_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n1cc2ba8f77",
-   "topic": "welt",
-   "title": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
-   "text": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
-   "link": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
-   "published": "2026-12-20T20:43:17+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T20:43:17+00:00",
-   "img": "https://images.tagesschau.de/image/f3f4c9c9-e3fb-471d-9ae9-2a3ec0e5862b/AAABopPtS_M/AAABnSSvrFg/16x9-big/libanon-proteste-128.jpg?width=1920"
-  },
-  {
-   "id": "n49bd53c6f7",
-   "topic": "politik",
-   "title": "Brandenburg - Tesla plant Tausende neue Mitarbeiter für Werksausbau in Grünheide",
-   "text": "Der US-Elektroautokonzern Tesla plant, für den Ausbau seines Werks im brandenburgischen Grünheide Tausende Mitarbeiter neu einzustellen. Werksleiter Thierig sagte der Deutschen Presse-Agentur, er gehe davon aus, dass zu den derzeit rund 13.000 Beschäftigten eine vierstellige Anzahl an Arbeitern hinzukomme.",
-   "link": "https://www.deutschlandfunk.de/tesla-plant-tausende-neue-mitarbeiter-fuer-werksausbau-in-gruenheide-100.html",
-   "published": "2026-12-20T19:17:46+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T19:17:46+00:00",
-   "img": "https://bilder.deutschlandfunk.de/0f/e4/b4/b8/0fe4b4b8-7002-44e0-b3e3-0fc0f7232cb3/tesla-fabrik-gruenheide-werk-teil-genehmigung-werksausbau-100-1920x1920.jpg"
-  },
-  {
-   "id": "ncc47867362",
-   "topic": "politik",
-   "title": "Europameisterschaft - Deutsche Handballerinnen verlieren EM-Finale gegen Frankreich mit 18:28",
-   "text": "Deutschlands Handballerinnen haben den ersten EM-Titel verpasst. Sie unterlagen im Finale der Europameisterschaft in Kattowitz gegen Frankreich mit 18:28. Für das deutsche Team war es die erste Niederlage bei dieser EM nach zuvor acht Siegen.",
-   "link": "https://www.deutschlandfunk.de/deutsche-handballerinnen-verlieren-em-finale-gegen-frankreich-mit-18-100.html",
-   "published": "2026-12-20T19:17:46+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T19:17:46+00:00",
-   "img": "https://bilder.deutschlandfunk.de/1a/0b/1c/07/1a0b1c07-bef0-4a69-9ae5-3c5bdbac5715/handball-frauen-deutschland-niederlage-100-1920x1920.jpg"
-  },
-  {
-   "id": "n0287067abf",
-   "topic": "politik",
-   "title": "Magdeburg - Gedenken an Opfer des Weihnachtsmarkt-Anschlags 2024",
-   "text": "In Magdeburg ist an die Opfer des Anschlags auf den Weihnachtsmarkt vor zwei Jahren erinnert worden. An einem Gedenkgottesdienst in der Johanniskirche nahmen auch Ministerpräsident Siegmund und Oberbürgermeisterin Borris teil.",
-   "link": "https://www.deutschlandfunk.de/gedenken-an-opfer-des-weihnachtsmarkt-anschlags-100.html",
-   "published": "2026-12-20T19:17:46+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T19:17:46+00:00",
-   "img": "https://bilder.deutschlandfunk.de/ce/25/60/f3/ce2560f3-284d-4471-8f68-bdbe0a0ab5a2/magdeburg-kirche-gedenken-100-1920x1920.jpg"
-  },
-  {
-   "id": "n0397a81274",
-   "topic": "politik",
-   "title": "Ringen um AfD-Prüfverfahren - Mehrere Ministerpräsidenten drängen auf Bund-Länder-Kompromiss",
-   "text": "Nach dem Beschluss des Bundesrats zur Prüfung der Chancen eines AfD-Verbotsverfahrens ringen Länder und Bund um das weitere Vorgehen.",
-   "link": "https://www.deutschlandfunk.de/mehrere-ministerpraesidenten-draengen-auf-bund-laender-kompromiss-100.html",
-   "published": "2026-12-20T19:17:46+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T19:17:46+00:00",
-   "img": "https://bilder.deutschlandfunk.de/f9/68/6f/a9/f9686fa9-bb79-497a-bb81-285c9a186b1c/pruef-bundesrat-afd-verbotsverfahren-100-1920x1920.jpg"
-  },
-  {
-   "id": "n23632a0bff",
-   "topic": "politik",
-   "title": "Potsdam - Deutsche Bahn rechnet nach ICE-Unfall mit tagelangen Reparaturen an der Strecke",
-   "text": "Nach dem ICE-Unfall bei Potsdam sind nach Angaben der Deutschen Bahn Reparaturarbeiten an der Unfallstelle nötig.",
-   "link": "https://www.deutschlandfunk.de/deutsche-bahn-rechnet-nach-ice-unfall-mit-tagelangen-reparaturen-an-der-strecke-100.html",
-   "published": "2026-12-20T19:17:46+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T19:17:46+00:00",
-   "img": "https://bilder.deutschlandfunk.de/c1/1c/26/56/c11c2656-3f73-44d3-8a6b-73f4bb31d415/ice-unfall-104-1920x1920.jpg"
-  },
-  {
-   "id": "n4067bc6fa6",
-   "topic": "politik",
-   "title": "Libanon - Zehntausende Hisbollah-Anhänger demonstrieren in Beirut - Zwei Tote und mehrere Verletzte durch Schüsse",
-   "text": "In der libanesischen Hauptstadt Beirut haben rund 200.000 Anhänger der Hisbollah gegen die Entscheidung der libanesischen Regierung demonstriert, die vom Iran unterstützte Hisbollah zu entwaffnen. Bei Schüssen wurden nach Behördenangaben zwei Menschen getötet und fünf verletzt. Der mutmaßliche Schütze wurde …",
-   "link": "https://www.deutschlandfunk.de/zehntausende-hisbollah-anhaenger-demonstrieren-in-beirut-zwei-tote-und-mehrere-verletzte-durch-schue-100.html",
-   "published": "2026-12-20T19:17:46+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-22T19:17:46+00:00",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Rund 200.000 Hisbollah-Anhänger protestieren im Libanon",
-     "link": "https://www.dw.com/de/rund-200-000-hisbollah-anhänger-protestieren-im-libanon/a-80268984?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n525395151a",
-   "topic": "nfl",
-   "title": "NY Giants vs. Cleveland Browns, Week 15: Live updates, discussion, highlights, news",
-   "text": "Follow and discuss Sunday’s Giants-Brown action right here.",
-   "link": "https://sports.yahoo.com/nfl/articles/ny-giants-vs-cleveland-browns-152714418.html",
-   "published": "2026-12-20T19:11:46+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-25T19:11:46+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/69a724407620a8c649655639dbd42663.jpg"
-  },
-  {
-   "id": "n30d07101be",
-   "topic": "nfl",
-   "title": "Steelers received trade offer for Mason Rudolph",
-   "text": "Steelers received trade calls for QB Mason Rudolph.",
-   "link": "https://sports.yahoo.com/nfl/articles/steelers-received-trade-offer-mason-190643680.html",
-   "published": "2026-12-20T19:06:43+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-25T19:06:43+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/e767d53fe5983d6f485da1348329da7c.jpg"
-  },
-  {
-   "id": "nc39a1801ed",
-   "topic": "politik",
-   "title": "HSG Wetzlar gewinnt wichtigen Keller-Krimi",
-   "text": "Sieg gegen den Tabellennachbarn: Die HSG Wetzlar hat im Tabellenkeller einen ganz wichtigen Sieg gefeiert. Gegen den Bergischen HC war es dabei sehr lange sehr spannend.",
-   "link": "https://www.hessenschau.de/sport/handball/hsg-wetzlar/hsg-wetzlar-gewinnt-wichtigen-keller-krimi-v1,hsg-bhc-112.html",
-   "published": "2026-12-20T19:00:48+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-24T19:00:48+00:00",
-   "img": "https://www.hessenschau.de/sport/handball/hsg-wetzlar/hsg-bhc-110~_t-1797789575123_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "nbfb726d22c",
-   "topic": "it",
-   "title": "Top 10: Die beste Powerstation im Test – Energie für Stromausfall & Camping",
-   "text": "Mobile Solargeneratoren liefern netzunabhängig Strom – unterwegs oder daheim. Wir zeigen die besten zehn Powerstations aus über 60 Tests.",
-   "link": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-powerstation-im-test-energie-fuer-stromausfall-und-camping/1f379f0?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-20T19:00:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-25T19:00:00+00:00"
-  },
-  {
-   "id": "n73510bc48e",
-   "topic": "nfl",
-   "title": "Titans' Carnell Tate heads to locker room after suffering ankle injury in first quarter vs. Colts",
-   "text": "The Offensive Rookie of the Year favorite walked to the locker room after catching three passes for 21 yards, leaving Tennessee without the NFL's rookie receiving leader",
-   "link": "https://www.cbssports.com/nfl/news/titans-carnell-tate-locker-room-ankle-injury-first-quarter-vs-colts/",
-   "published": "2026-12-20T18:53:25+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-25T18:53:25+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/20/77edad93-d169-43b3-a708-65b297e3dccf/tate.jpg"
-  },
-  {
-   "id": "n9f89f8496e",
-   "topic": "nfl",
-   "title": "NFL Week 15 expert picks, best bets, odds: Vikings to get revenge vs. Lions? Take Browns over Giants?",
-   "text": "CBS Sports and SportsLine experts break down every single NFL game in Week 15 table",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-expert-picks-odds-best-bets-teasers-survivor-picks/",
-   "published": "2026-12-20T18:26:38+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-25T18:26:38+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/17/16f35994-1a13-482d-a5e7-46738521e929/justin-jefferson-vikings-5.jpg"
-  },
-  {
-   "id": "nf2a8e36440",
-   "topic": "welt",
-   "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
-   "text": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
-   "link": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
-   "published": "2026-12-20T17:56:12+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T17:56:12+00:00",
-   "img": "https://images.tagesschau.de/image/eb9678c3-0be9-4281-afee-c51e794904de/AAABopL7P94/AAABnSSvrFg/16x9-big/kerch-bruecke-krim-100.jpg?width=1920"
-  },
-  {
-   "id": "ne23f220730",
-   "topic": "welt",
-   "title": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
-   "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
-   "link": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
-   "published": "2026-12-20T17:01:32+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T17:01:32+00:00",
-   "img": "https://images.tagesschau.de/image/1631399e-0b3b-4c1b-959b-d075d59a8c7f/AAABopRcJfQ/AAABnSSvrFg/16x9-big/serbien-fabrik-explosion-satellitenfoto-100.jpg?width=1920"
-  },
-  {
-   "id": "n1b4f11bfec",
-   "topic": "it",
-   "title": "„Fast Tech“ als Weihnachtsgeschenk – die versteckten Risiken",
-   "text": "Kleine LED-Leselampen, elektrische Handwärmer oder blinkende Leuchtdeko: Viele solcher Gadgets haben einen unsichtbaren Preis.",
-   "link": "https://www.heise.de/news/Fast-Tech-als-Weihnachtsgeschenk-die-versteckten-Risiken-11567324.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-20T17:01:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-25T17:01:00+00:00"
-  },
-  {
-   "id": "nc9cfb1d675",
-   "topic": "it",
-   "title": "Meta Muse Glimmer 1.5: Neues offenes KI-Modell für Coding",
-   "text": "Metas neues KI-Modell Muse Glimmer 1.5 läuft lokal und überzeugt beim Coden. Bei reinem Faktenwissen zeigt es jedoch Schwächen.",
-   "link": "https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-20T16:35:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-25T16:35:00+00:00"
-  },
-  {
-   "id": "n447dfe041c",
-   "topic": "ki",
-   "title": "Microsoft-Chef Nadella: KI-Labore legen Brände und verkaufen dann die Feuerlöscher",
-   "text": "Microsoft-Chef Satya Nadella gibt JPMorgan-Boss Jamie Dimon recht, der KI-Labore mit Brandstiftern verglich, die gleichzeitig Feuerlöscher verkaufen. Nadella fordert unter anderem Vorab-Zugang zu neuen Modellen für Abwehrteams und Schutzsysteme zu reinen Rechenkosten. Derweil werden frei verfügbare chinesische Modelle …",
-   "link": "https://the-decoder.de/microsoft-chef-nadella-ki-labore-legen-braende-und-verkaufen-dann-die-feuerloescher/",
-   "published": "2026-12-20T16:27:16+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-27T16:27:16+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/12/fire_defense_cyberscurity.png"
-  },
-  {
-   "id": "ndf0b90e9a0",
-   "topic": "welt",
-   "title": "Wie ein deutscher Notfallsanitäter Kinder aus der Ukraine evakuiert",
-   "text": "Notfallsanitäter Marc Friedrich hatte einen guten Job in Deutschland. Nach Beginn des Einmarsches Russlands in die Ukraine änderte er sein Leben und ging nach Kyjiw, um ukrainischen Kindern zu helfen.",
-   "link": "https://www.dw.com/de/wie-ein-deutscher-notfallsanitäter-kinder-aus-der-ukraine-evakuiert/a-80134172?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-20T16:19:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-24T16:19:00+00:00",
-   "img": "https://static.dw.com/image/79798768_302.jpg"
-  },
-  {
-   "id": "n6f02689cdc",
-   "topic": "ki",
-   "title": "Geldgeber werden nervös: OpenAI bekommt Geld nur noch zu härteren Bedingungen",
-   "text": "OpenAIs Kreditgeber drängen auf kürzere Laufzeiten von drei statt fünf Jahren und verlangen die volle Schuldenrückzahlung bis zum Ende der Leasingverträge. Ohne Rating großer Agenturen bleibt dem Unternehmen der Anleihenmarkt verschlossen. Laut Berichten verbrennt OpenAI 2026 und 2027 zusammen rund 85 Milliarden …",
-   "link": "https://the-decoder.de/geldgeber-werden-nervoes-openai-bekommt-geld-nur-noch-zu-haerteren-bedingungen/",
-   "published": "2026-12-20T15:38:37+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-27T15:38:37+00:00"
-  },
-  {
-   "id": "n40c3735fb9",
-   "topic": "ki",
-   "title": "OpenAI, Oracle, Nvidia: Wie Nutzungsbedingungen unabhängige KI-Forschung ausbremsen",
-   "text": "Stanford-Forscher haben über 30.000 Nutzungsbedingungen von Technologieunternehmen ausgewertet und festgestellt, dass der Anteil vertraglicher Testbeschränkungen zwischen 2019 und 2026 um rund 70 Prozent gestiegen ist. Besonders betroffen: Software-Firmen mit über einer Milliarde Dollar Umsatz. Die Klauseln können …",
-   "link": "https://the-decoder.de/openai-oracle-nvidia-wie-nutzungsbedingungen-unabhaengige-ki-forschung-ausbremsen/",
-   "published": "2026-12-20T15:31:23+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-27T15:31:23+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/12/benchmark_gag_clauses.jpg"
   }
  ]
 }
