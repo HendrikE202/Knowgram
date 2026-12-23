@@ -1,50 +1,598 @@
 {
- "generated": "2026-12-23T01:24:28.204446+00:00",
+ "generated": "2026-12-23T10:01:13.829344+00:00",
  "briefing": [
-  "n445b0d37a3",
   "nf62d989a96",
-  "nb8eb646b3c",
-  "nbdb5cd2ac2",
-  "n570c1e1363",
-  "n4024356c50",
-  "n0e49f9e732",
-  "n0eca8568e4"
+  "nf26b3fb4f7",
+  "n0c8d273d55",
+  "na7f040b4d4",
+  "n8cf9b36e82",
+  "n48f2a39ffb",
+  "n4f05efb25d",
+  "na551223597",
+  "n8e2586db73",
+  "n26b12af3a4"
  ],
  "ranked": [
   {
-   "id": "n445b0d37a3",
-   "s": 38.3
-  },
-  {
    "id": "nf62d989a96",
-   "s": 32.8
+   "s": 32.6
   },
   {
-   "id": "nb8eb646b3c",
-   "s": 29.6
+   "id": "nf26b3fb4f7",
+   "s": 28.0
   },
   {
-   "id": "nbdb5cd2ac2",
+   "id": "n0c8d273d55",
    "s": 27.0
   },
   {
-   "id": "n570c1e1363",
-   "s": 24.0
+   "id": "na7f040b4d4",
+   "s": 25.4
+  },
+  {
+   "id": "n8cf9b36e82",
+   "s": 23.0
+  },
+  {
+   "id": "n48f2a39ffb",
+   "s": 23.0
+  },
+  {
+   "id": "n4f05efb25d",
+   "s": 23.0
+  },
+  {
+   "id": "na551223597",
+   "s": 22.8
+  },
+  {
+   "id": "n8e2586db73",
+   "s": 22.5
+  },
+  {
+   "id": "n26b12af3a4",
+   "s": 21.9
   },
   {
    "id": "n4024356c50",
-   "s": 22.7
+   "s": 20.6
+  },
+  {
+   "id": "n37e80ad1e1",
+   "s": 19.2
   },
   {
    "id": "n0e49f9e732",
-   "s": 21.4
+   "s": 19.2
   },
   {
    "id": "n0eca8568e4",
-   "s": 21.4
+   "s": 19.2
+  },
+  {
+   "id": "nfa87fa22c2",
+   "s": 19.2
+  },
+  {
+   "id": "nd63a78ba07",
+   "s": 18.2
+  },
+  {
+   "id": "n273e9e3ae0",
+   "s": 17.9
+  },
+  {
+   "id": "n73f261f9c6",
+   "s": 17.9
+  },
+  {
+   "id": "n5c669b13ba",
+   "s": 17.7
+  },
+  {
+   "id": "n17374cc1c0",
+   "s": 17.0
   }
  ],
  "items": [
+  {
+   "id": "n747f4dcb05",
+   "topic": "wissenschaft",
+   "title": "Feline Phonetik: Die Mathematik des Katzenschnurrens",
+   "text": "Was steckt hinter dem Schnurren von Katzen: neuronale Steuerung oder Mechanik des Kehlkopfs? Ein neues mathematisches Modell führt beide Erklärungen zusammen.",
+   "link": "https://www.spektrum.de/news/die-mathematik-des-katzenschnurrens/2359915",
+   "published": "2026-12-23T10:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-06T10:00:00+00:00"
+  },
+  {
+   "id": "n480ccba0b9",
+   "topic": "it",
+   "title": "Nvidia: Jensen Huang will keinen designierten Nachfolger benennen",
+   "text": "Ein neues Führungsteam soll im Ernstfall bei Nvidia den Betrieb fortführen. Einen Nachfolger will Jensen Huang allerdings nicht bestimmen. ( Nvidia , KI )",
+   "link": "https://www.golem.de/news/nvidia-jensen-huang-will-keinen-designierten-nachfolger-benennen-2612-216687.html",
+   "published": "2026-12-23T09:59:01+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-28T09:59:01+00:00",
+   "img": "https://www.golem.de/2612/216687-615561-615559_rc.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
+     "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n8cf9b36e82",
+   "topic": "politik",
+   "title": "FAS-Interview - Alt-Bundespräsident Gauck vermisst bei Kanzler Merz Führungsvermögen",
+   "text": "Der frühere Bundespräsident Gauck gibt den Regierungsparteien CDU, CSU und SPD eine Mitschuld am Erstarken der AfD. Außerdem attestierte er Bundeskanzler Merz mangelnde Führungsqualitäten. Der Wille zur Führung sei bei Merz erkennbar, das Vermögen aber bislang nicht.",
+   "link": "https://www.deutschlandfunk.de/alt-bundespraesident-gauck-vermisst-bei-kanzler-merz-fuehrungsvermoegen-102.html",
+   "published": "2026-12-23T09:57:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T09:57:33+00:00",
+   "img": "https://bilder.deutschlandfunk.de/96/c9/de/aa/96c9deaa-2117-4bb0-9b46-0780dc5147d9/alt-bundespraesident-gauck-portrait-100-1920x1920.jpg"
+  },
+  {
+   "id": "n48f2a39ffb",
+   "topic": "politik",
+   "title": "AfD - Medienberichte: Sachsen-Anhalts Justizminister stellt verurteilten Gewalttäter als Büroleiter ein",
+   "text": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach übereinstimmenden Medienberichten einen verurteilten Straftäter als Büroleiter eingestellt. Es soll sich um den ehemaligen Landesvorsitzenden der 2025 aufgelösten AfD-Jugendorganisation \"Junge Alternative\" in Nordrhein-Westfalen, Felix Cassel, handeln.",
+   "link": "https://www.deutschlandfunk.de/medienberichte-sachsen-anhalts-justizminister-stellt-verurteilten-gewalttaeter-als-bueroleiter-ein-102.html",
+   "published": "2026-12-23T09:57:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T09:57:33+00:00",
+   "img": "https://bilder.deutschlandfunk.de/eb/ac/b4/38/ebacb438-8a5b-4184-9b43-0694665a2240/sachsen-anhalt-justizminister-100-1920x1920.jpg"
+  },
+  {
+   "id": "n96356462c8",
+   "topic": "politik",
+   "title": "Prüfung von Verbotsfahren - Grünen-Politiker von Notz kritisiert Dobrindt-Vorschlag",
+   "text": "In der Debatte um die Prüfung eines AfD-Verbotsverfahrens hat der Grünen-Politiker von Notz die von Innenminister Dobrindt vorgeschlagene Einsetzung eines unabhängigen Richtergremiums kritisiert. Eine solche Instanz simuliere eine juristische Entscheidung und sei ein Bundesverfassungsgericht \"light\".",
+   "link": "https://www.deutschlandfunk.de/gruenen-politiker-von-notz-kritisiert-dobrindt-vorschlag-100.html",
+   "published": "2026-12-23T09:57:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T09:57:33+00:00",
+   "img": "https://bilder.deutschlandfunk.de/ba/ef/06/33/baef0633-664d-4897-ab09-adfb102ab75d/von-notz-gruene-bundestag-102-1920x1920.jpg"
+  },
+  {
+   "id": "nf26b3fb4f7",
+   "topic": "politik",
+   "title": "Sprecherin der Familie - Hollywoodstar Clint Eastwood im Alter von 96 Jahren gestorben",
+   "text": "Hollywood-Star Clint Eastwood ist tot. Der Schauspieler und Regisseur starb nach Angaben seiner Sprecherin auf seiner Ranch in Kalifornien. Der vierfache Oscar-Preisträger war 96 Jahre alt. Filmkollegen und Weggefährten würdigten Eastwood als \"einzigartig\".",
+   "link": "https://www.deutschlandfunk.de/hollywoodstar-clint-eastwood-im-alter-von-96-jahren-gestorben-100.html",
+   "published": "2026-12-23T09:57:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T09:57:33+00:00",
+   "img": "https://bilder.deutschlandfunk.de/FI/LE/_3/8e/FILE_38e6289373abc903e43818f6d52b5c80/128135346-jpg-100-768x768.jpg",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "News kompakt: Hollywood trauert um Clint Eastwood",
+     "link": "https://www.dw.com/de/news-kompakt-hollywood-trauert-um-clint-eastwood/a-80283121?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n87d7d79cdf",
+   "topic": "politik",
+   "title": "Naher Osten - USA und Israel planen laut Trump keine neuen Angriffe auf den Iran",
+   "text": "Die USA und Israel haben nach Angaben von US-Präsident Trump keinen - Zitat - \"unmittelbaren Plan\" für neue Militärangriffe gegen den Iran. Das teilte Trump nach einem ersten persönlichen Treffen mit Israels neuem Regierungschef Eisenkot in Florida mit. Er betonte, dass auch Eisenkot der Ansicht sei, dass der Iran …",
+   "link": "https://www.deutschlandfunk.de/usa-und-israel-planen-laut-trump-keine-neuen-angriffe-auf-den-iran-102.html",
+   "published": "2026-12-23T09:57:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T09:57:33+00:00",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+     "link": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n4f05efb25d",
+   "topic": "politik",
+   "title": "Nahost - Transatlantik-Koordinator Hakverdi hofft auf Strategiewechsel der USA im Iran-Konflikt",
+   "text": "Der Transatlantik-Koordinator der Bundesregierung, Hakverdi, hofft nach dem ersten Treffen von Trump und Eisenkot auf eine Entspannung im Iran-Konflikt.",
+   "link": "https://www.deutschlandfunk.de/transatlantik-koordinator-hakverdi-hofft-auf-strategiewechsel-der-usa-im-iran-konflikt-102.html",
+   "published": "2026-12-23T09:57:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-25T09:57:33+00:00",
+   "img": "https://bilder.deutschlandfunk.de/52/4e/57/f4/524e57f4-5b6d-4956-8bf6-b0f7d3e6e1ea/metin-hakverdi-100-1920x1920.jpg"
+  },
+  {
+   "id": "n2f389630ca",
+   "topic": "it",
+   "title": "Sentinel: The Elder Scrolls 6 erscheint wohl frühestens 2029",
+   "text": "Obwohl ein Fan The Elder Scrolls 6 bereits anspielen durfte, dürfte das Rollenspiel von Bethesda frühestens 2029 erscheinen. ( The Elder Scrolls , Rollenspiel )",
+   "link": "https://www.golem.de/news/sentinel-the-elder-scrolls-6-erscheint-wohl-fruehestens-2029-2612-216686.html",
+   "published": "2026-12-23T09:47:04+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-28T09:47:04+00:00",
+   "img": "https://www.golem.de/2502/193605-495635-495633_rc.jpg"
+  },
+  {
+   "id": "n6148772ca7",
+   "topic": "it",
+   "title": "Grenzkontrollsystem EES: Luftfahrtbranche warnt vor Weihnachtsstau an Flughäfen",
+   "text": "Drei Mitgliedstaaten trödeln bei der Einführung der digitalen Grenzkontrolle. Die EU-Kommission macht Druck, die Luftfahrtbranche warnt vor Weihnachtsstau.",
+   "link": "https://www.heise.de/news/Grenzkontrollsystem-EES-Luftfahrtbranche-warnt-vor-Weihnachtsstau-an-Flughaefen-11570431.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-23T09:46:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-28T09:46:00+00:00"
+  },
+  {
+   "id": "n0a1f693379",
+   "topic": "it",
+   "title": "Jetzt handeln! Angriffe auf Starface-Telefonanlagen",
+   "text": "Admins mit Starface-Telefonanlagen müssen zügig aktiv werden und ihre Instanzen absichern. Temporär kostenlose Zusatzsoftware hilft.",
+   "link": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-23T09:38:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-28T09:38:00+00:00"
+  },
+  {
+   "id": "n273e9e3ae0",
+   "topic": "wirtschaft",
+   "title": "Marktbericht: DAX klettert weiter",
+   "text": "Die Weihnachtsrally läuft: Der Leitindex DAX steuert auf den fünften Gewinntag in Folge zu. Bis zum Handelsende sind aber noch einige Hürden zu nehmen - vor allem wichtige Inflationsdaten aus den USA.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
+   "published": "2026-12-23T09:35:55+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-26T09:35:55+00:00",
+   "img": "https://images.tagesschau.de/image/2eeea55e-bf7d-46ea-bf63-4ca464aeee22/AAABoqG8a3I/AAABnSSvrFg/16x9-big/boerse-618.jpg?width=1920"
+  },
+  {
+   "id": "n634668c448",
+   "topic": "it",
+   "title": "heise+ | mTLS für Heimserver: So schützt man Dienste mit Clientzertifikaten",
+   "text": "Eigene Dienste ins Netz zu stellen, ist praktisch, eröffnet aber Angriffsflächen. Ein Zugriffsschutz per mTLS sortiert die meisten Angreifer früh aus.",
+   "link": "https://www.heise.de/ratgeber/mTLS-fuer-Heimserver-So-schuetzt-man-Dienste-mit-Clientzertifikaten-11511644.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "published": "2026-12-23T09:30:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-28T09:30:00+00:00"
+  },
+  {
+   "id": "n8a1bed2223",
+   "topic": "nfl",
+   "title": "Tuesday’s Walkthrough Saints vs. Cardinals Injury Report: Tyler Shough and Barion Brown ruled out",
+   "text": "The Saints held a walkthrough on Tuesday and have already ruled out three players for this week’s matchup against the Cardinals.",
+   "link": "https://sports.yahoo.com/nfl/articles/tuesday-walkthrough-saints-vs-cardinals-092724322.html",
+   "published": "2026-12-23T09:27:24+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-28T09:27:24+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/c61404e22df797fb9482006968836785.jpg"
+  },
+  {
+   "id": "nd1f5d874e2",
+   "topic": "nfl",
+   "title": "Texans have lost an NFL-high eight games they were favored to win",
+   "text": "Sunday's loss to the Jaguars was the latest game the Texans lost when they were favored to win.",
+   "link": "https://sports.yahoo.com/betting/articles/texans-lost-nfl-high-eight-091614380.html",
+   "published": "2026-12-23T09:16:14+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-28T09:16:14+00:00"
+  },
+  {
+   "id": "na551223597",
+   "topic": "welt",
+   "title": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
+   "text": "Die serbische Studentenbewegung hat den früheren Notenbankchef Soskic als Ministerpräsidenten nominiert. Der Wirtschaftsprofessor soll sich für einen funktionierenden Rechtsstaat und gegen Korruption einsetzen.",
+   "link": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
+   "published": "2026-12-23T09:12:13+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-26T09:12:13+00:00",
+   "img": "https://images.tagesschau.de/image/73febd33-5438-4992-a9bd-94ba5a4e7a0a/AAABoqHpxyM/AAABnSSvrFg/16x9-big/dejan-soskic-100.jpg?width=1920"
+  },
+  {
+   "id": "n52a293e33b",
+   "topic": "politik",
+   "title": "Volle Züge und Staugefahr vor Weihnachten: Reiseverkehr auf dem Höhepunkt",
+   "text": "Vor dem Fest erwartet Hessen eine weitere Reisewelle: In der Bahn und auf den Autobahnen dürfte besonders viel los sein. Mit einigen Tipps lässt sich auch das stressfrei überstehen. Auch mit einer guten Rückreise-Planung.",
+   "link": "https://www.hessenschau.de/panorama/volle-zuege-und-staugefahr-vor-weihnachten-reiseverkehr-auf-dem-hoehepunkt-v1,reiseverkehr-100.html",
+   "published": "2026-12-23T08:59:09+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-27T08:59:09+00:00",
+   "img": "https://www.hessenschau.de/wirtschaft/hbf-voll-weihnachten-100~_t-1798016349087_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "n5c669b13ba",
+   "topic": "wirtschaft",
+   "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
+   "text": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt war.",
+   "link": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
+   "published": "2026-12-23T08:53:41+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-26T08:53:41+00:00",
+   "img": "https://images.tagesschau.de/image/1fff4f04-5756-489e-8b6e-77c506ef3891/AAABojW3byI/AAABnSSvrFg/16x9-big/anthropic-162.jpg?width=1920"
+  },
+  {
+   "id": "nf62d989a96",
+   "topic": "welt",
+   "title": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
+   "text": "Kurz vor der geplanten Weihnachtswaffenruhe hat Russland die Ukraine massiv angegriffen. In Saporischschja starben mindestens neun Menschen, in Kiew zwei. In beiden Städten fiel teils der Strom aus.",
+   "link": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
+   "published": "2026-12-23T08:20:23+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-26T08:20:23+00:00",
+   "img": "https://images.tagesschau.de/image/8136d05e-0d0b-4984-9aa8-74fdefe6193a/AAABoqAtvRY/AAABnSSvrFg/16x9-big/kiew-wohngebauede-100.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Ukrainekrieg - Russland attackiert Saporischschja und Kiew",
+     "link": "https://www.deutschlandfunk.de/russland-attackiert-saporischschja-und-kiew-102.html"
+    }
+   ]
+  },
+  {
+   "id": "nc794ba3b5a",
+   "topic": "ki",
+   "title": "Forscher entlarvt mit einem Trick die Schwäche von KI-generierten Forschungsthesen",
+   "text": "Ein Stanford-Forscher hat Anthropics erste \"Claude Conjecture\" mit Lean 4 formal verifiziert, ganz ohne Experimente im Labor. Tuomo Kiiskinen nutzt das Wort \"könnte\" als logisches Schlupfloch: Unter seiner Definition epistemischer Möglichkeit lässt sich die Hypothese rein rechnerisch bestätigen. Sein satirischer …",
+   "link": "https://the-decoder.de/forscher-entlarvt-mit-einem-trick-die-schwaeche-von-ki-generierten-forschungsthesen/",
+   "published": "2026-12-23T08:15:56+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2026-12-30T08:15:56+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/claude_conjecture_proof.jpg"
+  },
+  {
+   "id": "n78e0cbe491",
+   "topic": "wissenschaft",
+   "title": "Ein Supermond zu Weihnachten",
+   "text": "Schon im November gab es einen Supermond, jetzt kommt der nächste: Der Vollmond in der Nacht vom 23. auf den 24. Dezember ist der größte des ganzen Jahres. Er kommt der Erde besonders nah. Von Heike Westram.",
+   "link": "https://www.tagesschau.de/wissen/weltraum/supermond-dezember-100.html",
+   "published": "2026-12-23T08:08:42+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-06T08:08:42+00:00",
+   "img": "https://images.tagesschau.de/image/15be812a-3698-4218-9b90-e2c32c4385e3/AAABoomit4M/AAABnSSvrFg/16x9-big/supermond-232.jpg?width=1920"
+  },
+  {
+   "id": "n0d7bfa9d0e",
+   "topic": "welt",
+   "title": "\"Stille Nacht\" in Dutzenden Sprachen",
+   "text": "In rund drei Dutzend Sprachen feiern Christinnen und Christen in Berlin Weihnachten – das Fest der Geburt Jesu. Über 37 Taufen an der Krippe und die Frage, wie Weihnachten ein Gefühl von Heimat vermitteln kann.",
+   "link": "https://www.dw.com/de/stille-nacht-in-dutzenden-sprachen/a-80270501?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-23T08:02:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-27T08:02:00+00:00",
+   "img": "https://static.dw.com/image/80269485_302.jpeg"
+  },
+  {
+   "id": "n9152989055",
+   "topic": "welt",
+   "title": "News kompakt: Hollywood trauert um Clint Eastwood",
+   "text": "Der Schauspieler und Regisseur hat das US-Kino über Jahrzehnte geprägt. Bei ihrem ersten persönlichen Treffen lassen Trump und Eisenkot das weitere militärische Vorgehen gegen den Iran offen. Der DW-Nachrichtenüberblick.",
+   "link": "https://www.dw.com/de/news-kompakt-hollywood-trauert-um-clint-eastwood/a-80283121?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-23T08:00:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-27T08:00:00+00:00",
+   "img": "https://static.dw.com/image/80282757_302.jpg",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Sprecherin der Familie - Hollywoodstar Clint Eastwood im Alter von 96 Jahren gestorben",
+     "link": "https://www.deutschlandfunk.de/hollywoodstar-clint-eastwood-im-alter-von-96-jahren-gestorben-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n37e5d40754",
+   "topic": "wissenschaft",
+   "title": "O Tannenbaum!: Wer hatte die Idee vom Weihnachtsbaum?",
+   "text": "Der Weihnachtsbaum symbolisiert Frieden und Familienglück. Seine Geschichte dagegen ist voll von Krieg, politischer Propaganda und einträglichen Geschäften.",
+   "link": "https://www.spektrum.de/news/o-tannenbaum-wer-hatte-die-idee-vom-weihnachtsbaum/2321012",
+   "published": "2026-12-23T08:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-06T08:00:00+00:00",
+   "img": "https://static.spektrum.de/fm/912/thumbnails/30369395_pa.jpg.8436836.jpg?f=1280x720"
+  },
+  {
+   "id": "n8e2586db73",
+   "topic": "welt",
+   "title": "Iran und USA: Wie geht der Konflikt 2027 weiter?",
+   "text": "Die USA und Israel wollen den Iran-Krieg zwar erstmal ruhen lassen. Allerdings ist im akuten Konflikt keine Lösung in Sicht. Teheran bereitet sich auf eine längere Konfrontation vor.",
+   "link": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-23T07:57:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-27T07:57:00+00:00",
+   "img": "https://static.dw.com/image/79834498_302.jpg"
+  },
+  {
+   "id": "n870b16c10b",
+   "topic": "wissenschaft",
+   "title": "Daten aus dem interstellaren Weltraum: Voyager 1 wieder in voller Funktion",
+   "text": "Seit dem 17. Dezember 2026 sendet die NASA-Sonde Voyager 1 wieder wissenschaftliche Daten über den interstellaren Weltraum zur Erde.",
+   "link": "https://www.spektrum.de/news/voyager-1-wieder-in-voller-funktion/2360163",
+   "published": "2026-12-23T07:45:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-06T07:45:00+00:00",
+   "img": "https://static.spektrum.de/fm/912/thumbnails/1_Voyager_artist_concept.jpg.8437165.jpg?f=1280x720"
+  },
+  {
+   "id": "n2c7917662a",
+   "topic": "welt",
+   "title": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
+   "text": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
+   "published": "2026-12-23T07:39:06+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-26T07:39:06+00:00",
+   "img": "https://images.tagesschau.de/image/756bcbc2-6ef0-4b28-9de6-2098c343ead6/AAABoqHW61I/AAABnSSvrFg/16x9-big/usa-trump-eisenkot-102.jpg?width=1920"
+  },
+  {
+   "id": "na7f040b4d4",
+   "topic": "wirtschaft",
+   "title": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
+   "text": "Nach dem kurzzeitigen Rücktritt von Konzernchef Huang will der US-Chiphersteller Nvidia auf einen erneuten Ausfall der Geschäftsführung vorbereitet sein. Ein Übergangsteam soll nun für so einen Fall bereitstehen.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html",
+   "published": "2026-12-23T07:36:12+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-26T07:36:12+00:00",
+   "also": [
+    {
+     "source": "Golem.de",
+     "title": "Nvidia: Jensen Huang will keinen designierten Nachfolger benennen",
+     "link": "https://www.golem.de/news/nvidia-jensen-huang-will-keinen-designierten-nachfolger-benennen-2612-216687.html"
+    }
+   ]
+  },
+  {
+   "id": "nfe20fa425b",
+   "topic": "welt",
+   "title": "Mada Masr: Ägyptens unabhängiger Journalismus vor Gericht",
+   "text": "Eine drohende Haftstrafe, ein Schließungsurteil gegen das Nachrichtenportal Mada Masr und Terrorismusvorwürfe gegen eine ganze Redaktion: Ägyptens Behörden verschärfen ihr Vorgehen gegen unabhängige Medien.",
+   "link": "https://www.dw.com/de/mada-masr-ägyptens-unabhängiger-journalismus-vor-gericht/a-80279364?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-23T07:25:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-27T07:25:00+00:00",
+   "img": "https://static.dw.com/image/79736768_302.jpg"
+  },
+  {
+   "id": "n871c509649",
+   "topic": "welt",
+   "title": "Schauspieler, Regisseur, Hollywood-Legende: Clint Eastwood ist tot",
+   "text": "Film-Ikone Clint gehörte zu den erfolgreichsten Hollywood-Stars - als Schauspieler und Regisseur. Nun ist er im Alter von 96 Jahren gestorben.",
+   "link": "https://www.dw.com/de/schauspieler-regisseur-hollywood-legende-clint-eastwood-ist-tot/a-80283101?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-23T06:13:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-27T06:13:00+00:00",
+   "img": "https://static.dw.com/image/80282814_302.jpg",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Sprecherin der Familie - Hollywoodstar Clint Eastwood im Alter von 96 Jahren gestorben",
+     "link": "https://www.deutschlandfunk.de/hollywoodstar-clint-eastwood-im-alter-von-96-jahren-gestorben-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n7d2bc85859",
+   "topic": "wirtschaft",
+   "title": "Wenn Unternehmen für einen guten Zweck spenden",
+   "text": "Deutsche Unternehmen spenden jedes Jahr rund zwei Milliarden Euro. Warum die Firmen solche freiwilligen Zuwendungen leisten - und wer davon besonders profitiert. Von Antonia Marquardt.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/spenden-engagement-wohlfahrt-100.html",
+   "published": "2026-12-23T05:45:09+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-26T05:45:09+00:00",
+   "img": "https://images.tagesschau.de/image/473d79ed-446d-48b6-bbaa-ee35b2264129/AAABoolfRO8/AAABnSSvrFg/16x9-big/euro-342.jpg?width=1920"
+  },
+  {
+   "id": "n26b12af3a4",
+   "topic": "wirtschaft",
+   "title": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
+   "text": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
+   "link": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
+   "published": "2026-12-23T05:43:58+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-26T05:43:58+00:00",
+   "img": "https://images.tagesschau.de/image/ad1a8866-b145-4c60-a1cf-7c6de8a57743/AAABop1HlYI/AAABnSSvrFg/16x9-big/drohne-534.jpg?width=1920"
+  },
+  {
+   "id": "n8e6e62ce80",
+   "topic": "politik",
+   "title": "Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft",
+   "text": "Deutsche Hilfsorganisationen haben 2026 eine anhaltend hohe Spendenbereitschaft verzeichnet. Sowohl die Diakonie Katastrophenhilfe, als auch Caritas international und Welthungerhilfe betonten, die Solidarität sei bemerkenswert.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/spendenbereitschaft-deutschland-100.html",
+   "published": "2026-12-23T04:30:46+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-26T04:30:46+00:00",
+   "img": "https://images.tagesschau.de/image/a4f954d6-826f-46ee-9bcb-8b51a024d9d9/AAABoqEhX0w/AAABnSSvrFg/16x9-big/suedsudan-294.jpg?width=1920"
+  },
+  {
+   "id": "n1312b1535f",
+   "topic": "nfl",
+   "title": "NFL makes flex scheduling move for Week 17: 49ers booted out of Sunday night, two Saturday games announced",
+   "text": "The NFL's best team just got flexed out of Sunday night",
+   "link": "https://www.cbssports.com/nfl/news/nfl-flex-scheduling-week-17-two-saturday-games-announced/",
+   "published": "2026-12-23T02:46:52+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-28T02:46:52+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/17/35824317-f184-42e1-bff2-f16b19867e28/49ers.jpg"
+  },
+  {
+   "id": "n94d082da8f",
+   "topic": "nfl",
+   "title": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull off Christmas stunner over Seahawks",
+   "text": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
+   "published": "2026-12-23T02:34:15+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-28T02:34:15+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/22/e1602b62-8fb1-4daf-b155-02fcf026f3f3/jets.jpg"
+  },
   {
    "id": "n7ab0ea0b78",
    "topic": "welt",
@@ -56,14 +604,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-26T01:22:53+00:00",
-   "img": "https://images.tagesschau.de/image/15ab8380-5621-4408-b1e2-668d0c6997d8/AAABoqBELsw/AAABnSSvrFg/16x9-big/eisenkot-trump-104.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Antrittsbesuch von Eisenkot - US-Präsident Trump: Kein erneutes militärisches Vorgehen gegen den Iran",
-     "link": "https://www.deutschlandfunk.de/us-praesident-trump-kein-erneutes-militaerisches-vorgehen-gegen-den-iran-100.html"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/15ab8380-5621-4408-b1e2-668d0c6997d8/AAABoqBELsw/AAABnSSvrFg/16x9-big/eisenkot-trump-104.jpg?width=1920"
   },
   {
    "id": "nd6e3eda642",
@@ -91,26 +632,6 @@
    "expires": "2026-12-28T00:51:39+00:00"
   },
   {
-   "id": "nf62d989a96",
-   "topic": "welt",
-   "title": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-   "text": "Russland hat am Dienstagabend die ukrainische Hauptstadt Kiew mit ballistischen Raketen angegriffen. In Saporischschja starben sechs Menschen während eines fast dreistündigen Beschusses.",
-   "link": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
-   "published": "2026-12-23T00:44:05+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-26T00:44:05+00:00",
-   "img": "https://images.tagesschau.de/image/8136d05e-0d0b-4984-9aa8-74fdefe6193a/AAABoqAtvRY/AAABnSSvrFg/16x9-big/kiew-wohngebauede-100.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Ukrainekrieg - Russland attackiert Saporischschja und Kiew",
-     "link": "https://www.deutschlandfunk.de/russland-attackiert-saporischschja-und-kiew-102.html"
-    }
-   ]
-  },
-  {
    "id": "nc2acff6267",
    "topic": "politik",
    "title": "Antrittsbesuch von Eisenkot - US-Präsident Trump: Kein erneutes militärisches Vorgehen gegen den Iran",
@@ -120,15 +641,7 @@
    "source": "Deutschlandfunk",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
-   "expires": "2026-12-25T00:16:51+00:00",
-   "img": "https://bilder.deutschlandfunk.de/8e/b5/44/07/8eb54407-79cb-4f59-a8f1-e1e3e7196895/eisenkot-trump-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
-     "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
-    }
-   ]
+   "expires": "2026-12-25T00:16:51+00:00"
   },
   {
    "id": "nbca2611435",
@@ -453,14 +966,7 @@
    "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
    "lang": "de",
    "expires": "2026-12-26T18:45:00+00:00",
-   "img": "https://static.dw.com/image/80277571_302.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
-     "link": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html"
-    }
-   ]
+   "img": "https://static.dw.com/image/80277571_302.jpg"
   },
   {
    "id": "nb6379ed70c",
@@ -588,19 +1094,6 @@
    "type": "Fachmedium (KI)",
    "lang": "de",
    "expires": "2026-12-29T17:36:10+00:00"
-  },
-  {
-   "id": "n94d082da8f",
-   "topic": "nfl",
-   "title": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull off Christmas stunner over Seahawks",
-   "text": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
-   "published": "2026-12-22T17:13:45+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-27T17:13:45+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/22/e1602b62-8fb1-4daf-b155-02fcf026f3f3/jets.jpg"
   },
   {
    "id": "n2fe7c90063",
@@ -806,14 +1299,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-25T11:47:00+00:00",
-   "img": "https://images.tagesschau.de/image/c82fcaa2-58cf-4590-baab-bd1771fa421c/AAABop2ThT0/AAABnSSvrFg/16x9-big/gadi-eisenkot-124.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Antrittsbesuch von Eisenkot - US-Präsident Trump: Kein erneutes militärisches Vorgehen gegen den Iran",
-     "link": "https://www.deutschlandfunk.de/us-praesident-trump-kein-erneutes-militaerisches-vorgehen-gegen-den-iran-100.html"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/c82fcaa2-58cf-4590-baab-bd1771fa421c/AAABop2ThT0/AAABnSSvrFg/16x9-big/gadi-eisenkot-124.jpg?width=1920"
   },
   {
    "id": "n7cdbbc101b",
@@ -826,19 +1312,7 @@
    "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
    "lang": "de",
    "expires": "2026-12-26T11:44:00+00:00",
-   "img": "https://static.dw.com/image/79834056_302.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
-     "link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Handel - US-Kongress verschärft Gesetze zu Chiplieferungen nach China - Kritik aus der EU",
-     "link": "https://www.deutschlandfunk.de/us-kongress-verschaerft-gesetze-zu-chiplieferungen-nach-china-kritik-aus-der-eu-100.html"
-    }
-   ]
+   "img": "https://static.dw.com/image/79834056_302.jpg"
   },
   {
    "id": "n28724924fd",
@@ -1213,7 +1687,14 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-25T08:09:53+00:00",
-   "img": "https://images.tagesschau.de/image/977330a7-7030-4a37-bc7b-e959dbad49e0/AAABopyzH-U/AAABnSSvrFg/16x9-big/irans-rakete-kuwait-100.jpg?width=1920"
+   "img": "https://images.tagesschau.de/image/977330a7-7030-4a37-bc7b-e959dbad49e0/AAABopyzH-U/AAABnSSvrFg/16x9-big/irans-rakete-kuwait-100.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Naher Osten - USA und Israel planen laut Trump keine neuen Angriffe auf den Iran",
+     "link": "https://www.deutschlandfunk.de/usa-und-israel-planen-laut-trump-keine-neuen-angriffe-auf-den-iran-102.html"
+    }
+   ]
   },
   {
    "id": "n705a0becd5",
@@ -1227,489 +1708,6 @@
    "lang": "de",
    "expires": "2026-12-25T08:06:00+00:00",
    "img": "https://images.tagesschau.de/image/8e5bc34b-bb21-4769-8213-e5eb6833b61a/AAABopjX-1k/AAABnSSvrFg/16x9-big/hedi-robodog-100.jpg?width=1920"
-  },
-  {
-   "id": "nd5b02e436d",
-   "topic": "welt",
-   "title": "News kompakt: UN finden Guterres-Nachfolgerin auf Zeit",
-   "text": "Die Suche nach einem dauerhaften Nachfolger für UN-Generalsekretär António Guterres bleibt festgefahren. Die geplanten US-Exportbeschränkungen für KI-Chips stoßen auch in Europa auf Kritik. Der DW-Nachrichtenüberblick.",
-   "link": "https://www.dw.com/de/news-kompakt-un-finden-guterres-nachfolgerin-auf-zeit/a-80273415?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-22T08:01:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-26T08:01:00+00:00",
-   "img": "https://static.dw.com/image/80273211_302.jpeg"
-  },
-  {
-   "id": "n7c6f124fb1",
-   "topic": "wissenschaft",
-   "title": "Loslassen: Die Kraft der Vergebung",
-   "text": "Vergebung gilt als heilsam, kann Menschen aber auch in schädlichen Beziehungen festhalten. Wann Vergeben entlastet, wie es gelingt – und warum es nicht immer der richtige Weg ist.",
-   "link": "https://www.spektrum.de/news/psychologie-der-vergebung-wann-sie-hilft-und-wann-nicht/2337771",
-   "published": "2026-12-22T08:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-05T08:00:00+00:00"
-  },
-  {
-   "id": "nefe77af85c",
-   "topic": "wissenschaft",
-   "title": "Persönlichkeitsprofile: Was Filme über ihr Publikum verraten",
-   "text": "Fantasy, Horror, Sciencefiction: Jedes Genre hat ein eigenes Publikum. Doch Vorlieben für Filme mit bestimmten Figuren und Motiven sagen noch mehr über die Persönlichkeit aus.",
-   "link": "https://www.spektrum.de/news/persoenlichkeitsprofile-was-filme-ueber-ihr-publikum-verraten/2359886",
-   "published": "2026-12-22T07:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-05T07:00:00+00:00"
-  },
-  {
-   "id": "n445b0d37a3",
-   "topic": "welt",
-   "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
-   "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
-   "published": "2026-12-22T06:42:13+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-25T06:42:13+00:00",
-   "img": "https://images.tagesschau.de/image/0baaa4be-255b-4223-8988-a57e5c260535/AAABopsVHnI/AAABnSSvrFg/16x9-big/containerschiff-180.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "US-Kongress schiebt Chip-Exporten nach China Riegel vor",
-     "link": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Handel - US-Kongress verschärft Gesetze zu Chiplieferungen nach China - Kritik aus der EU",
-     "link": "https://www.deutschlandfunk.de/us-kongress-verschaerft-gesetze-zu-chiplieferungen-nach-china-kritik-aus-der-eu-100.html"
-    }
-   ]
-  },
-  {
-   "id": "nbcb05a1d9b",
-   "topic": "wirtschaft",
-   "title": "Wirtschaft vor acht vom 21.12.2026",
-   "text": "Wirtschaft vor acht vom 21.12.2026",
-   "link": "https://www.tagesschau.de/video/video-1705268.html",
-   "published": "2026-12-22T06:38:43+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-25T06:38:43+00:00",
-   "img": "https://images.tagesschau.de/image/7ca69821-85d5-436f-9c69-14aa7e4368c4/AAABopx5HGI/AAABnSSvrFg/16x9-big/sendungsbild-1846432.jpg?width=1920"
-  },
-  {
-   "id": "n6059d23e98",
-   "topic": "welt",
-   "title": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
-   "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
-   "link": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
-   "published": "2026-12-22T06:11:22+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-25T06:11:22+00:00",
-   "img": "https://images.tagesschau.de/image/4ca10c88-ffb4-42c4-b75d-8de18fbc6982/AAABopk3GD0/AAABnSSvrFg/16x9-big/flughafen-rom-fiumicino-104.jpg?width=1920"
-  },
-  {
-   "id": "ne09236c5d8",
-   "topic": "welt",
-   "title": "Lachs und Antibiotika: Was nicht auf der Verpackung steht",
-   "text": "Lachs ist nicht gleich Lachs. Ob Chile oder Norwegen, manche Fischfarmen verabreichen deutlich mehr Antibiotika als andere. Was man beim Kauf beachten sollte und warum El Niño die Fische krank macht.",
-   "link": "https://www.dw.com/de/lachs-und-antibiotika-was-nicht-auf-der-verpackung-steht/a-80260986?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-22T05:10:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-26T05:10:00+00:00",
-   "img": "https://static.dw.com/image/56260726_302.jpg"
-  },
-  {
-   "id": "nf5064c4ae3",
-   "topic": "nfl",
-   "title": "NFL Week 15 grades for every team: Patriots earn 'A' for stunning win over Chiefs, Bengals fail badly",
-   "text": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
-   "published": "2026-12-22T04:59:47+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-27T04:59:47+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/20/35cda02c-514e-49a0-916e-e75966e7d367/panthers-bengals.jpg"
-  },
-  {
-   "id": "nfaa9ba8a3e",
-   "topic": "politik",
-   "title": "Unicredit-Übernahme - Commerzbank-Chefin Orlopp und drei Vorstandsmitglieder bieten Rückzug an",
-   "text": "Die Vorstandsvorsitzende der Commerzbank, Orlopp, und drei weitere Vorstandsmitglieder haben ihren Rückzug angeboten.",
-   "link": "https://www.deutschlandfunk.de/commerzbank-chefin-orlopp-und-drei-vorstandsmitglieder-bieten-rueckzug-an-100.html",
-   "published": "2026-12-22T02:20:29+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-24T02:20:29+00:00",
-   "img": "https://bilder.deutschlandfunk.de/0b/47/85/58/0b478558-0a5f-487a-ba6d-942124b0cea3/commerzbank-ceo-bettina-orlopp-bankentagung-unicredit-gespraeche-100-1920x1920.jpg"
-  },
-  {
-   "id": "naf7eb78c45",
-   "topic": "politik",
-   "title": "Handel - US-Kongress verschärft Gesetze zu Chiplieferungen nach China - Kritik aus der EU",
-   "text": "Nach dem US-Senat hat auch das Repräsentantenhaus mehrere Gesetze zur Verschärfung der Vorschriften bei Chip-Exporten nach China gebilligt.",
-   "link": "https://www.deutschlandfunk.de/us-kongress-verschaerft-gesetze-zu-chiplieferungen-nach-china-kritik-aus-der-eu-100.html",
-   "published": "2026-12-22T02:20:29+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-24T02:20:29+00:00",
-   "img": "https://bilder.deutschlandfunk.de/46/b3/fa/7f/46b3fa7f-454b-4374-8263-e3e1db96add2/us-kongress-gebaeude-sonnenaufgang-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "US-Kongress schiebt Chip-Exporten nach China Riegel vor",
-     "link": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
-     "link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n34273d78f7",
-   "topic": "politik",
-   "title": "Asien - Nordkoreas Machthaber Kim ruft Ausbau der atomaren Fähigkeiten als Ziel für 2027 aus",
-   "text": "Nordkoreas Machthaber Kim will die nukleare Bewaffnung seines Landes vergrößern.",
-   "link": "https://www.deutschlandfunk.de/nordkoreas-machthaber-kim-ruft-ausbau-der-atomaren-faehigkeiten-als-ziel-fuer-2027-aus-100.html",
-   "published": "2026-12-22T02:20:29+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-24T02:20:29+00:00",
-   "img": "https://bilder.deutschlandfunk.de/a7/8a/5e/bf/a78a5ebf-78d3-49eb-9abb-cd45dccb3e66/nordkorea-108-1280x1280.jpg"
-  },
-  {
-   "id": "ndb2313f787",
-   "topic": "politik",
-   "title": "Persischer Golf - Iran wirft USA Angriff auf Auto im Irak vor",
-   "text": "Zwischen dem Iran und den USA ist es erneut zu Spannungen gekommen",
-   "link": "https://www.deutschlandfunk.de/iran-wirft-usa-angriff-auf-auto-im-irak-vor-100.html",
-   "published": "2026-12-22T02:20:29+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-24T02:20:29+00:00",
-   "img": "https://bilder.deutschlandfunk.de/d2/a5/02/2f/d2a5022f-473a-4268-aabb-7a6e33e34989/persischer-golf-100-1920x1920.jpg"
-  },
-  {
-   "id": "nfb581becbc",
-   "topic": "politik",
-   "title": "Guterres-Nachfolge - UNO-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin",
-   "text": "In der Suche nach einer Nachfolge für UNO-Generalsekretär Guterres hat sich der Sicherheitsrat der Vereinten Nationen auf eine Übergangslösung geeinigt. Die langjährige Diplomatin bei den Vereinten Nationen, Catherine Pollard aus Guyana, soll die UNO ab Januar für zwei Monate kommissarisch führen, wie die Mitglieder …",
-   "link": "https://www.deutschlandfunk.de/uno-sicherheitsrat-nominiert-catherine-pollard-als-vorlaeufige-generalsekretaerin-110.html",
-   "published": "2026-12-22T02:20:29+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-24T02:20:29+00:00",
-   "img": "https://bilder.deutschlandfunk.de/61/41/76/9d/6141769d-e944-4cde-a073-d87bccf8b675/die-un-suchen-nach-uebergangsloesung-zur-guterres-nachfolge-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
-     "link": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n5b629a6344",
-   "topic": "politik",
-   "title": "Antrittsbesuch - Israelischer Regierungschef Eisenkot spricht mit Trump über Iran-Krieg",
-   "text": "Israels neuer Ministerpräsident Eisenkot trifft heute erstmals persönlich mit US-Präsident Trump zusammen.",
-   "link": "https://www.deutschlandfunk.de/israelischer-regierungschef-eisenkot-spricht-mit-trump-ueber-iran-krieg-104.html",
-   "published": "2026-12-22T02:20:29+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-24T02:20:29+00:00",
-   "img": "https://bilder.deutschlandfunk.de/89/3c/7d/12/893c7d12-289e-4c00-862c-14c15865e44d/gadi-eisenkot-110-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
-     "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
-    }
-   ]
-  },
-  {
-   "id": "na9648cd682",
-   "topic": "nfl",
-   "title": "Kenneth Walker III becomes Chiefs' first 1,000-yard rusher since Patrick Mahomes took over as starting quarterback",
-   "text": "At this point in his career, Mahomes' greatness can be taken for granted. That is, until a stat such as this pops up and demonstrates just how special he is.",
-   "link": "https://sports.yahoo.com/nfl/breaking-news/article/kenneth-walker-iii-becomes-chiefs-first-1000-yard-rusher-since-patrick-mahomes-took-over-as-starting-quarterback-020828505.html",
-   "published": "2026-12-22T02:08:28+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-27T02:08:28+00:00"
-  },
-  {
-   "id": "nd123cea9d0",
-   "topic": "nfl",
-   "title": "Eagles issue estimated injury report ahead of Texans game",
-   "text": "The latest news and updates ahead of Week 16.",
-   "link": "https://sports.yahoo.com/nfl/articles/eagles-issue-estimated-injury-report-015227867.html",
-   "published": "2026-12-22T01:52:27+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-27T01:52:27+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/1813b24b242ee0a220a3e1bd4c5fb604.jpg"
-  },
-  {
-   "id": "na21ae9beb0",
-   "topic": "welt",
-   "title": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
-   "text": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
-   "link": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
-   "published": "2026-12-22T01:22:36+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-25T01:22:36+00:00",
-   "img": "https://images.tagesschau.de/image/def84973-73e1-4be7-a3ef-db4d9ed5b407/AAABops6JmU/AAABnSSvrFg/16x9-big/serbien-russland-100.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Nach Explosion in Serbien: Wie sicher ist Polens TNT-Produktion?",
-     "link": "https://www.dw.com/de/nach-explosion-in-serbien-wie-sicher-ist-polens-tnt-produktion/a-80276857?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "nf03503d6d8",
-   "topic": "nfl",
-   "title": "Amon-Ra St. Brown injury update: Lions star WR gets good news after tests conducted on ribs",
-   "text": "St. Brown did not come out of the locker room with the team after halftime on Sunday",
-   "link": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-injury-lions-rib-vikings/",
-   "published": "2026-12-21T23:21:23+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-26T23:21:23+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/21/f3858f87-2ff8-47c4-a804-0c5738454696/amon-ra-st-brown-lions.jpg"
-  },
-  {
-   "id": "nc2bb217fe1",
-   "topic": "nfl",
-   "title": "Cowboys' George Pickens 'responded the right way' to benching: Will off-field issues impact his free agency?",
-   "text": "Coach Brian Schottenheimer disciplined Pickens for the second time in as many years",
-   "link": "https://www.cbssports.com/nfl/news/cowboys-george-pickens-responded-right-way-benching-woff-field-issues-impact-free-agency/",
-   "published": "2026-12-21T23:08:12+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-26T23:08:12+00:00"
-  },
-  {
-   "id": "na8933e1185",
-   "topic": "welt",
-   "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
-   "text": "Monatelang haben die Staaten im UN-Sicherheitsrat versucht, sich auf einen neuen Generalsekretär zu einigen. Nun gibt es eine Übergangslösung. Die langjährige UN-Diplomatin Pollard soll das Amt ab Januar für zwei Monate übernehmen.",
-   "link": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
-   "published": "2026-12-21T21:55:27+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-24T21:55:27+00:00",
-   "img": "https://images.tagesschau.de/image/acd3c38e-55c6-45a5-b3b0-a82cd8f1bae5/AAABopp-fPc/AAABnSSvrFg/16x9-big/catherine-pollard-100.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Guterres-Nachfolge - UNO-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin",
-     "link": "https://www.deutschlandfunk.de/uno-sicherheitsrat-nominiert-catherine-pollard-als-vorlaeufige-generalsekretaerin-110.html"
-    }
-   ]
-  },
-  {
-   "id": "ndea8dbae34",
-   "topic": "politik",
-   "title": "Rom - Meloni gewinnt Haushalts-Vertrauensabstimmung deutlich",
-   "text": "In Italien hat Ministerpräsidentin Meloni eine Vertrauensabstimmung über den Haushalt für 2027 deutlich gewonnen. Im Unterhaus stimmte eine Mehrheit von 216 zu 134 ‌Stimmen für die Vorlage. Im Senat, in der zweiten Kammer, wird voraussichtlich in der kommenden Woche abgestimmt.",
-   "link": "https://www.deutschlandfunk.de/meloni-gewinnt-haushalts-vertrauensabstimmung-deutlich-100.html",
-   "published": "2026-12-21T20:58:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T20:58:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/ab/d0/39/96/abd03996-df55-4d2d-95cd-bb0d0f46771f/italien-ministerpraesidentin-giorgia-meloni-krawalle-100-1280x1280.jpg"
-  },
-  {
-   "id": "n62940b64a3",
-   "topic": "politik",
-   "title": "Ausschreitungen in Israel - Bundesregierung ruft Netanjahu zur Einsicht auf",
-   "text": "Nach den gewalttätigen Protesten der rechten Opposition in Israel hat die Bundesregierung den früheren Ministerpräsidenten Netanjahu aufgefordert, den ⁠politischen Übergang ⁠nicht zu behindern. Demokratische Wahlergebnisse müssten von allen Beteiligten akzeptiert werden, sagte ein Sprecher des Auswärtigen Amts.",
-   "link": "https://www.deutschlandfunk.de/bundesregierung-ruft-netanjahu-zur-einsicht-auf-106.html",
-   "published": "2026-12-21T20:58:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T20:58:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/16/d8/dd/23/16d8dd23-4b1d-4a0d-84eb-3b56c17cf1ef/israel-tel-aviv-proteste-regierung-100-1920x1920.jpg"
-  },
-  {
-   "id": "n37559084f7",
-   "topic": "politik",
-   "title": "Flugdaten - Russland verstärkt Militärflüge nach Kaliningrad",
-   "text": "Russland hat einer Analyse von Flugdaten zufolge in den vergangenen Wochen die Zahl der Militärflüge in die Exklave Kaliningrad verstärkt.",
-   "link": "https://www.deutschlandfunk.de/russland-verstaerkt-militaerfluege-nach-kaliningrad-104.html",
-   "published": "2026-12-21T20:58:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T20:58:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/24/03/7b/ba/24037bba-5c5d-4e0b-9f08-68bebc1e49bb/86494584-100-1920x1920.jpg"
-  },
-  {
-   "id": "n948522b6b0",
-   "topic": "politik",
-   "title": "Libanon - Haftbefehle gegen hochrangige Vertreter von Staat und Militär wegen Explosion im Hafen von Beirut",
-   "text": "Mehr als sechs Jahre nach der verheerenden Explosion im Hafen von Beirut geht die libanesische Justiz gegen ehemals hochrangige Vertreter von Staat und Militär vor.",
-   "link": "https://www.deutschlandfunk.de/haftbefehle-gegen-hochrangige-vertreter-von-staat-und-militaer-wegen-explosion-im-hafen-von-beirut-100.html",
-   "published": "2026-12-21T20:58:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T20:58:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/8d/40/d7/81/8d40d781-16b1-48f6-862b-0ffe01423171/hafen-beirut-explosion-haftbefehl-100-1920x1920.jpg"
-  },
-  {
-   "id": "nd1a1836d1d",
-   "topic": "politik",
-   "title": "Migration - Hilfsorganisationen retten im Mittelmeer fast 300 Menschen",
-   "text": "Hilfsorganisationen haben in den vergangenen Tagen fast 300 Menschen im Mittelmeer aus Seenot gerettet.",
-   "link": "https://www.deutschlandfunk.de/hilfsorganisationen-retten-im-mittelmeer-fast-300-menschen-100.html",
-   "published": "2026-12-21T20:58:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T20:58:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/b0/13/5c/9d/b0135c9d-5863-464a-b7c7-516be2edbb75/ocean-viking-102-1920x1920.jpg"
-  },
-  {
-   "id": "n3208582403",
-   "topic": "politik",
-   "title": "Autobranche - IG Metall macht Weg für Warnstreiks bei Volkswagen frei",
-   "text": "Im ‌Tarifkonflikt ⁠bei Volkswagen ⁠drohen im neuen Jahr Warnstreiks. Die IG Metall teilte mit, die Tarifkommission ⁠habe bei einem Treffen in Hannover einstimmig ⁠dafür votiert, ab ⁠Anfang Januar ⁠zu ‌Arbeitsniederlegungen aufzurufen. Details sollen nach dem Jahreswechsel folgen.",
-   "link": "https://www.deutschlandfunk.de/ig-metall-macht-weg-fuer-warnstreiks-bei-volkswagen-frei-100.html",
-   "published": "2026-12-21T20:58:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-23T20:58:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/20/eb/24/c6/20eb24c6-a438-4674-bf2e-c858058d879c/ig-metall-volkswagen-streik-100-1920x1920.jpg"
-  },
-  {
-   "id": "nfe9cc4bd89",
-   "topic": "nfl",
-   "title": "Pro Football Focus grades and advanced stats for the Giants’ victory over the Browns",
-   "text": "A few standout performances in a big team win",
-   "link": "https://sports.yahoo.com/nfl/articles/pro-football-focus-grades-advanced-205241513.html",
-   "published": "2026-12-21T20:52:41+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-26T20:52:41+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/9b23b0544bdc1b304f489e940dc88bab.jpg"
-  },
-  {
-   "id": "n17254a5d49",
-   "topic": "nfl",
-   "title": "Cleveland Browns: Division rival shuffling quarterbacks once again",
-   "text": "Pittsburgh is turning its bumbling offense over to Will Howard as Mason Rudolph is dealing with an injury.",
-   "link": "https://sports.yahoo.com/nfl/articles/cleveland-browns-division-rival-shuffling-205240129.html",
-   "published": "2026-12-21T20:52:40+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-26T20:52:40+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/0091b6ec3a1343c79eee0a460db22241.jpg"
-  },
-  {
-   "id": "nbdb5cd2ac2",
-   "topic": "welt",
-   "title": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
-   "text": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung, verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von Oliver Soos.",
-   "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
-   "published": "2026-12-21T20:51:23+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-24T20:51:23+00:00",
-   "img": "https://images.tagesschau.de/image/b5dad209-7d9d-4eda-8609-735146842721/AAABopnDrLU/AAABnSSvrFg/16x9-big/serbien-306.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Nach Explosion in Serbien: Wie sicher ist Polens TNT-Produktion?",
-     "link": "https://www.dw.com/de/nach-explosion-in-serbien-wie-sicher-ist-polens-tnt-produktion/a-80276857?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n6ba7856525",
-   "topic": "ki",
-   "title": "Anthropics Claude Opus 5.6 und Sonnet 5.6 starten mit besserem Computer Use und visuellen Verständnis",
-   "text": "Anthropic startet Claude Opus 5.6 und Sonnet 5.6 zum bisherigen Token-Preis und macht Sonnet 5.6 zum kostenlosen Standardmodell. Beim agentischen Coding setzen sich die neuen Modelle vor die Konkurrenz, auch bei Design-Aufgaben sollen sie zugelegt haben. Die Kosten pro Aufgabe sind laut Artificial Analysis sogar …",
-   "link": "https://the-decoder.de/anthropics-claude-opus-5-6-und-sonnet-5-6-starten-mit-besserem-computer-use-und-visuellen-verstaendnis/",
-   "published": "2026-12-21T20:48:47+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-28T20:48:47+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/12/opus_sonnet_56.png"
-  },
-  {
-   "id": "n25450f7108",
-   "topic": "nfl",
-   "title": "2027 NFL Draft order after Week 15: Dolphins-Chargers game in Week 16 could decide No. 1 overall pick",
-   "text": "The Dolphins and Chargers are locked in a battle for the No. 1 overall selection ahead of their Week 16 showdown",
-   "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-week-15-order-dolphins-chargers-top-pick/",
-   "published": "2026-12-21T20:38:13+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-26T20:38:13+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/21/bd1c865b-3334-4794-a221-753f61bd7baa/fins.jpg"
-  },
-  {
-   "id": "n7141d200c5",
-   "topic": "welt",
-   "title": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
-   "text": "Russlands Geheimdienste setzen in Europa offenbar zunehmend auf Sabotage. Dabei kommen immer häufiger Brandsätze und Sprengstoff zum Einsatz. Wer führt die Anschläge aus und was will Moskau erreichen?",
-   "link": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-21T20:38:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-25T20:38:00+00:00",
-   "img": "https://static.dw.com/image/80216918_302.jpg"
-  },
-  {
-   "id": "n34764498ae",
-   "topic": "nfl",
-   "title": "Will Howard to make NFL debut, start for Steelers in Week 16 as Mason Rudolph nurses hamstring injury",
-   "text": "Howard's regular season debut will come nearly two full years into his NFL career",
-   "link": "https://www.cbssports.com/nfl/news/will-howard-nfl-debut-start-steelers-week-16-mason-rudolph-hamstring-injury/",
-   "published": "2026-12-21T20:35:14+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-26T20:35:14+00:00"
   }
  ]
 }
