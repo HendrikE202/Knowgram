@@ -1,50 +1,260 @@
 {
- "generated": "2026-12-24T18:44:41.105269+00:00",
+ "generated": "2026-12-25T01:20:42.942176+00:00",
  "briefing": [
   "n018001d688",
   "n29ba8a73ce",
   "naa56708c49",
-  "n517576abdd",
   "n7470ca37f2",
+  "n517576abdd",
   "ne976287d86",
-  "n7cbf9bc739",
-  "n5f93442aa4"
+  "n9662d5295d",
+  "n0a7f3b6b72"
  ],
  "ranked": [
   {
    "id": "n018001d688",
-   "s": 40.2
-  },
-  {
-   "id": "n29ba8a73ce",
    "s": 38.5
   },
   {
-   "id": "naa56708c49",
-   "s": 34.3
+   "id": "n29ba8a73ce",
+   "s": 37.0
   },
   {
-   "id": "n517576abdd",
-   "s": 31.3
+   "id": "naa56708c49",
+   "s": 32.7
   },
   {
    "id": "n7470ca37f2",
-   "s": 30.7
+   "s": 31.5
+  },
+  {
+   "id": "n517576abdd",
+   "s": 29.6
   },
   {
    "id": "ne976287d86",
-   "s": 26.8
+   "s": 25.2
   },
   {
-   "id": "n7cbf9bc739",
-   "s": 22.9
+   "id": "n9662d5295d",
+   "s": 24.2
   },
   {
-   "id": "n5f93442aa4",
-   "s": 18.9
+   "id": "n0a7f3b6b72",
+   "s": 22.8
   }
  ],
  "items": [
+  {
+   "id": "n3f604e2883",
+   "topic": "welt",
+   "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+   "text": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert. In seiner Predigt formulierte er keine direkten politischen Apelle, zog aber Parallelen zur Gegenwart. Von A. Giordano.",
+   "link": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
+   "published": "2026-12-25T01:00:15+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-28T01:00:15+00:00",
+   "img": "https://images.tagesschau.de/image/dbb10173-9723-426b-9067-95482b2967c6/AAABoqou-30/AAABnSSvrFg/16x9-big/papst-1212.jpg?width=1920"
+  },
+  {
+   "id": "n740f207579",
+   "topic": "nfl",
+   "title": "Week 16 Yahoo Fantasy x Arena Club Slab Packs: Chase GOATs and current stars alike this holiday season",
+   "text": "This week, the Yahoo Fantasy x Arena Club Slab packs will feature grails of GOATs and current stars.",
+   "link": "https://sports.yahoo.com/fantasy/article/week-16-yahoo-fantasy-x-arena-club-slab-packs-chase-goats-and-current-stars-alike-this-holiday-season-004656342.html",
+   "published": "2026-12-25T00:46:56+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-30T00:46:56+00:00",
+   "img": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/arenaclub-yahoo-editorial-1920x1080-wk2-v1_2695.png"
+  },
+  {
+   "id": "nb7b6d6e314",
+   "topic": "nfl",
+   "title": "Mike McDaniel to feature on Netflix's Christmas broadcast: Report",
+   "text": "Mike McDaniel, whose news conferences have generated plenty of soundbites, reportedly will join Netflix's Christmas broadcast after being fired by the Chargers.",
+   "link": "https://sports.yahoo.com/nfl/articles/mike-mcdaniel-feature-netflixs-christmas-004605218.html",
+   "published": "2026-12-25T00:46:05+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-30T00:46:05+00:00"
+  },
+  {
+   "id": "n880622a5f9",
+   "topic": "welt",
+   "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
+   "text": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
+   "link": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
+   "published": "2026-12-25T00:40:22+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-28T00:40:22+00:00",
+   "img": "https://images.tagesschau.de/image/929979b0-c22a-4cb8-9746-6b9663199272/AAABoqjYOKc/AAABnSSvrFg/16x9-big/paraguay-unwetter-100.jpg?width=1920"
+  },
+  {
+   "id": "naf14d98ae8",
+   "topic": "politik",
+   "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg am ersten Tag der Waffenruhe weitgehend ruhig",
+   "text": "Die zweitägige Waffenruhe im Ukraine-Krieg wird nach Angaben beider Seiten weitgehend eingehalten.",
+   "link": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-am-ersten-tag-der-waffenruhe-weitgehend-ruhig-100.html",
+   "published": "2026-12-25T00:33:55+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-27T00:33:55+00:00",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Forderungen nach Ausweitung der Waffenruhe im Ukraine-Krieg",
+     "link": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "na41e3fa7f2",
+   "topic": "politik",
+   "title": "Weihnachten - Millionen Christen feiern weltweit Heiligabend",
+   "text": "Christen auf der ganzen Welt haben Heiligabend gefeiert. In vielen Ländern erinnertern sie mit Gottesdiensten und Prozessionen an die Geburt Jesu Christi. In Bethlehem im Westjordanland kam eine traditionelle Prozession aus Jerusalem an. Angeführt wurde sie vom Lateinischen Patriarchen, Kardinal Pierbattista …",
+   "link": "https://www.deutschlandfunk.de/millionen-christen-feiern-weltweit-heiligabend-116.html",
+   "published": "2026-12-25T00:33:55+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-27T00:33:55+00:00"
+  },
+  {
+   "id": "n7405e4119d",
+   "topic": "politik",
+   "title": "Heiligabend - Weihnachtsfeiern für Wohnungslose und Bedürftige in mehreren Städten",
+   "text": "In mehreren deutschen Städten haben zu Heiligabend Weihnachtsfeiern für wohnungslose, bedürftige oder einsame Menschen stattgefunden.",
+   "link": "https://www.deutschlandfunk.de/weihnachtsfeiern-fuer-wohnungslose-und-beduerftige-in-mehreren-staedten-102.html",
+   "published": "2026-12-25T00:33:55+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-27T00:33:55+00:00",
+   "img": "https://bilder.deutschlandfunk.de/23/88/ee/7a/2388ee7a-9b40-4d3d-ac08-85fd555f4402/hofbraeuhaus-muenchen-heiligabend-100-1920x1920.jpg"
+  },
+  {
+   "id": "n1016088cad",
+   "topic": "politik",
+   "title": "Spanien - König Felipe warnt in Weihnachtsansprache vor \"Konfrontation und Spaltung\"",
+   "text": "Spaniens König Felipe hat vor einer weiteren politischen Spaltung seines Landes gewarnt.",
+   "link": "https://www.deutschlandfunk.de/koenig-felipe-warnt-in-weihnachtsansprache-vor-konfrontation-und-spaltung-102.html",
+   "published": "2026-12-25T00:33:55+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-27T00:33:55+00:00",
+   "img": "https://bilder.deutschlandfunk.de/5c/08/d9/2d/5c08d92d-8b87-4aec-aac2-512e1bb2e005/spanien-koenig-felipe-regierungsbildung-parlament-100-1920x1920.jpg"
+  },
+  {
+   "id": "n0a7f3b6b72",
+   "topic": "politik",
+   "title": "Handel - Kritik aus der EU an neuem US-Agrargesetz",
+   "text": "Europäische Agrarvertreter haben ein neues US-Gesetz kritisiert, das den Schutz europäischer Herkunftsbezeichnungen aufweicht.",
+   "link": "https://www.deutschlandfunk.de/kritik-aus-der-eu-an-neuem-us-agrargesetz-102.html",
+   "published": "2026-12-25T00:33:55+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-27T00:33:55+00:00",
+   "img": "https://bilder.deutschlandfunk.de/31/9d/24/90/319d2490-1371-4a11-964a-be066df48a41/oktoberfest-bier-mass-anstossen-bierkruege-100-1920x1920.jpg"
+  },
+  {
+   "id": "n7779ad384d",
+   "topic": "politik",
+   "title": "Kurdin aus Syrien - Seit Wochen am Flughafen München gestrandet: UNO fordert Einreise für Mutter und Kind nach Deutschland",
+   "text": "Der UNO-Kinderrechtsausschuss hat Deutschland aufgefordert, die Einreise einer kurdischen Frau aus Syrien und ihrem Kind zu ermöglichen.",
+   "link": "https://www.deutschlandfunk.de/seit-wochen-am-flughafen-muenchen-gestrandet-uno-fordert-einreise-fuer-mutter-und-kind-nach-deutschl-102.html",
+   "published": "2026-12-25T00:33:55+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-27T00:33:55+00:00",
+   "img": "https://bilder.deutschlandfunk.de/96/f7/09/60/96f70960-b4e1-4074-9980-09e79b2a3e96/muenchen-flughafen-schnee-100-1920x1920.jpg"
+  },
+  {
+   "id": "n49ffd9aab7",
+   "topic": "it",
+   "title": "Nach knapp fünf Jahren geht eine millionenschwere VR-Welt offline",
+   "text": "Ramen VR sammelte für ein VR-MMO Millionen ein und versprach eine Super-App. Während für die Spieler eine Welt zusammenbricht, setzt das Studio längst auf KI.",
+   "link": "https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-24T23:00:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-29T23:00:00+00:00"
+  },
+  {
+   "id": "n5947578bb6",
+   "topic": "nfl",
+   "title": "Zach Charbonnet (concussion) ruled out, Joe Mixon likely to make Seahawks debut on Christmas vs. Rams",
+   "text": "Mixon has not played since the end of the 2024 season",
+   "link": "https://www.cbssports.com/nfl/news/zach-charbonnet-concussion-ruled-out-joe-mixon-seahawks-debut-christmas-rams/",
+   "published": "2026-12-24T22:45:40+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-29T22:45:40+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/15/2b8d6280-1634-496b-98a0-90c71a5c13d3/zach-charbonnet-seahawks-imagn-images.jpg"
+  },
+  {
+   "id": "ne21b58f5b3",
+   "topic": "nfl",
+   "title": "Trevor Lawrence status: Jaguars QB clears concussion protocol, to start vs. Cowboys on 'Sunday Night Football'",
+   "text": "Lawrence missed a Week 15 win over the Texans after but said Thursday he's 'feeling great now'",
+   "link": "https://www.cbssports.com/nfl/news/trevor-lawrence-jaguars-qb-concussion-protocol-start-vs-cowboys-sunday-night/",
+   "published": "2026-12-24T20:42:15+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-29T20:42:15+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/24/928e6d94-add7-469d-a6af-4c2bcaa6dd17/trevor-lawrence-jaguars-5.jpg"
+  },
+  {
+   "id": "nf49aa99044",
+   "topic": "welt",
+   "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
+   "text": "Mindestens 115 Menschen sind in den vergangenen Tagen in Kinshasa nach heftigen Regenfällen gestorben. Neben Angst vor neuen Unwettern wächst in der Hauptstadt der Demokratischen Republik Kongo die Sorge vor Krankheiten.",
+   "link": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
+   "published": "2026-12-24T20:11:33+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-27T20:11:33+00:00",
+   "img": "https://images.tagesschau.de/image/14652d07-fb4a-4d33-a0a1-85f1fcdb2763/AAABoqmYK70/AAABnSSvrFg/16x9-big/kongo-unwetter-100.jpg?width=1920"
+  },
+  {
+   "id": "n7470ca37f2",
+   "topic": "politik",
+   "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
+   "text": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Für den Richterbund ist das ein Alarmsignal, das notfalls auch Schritte der Bundesregierung erfordere.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
+   "published": "2026-12-24T19:26:32+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-27T19:26:32+00:00",
+   "img": "https://images.tagesschau.de/image/c6815c1d-b78c-4d66-b80c-2376fc945090/AAABoqdSc3A/AAABnSSvrFg/16x9-big/sendungsbild-1847372.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Sachsen-Anhalt - Nach Medienberichten über vorbestraften AfD-Büroleiter - Richterbund fordert Erklärung von Justizminister",
+     "link": "https://www.deutschlandfunk.de/nach-medienberichten-ueber-vorbestraften-afd-bueroleiter-richterbund-fordert-erklaerung-von-justizmi-100.html"
+    }
+   ]
+  },
   {
    "id": "nc157c11b06",
    "topic": "nfl",
@@ -81,8 +291,7 @@
    "source": "Deutschlandfunk",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
-   "expires": "2026-12-26T18:17:46+00:00",
-   "img": "https://bilder.deutschlandfunk.de/a5/a4/d2/f6/a5a4d2f6-0369-45c0-a4fd-da48380591f6/bethlehem-heiligabend-100-1920x1920.jpg"
+   "expires": "2026-12-26T18:17:46+00:00"
   },
   {
    "id": "nba2266e777",
@@ -128,7 +337,6 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-26T18:17:46+00:00",
-   "img": "https://bilder.deutschlandfunk.de/b2/39/07/47/b2390747-97ca-4bc8-bb9d-7f4051540260/ukraine-380-1920x1920.jpg",
    "also": [
     {
      "source": "Tagesschau",
@@ -205,8 +413,27 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-28T16:56:29+00:00",
-   "img": "https://www.hessenschau.de/gesellschaft/beate-hofmann-bischoefin-100~_t-1735046195924_v-16to9.jpg",
    "tag": "Hessen"
+  },
+  {
+   "id": "n351ba75afc",
+   "topic": "politik",
+   "title": "Weihnachtsbotschaften: Bischöfe rufen zu Frieden und Zuversicht auf",
+   "text": "Ein Fest der Menschlichkeit - das sieht die evangelische Bischöfin Beate Hofmann in Weihnachten. In Kassel rief sie zu Menschlichkeit und Frieden auf. Der katholische Fuldaer Bischof Michael Gerber mahnte, die Hoffnung auch in Krisenzeiten nicht zu verlieren.",
+   "link": "https://www.hessenschau.de/gesellschaft/weihnachtsbotschaften-bischoefe-rufen-zu-frieden-und-zuversicht-auf-v1,weihnachtsbotschaften-102.html",
+   "published": "2026-12-24T16:56:29+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-28T16:56:29+00:00",
+   "tag": "Hessen",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Weihnachten - Kirchen rufen zu Zuversicht und Nächstenliebe auf",
+     "link": "https://www.deutschlandfunk.de/kirchen-rufen-zu-zuversicht-und-naechstenliebe-auf-100.html"
+    }
+   ]
   },
   {
    "id": "n0fb2f5aa81",
@@ -223,8 +450,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg nach Beginn der Waffenruhe an Weihnachten weitgehend ruhig",
-     "link": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-nach-beginn-der-waffenruhe-an-weihnachten-weitgehend-ruhig-100.html"
+     "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg am ersten Tag der Waffenruhe weitgehend ruhig",
+     "link": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-am-ersten-tag-der-waffenruhe-weitgehend-ruhig-100.html"
     },
     {
      "source": "Deutsche Welle",
@@ -232,19 +459,6 @@
      "link": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
-  },
-  {
-   "id": "n880622a5f9",
-   "topic": "welt",
-   "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-   "text": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
-   "link": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-   "published": "2026-12-24T16:17:52+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-27T16:17:52+00:00",
-   "img": "https://images.tagesschau.de/image/929979b0-c22a-4cb8-9746-6b9663199272/AAABoqjYOKc/AAABnSSvrFg/16x9-big/paraguay-unwetter-100.jpg?width=1920"
   },
   {
    "id": "nccecf30a16",
@@ -427,8 +641,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg nach Beginn der Waffenruhe an Weihnachten weitgehend ruhig",
-     "link": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-nach-beginn-der-waffenruhe-an-weihnachten-weitgehend-ruhig-100.html"
+     "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg am ersten Tag der Waffenruhe weitgehend ruhig",
+     "link": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-am-ersten-tag-der-waffenruhe-weitgehend-ruhig-100.html"
     },
     {
      "source": "Deutsche Welle",
@@ -485,8 +699,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg nach Beginn der Waffenruhe an Weihnachten weitgehend ruhig",
-     "link": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-nach-beginn-der-waffenruhe-an-weihnachten-weitgehend-ruhig-100.html"
+     "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg am ersten Tag der Waffenruhe weitgehend ruhig",
+     "link": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-am-ersten-tag-der-waffenruhe-weitgehend-ruhig-100.html"
     },
     {
      "source": "Tagesschau",
@@ -641,7 +855,14 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-26T10:08:43+00:00",
-   "img": "https://bilder.deutschlandfunk.de/2e/38/4e/48/2e384e48-c817-435e-b6f3-6a9fd88b2b89/kerze-100-1920x1920.jpg"
+   "img": "https://bilder.deutschlandfunk.de/2e/38/4e/48/2e384e48-c817-435e-b6f3-6a9fd88b2b89/kerze-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "hessenschau (hr)",
+     "title": "Weihnachtsbotschaften: Bischöfe rufen zu Frieden und Zuversicht auf",
+     "link": "https://www.hessenschau.de/gesellschaft/weihnachtsbotschaften-bischoefe-rufen-zu-frieden-und-zuversicht-auf-v1,weihnachtsbotschaften-102.html"
+    }
+   ]
   },
   {
    "id": "n02767def8c",
@@ -746,26 +967,6 @@
    "lang": "de",
    "expires": "2026-12-27T09:52:06+00:00",
    "img": "https://images.tagesschau.de/image/2c2a4093-f9c4-4eac-8184-5a9d61142fd6/AAABoqdcGz8/AAABnSSvrFg/16x9-big/strand-warnschild-bronte-beach-christmas-100.jpg?width=1920"
-  },
-  {
-   "id": "n7470ca37f2",
-   "topic": "politik",
-   "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
-   "text": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Für den Richterbund ist das ein Alarmsignal, das notfalls auch Schritte der Bundesregierung erfordere.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
-   "published": "2026-12-24T09:39:57+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-27T09:39:57+00:00",
-   "img": "https://images.tagesschau.de/image/c6815c1d-b78c-4d66-b80c-2376fc945090/AAABoqdSc3A/AAABnSSvrFg/16x9-big/sendungsbild-1847372.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Sachsen-Anhalt - Nach Medienberichten über vorbestraften AfD-Büroleiter - Richterbund fordert Erklärung von Justizminister",
-     "link": "https://www.deutschlandfunk.de/nach-medienberichten-ueber-vorbestraften-afd-bueroleiter-richterbund-fordert-erklaerung-von-justizmi-100.html"
-    }
-   ]
   },
   {
    "id": "n7ed83344e4",
@@ -942,8 +1143,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg nach Beginn der Waffenruhe an Weihnachten weitgehend ruhig",
-     "link": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-nach-beginn-der-waffenruhe-an-weihnachten-weitgehend-ruhig-100.html"
+     "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg am ersten Tag der Waffenruhe weitgehend ruhig",
+     "link": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-am-ersten-tag-der-waffenruhe-weitgehend-ruhig-100.html"
     },
     {
      "source": "Deutsche Welle",
@@ -1646,186 +1847,6 @@
    "lang": "en",
    "expires": "2026-12-28T16:17:51+00:00",
    "img": "https://sportshub.cbsistatic.com/i/2026/12/22/9f8228bd-d841-4be2-ab9a-6941280049a1/patrick-mahomes-chiefs-10.jpg"
-  },
-  {
-   "id": "n24597d9ded",
-   "topic": "welt",
-   "title": "Finnische Luftwaffe schießt Flugobjekt ab",
-   "text": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Offenbar kam es aus Richtung Russland.",
-   "link": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
-   "published": "2026-12-23T16:13:14+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-26T16:13:14+00:00",
-   "img": "https://images.tagesschau.de/image/fab1e582-6835-41f2-b4db-36c6cbcb40ef/AAABoqOtuKg/AAABnSSvrFg/16x9-big/drohne-abgeschossen-finnland-100.jpg?width=1920"
-  },
-  {
-   "id": "nd30652f4ac",
-   "topic": "welt",
-   "title": "Ukraine-Krieg: Heftige Angriffe kurz vor Weihnachts-Waffenruhe",
-   "text": "Russland und die Ukraine haben über Weihnachten und den Jahreswechsel drei Feuerpausen vereinbart. Kurz bevor die Waffen schweigen sollen, gibt es heftige gegenseitige Angriffe.",
-   "link": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-23T15:37:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-27T15:37:00+00:00",
-   "img": "https://static.dw.com/image/80288191_302.jpg"
-  },
-  {
-   "id": "n81f1173e40",
-   "topic": "welt",
-   "title": "Dartitis: Wenn Darts-Profis den Pfeil nicht loslassen können",
-   "text": "Bei der Darts-WM in London sprechen gleich mehrere Profis offen über ihren Kampf mit Dartitis. Die rätselhafte Wurfblockade kann im Zweifel sogar Karrieren gefährden.",
-   "link": "https://www.dw.com/de/dartitis-wenn-darts-profis-den-pfeil-nicht-loslassen-können/a-80283706?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-23T15:32:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-27T15:32:00+00:00",
-   "img": "https://static.dw.com/image/80285389_302.jpg"
-  },
-  {
-   "id": "nb1606e965f",
-   "topic": "it",
-   "title": "DSA-Datenbank: Marktplätze verschleiern illegale Ware mit AGB-Labels",
-   "text": "Eine Auswertung von Verbraucherschützern nach dem DSA offenbart kaputte Zeitstempel bei Amazon, lange Laufzeiten bei Temu und kaum Treffer auf illegale Inhalte.",
-   "link": "https://www.heise.de/news/DSA-Datenbank-Marktplaetze-verschleiern-illegale-Ware-mit-AGB-Labels-11570959.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-23T15:25:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-28T15:25:00+00:00"
-  },
-  {
-   "id": "n8270b94d34",
-   "topic": "wissenschaft",
-   "title": "500 Unterschriften gegen Anthropic-Forscher: Er knackt Jahrhundertprobleme. Nun rufen Mathematiker zum Boykott auf",
-   "text": "Der Anthropic-Mathematiker Levent Alpöge hat die Mathematik-Welt gegen sich aufgebracht. Nun eskaliert der Streit um seine KI-generierten Beweise.",
-   "link": "https://www.spektrum.de/news/alpoege-knackt-jahrhundertprobleme-mathematiker-boykottieren-ihn/2360002",
-   "published": "2026-12-23T15:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-06T15:00:00+00:00"
-  },
-  {
-   "id": "n346e82495f",
-   "topic": "ki",
-   "title": "KI-Agenten machen einen \"Boxenstopp\", um ihre eigene Software mitten in der Aufgabe umzubauen",
-   "text": "Microsoft-Forschende lassen mit Boxbox einen KI-Coding-Agenten sein eigenes Harness während der Arbeit selbst überarbeiten. In Tests mit echten Softwareprojekten lieferte der Agent damit schnelleren Code bei geringeren Kosten als alle Vergleichsverfahren. Für den Produktiveinsatz fehlen allerdings noch …",
-   "link": "https://the-decoder.de/ki-agenten-machen-einen-boxenstopp-um-ihre-eigene-software-mitten-in-der-aufgabe-umzubauen/",
-   "published": "2026-12-23T14:42:09+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-30T14:42:09+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/12/boxbox-ai-agent-harness-improvement-nano-banana-pro.jpg"
-  },
-  {
-   "id": "n8aa022e76f",
-   "topic": "nfl",
-   "title": "Predicting full 14-team NFL playoff field heading into Week 16: Patriots sneak in, Lions win NFC North",
-   "text": "With three weeks remaining in the regular season, our computer model projects all 14 playoff teams, every postseason matchup and the winner of Super Bowl LXI",
-   "link": "https://www.cbssports.com/nfl/news/nfl-playoff-picturepredicting-full-14-team-nfl-playoff-field-week-16/",
-   "published": "2026-12-23T14:41:31+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-28T14:41:31+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/23/96cf04c9-73b1-4ef8-884d-b52d4fecfa4a/2026-nflpostseasonbracket-week16.png"
-  },
-  {
-   "id": "n638062f215",
-   "topic": "wirtschaft",
-   "title": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
-   "text": "Die DAX-Unternehmen dürften laut DekaBank im kommenden Jahr rund 58,4 Milliarden Euro an ihre Aktionäre ausschütten - so viel wie noch nie. Spitzenreiter bei den Dividenden bleibt die Allianz.",
-   "link": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
-   "published": "2026-12-23T14:16:50+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-26T14:16:50+00:00",
-   "img": "https://images.tagesschau.de/image/a5ec3bbc-5552-4dd4-ac5c-15508b7b3a57/AAABoqLYOkI/AAABnSSvrFg/16x9-big/allianz-142.jpg?width=1920"
-  },
-  {
-   "id": "n0865811b18",
-   "topic": "ki",
-   "title": "Acht kombinierbare Skills bringen KI-Agenten Notenschrift, Harmonieanalyse und MIDI bei",
-   "text": "Das Google Creative Lab veröffentlicht mit GemJam ein Open-Source-Paket auf GitHub, das KI-Agenten acht kombinierbare Musik-Skills beibringt, von Musiktheorie über Notenschrift bis zur MIDI‑Steuerung. Entwickler können damit etwa digitale Musiklehrer oder ein interaktives Jazz-Trio bauen. Das Paket ist kein …",
-   "link": "https://the-decoder.de/acht-kombinierbare-skills-bringen-ki-agenten-notenschrift-harmonieanalyse-und-midi-bei/",
-   "published": "2026-12-23T13:57:59+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2026-12-30T13:57:59+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/12/google_music_tools.jpg"
-  },
-  {
-   "id": "n2eb8b101ee",
-   "topic": "welt",
-   "title": "Ungarn erhält neun Milliarden Euro eingefrorene EU-Gelder",
-   "text": "Unter Orban waren EU-Gelder eingefroren worden, nach dem Regierungswechsel fließen sie wieder: Ungarn hat rund neun Milliarden Euro aus Brüssel erhalten. Einen Teil hält die Kommission aber weiterhin zurück.",
-   "link": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html",
-   "published": "2026-12-23T13:49:48+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-26T13:49:48+00:00",
-   "img": "https://images.tagesschau.de/image/7bac3362-ff60-4ec3-9b0c-e2508fa4478b/AAABoqLbUZk/AAABnSSvrFg/16x9-big/magyar-vdl-102.jpg?width=1920"
-  },
-  {
-   "id": "n8997604bb7",
-   "topic": "welt",
-   "title": "Serbien: Ein Ökonom vor gewaltigen Herausforderungen",
-   "text": "Der Wirtschaftsprofessor Dejan Soskic soll Serbiens neuer Regierungschef werden. Auf ihn warten tiefgreifende Reformen, die Folgen einer Katastrophe und außenpolitische Herausforderungen.",
-   "link": "https://www.dw.com/de/serbien-ein-ökonom-vor-gewaltigen-herausforderungen/a-80285175?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-23T13:27:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-27T13:27:00+00:00",
-   "img": "https://static.dw.com/image/79987485_302.jpg"
-  },
-  {
-   "id": "n516d185775",
-   "topic": "politik",
-   "title": "Weihnachten: Wie eine sinnvolle Spende aussehen kann",
-   "text": "Die Spendenbereitschaft in Deutschland bleibt anhaltend hoch. Doch wie sieht eine sinnvolle Spende aus? Und wie findet man die richtige Organisation? Von Kim Lucia Ruoff.",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-richtig-spenden-100.html",
-   "published": "2026-12-23T13:11:48+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-26T13:11:48+00:00",
-   "img": "https://images.tagesschau.de/image/20f95fca-62ad-471a-9fcc-75cd6b571d2f/AAABoqN9K1c/AAABnSSvrFg/16x9-big/spendendose-112.jpg?width=1920"
-  },
-  {
-   "id": "n1d7afa9f57",
-   "topic": "politik",
-   "title": "Wetter an Weihnachten wird windig und grau",
-   "text": "Die Wetteraussichten für die kommenden Weihnachtsfeiertage laden dazu ein, es sich zuhause gemütlich zu machen: Laut Deutschem Wetterdienst wird es wechselhaft und windig. Nur in den Höhenlagen kann es schneien.",
-   "link": "https://www.tagesschau.de/inland/nass-und-grau-wetter-ueber-weihnachten-100.html",
-   "published": "2026-12-23T13:06:54+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-26T13:06:54+00:00",
-   "img": "https://images.tagesschau.de/image/7e736b57-082d-4d74-bdeb-9e4c91762cf5/AAABoqLPNq8/AAABnSSvrFg/16x9-big/regen-weihnachtsbaum-100.jpg?width=1920"
-  },
-  {
-   "id": "n46d6919f72",
-   "topic": "wirtschaft",
-   "title": "Niedrigere Ölpreise - mit Folgen an der Tankstelle",
-   "text": "Nachdem die Ölpreise auf dem Weltmarkt fünf Tage in Folge gestiegen waren, entspannen sie sich nun leicht. Davon profitieren vor Weihnachten auch Autofahrer. Der Aktienmarkt reagiert ebenfalls positiv.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html",
-   "published": "2026-12-23T13:00:29+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-26T13:00:29+00:00",
-   "img": "https://images.tagesschau.de/image/458fa77a-b8db-40cb-989d-e4966feb0d7f/AAABoqKBU3I/AAABnSSvrFg/16x9-big/tankstelle-440.jpg?width=1920"
   }
  ]
 }
