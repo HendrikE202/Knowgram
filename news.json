@@ -1,55 +1,300 @@
 {
- "generated": "2026-12-26T17:40:45.949591+00:00",
+ "generated": "2026-12-26T21:50:48.946131+00:00",
  "briefing": [
   "n4faa7ef90a",
-  "nc21fe3be1f",
-  "nf0d24ceac1",
   "n5a6059a078",
-  "ncc87293332",
-  "nef45926871",
+  "nf1771dfe13",
+  "nf0d24ceac1",
+  "ne9a00198aa",
+  "n38effe711a",
   "nbe34f27893",
   "nd5513536c6",
-  "na1ca103852"
+  "nb789aeee8a"
  ],
  "ranked": [
   {
    "id": "n4faa7ef90a",
-   "s": 40.7
-  },
-  {
-   "id": "nc21fe3be1f",
-   "s": 37.0
-  },
-  {
-   "id": "nf0d24ceac1",
-   "s": 32.8
+   "s": 39.7
   },
   {
    "id": "n5a6059a078",
-   "s": 27.0
+   "s": 37.0
   },
   {
-   "id": "ncc87293332",
+   "id": "nf1771dfe13",
+   "s": 32.5
+  },
+  {
+   "id": "nf0d24ceac1",
+   "s": 31.7
+  },
+  {
+   "id": "ne9a00198aa",
    "s": 23.0
   },
   {
-   "id": "nef45926871",
-   "s": 21.0
+   "id": "n38effe711a",
+   "s": 23.0
   },
   {
    "id": "nbe34f27893",
-   "s": 21.0
+   "s": 20.0
   },
   {
    "id": "nd5513536c6",
-   "s": 20.5
+   "s": 19.4
   },
   {
-   "id": "na1ca103852",
-   "s": 18.8
+   "id": "nb789aeee8a",
+   "s": 18.0
   }
  ],
  "items": [
+  {
+   "id": "nb789aeee8a",
+   "topic": "politik",
+   "title": "El Niño - Tausende Menschen sollen in Paraguay wegen Hochwassers evakuiert werden",
+   "text": "In Paraguay soll die Stadt Alberdi wegen drohenden Hochwassers evakuiert werden.",
+   "link": "https://www.deutschlandfunk.de/tausende-menschen-sollen-in-paraguay-wegen-hochwassers-evakuiert-werden-100.html",
+   "published": "2026-12-26T21:47:03+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-28T21:47:03+00:00",
+   "img": "https://bilder.deutschlandfunk.de/a2/01/16/64/a2011664-f343-47f3-ba39-b5d4cc0b8bc5/paraguay-hochwasser-100-1920x1920.jpg"
+  },
+  {
+   "id": "ne9a00198aa",
+   "topic": "politik",
+   "title": "Nahost - Elf Tote durch israelische Angriffe im Gazastreifen- hochrangiges Hisbollah-Mitglied im Libanon getötet",
+   "text": "Die israelische Armee hat bei Angriffen im Gazastreifen nach palästinensischen Angaben elf Menschen getötet, darunter ein Kind.",
+   "link": "https://www.deutschlandfunk.de/elf-tote-durch-israelische-angriffe-im-gazastreifen-hochrangiges-hisbollah-mitglied-im-libanon-getoe-100.html",
+   "published": "2026-12-26T21:47:03+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-28T21:47:03+00:00",
+   "img": "https://bilder.deutschlandfunk.de/ea/50/e5/a1/ea50e5a1-1c85-4d6b-80c5-617de6ebb4e4/libanon-168-1920x1920.jpg"
+  },
+  {
+   "id": "n624f4c1676",
+   "topic": "politik",
+   "title": "Israel - Neue Proteste in Tel Aviv gegen Regierung Eisenkot",
+   "text": "In Israel haben sich tausende Demonstranten zu einer Großkundgebung gegen die Regierung des neuen Ministerpräsidenten Eisenkot versammelt. Dazu aufgerufen haben Oppositionsgruppen und Anhänger des ehemaligen Ministerpräsidenten Netanjahu.",
+   "link": "https://www.deutschlandfunk.de/neue-proteste-in-tel-aviv-gegen-regierung-eisenkot-100.html",
+   "published": "2026-12-26T21:47:03+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-28T21:47:03+00:00",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Erneut Proteste gegen Regierung in Israel",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
+    }
+   ]
+  },
+  {
+   "id": "ne6f496ab90",
+   "topic": "politik",
+   "title": "Flugbewegungen - Polen meldet Luftraumverletzung durch russische Drohne",
+   "text": "Nach den beiden Luftraumverletzungen in Finnland in den vergangenen Tagen meldet Polen als weiteres NATO-Land ein russisches Flugobjekt.",
+   "link": "https://www.deutschlandfunk.de/polen-meldet-luftraumverletzung-durch-russische-drohne-100.html",
+   "published": "2026-12-26T21:47:03+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-28T21:47:03+00:00",
+   "img": "https://bilder.deutschlandfunk.de/3a/64/b6/85/3a64b685-4fd1-488f-a6bb-11c2c1ed0d68/nato-116-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Finnland meldet Luftraumverletzung durch Russland",
+     "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Über Finnland abgeschossene Rakete kam wohl aus Russland",
+     "link": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n38effe711a",
+   "topic": "politik",
+   "title": "Karibik - US-Kriegsschiff vor Kuba: US-Militär hält sich bedeckt",
+   "text": "Das US-Militär hat Berichte über die Sichtung eines US-Kriegsschiffes vor der Küste Kubas weder bestätigt noch dementiert.",
+   "link": "https://www.deutschlandfunk.de/us-kriegsschiff-vor-kuba-us-militaer-haelt-sich-bedeckt-106.html",
+   "published": "2026-12-26T21:47:03+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-28T21:47:03+00:00",
+   "img": "https://bilder.deutschlandfunk.de/04/19/ac/ce/0419acce-8205-47c2-9e77-98c7681d8b14/us-kriegsschiff-uss-hershel-woody-100-768x768.jpg"
+  },
+  {
+   "id": "nf8e62f8cef",
+   "topic": "politik",
+   "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause gehen Angriffe weiter - große Probleme bei der Energieversorgung",
+   "text": "Direkt nach dem Ende der zweitägigen Weihnachtswaffenruhe hat es bei russischen Angriffen auf die Ukraine mindestens zwei Tote und zahlreiche Verletzte gegeben. Auch die Hauptstadt Kiew wurde wieder attackiert.",
+   "link": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-gehen-angriffe-weiter-grosse-probleme-bei-der-energieversorgung-100.html",
+   "published": "2026-12-26T21:47:03+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-28T21:47:03+00:00",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html"
+    }
+   ]
+  },
+  {
+   "id": "n3d088d874b",
+   "topic": "nfl",
+   "title": "Bengals strike quickly, lead Colts 7-0",
+   "text": "The Bengals don't have running back Chase Brown in the lineup in Indianapolis on Saturday afternoon, but they didn't miss him on their first offensive possession.",
+   "link": "https://sports.yahoo.com/nfl/articles/bengals-strike-quickly-lead-colts-214213860.html",
+   "published": "2026-12-26T21:42:13+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-31T21:42:13+00:00"
+  },
+  {
+   "id": "nf63387d241",
+   "topic": "nfl",
+   "title": "Steelers elevate veteran QB Cooper Rush to active roster",
+   "text": "The Steelers made their final roster moves ahead of their Week 16 game.",
+   "link": "https://sports.yahoo.com/nfl/articles/steelers-elevate-veteran-qb-cooper-213456985.html",
+   "published": "2026-12-26T21:34:56+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-31T21:34:56+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/0028fc987d27ee87bfb752dfe6eef5d4.jpg"
+  },
+  {
+   "id": "nd5e27083be",
+   "topic": "welt",
+   "title": "Erneut Proteste gegen Regierung in Israel",
+   "text": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf den Straßen, wieder gibt es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+   "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+   "published": "2026-12-26T21:00:34+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-29T21:00:34+00:00",
+   "img": "https://images.tagesschau.de/image/c1ba4b9b-2216-4ed4-86e3-b6c4e5a5f94c/AAABorQAagk/AAABnSSvrFg/16x9-big/israel-1446.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Israel - Neue Proteste in Tel Aviv gegen Regierung Eisenkot",
+     "link": "https://www.deutschlandfunk.de/neue-proteste-in-tel-aviv-gegen-regierung-eisenkot-100.html"
+    }
+   ]
+  },
+  {
+   "id": "nba094982cd",
+   "topic": "nfl",
+   "title": "Bengals vs. Colts picks, NFL odds, prediction, start time: Betting preview, best bets for Saturday, Dec. 26",
+   "text": "Best bets and betting preview for Indianapolis Colts vs. Cincinnati Bengals on Saturday",
+   "link": "https://www.cbssports.com/betting/news/bengals-vs-colts-picks-nfl-odds-prediction-start-time-betting-preview-best-bets-for-saturday-dec-26/",
+   "published": "2026-12-26T20:26:06+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-31T20:26:06+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/09/23/4de2d7e5-3f32-41ed-a29a-78ab24ed669c/joe-burrow-cincinnati-bengals.jpg"
+  },
+  {
+   "id": "nbb1072485d",
+   "topic": "nfl",
+   "title": "NFL playoff picture, standings: Bills inch closer to No. 1 seed, Bears and Lions punch tickets",
+   "text": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+   "link": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+   "published": "2026-12-26T20:19:45+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2026-12-31T20:19:45+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/25/bda12516-e867-4690-ae32-fc9522feb09e/josh-allen-buffalo-bills-imagn-images.jpg"
+  },
+  {
+   "id": "n42d6fa1fe8",
+   "topic": "politik",
+   "title": "Skyliners Frankfurt schenken Sieg in Ludwigsburg her",
+   "text": "Die Skyliners Frankfurt sind in Ludwigsburg lange Zeit obenauf, in der Schlussphase versagen den Hessen dann aber die Nerven. Das Weihnachtsgeschenk bleibt in Baden-Württemberg.",
+   "link": "https://www.hessenschau.de/sport/basketball/skyliners-frankfurt/skyliners-frankfurt-schenken-sieg-in-ludwigsburg-her-v1,skyliners-ludwig-100.html",
+   "published": "2026-12-26T19:53:17+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-30T19:53:17+00:00",
+   "img": "https://www.hessenschau.de/sport/basketball/skyliners-frankfurt/skyliners-220~_t-1798313819899_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "nf1771dfe13",
+   "topic": "welt",
+   "title": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
+   "text": "In Nigeria leiden viele Menschen Hunger. Die Verzweiflung ist groß: Zu Weihnachten endet das Gedränge bei Lebensmittelausgaben immer wieder tödlich. In diesem Jahr sterben insgesamt etwa 40 Menschen.",
+   "link": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
+   "published": "2026-12-26T19:45:20+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-29T19:45:20+00:00",
+   "img": "https://images.tagesschau.de/image/f101e13d-3fd4-443b-a1ea-f0d7aa8a8358/AAABorPi4rc/AAABnSSvrFg/16x9-big/nigeria-spendenausgabe-100.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Nigeria - Rund 40 Tote bei Gedränge um Essensspenden",
+     "link": "https://www.deutschlandfunk.de/rund-40-tote-bei-gedraenge-um-essensspenden-100.html"
+    }
+   ]
+  },
+  {
+   "id": "nb22b3a7cc2",
+   "topic": "welt",
+   "title": "Selenskyj warnt vor neuen russischen Angriffen",
+   "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+   "published": "2026-12-26T19:15:12+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-29T19:15:12+00:00",
+   "img": "https://images.tagesschau.de/image/c86dcb8d-6d54-4096-8698-a779ea0aa5dd/AAABorMRWQY/AAABnSSvrFg/16x9-big/ukraine-kiew-224.jpg?width=1920"
+  },
+  {
+   "id": "n112b4340b3",
+   "topic": "it",
+   "title": "Top 6: Der beste elektrische Handwärmer mit Akku und USB – warme Finger ab 15 €",
+   "text": "Hand- und Taschenwärmer gibt es in vielen Formen. Wir zeigen die besten elektrischen Modelle aus unseren Tests und geben praktische Tipps für den Kauf.",
+   "link": "https://www.heise.de/bestenlisten/testsieger/top-6-der-beste-elektrische-handwaermer-mit-akku-und-usb-warme-finger-ab-15-euro/9lw15kg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-26T19:00:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2026-12-31T19:00:00+00:00"
+  },
+  {
+   "id": "n7d5a913c89",
+   "topic": "ki",
+   "title": "Weniger Einblick ins KI-Gehirn: Anthropics internes \"Model 7\" denkt im Verborgenen",
+   "text": "Anthropics noch unveröffentlichtes Model 7 löst schwierige Matheaufgaben und schreibt Angriffscode unter 320 Zeichen und zwar ohne ausgeschriebene Gedankenkette. Weil es komplexe Aufgaben verdeckt \"im Kopf\" erledigt, könnten sich KI-Systeme künftig deutlich schwerer überwachen lassen. In einer METR-Untersuchung …",
+   "link": "https://the-decoder.de/weniger-einblick-ins-ki-gehirn-anthropics-internes-model-7-denkt-im-verborgenen/",
+   "published": "2026-12-26T18:46:36+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2027-01-02T18:46:36+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/looped_transformer_no_cot.png"
+  },
   {
    "id": "n0b161398c3",
    "topic": "politik",
@@ -61,12 +306,11 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-28T17:30:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/c5/14/81/f8/c51481f8-4808-4934-88a5-c8f44cc8856d/tel-aviv-demonstration-104-1920x1920.jpg",
    "also": [
     {
      "source": "Tagesschau",
-     "title": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
-     "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html"
+     "title": "Erneut Proteste gegen Regierung in Israel",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
     }
    ]
   },
@@ -114,7 +358,14 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-28T17:30:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/bb/d7/51/76/bbd75176-72fa-4c85-b72d-c18a1275668a/nigeria-114-768x768.jpg"
+   "img": "https://bilder.deutschlandfunk.de/bb/d7/51/76/bbd75176-72fa-4c85-b72d-c18a1275668a/nigeria-114-768x768.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
+     "link": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html"
+    }
+   ]
   },
   {
    "id": "n22f72df413",
@@ -127,17 +378,11 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-28T17:30:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/88/e5/22/e8/88e522e8-764b-47d6-8d1e-f783c64c10ea/kiew-ukraine-angriff-wohnhaus-100-1920x1920.jpg",
    "also": [
     {
      "source": "Tagesschau",
      "title": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
-     "link": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -234,8 +479,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Regierungskritische Proteste - Ex-Parlamentarier warnen vor Bürgerkrieg in Israel - neue Großkundgebung in Tel Aviv gegen Regierung Eisenkot",
-     "link": "https://www.deutschlandfunk.de/ex-parlamentarier-warnen-vor-buergerkrieg-in-israel-neue-grosskundgebung-in-tel-aviv-gegen-regierung-102.html"
+     "title": "Israel - Neue Proteste in Tel Aviv gegen Regierung Eisenkot",
+     "link": "https://www.deutschlandfunk.de/neue-proteste-in-tel-aviv-gegen-regierung-eisenkot-100.html"
     }
    ]
   },
@@ -278,19 +523,6 @@
    "lang": "de",
    "expires": "2026-12-31T16:16:01+00:00",
    "img": "https://www.golem.de/2612/216737-615862-615860_rc.jpg"
-  },
-  {
-   "id": "nb22b3a7cc2",
-   "topic": "welt",
-   "title": "Selenskyj warnt vor neuen russischen Angriffen",
-   "text": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
-   "published": "2026-12-26T15:56:28+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-29T15:56:28+00:00",
-   "img": "https://images.tagesschau.de/image/c86dcb8d-6d54-4096-8698-a779ea0aa5dd/AAABorMRWQY/AAABnSSvrFg/16x9-big/ukraine-kiew-224.jpg?width=1920"
   },
   {
    "id": "n8316d5cff6",
@@ -603,11 +835,6 @@
      "source": "Tagesschau",
      "title": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
-     "link": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -635,7 +862,14 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-28T09:40:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/16/d8/dd/23/16d8dd23-4b1d-4a0d-84eb-3b56c17cf1ef/israel-tel-aviv-proteste-regierung-100-1920x1920.jpg"
+   "img": "https://bilder.deutschlandfunk.de/16/d8/dd/23/16d8dd23-4b1d-4a0d-84eb-3b56c17cf1ef/israel-tel-aviv-proteste-regierung-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Erneut Proteste gegen Regierung in Israel",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
+    }
+   ]
   },
   {
    "id": "nbe34f27893",
@@ -714,13 +948,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens zwei Tote",
-     "link": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-zwei-tote-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
-     "link": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-xml-mrss"
+     "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause gehen Angriffe weiter - große Probleme bei der Energieversorgung",
+     "link": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-gehen-angriffe-weiter-grosse-probleme-bei-der-energieversorgung-100.html"
     }
    ]
   },
@@ -735,16 +964,12 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-29T09:18:59+00:00",
+   "img": "https://images.tagesschau.de/image/ece4cdbe-417c-4d8c-8df1-f0735bc64f42/AAABorFuOo4/AAABnSSvrFg/16x9-big/kiew-608.jpg?width=1920",
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens zwei Tote",
-     "link": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-zwei-tote-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
-     "link": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-xml-mrss"
+     "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause gehen Angriffe weiter - große Probleme bei der Energieversorgung",
+     "link": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-gehen-angriffe-weiter-grosse-probleme-bei-der-energieversorgung-100.html"
     }
    ]
   },
@@ -788,13 +1013,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens zwei Tote",
-     "link": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-zwei-tote-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
-     "link": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-xml-mrss"
+     "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause gehen Angriffe weiter - große Probleme bei der Energieversorgung",
+     "link": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-gehen-angriffe-weiter-grosse-probleme-bei-der-energieversorgung-100.html"
     }
    ]
   },
@@ -1007,6 +1227,11 @@
    "img": "https://images.tagesschau.de/image/97a44ff7-b0c8-4cd4-bf0e-1cb8081834d8/AAABorAKcbc/AAABnSSvrFg/16x9-big/stubb-116.jpg?width=1920",
    "also": [
     {
+     "source": "Deutschlandfunk",
+     "title": "Flugbewegungen - Polen meldet Luftraumverletzung durch russische Drohne",
+     "link": "https://www.deutschlandfunk.de/polen-meldet-luftraumverletzung-durch-russische-drohne-100.html"
+    },
+    {
      "source": "Deutsche Welle",
      "title": "Über Finnland abgeschossene Rakete kam wohl aus Russland",
      "link": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-xml-mrss"
@@ -1056,11 +1281,6 @@
      "source": "Tagesschau",
      "title": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
-     "link": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -1169,13 +1389,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens zwei Tote",
-     "link": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-zwei-tote-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
-     "link": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-xml-mrss"
+     "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause gehen Angriffe weiter - große Probleme bei der Energieversorgung",
+     "link": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-gehen-angriffe-weiter-grosse-probleme-bei-der-energieversorgung-100.html"
     }
    ]
   },
@@ -1512,14 +1727,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-28T14:57:35+00:00",
-   "img": "https://images.tagesschau.de/image/766385e2-e564-44dc-8d9e-7c048999634b/AAABoq16XJg/AAABnSSvrFg/16x9-big/papst-1222.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Papst beklagt an Weihnachten Kriege und Risiken der Technik",
-     "link": "https://www.dw.com/de/papst-beklagt-an-weihnachten-kriege-und-risiken-der-technik/a-80294989?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/766385e2-e564-44dc-8d9e-7c048999634b/AAABoq16XJg/AAABnSSvrFg/16x9-big/papst-1222.jpg?width=1920"
   },
   {
    "id": "n278910515a",
@@ -1548,6 +1756,11 @@
    "img": "https://images.tagesschau.de/image/03a815ed-cfae-4cb2-9862-a61bfd37898a/AAABoq0hEGA/AAABnSSvrFg/16x9-big/finnland-238.jpg?width=1920",
    "also": [
     {
+     "source": "Deutschlandfunk",
+     "title": "Flugbewegungen - Polen meldet Luftraumverletzung durch russische Drohne",
+     "link": "https://www.deutschlandfunk.de/polen-meldet-luftraumverletzung-durch-russische-drohne-100.html"
+    },
+    {
      "source": "Deutsche Welle",
      "title": "Über Finnland abgeschossene Rakete kam wohl aus Russland",
      "link": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-xml-mrss"
@@ -1568,234 +1781,16 @@
    "img": "https://static.dw.com/image/80296010_302.jpg",
    "also": [
     {
+     "source": "Deutschlandfunk",
+     "title": "Flugbewegungen - Polen meldet Luftraumverletzung durch russische Drohne",
+     "link": "https://www.deutschlandfunk.de/polen-meldet-luftraumverletzung-durch-russische-drohne-100.html"
+    },
+    {
      "source": "Tagesschau",
      "title": "Finnland meldet Luftraumverletzung durch Russland",
      "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
     }
    ]
-  },
-  {
-   "id": "n23649a3c68",
-   "topic": "ki",
-   "title": "ChatGPT als Suchmaschine: OpenAI erklärt, wie eure persönlichen Inhalte euer Suchergebnis bestimmen",
-   "text": "OpenAI legt offen, wie die ChatGPT-Suche Ergebnisse rankt und personalisiert – von Relevanz über Standort bis zur Memory-Funktion. Selbst bei deaktivierter Erinnerung bleiben Suchergebnisse personalisiert. Wer neutrale Antworten will, muss temporäre Chats benutzen. Der Artikel ChatGPT als Suchmaschine: OpenAI erklärt …",
-   "link": "https://the-decoder.de/chatgpt-als-suchmaschine-openai-erklaert-wie-eure-persoenlichen-inhalte-euer-suchergebnis-bestimmen/",
-   "published": "2026-12-25T14:05:20+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2027-01-01T14:05:20+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/11/openai_chatgpt_pattern.png"
-  },
-  {
-   "id": "n8b4491c999",
-   "topic": "wissenschaft",
-   "title": "Leser fragen – Experten antworten: Wie entstehen Absorptionslinien?",
-   "text": "Warum gibt es dunkle Linien im Sonnenspektrum? Welche Vorgänge stecken dahinter?",
-   "link": "https://www.spektrum.de/frage/wie-entstehen-absorptionslinien/2278115",
-   "published": "2026-12-25T14:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-08T14:00:00+00:00"
-  },
-  {
-   "id": "n3566d5b6a8",
-   "topic": "welt",
-   "title": "Papst beklagt an Weihnachten Kriege und Risiken der Technik",
-   "text": "Mit dem Segen \"Urbi et orbi\" wendet sich der Papst an die ganze Menschheit. Dieses Jahr thematisiert Leo XIV. Risiken der Technik und die Lage in Krisengebieten. Dazu gibt es Stimmen auch deutscher Kirchen.",
-   "link": "https://www.dw.com/de/papst-beklagt-an-weihnachten-kriege-und-risiken-der-technik/a-80294989?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-25T12:28:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-29T12:28:00+00:00",
-   "img": "https://static.dw.com/image/80295618_302.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
-     "link": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html"
-    }
-   ]
-  },
-  {
-   "id": "nc21fe3be1f",
-   "topic": "welt",
-   "title": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
-   "text": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
-   "published": "2026-12-25T12:16:07+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-28T12:16:07+00:00",
-   "img": "https://images.tagesschau.de/image/78e0ea0b-15f3-4d75-a147-cc7e2ea90f8c/AAABoq0hQZY/AAABnSSvrFg/16x9-big/ukraine-saporischschja-angriffe-russland-100.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens zwei Tote",
-     "link": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-zwei-tote-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
-     "link": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n74ff5a1437",
-   "topic": "politik",
-   "title": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\"",
-   "text": "In seiner Weihnachtsansprache hat Bundespräsident Steinmeier an den Wert von Dankbarkeit erinnert und die Stärke der Demokratie betont. Vielfalt sei keine Last, sondern Stärke. Von Dietrich Karl Mäurer.",
-   "link": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html",
-   "published": "2026-12-25T11:30:37+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-28T11:30:37+00:00",
-   "img": "https://images.tagesschau.de/image/57330427-d0b3-413c-a35b-6a22b44e3760/AAABoqzdnjQ/AAABnSSvrFg/16x9-big/steinmeier-1544.jpg?width=1920"
-  },
-  {
-   "id": "n25feae99eb",
-   "topic": "wissenschaft",
-   "title": "Die fabelhafte Welt der Mathematik: Die Mathematik hat kein Ende – diese Kolumne leider schon",
-   "text": "Könnte KI die Mathematik irgendwann vollständig gelöst haben? Eine 100 Jahre alte Erkenntnis von Kurt Gödel zeigt, warum uns die Rätsel niemals ausgehen werden.",
-   "link": "https://www.spektrum.de/kolumne/fuehrt-ki-zum-ende-der-mathematik-goedel-sagt-nein/2357377",
-   "published": "2026-12-25T11:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-08T11:00:00+00:00"
-  },
-  {
-   "id": "n7c0884a091",
-   "topic": "welt",
-   "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
-   "text": "Extreme Regenfälle haben in der Hauptstadt der Demokratischen Republik Kongo schwere Schäden angerichtet. Tausende Haushalte sind betroffen. Die Gesundheitsbehörden warnen vor einem möglichen Cholera-Ausbruch.",
-   "link": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-25T10:59:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-29T10:59:00+00:00",
-   "img": "https://static.dw.com/image/80294900_302.jpg",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens zwei Tote",
-     "link": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-zwei-tote-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
-     "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html"
-    }
-   ]
-  },
-  {
-   "id": "na13f2e2665",
-   "topic": "ki",
-   "title": "Nach dem Meeting müssen Menschen der KI noch erklären, was zu tun ist",
-   "text": "Alibaba-Forscher haben mit Omni-CoWork getestet, ob KI-Agenten nach dem Ansehen einer Besprechung eigenständig die besprochenen Dateiänderungen umsetzen können. Selbst die besten getesteten Modelle scheitern fast durchweg, während Menschen die meisten Aufgaben lösen. Für den Büroalltag sind die Agenten laut des …",
-   "link": "https://the-decoder.de/nach-dem-meeting-muessen-menschen-der-ki-noch-erklaeren-was-zu-tun-ist/",
-   "published": "2026-12-25T10:15:53+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2027-01-01T10:15:53+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg"
-  },
-  {
-   "id": "n1153091ddb",
-   "topic": "nfl",
-   "title": "What NFL games are on today? Channels, TV schedule for Week 16 games on Christmas",
-   "text": "How to watch the Christmas games on the NFL schedule today, including times, TV channels and where to live stream the matchups.",
-   "link": "https://sports.yahoo.com/nfl/articles/nfl-games-today-channels-tv-100310328.html",
-   "published": "2026-12-25T10:03:10+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-30T10:03:10+00:00"
-  },
-  {
-   "id": "n3fa388174a",
-   "topic": "nfl",
-   "title": "Chicago Bears' new 'Rivalries' uniforms a nod to 'Monsters of the Midway' era",
-   "text": "Chicago's \"Rivalries\" kit uses team's familiar design elements, with a callback to the 1948 jerseys and an Easter Egg on the back helmet bumper.",
-   "link": "https://sports.yahoo.com/nfl/articles/chicago-bears-rivalries-uniforms-nod-100257819.html",
-   "published": "2026-12-25T10:02:57+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-30T10:02:57+00:00",
-   "img": "https://media.zenfs.com/en/usa_today_sports_articles_558/db4c3ae227d61c812c4c08288182d084.jpg"
-  },
-  {
-   "id": "na41e3fa7f2",
-   "topic": "politik",
-   "title": "Weihnachten - Millionen Christen feiern weltweit Heiligabend",
-   "text": "Christen auf der ganzen Welt haben Heiligabend gefeiert. In vielen Ländern erinnerten sie mit Gottesdiensten und Prozessionen an die Geburt Jesu Christi. Papst Leo XIV. rief zu Nächstenliebe auf. In Bethlehem im Westjordanland kam eine traditionelle Prozession aus Jerusalem an.",
-   "link": "https://www.deutschlandfunk.de/millionen-christen-feiern-weltweit-heiligabend-116.html",
-   "published": "2026-12-25T10:01:02+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-27T10:01:02+00:00",
-   "img": "https://bilder.deutschlandfunk.de/4c/38/05/8f/4c38058f-527b-4fd8-9c49-41dc94de5742/papst-christmette-100-1920x1920.jpg"
-  },
-  {
-   "id": "n7405e4119d",
-   "topic": "politik",
-   "title": "Heiligabend - Weihnachtsfeiern für Wohnungslose und Bedürftige in mehreren Städten",
-   "text": "In mehreren deutschen Städten haben zu Heiligabend Weihnachtsfeiern für wohnungslose, bedürftige oder einsame Menschen stattgefunden.",
-   "link": "https://www.deutschlandfunk.de/weihnachtsfeiern-fuer-wohnungslose-und-beduerftige-in-mehreren-staedten-102.html",
-   "published": "2026-12-25T10:01:02+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-27T10:01:02+00:00",
-   "img": "https://bilder.deutschlandfunk.de/23/88/ee/7a/2388ee7a-9b40-4d3d-ac08-85fd555f4402/hofbraeuhaus-muenchen-heiligabend-100-1920x1920.jpg"
-  },
-  {
-   "id": "n0a46f04340",
-   "topic": "politik",
-   "title": "Predigten - Geistliche rufen in Weihnachtsbotschaften zu Dialog und Miteinander auf",
-   "text": "Deutsche Geistliche haben in ihren Weihnachtsbotschaften zu einer Verteidigung der Demokratie und zu mehr Miteinander aufgerufen. Der bayerische evangelische Landesbischof Kopp mahnte, in krisenhaften Zeiten Mitgefühl zu bewahren. Gerade in Zeiten von Verunsicherung brauche die Gesellschaft Zuversicht und ein …",
-   "link": "https://www.deutschlandfunk.de/geistliche-rufen-in-weihnachtsbotschaften-zu-dialog-und-miteinander-auf-102.html",
-   "published": "2026-12-25T10:01:02+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-27T10:01:02+00:00",
-   "img": "https://bilder.deutschlandfunk.de/49/f3/dd/bc/49f3ddbc-cf4d-42c7-bd22-0b35cdb7afd7/kirchenasyl-106-1920x1920.jpg"
-  },
-  {
-   "id": "n6fc53d3e2b",
-   "topic": "politik",
-   "title": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Ukrainisches Militär meldet Gefechte an der Front",
-   "text": "In der Ukraine gibt es trotz der zweitägigen Waffenruhe Berichte über vereinzelte Gefechte an der Front. Der ukrainische Generalstab teilte mit, Russland habe seit gestern mehr als 600 Mal Stellungen und Ortschaften beschossen. Das russische Verteidigungsministerium warf der Gegenseite ebenfalls Verstöße vor. Die …",
-   "link": "https://www.deutschlandfunk.de/vereinzelt-luftalarm-in-der-ukraine-ukrainisches-militaer-meldet-gefechte-an-der-front-100.html",
-   "published": "2026-12-25T10:01:02+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-27T10:01:02+00:00",
-   "img": "https://bilder.deutschlandfunk.de/b2/39/07/47/b2390747-97ca-4bc8-bb9d-7f4051540260/ukraine-380-1920x1920.jpg"
-  },
-  {
-   "id": "nee319a6c87",
-   "topic": "politik",
-   "title": "Sachsen-Anhalt - AfD-geführtes Justizministerium: Kein politischer Druck auf Justiz - Kritik von Richterbund",
-   "text": "Das AfD-geführte Justizministerium in Sachsen-Anhalt hat Befürchtungen einer politischen Einflussnahme auf die Justiz zurückgewiesen.",
-   "link": "https://www.deutschlandfunk.de/afd-gefuehrtes-justizministerium-kein-politischer-druck-auf-justiz-kritik-von-richterbund-100.html",
-   "published": "2026-12-25T10:01:02+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-27T10:01:02+00:00",
-   "img": "https://bilder.deutschlandfunk.de/eb/ac/b4/38/ebacb438-8a5b-4184-9b43-0694665a2240/sachsen-anhalt-justizminister-100-1920x1920.jpg"
   }
  ]
 }
