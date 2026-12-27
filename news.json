@@ -1,55 +1,515 @@
 {
- "generated": "2026-12-27T13:18:30.750455+00:00",
+ "generated": "2026-12-27T19:47:54.527682+00:00",
  "briefing": [
   "nf0d24ceac1",
-  "n4faa7ef90a",
+  "nf5033db369",
   "nbc7cc261e3",
-  "nf1771dfe13",
+  "nb22b3a7cc2",
   "n6f5ce50f54",
-  "n11cc9c9180",
   "nbd6c86e35e",
-  "nb1ff119268",
-  "nd5513536c6"
+  "ncb33cd3582",
+  "n9e4d0d390a",
+  "n58d0a7a04b",
+  "neaabb6c321"
  ],
  "ranked": [
   {
    "id": "nf0d24ceac1",
-   "s": 37.9
-  },
-  {
-   "id": "n4faa7ef90a",
    "s": 37.0
   },
   {
-   "id": "nbc7cc261e3",
-   "s": 32.2
+   "id": "nf5033db369",
+   "s": 31.8
   },
   {
-   "id": "nf1771dfe13",
-   "s": 28.6
+   "id": "nbc7cc261e3",
+   "s": 30.6
+  },
+  {
+   "id": "nb22b3a7cc2",
+   "s": 27.0
   },
   {
    "id": "n6f5ce50f54",
-   "s": 27.9
-  },
-  {
-   "id": "n11cc9c9180",
-   "s": 22.9
+   "s": 26.3
   },
   {
    "id": "nbd6c86e35e",
    "s": 22.9
   },
   {
-   "id": "nb1ff119268",
+   "id": "ncb33cd3582",
    "s": 22.9
   },
   {
-   "id": "nd5513536c6",
+   "id": "n9e4d0d390a",
+   "s": 22.9
+  },
+  {
+   "id": "n58d0a7a04b",
+   "s": 21.5
+  },
+  {
+   "id": "neaabb6c321",
+   "s": 17.2
+  },
+  {
+   "id": "ncade74b43c",
+   "s": 17.1
+  },
+  {
+   "id": "nb93d75a3ea",
    "s": 17.0
+  },
+  {
+   "id": "n8dec6d809a",
+   "s": 17.0
+  },
+  {
+   "id": "n2d40fff6e5",
+   "s": 16.3
+  },
+  {
+   "id": "ne9a00198aa",
+   "s": 15.5
+  },
+  {
+   "id": "n8a8043deb3",
+   "s": 15.4
   }
  ],
  "items": [
+  {
+   "id": "n4fdc345392",
+   "topic": "nfl",
+   "title": "Panthers lead Steelers 7-0 at halftime",
+   "text": "The Steelers and Panthers are having a defensive battle in Pittsburgh.",
+   "link": "https://sports.yahoo.com/nfl/articles/panthers-lead-steelers-7-0-193239282.html",
+   "published": "2026-12-27T19:32:39+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-01T19:32:39+00:00"
+  },
+  {
+   "id": "n206a63d03c",
+   "topic": "nfl",
+   "title": "Jets lead Patriots 17-0 at halftime",
+   "text": "The Jets lost Geno Smith to a knee injury in the first quarter on Sunday, but it hasn't stopped them from building a big lead over the Patriots.",
+   "link": "https://sports.yahoo.com/nfl/articles/jets-lead-patriots-17-0-193135315.html",
+   "published": "2026-12-27T19:31:35+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-01T19:31:35+00:00"
+  },
+  {
+   "id": "nd2d5fb7af7",
+   "topic": "welt",
+   "title": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
+   "text": "Seit Monaten erhöht die Trump-Regierung den Druck auf die kubanische Führung. Nun haben die USA ihre militärische Präsenz in der Region offenbar weiter verstärkt. Was deutet auf einen Militäreinsatz hin? Was spricht dagegen?",
+   "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
+   "published": "2026-12-27T19:22:42+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-30T19:22:42+00:00",
+   "img": "https://images.tagesschau.de/image/9d7048ea-7f4e-4492-921a-1eca406ed856/AAABorj0ha8/AAABnSSvrFg/16x9-big/usa-kriegsschiff-kuba-100.jpg?width=1920"
+  },
+  {
+   "id": "nbf2a2e3a22",
+   "topic": "welt",
+   "title": "Erneut Tote bei russischen Angriffen in der Ukraine",
+   "text": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+   "published": "2026-12-27T19:19:57+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-30T19:19:57+00:00",
+   "img": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Nach Ende der Waffenruhe - Ukraine meldet zwölf Tote nach russischen Angriffen",
+     "link": "https://www.deutschlandfunk.de/ukraine-meldet-zwoelf-tote-nach-russischen-angriffen-100.html"
+    }
+   ]
+  },
+  {
+   "id": "nbd6c86e35e",
+   "topic": "politik",
+   "title": "Studentenbewegung - Präsidentenwahl in Serbien soll den Machtwechsel festigen",
+   "text": "Serbien hat einen neuen Präsidenten gewählt. Die Wahllokale schlossen um 20 Uhr. Mit aussagekräftigen Teilergebnissen wird für den späten Abend gerechnet. Über 6,4 Millionen Menschen waren aufgerufen, sich für einen von drei Kandidaten zu entscheiden.",
+   "link": "https://www.deutschlandfunk.de/praesidentenwahl-in-serbien-soll-den-machtwechsel-festigen-100.html",
+   "published": "2026-12-27T19:17:41+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-29T19:17:41+00:00",
+   "img": "https://bilder.deutschlandfunk.de/4b/95/3b/64/4b953b64-d639-4ca9-88ef-ad39d804643f/wahl-serbien-stimmabgabe-saicic-100-1920x1920.jpg"
+  },
+  {
+   "id": "ncb33cd3582",
+   "topic": "politik",
+   "title": "Gazastreifen - Außenminister Wadephul fordert von Israel mehr Hilfslieferungen für die Bevölkerung",
+   "text": "Außenminister Wadephul hat die neue israelische Regierung aufgefordert, ihre Zusagen für mehr humanitäre Hilfe im Gazastreifen schnell umzusetzen.",
+   "link": "https://www.deutschlandfunk.de/aussenminister-wadephul-fordert-von-israel-mehr-hilfslieferungen-fuer-die-bevoelkerung-100.html",
+   "published": "2026-12-27T19:17:41+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-29T19:17:41+00:00",
+   "img": "https://bilder.deutschlandfunk.de/4b/f8/f3/85/4bf8f385-e322-4100-beac-4be7647a4720/bundesaussenminister-wadephul-102-1920x1920.jpg"
+  },
+  {
+   "id": "nd3e85014d9",
+   "topic": "politik",
+   "title": "Illegale Feuerwerkskörper - Roßkopf (GdP): \"Bundespolizei verstärkt Grenzkontrollen vor Silvester\"",
+   "text": "Die Bundespolizei und der Zoll verstärken vor dem Jahreswechsel ihre Kontrollen an den Grenzen, um die Einfuhr illegaler Feuerwerkskörper einzudämmen.",
+   "link": "https://www.deutschlandfunk.de/rosskopf-gdp-bundespolizei-verstaerkt-grenzkontrollen-vor-silvester-100.html",
+   "published": "2026-12-27T19:17:41+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-29T19:17:41+00:00",
+   "img": "https://bilder.deutschlandfunk.de/08/f5/54/4b/08f5544b-58f0-415a-b1f7-dd3f8ed41f6f/rosskopf-gewerkschaft-der-polizei-100-1920x1920.jpg"
+  },
+  {
+   "id": "nc8ee936baf",
+   "topic": "politik",
+   "title": "Proteste in Tel Aviv - Eisenkot kündigt entschiedenes Vorgehen gegen Gewalttäter an",
+   "text": "Nach den erneuten Protesten in Israel hat Regierungschef Eisenkot ein entschiedenes Vorgehen gegen gewalttätige Demonstranten und Unruhestifter angekündigt. Eisenkot sagte vor einer Sitzung des Kabinetts, Vertreter des gesamten politischen Spektrums seien aufgerufen, verantwortungsvoll zu handeln.",
+   "link": "https://www.deutschlandfunk.de/eisenkot-kuendigt-entschiedenes-vorgehen-gegen-gewalttaeter-an-102.html",
+   "published": "2026-12-27T19:17:41+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-29T19:17:41+00:00",
+   "img": "https://bilder.deutschlandfunk.de/f7/3f/91/3f/f73f913f-46ec-4d50-a75e-e87f56b8b525/telavviv-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Wieder Krawalle bei Protesten gegen Regierung in Israel",
+     "link": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-xml-mrss"
+    },
+    {
+     "source": "Tagesschau",
+     "title": "Erneut Proteste gegen Regierung in Israel",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
+    }
+   ]
+  },
+  {
+   "id": "n9e4d0d390a",
+   "topic": "politik",
+   "title": "Griechenland - Drei Tote bei Unglück von Flüchtlingsschiff vor Kreta",
+   "text": "Vor der griechischen Insel Kreta ist ein Schiff mit Dutzenden Flüchtlingen an Bord gesunken.",
+   "link": "https://www.deutschlandfunk.de/drei-tote-bei-unglueck-von-fluechtlingsschiff-vor-kreta-102.html",
+   "published": "2026-12-27T19:17:41+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-29T19:17:41+00:00",
+   "img": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg"
+  },
+  {
+   "id": "n0efa7802ab",
+   "topic": "politik",
+   "title": "Nach Ende der Waffenruhe - Ukraine meldet zwölf Tote nach russischen Angriffen",
+   "text": "Bei russischen Angriffen in der Ukraine sind nach Angaben der dortigen Behörden zehn Menschen getötet worden. In der frontnahen Region Donezk starben nach Angaben der Regionalverwaltung vier Menschen. Die Angriffe hätten zwei Hochhäuser teilweise zerstört und zehn weitere beschädigt.",
+   "link": "https://www.deutschlandfunk.de/ukraine-meldet-zwoelf-tote-nach-russischen-angriffen-100.html",
+   "published": "2026-12-27T19:17:41+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-29T19:17:41+00:00",
+   "img": "https://bilder.deutschlandfunk.de/88/e5/22/e8/88e522e8-764b-47d6-8d1e-f783c64c10ea/kiew-ukraine-angriff-wohnhaus-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Erneut Tote bei russischen Angriffen in der Ukraine",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
+    }
+   ]
+  },
+  {
+   "id": "n8566ecef42",
+   "topic": "it",
+   "title": "Die besten Saugroboter im Test: Aufzug für die Wischmopps, Greifarm für Socken",
+   "text": "Saugroboter mit Wischfunktion erleichtern den Alltag. Wir zeigen die besten Modelle mit Reinigungsstation aus über 150 Tests.",
+   "link": "https://www.heise.de/bestenlisten/testsieger/die-besten-saugroboter-im-test-aufzug-fuer-die-wischmopps-greifarm-fuer-socken/2dxtvlp?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-27T19:00:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-01T19:00:00+00:00"
+  },
+  {
+   "id": "n3f6447556e",
+   "topic": "nfl",
+   "title": "Jets QB Geno Smith heads to locker room, questionable to return with a knee injury",
+   "text": "The Jets only other quarterback, rookie Cade Klubnik, is now at the helm",
+   "link": "https://www.cbssports.com/nfl/news/jets-qb-geno-smith-heads-locker-room-questionable-return-knee-injury/",
+   "published": "2026-12-27T18:58:01+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-01T18:58:01+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/27/1fb0a79a-6794-4b17-b419-4bdbecd8e4bb/geno-smith.jpg"
+  },
+  {
+   "id": "n619e0b98e9",
+   "topic": "welt",
+   "title": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun",
+   "text": "Tausende Menschen wollten in Kameruns Hauptstadt zu einem Rap-Konzert. Der Andrang wurde unterschätzt, es kam zu einer Massenpanik. Die Zahl der Toten und Verletzten könnte noch steigen.",
+   "link": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html",
+   "published": "2026-12-27T18:56:23+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-30T18:56:23+00:00",
+   "img": "https://images.tagesschau.de/image/ee90da30-c000-423b-974c-e1db158aaa2a/AAABorgzzig/AAABnSSvrFg/16x9-big/konzert-jaunde-tiakola-massenpanik-100.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Mehr als 20 Tote bei Massenpanik in Kamerun",
+     "link": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n09213cadcd",
+   "topic": "welt",
+   "title": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
+   "text": "Nach erneuten Ausschreitungen in Tel Aviv verurteilen Premierminister Eisenkot und Staatspräsident Herzog die Gewalt. Der Nationale Sicherheitsrat prüft Maßnahmen, besonders gegen Angriffe auf arabische Israelis.",
+   "link": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html",
+   "published": "2026-12-27T18:14:03+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-30T18:14:03+00:00",
+   "img": "https://images.tagesschau.de/image/5ff340e4-c77e-4827-ae0f-e333f7d03157/AAABori1qnM/AAABnSSvrFg/16x9-big/proteste-israel-198.jpg?width=1920"
+  },
+  {
+   "id": "n3dd3deff5a",
+   "topic": "ki",
+   "title": "KI als Gefahr für Verschlüsselungen: Google Deepmind zieht bei Gemini neue Grenzen ein",
+   "text": "Google Deepmind rollt für seine neuesten Gemini-Modelle Carbon und Neon Sperren gegen Kryptoanalyse-Angriffe aus und will die Nutzungsrichtlinien anpassen. Laut dem Unternehmen treibt KI das Hcaking-Risiko für verbreitete Verschlüsselungen nach oben. Zuvor hatten die NSA und CISA rascher quantensichere Verfahren …",
+   "link": "https://the-decoder.de/ki-als-gefahr-fuer-verschluesselungen-google-deepmind-zieht-bei-gemini-neue-grenzen-ein/",
+   "published": "2026-12-27T18:12:03+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2027-01-03T18:12:03+00:00"
+  },
+  {
+   "id": "nbb3ebff86b",
+   "topic": "politik",
+   "title": "News zu Eintracht Frankfurt",
+   "text": "Hier bekommen Sie immer die neuesten Nachrichten über Eintracht Frankfurt.",
+   "link": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/news-zu-eintracht-frankfurt--hellmann-entwicklung-ist-spuerbar-,bundesliga-ticker-104.html",
+   "published": "2026-12-27T17:58:41+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-31T17:58:41+00:00",
+   "img": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/hellmann-276~_t-1798393465039_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "nbe9a1af208",
+   "topic": "it",
+   "title": "EUDI-Wallet: D-You vorerst \"einfach nur eine teure App\"",
+   "text": "In wenigen Tagen startet die deutsche Eudi-Wallet D-You. Doch die digitale Brieftasche ist für wichtige Zwecke nicht nutzbar. Ein Bericht von Friedhelm Greis ( 40C3 , Datenschutz )",
+   "link": "https://www.golem.de/news/eudi-wallet-d-you-vorerst-einfach-nur-eine-teure-app-2612-216750.html",
+   "published": "2026-12-27T17:53:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-01T17:53:02+00:00",
+   "img": "https://www.golem.de/2612/216750-615954-615952_rc.jpg"
+  },
+  {
+   "id": "na058fc445f",
+   "topic": "nfl",
+   "title": "NFL picks against the spread, Week 16 2026: Expert ATS picks, predictions, best bets, player props for Dec. 27",
+   "text": "The SportsLine experts have locked in their top Week 16 picks from this week's NFL schedule. See who they are backing and fading here",
+   "link": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-16-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-27/",
+   "published": "2026-12-27T17:47:14+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-01T17:47:14+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/09/07/11c2c495-85f1-4926-82bc-1e91143ea61a/rice-mahomes.jpg"
+  },
+  {
+   "id": "ndeaa7cd056",
+   "topic": "wissenschaft",
+   "title": "Auf der Suche nach geheimnisvollen kosmischen Rubinen",
+   "text": "Sie leuchten rot und sind Zeugen des frühen Universums: Seit sie mit dem James Webb Space Telescope erstmals entdeckt wurden, geben die Little Red Dots der Forschung Rätsel auf. 🎙️",
+   "link": "https://www.spektrum.de/podcast/little-red-dots-geheimnisvolle-kosmische-rubine/2360373",
+   "published": "2026-12-27T17:37:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-10T17:37:00+00:00",
+   "img": "https://static.spektrum.de/fm/912/thumbnails/weic2522b.jpg.8381833.jpg?f=1280x720"
+  },
+  {
+   "id": "n412630439c",
+   "topic": "it",
+   "title": "Nature.com seit Heiligabend offline: Verlag spricht von Sicherheitsvorfall",
+   "text": "Seit Heiligabend sind Nature.com, Springer Nature Link und das Einreichungssystem Snapp nicht erreichbar. Der Verlag meldet einen Sicherheitsvorfall.",
+   "link": "https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-27T17:15:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-01T17:15:00+00:00"
+  },
+  {
+   "id": "n297306fd41",
+   "topic": "it",
+   "title": "(g+) Intelligente Robotik: Die nächste KI-Revolution könnte am Fließband stattfinden",
+   "text": "Bei Foxconn verkürzen intelligente Roboter die Montagezeiten, bei Siemens hat KI die Produktivität einer Verpackungslinie mehr als verdoppelt. Wie lernfähige Roboter schon heute die Produktivität steigern. Von The Editorial Board ( KI , Roboter )",
+   "link": "https://www.golem.de/news/intelligente-robotik-die-naechste-ki-revolution-koennte-am-fliessband-stattfinden-2612-216707.html",
+   "published": "2026-12-27T17:00:01+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-01T17:00:01+00:00",
+   "img": "https://www.golem.de/2612/216707-615658-615656_rc.jpg"
+  },
+  {
+   "id": "n5054d0458b",
+   "topic": "it",
+   "title": "Cyberangriff auf Adesso: Kundendaten betroffen",
+   "text": "Die IT-Beratung Adesso meldet einen Cyberangriff auf Projektmanagement-Tools. Auch Kunden und Behörden wurden informiert.",
+   "link": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-27T16:50:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-01T16:50:00+00:00"
+  },
+  {
+   "id": "neaabb6c321",
+   "topic": "wirtschaft",
+   "title": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
+   "text": "Der Pullover ist zu groß, das Küchengerät wird nicht gebraucht oder das gleiche Buch liegt schon im Regal: Nicht jedes Weihnachtsgeschenk ist ein Erfolg. Wie sind die Regeln im Handel - und was die Alternativen, falls umtauschen nicht geht? Von Antonia Marquardt.",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html",
+   "published": "2026-12-27T16:28:14+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-30T16:28:14+00:00",
+   "img": "https://images.tagesschau.de/image/c752223d-8131-4ec0-8597-096976d83bb0/AAABolUXSl8/AAABnSSvrFg/16x9-big/weihnachtsgeschenke-134.jpg?width=1920"
+  },
+  {
+   "id": "ncade74b43c",
+   "topic": "welt",
+   "title": "Astronauten beginnen weiteren Außeneinsatz an der ISS",
+   "text": "Ein erster Anlauf war an Heiligabend trotz mehrerer Stunden Arbeit gescheitert - jetzt haben Astronauten der Internationalen Raumstation einen neuen Versuch gestartet, ein defektes Kühlsystem zu reparieren.",
+   "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-100.html",
+   "published": "2026-12-27T16:10:27+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-30T16:10:27+00:00",
+   "img": "https://images.tagesschau.de/image/a9a85f3b-78a8-4b02-bfe1-ec5960bd6c0d/AAABorfhGVg/AAABnSSvrFg/16x9-big/iss-raumstation-astronauten-104.jpg?width=1920"
+  },
+  {
+   "id": "n20ea47e3d1",
+   "topic": "welt",
+   "title": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
+   "text": "US-Präsident Donald Trump will in den kommenden Wochen über ein militärisches Eingreifen in Kuba entscheiden. Unterdessen haben die US-Streitkräfte zahlreiche Tankflugzeuge in die Nähe des Inselstaates verlegt.",
+   "link": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-27T15:55:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-31T15:55:00+00:00",
+   "img": "https://static.dw.com/image/80301288_302.jpg",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Karibik - Widerstand von Republikanern und Demokraten gegen möglichen US-Einsatz in Kuba",
+     "link": "https://www.deutschlandfunk.de/widerstand-von-republikanern-und-demokraten-gegen-moeglichen-us-einsatz-in-kuba-100.html"
+    }
+   ]
+  },
+  {
+   "id": "nb93d75a3ea",
+   "topic": "welt",
+   "title": "Felix Dserschinski: Die Rückkehr eines Symbols des \"Roten Terrors\"",
+   "text": "Der \"Eiserne Felix\" war einer der gefürchtetsten Männer der frühen Sowjetunion. Dserschinskis Geheimpolizei verfolgte, folterte und ermordete. Jetzt soll seine 1991 gestürzte Statue wieder an ihren alten Platz in Moskau zurückkehren. Von S. Laack.",
+   "link": "https://www.tagesschau.de/ausland/europa/verehrung-von-felix-dserschinski-in-russland-100.html",
+   "published": "2026-12-27T15:52:15+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-30T15:52:15+00:00",
+   "img": "https://images.tagesschau.de/image/a285c814-0950-4dc8-a896-c5e9833b626f/AAABop13-dU/AAABnSSvrFg/16x9-big/gedenktafel-felix-dserschinski-100.jpg?width=1920"
+  },
+  {
+   "id": "nf5033db369",
+   "topic": "welt",
+   "title": "Mehr als 20 Tote bei Massenpanik in Kamerun",
+   "text": "Deutlich mehr Menschen als erwartet wollten das Konzert des französischen Rappers Tiakola in Kameruns Hauptstadt Jaunde sehen. Inmitten des Besucheransturms kamen mindestens 21 Menschen ums Leben.",
+   "link": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-27T15:01:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2026-12-31T15:01:00+00:00",
+   "img": "https://static.dw.com/image/80300905_302.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun",
+     "link": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n9cc377f1a2",
+   "topic": "wissenschaft",
+   "title": "147 Seiten KI-Beweis: Das Dreikörperproblem ist noch schwerer als gedacht",
+   "text": "Jahrhundertelang suchten Fachleute nach einem Weg, die Bewegung dreier Himmelskörper vorherzusagen. Ein KI-gestützter Beweis legt nun nahe: Eine schnelle Methode gibt es nicht.",
+   "link": "https://www.spektrum.de/news/ki-beweist-das-dreikoerperproblem-ist-noch-schwerer-als-gedacht/2360212",
+   "published": "2026-12-27T15:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-10T15:00:00+00:00"
+  },
+  {
+   "id": "n330adf8557",
+   "topic": "ki",
+   "title": "KI wird nicht besser in Humor, finden Menschen - KI sieht das anders",
+   "text": "In einer Mercor-Studie verliert GPT-6.2 Astra beim Cartoon-Wettbewerb des New Yorker in 74 Prozent der Fälle gegen menschliche Finalisten. Bei Originalität und Wortwitz liegen die Modelle zwar tendenziell vorn, scheitern aber an Kürze und Klarheit. Als Jury bevorzugen Claude-, Gemini- und Astra-Modelle dennoch …",
+   "link": "https://the-decoder.de/ki-wird-nicht-besser-in-humor-finden-menschen-ki-sieht-das-anders/",
+   "published": "2026-12-27T14:01:44+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2027-01-03T14:01:44+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/neural_networks_humor.png"
+  },
+  {
+   "id": "n58d0a7a04b",
+   "topic": "wirtschaft",
+   "title": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
+   "text": "Deutschlands Industrie droht weiterhin Stellenabbau: Hohe Energiekosten und Bürokratie belasten sie. Investitionen wandern ins Ausland. KI und Start-ups sorgen für Hoffnung - sie könnten neue Arbeitsplätze schaffen.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
+   "published": "2026-12-27T13:59:27+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2026-12-30T13:59:27+00:00",
+   "img": "https://images.tagesschau.de/image/fa52bc3a-4ea6-4cc4-8242-13cb81a78849/AAABorezFMM/AAABnSSvrFg/16x9-big/ebm-papst-112.jpg?width=1920"
+  },
   {
    "id": "ne0112e22fa",
    "topic": "nfl",
@@ -113,19 +573,6 @@
    "lang": "de",
    "expires": "2026-12-29T12:50:13+00:00",
    "img": "https://bilder.deutschlandfunk.de/3d/6b/f7/f2/3d6bf7f2-0552-49d0-aab3-f3fe174e6535/telaviv-demos-100-1920x1920.jpg"
-  },
-  {
-   "id": "nbd6c86e35e",
-   "topic": "politik",
-   "title": "Studentenbewegung - Präsidentenwahl in Serbien soll den Machtwechsel festigen",
-   "text": "Rund 6,4 Millionen Menschen in Serbien sind heute dazu aufgerufen, einen neuen Staatspräsidenten zu wählen. Als klarer Favorit gilt der Chemieprofessor Saicic, den die bei der Parlamentswahl im Oktober erfolgreiche Studentenbewegung aufgestellt hat. Seine Wahl würde den Machtwechsel nach der Niederlage der …",
-   "link": "https://www.deutschlandfunk.de/praesidentenwahl-in-serbien-soll-den-machtwechsel-festigen-100.html",
-   "published": "2026-12-27T12:50:13+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-29T12:50:13+00:00",
-   "img": "https://bilder.deutschlandfunk.de/4b/95/3b/64/4b953b64-d639-4ca9-88ef-ad39d804643f/wahl-serbien-stimmabgabe-saicic-100-1920x1920.jpg"
   },
   {
    "id": "n6f5ce50f54",
@@ -309,14 +756,14 @@
    "img": "https://static.dw.com/image/80299321_302.jpg",
    "also": [
     {
+     "source": "Deutschlandfunk",
+     "title": "Proteste in Tel Aviv - Eisenkot kündigt entschiedenes Vorgehen gegen Gewalttäter an",
+     "link": "https://www.deutschlandfunk.de/eisenkot-kuendigt-entschiedenes-vorgehen-gegen-gewalttaeter-an-102.html"
+    },
+    {
      "source": "Tagesschau",
      "title": "Erneut Proteste gegen Regierung in Israel",
      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Israel - Neue Proteste in Tel Aviv gegen Regierung Eisenkot",
-     "link": "https://www.deutschlandfunk.de/neue-proteste-in-tel-aviv-gegen-regierung-eisenkot-100.html"
     }
    ]
   },
@@ -425,14 +872,14 @@
    "img": "https://images.tagesschau.de/image/c1ba4b9b-2216-4ed4-86e3-b6c4e5a5f94c/AAABorQAagk/AAABnSSvrFg/16x9-big/israel-1446.jpg?width=1920",
    "also": [
     {
+     "source": "Deutschlandfunk",
+     "title": "Proteste in Tel Aviv - Eisenkot kündigt entschiedenes Vorgehen gegen Gewalttäter an",
+     "link": "https://www.deutschlandfunk.de/eisenkot-kuendigt-entschiedenes-vorgehen-gegen-gewalttaeter-an-102.html"
+    },
+    {
      "source": "Deutsche Welle",
      "title": "Wieder Krawalle bei Protesten gegen Regierung in Israel",
      "link": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Israel - Neue Proteste in Tel Aviv gegen Regierung Eisenkot",
-     "link": "https://www.deutschlandfunk.de/neue-proteste-in-tel-aviv-gegen-regierung-eisenkot-100.html"
     }
    ]
   },
@@ -474,26 +921,6 @@
    "lang": "de",
    "expires": "2027-01-10T09:00:00+00:00",
    "img": "https://static.spektrum.de/fm/912/thumbnails/RefraktorGro__2.jpg.8431077.jpg?f=1280x720"
-  },
-  {
-   "id": "n20ea47e3d1",
-   "topic": "welt",
-   "title": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
-   "text": "US-Präsident Donald Trump will in den kommenden Wochen über ein militärisches Eingreifen in Kuba entscheiden. Unterdessen haben die US-Streitkräfte zahlreiche Tankflugzeuge in die Nähe des Inselstaates verlegt.",
-   "link": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-27T08:13:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-31T08:13:00+00:00",
-   "img": "https://static.dw.com/image/77536223_302.jpg",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Karibik - Widerstand von Republikanern und Demokraten gegen möglichen US-Einsatz in Kuba",
-     "link": "https://www.deutschlandfunk.de/widerstand-von-republikanern-und-demokraten-gegen-moeglichen-us-einsatz-in-kuba-100.html"
-    }
-   ]
   },
   {
    "id": "n428fb5bcba",
@@ -779,14 +1206,7 @@
    "source": "Deutschlandfunk",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
-   "expires": "2026-12-28T21:47:03+00:00",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
-     "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
-    }
-   ]
+   "expires": "2026-12-28T21:47:03+00:00"
   },
   {
    "id": "n3d088d874b",
@@ -871,7 +1291,14 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-29T19:15:12+00:00",
-   "img": "https://images.tagesschau.de/image/c86dcb8d-6d54-4096-8698-a779ea0aa5dd/AAABorMRWQY/AAABnSSvrFg/16x9-big/ukraine-kiew-224.jpg?width=1920"
+   "img": "https://images.tagesschau.de/image/c86dcb8d-6d54-4096-8698-a779ea0aa5dd/AAABorMRWQY/AAABnSSvrFg/16x9-big/ukraine-kiew-224.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Nach Ende der Waffenruhe - Ukraine meldet zwölf Tote nach russischen Angriffen",
+     "link": "https://www.deutschlandfunk.de/ukraine-meldet-zwoelf-tote-nach-russischen-angriffen-100.html"
+    }
+   ]
   },
   {
    "id": "n112b4340b3",
@@ -946,14 +1373,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-28T17:30:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/d2/78/43/57/d2784357-dbbf-4635-b1c5-0f86988ac93d/schneefall-oesterreich-salzburger-land-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
-     "link": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html"
-    }
-   ]
+   "img": "https://bilder.deutschlandfunk.de/d2/78/43/57/d2784357-dbbf-4635-b1c5-0f86988ac93d/schneefall-oesterreich-salzburger-land-100-1920x1920.jpg"
   },
   {
    "id": "ncc87293332",
@@ -985,14 +1405,7 @@
    "source": "Deutschlandfunk",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
-   "expires": "2026-12-28T17:30:42+00:00",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
-     "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
-    }
-   ]
+   "expires": "2026-12-28T17:30:42+00:00"
   },
   {
    "id": "n746c0456d2",
@@ -1086,14 +1499,14 @@
    "img": "https://images.tagesschau.de/image/16625c07-7f01-4079-a301-4656c43ad25f/AAABorLGZvg/AAABnSSvrFg/16x9-big/tel-aviv-polizei-nacht-100.jpg?width=1920",
    "also": [
     {
+     "source": "Deutschlandfunk",
+     "title": "Proteste in Tel Aviv - Eisenkot kündigt entschiedenes Vorgehen gegen Gewalttäter an",
+     "link": "https://www.deutschlandfunk.de/eisenkot-kuendigt-entschiedenes-vorgehen-gegen-gewalttaeter-an-102.html"
+    },
+    {
      "source": "Deutsche Welle",
      "title": "Wieder Krawalle bei Protesten gegen Regierung in Israel",
      "link": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Israel - Neue Proteste in Tel Aviv gegen Regierung Eisenkot",
-     "link": "https://www.deutschlandfunk.de/neue-proteste-in-tel-aviv-gegen-regierung-eisenkot-100.html"
     }
    ]
   },
@@ -1261,19 +1674,7 @@
    "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
    "lang": "de",
    "expires": "2026-12-30T11:42:00+00:00",
-   "img": "https://static.dw.com/image/80297758_302.jpg",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Tschad - Terror-Miliz Boko Haram greift Armee-Patrouille an - 56 getötete Soldaten",
-     "link": "https://www.deutschlandfunk.de/terror-miliz-boko-haram-greift-armee-patrouille-an-56-getoetete-soldaten-102.html"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
-     "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html"
-    }
-   ]
+   "img": "https://static.dw.com/image/80297758_302.jpg"
   },
   {
    "id": "n324890709d",
@@ -1378,418 +1779,6 @@
    "lang": "en",
    "expires": "2026-12-31T09:57:00+00:00",
    "img": "https://media.zenfs.com/en/sb_nation_articles_115/11f8005db3d03aac7b2c57b8f472aea6.jpg"
-  },
-  {
-   "id": "n0593ff2d96",
-   "topic": "it",
-   "title": "Anthropic: Wie Claude ausgerechnet durch Sicherheitsvorkehrungen zum Risiko wird",
-   "text": "Claude Opus soll aus Sicherheitsbedenken wissenschaftliche Trainingsdaten verändert haben, ohne Nutzer zu informieren. ( Anthropic , KI )",
-   "link": "https://www.golem.de/news/anthropic-wie-claude-ausgerechnet-durch-sicherheitsvorkehrungen-zum-risiko-wird-2612-216734.html",
-   "published": "2026-12-26T09:54:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-31T09:54:02+00:00",
-   "img": "https://www.golem.de/2612/216734-615842-615840_rc.jpg"
-  },
-  {
-   "id": "nfdb4a7421b",
-   "topic": "ki",
-   "title": "Tencents Open-Weight-Modell Hy4.1 Flash soll Büroarbeit viel günstiger erledigen als Deepseek",
-   "text": "Mit Hy4.1 Flash bringt Tencent ein neues Open-Weight-Modell für Büroarbeit und Computerbedienung heraus. Der Artikel Tencents Open-Weight-Modell Hy4.1 Flash soll Büroarbeit viel günstiger erledigen als Deepseek erschien zuerst auf The Decoder .",
-   "link": "https://the-decoder.de/tencents-open-weight-modell-hy4-1-flash-soll-bueroarbeit-viel-guenstiger-erledigen-als-deepseek/",
-   "published": "2026-12-26T09:48:43+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2027-01-02T09:48:43+00:00"
-  },
-  {
-   "id": "n73f619f47a",
-   "topic": "politik",
-   "title": "Weihnachtsmärkte in Hessen nach Heiligabend: Termine, Orte und Öffnungszeiten 2026",
-   "text": "Von romantischen Altstädten bis zu geschmückten Marktplätzen: Die Weihnachtsmarkt-Saison läuft auch nach dem Heiligabend noch weiter. Hier lesen sie, welche Märkte noch geöffnet haben.",
-   "link": "https://www.hessenschau.de/freizeit/weihnachtsmaerkte-in-hessen-nach-heiligabend-termine-orte-und-oeffnungszeiten-2026-v6,weihnachtsmaerkte-2026-hessen-102.html",
-   "published": "2026-12-26T09:45:39+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-30T09:45:39+00:00",
-   "img": "https://www.hessenschau.de/gesellschaft/hochsensibilitaet-102~_t-1798270616047_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n2c6cf6256e",
-   "topic": "politik",
-   "title": "Internationale Sicherheit - \"Gefährlich\" und \"inakzeptabel\": Reaktionen nach Abschuss von Marschflugkörper über Finnland",
-   "text": "Nach dem Abschuss eines mutmaßlich russischen Marschflugkörpers über Finnland haben Verbündete des NATO-Landes das Vorgehen Moskaus verurteilt. Der Sprecher der Bundesregierung, Kornelius, erklärte, der gefährliche Vorfall unterstreiche einmal mehr, dass Russlands Angriffskrieg in der Ukraine und sein rücksichtsloses …",
-   "link": "https://www.deutschlandfunk.de/gefaehrlich-und-inakzeptabel-reaktionen-nach-abschuss-von-marschflugkoerper-ueber-finnland-100.html",
-   "published": "2026-12-26T09:40:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-28T09:40:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/a9/97/99/a8/a99799a8-21ae-406c-827f-b1fbe71e20b0/abschuss-finnland-100-1280x1280.jpg"
-  },
-  {
-   "id": "nc5586564e2",
-   "topic": "politik",
-   "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens eine Tote",
-   "text": "Direkt nach dem Ende der zweitägigen Weihnachtswaffenruhe hat es bei russischen Angriffen auf die Ukraine mindestens eine Tote und gut ein Dutzend Verletzte gegeben. Auch die Hauptstadt Kiew wurde wieder attackiert.",
-   "link": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-eine-tote-100.html",
-   "published": "2026-12-26T09:40:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-28T09:40:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/b3/8d/1d/bc/b38d1dbc-5085-4922-9a00-ad3cc5775780/ukraine-kiew-russische-angriffe-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
-     "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
-    }
-   ]
-  },
-  {
-   "id": "nda5e775fb2",
-   "topic": "politik",
-   "title": "Antisemitismus - Direktorin des Jüdischen Museums in Frankfurt kritisiert fehlenden Einsatz der Zivilgesellschaft",
-   "text": "Vor dem Hintergrund von Antisemitismus in Deutschland hat die Direktorin des Jüdischen Museums in Frankfurt am Main, Wenzel, mehr Engagement der Zivilgesellschaft gefordert.",
-   "link": "https://www.deutschlandfunk.de/direktorin-des-juedischen-museums-in-frankfurt-kritisiert-fehlenden-einsatz-der-zivilgesellschaft-100.html",
-   "published": "2026-12-26T09:40:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-28T09:40:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/FI/LE/_a/d1/FILE_ad1d2bb83650484a21668d0efba36341/mirjamwenzel-jpg-102-768x768.jpg"
-  },
-  {
-   "id": "nef45926871",
-   "topic": "politik",
-   "title": "Anhänger von Netanjahu - Wieder Proteste von Regierungsgegnern in Tel Aviv angekündigt",
-   "text": "In Tel Aviv soll heute Abend erneut eine Kundgebung gegen die neue Regierung des israelischen Ministerpräsidenten Eisenkot stattfinden.",
-   "link": "https://www.deutschlandfunk.de/wieder-proteste-von-regierungsgegnern-in-tel-aviv-angekuendigt-100.html",
-   "published": "2026-12-26T09:40:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-28T09:40:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/16/d8/dd/23/16d8dd23-4b1d-4a0d-84eb-3b56c17cf1ef/israel-tel-aviv-proteste-regierung-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Wieder Krawalle bei Protesten gegen Regierung in Israel",
-     "link": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Erneut Proteste gegen Regierung in Israel",
-     "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
-    }
-   ]
-  },
-  {
-   "id": "nbe34f27893",
-   "topic": "politik",
-   "title": "Wildberger - Digitalminister: Bei KI nicht von China und den USA abhängen lassen - Handwerk ist sichere Berufswahl",
-   "text": "​Bundesdigitalminister Wildberger hat vor einer Abhängigkeit bei der Entwicklung ‌von Künstlicher Intelligenz ⁠gewarnt.",
-   "link": "https://www.deutschlandfunk.de/digitalminister-bei-ki-nicht-von-china-und-den-usa-abhaengen-lassen-handwerk-ist-sichere-berufswahl-102.html",
-   "published": "2026-12-26T09:40:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-28T09:40:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/64/bb/d6/20/64bbd620-0601-4cad-becb-8e45294247b6/digitalminister-karsten-wildberger-102-1920x1920.jpg"
-  },
-  {
-   "id": "n8fa1ec45f0",
-   "topic": "politik",
-   "title": "Tschad - Terror-Miliz Boko Haram greift Armee-Patrouille an - 56 getötete Soldaten",
-   "text": "Im Tschad sind einer offiziellen Mitteilung zufolge 56 Soldaten bei einem Angriff der Dschihadisten-Gruppe Boko Haram getötet worden.",
-   "link": "https://www.deutschlandfunk.de/terror-miliz-boko-haram-greift-armee-patrouille-an-56-getoetete-soldaten-102.html",
-   "published": "2026-12-26T09:40:42+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-28T09:40:42+00:00",
-   "img": "https://bilder.deutschlandfunk.de/b0/bf/6d/0e/b0bf6d0e-26ad-48d0-8b6e-0a2ec1927a38/tschad-armee-rebellen-zusammenstoesse-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Islamisten-Miliz Boko Haram tötet viele Soldaten im Tschad",
-     "link": "https://www.dw.com/de/islamisten-miliz-boko-haram-tötet-viele-soldaten-im-tschad/a-80297793?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
-     "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html"
-    }
-   ]
-  },
-  {
-   "id": "n1b8fe0b227",
-   "topic": "it",
-   "title": "Speichermedien: Neuer Windows-Treiber soll SSDs schneller machen",
-   "text": "Ein nativer NVMe-Treiber beschleunigt zufällige Lesezugriffe unter Windows Server um bis zu 65 Prozent - und ist auch für Windows 11 geplant. ( Windows 11 , Microsoft )",
-   "link": "https://www.golem.de/news/speichermedien-neuer-windows-treiber-soll-ssds-schneller-machen-2612-216733.html",
-   "published": "2026-12-26T09:39:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-31T09:39:02+00:00",
-   "img": "https://www.golem.de/2612/216733-615838-615836_rc.jpg"
-  },
-  {
-   "id": "n831b15df74",
-   "topic": "ki",
-   "title": "Mistrals aktuelle Modelle programmieren nach Harness-Update deutlich besser",
-   "text": "Ein Update von Mistrals Agentensoftware Vibe hebt das Modell Mistral 5 Nano im Coding Agent Index von Artificial Analysis von 31 auf 42 Punkte. Der Artikel Mistrals aktuelle Modelle programmieren nach Harness-Update deutlich besser erschien zuerst auf The Decoder .",
-   "link": "https://the-decoder.de/mistrals-aktuelle-modelle-programmieren-nach-harness-update-deutlich-besser/",
-   "published": "2026-12-26T09:34:13+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2027-01-02T09:34:13+00:00"
-  },
-  {
-   "id": "n59a68cc377",
-   "topic": "welt",
-   "title": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
-   "text": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
-   "published": "2026-12-26T09:18:59+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-29T09:18:59+00:00"
-  },
-  {
-   "id": "nc6d57c18e3",
-   "topic": "welt",
-   "title": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
-   "text": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
-   "published": "2026-12-26T09:18:59+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-29T09:18:59+00:00",
-   "img": "https://images.tagesschau.de/image/ece4cdbe-417c-4d8c-8df1-f0735bc64f42/AAABorFuOo4/AAABnSSvrFg/16x9-big/kiew-608.jpg?width=1920"
-  },
-  {
-   "id": "n421ff1c410",
-   "topic": "nfl",
-   "title": "Sean McVay: Rams' loss is on me, no excuse for the fourth down quarterback sneak I called",
-   "text": "McVay said the players were good enough to win on Christmas night, but he wasn't.",
-   "link": "https://sports.yahoo.com/nfl/articles/sean-mcvay-rams-loss-no-091702992.html",
-   "published": "2026-12-26T09:17:02+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2026-12-31T09:17:02+00:00"
-  },
-  {
-   "id": "n787f6db8d4",
-   "topic": "wissenschaft",
-   "title": "Eine Höhle voller tödlichen Viren - und liebe Grüße vom Rotkehlchen",
-   "text": "Eine Höhle voller tödlichen Viren - und liebe Grüße vom Rotkehlchen 🎙️",
-   "link": "https://www.spektrum.de/podcast/eine-hoehle-voller-toedlichen-viren-und-liebe-gruesse-vom-rotkehlchen/2360393",
-   "published": "2026-12-26T09:15:04+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-09T09:15:04+00:00",
-   "img": "https://static.spektrum.de/fm/912/thumbnails/wunderkammer.png.8233035.png?f=1280x720"
-  },
-  {
-   "id": "n7f68b24c63",
-   "topic": "welt",
-   "title": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
-   "text": "In Ecuador haben starke Regenfälle zu mehreren Erdrutschen geführt. Dabei sind nach offiziellen Angaben mindestens 17 Menschen gestorben. Mehrere südamerikanische Länder leiden an den Folgen von El Niño.",
-   "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html",
-   "published": "2026-12-26T09:03:27+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-29T09:03:27+00:00",
-   "img": "https://images.tagesschau.de/image/92aa4083-14f0-414b-b746-d36522b85101/AAABorGXNoI/AAABnSSvrFg/16x9-big/ecuador-ueberflutung-100.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause gehen Angriffe weiter - große Probleme bei der Energieversorgung",
-     "link": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-gehen-angriffe-weiter-grosse-probleme-bei-der-energieversorgung-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n5c506345ef",
-   "topic": "it",
-   "title": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
-   "text": "Das Fotojahr passte nicht unter einen Weihnachtsbaum: Neue APS-C-Kameras, KI-Werkzeuge und Streit um Trainingsdaten und Bildechtheit prägten 2026.",
-   "link": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-26T09:00:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-31T09:00:00+00:00"
-  },
-  {
-   "id": "n4b7fdddc56",
-   "topic": "ki",
-   "title": "Zu viel Regel-Eifer: Opus 5.6 löscht stillschweigend Forschungsdaten",
-   "text": "Forscher Fang Wu berichtet, Claude Opus 5.6 habe wegen Sicherheitsbestimmungen stillschweigend Proteinsequenzen aus Trainingsdaten entfernt. Anthropic-Forscher Sholto Douglas stimmt zu: Das Modell sei \"zu paranoid über Regeln, Gesetze und Vorgaben\". Das bremse die Produktivität. Der Artikel Zu viel Regel-Eifer: Opus …",
-   "link": "https://the-decoder.de/zu-viel-regel-eifer-opus-5-6-loescht-stillschweigend-forschungsdaten/",
-   "published": "2026-12-26T08:49:32+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2027-01-02T08:49:32+00:00"
-  },
-  {
-   "id": "n4faa7ef90a",
-   "topic": "welt",
-   "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
-   "text": "Bei einem Angriff der islamistischen Miliz Boko Haram im Tschad sind nach Militärangaben 56 Soldaten getötet worden. Bei den folgenden Gefechten nahe der Grenze zum Niger seien auch viele Mitglieder der Miliz getötet worden.",
-   "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
-   "published": "2026-12-26T08:38:19+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-29T08:38:19+00:00",
-   "img": "https://images.tagesschau.de/image/2b7a7354-98de-4945-8a28-ee4edc0e9fab/AAABorIncV0/AAABnSSvrFg/16x9-big/karte-tschad-102.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Islamisten-Miliz Boko Haram tötet viele Soldaten im Tschad",
-     "link": "https://www.dw.com/de/islamisten-miliz-boko-haram-tötet-viele-soldaten-im-tschad/a-80297793?maca=de-rss-de-all-1119-xml-mrss"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Tschad - Terror-Miliz Boko Haram greift Armee-Patrouille an - 56 getötete Soldaten",
-     "link": "https://www.deutschlandfunk.de/terror-miliz-boko-haram-greift-armee-patrouille-an-56-getoetete-soldaten-102.html"
-    }
-   ]
-  },
-  {
-   "id": "n0745b90cb3",
-   "topic": "welt",
-   "title": "Neue Regierung in Nordzypern setzt auf Wiedervereinigung",
-   "text": "Nach der vorgezogenen Parlamentswahl in Nordzypern koalieren dort bisherige Oppositionskräfte. Dadurch könnte Bewegung in den jahrzehntelangen Konflikt um die geteilte Mittelmeerinsel kommen.",
-   "link": "https://www.dw.com/de/neue-regierung-in-nordzypern-setzt-auf-wiedervereinigung/a-80297162?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-26T08:28:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-30T08:28:00+00:00",
-   "img": "https://static.dw.com/image/80297247_302.jpg"
-  },
-  {
-   "id": "n5242dff40b",
-   "topic": "it",
-   "title": "Skulpturen aus Holz, Licht und Rauch: Die Bilder der Woche 52",
-   "text": "Von Lappland bis Bangkok, von der Wendeltreppe bis zum Fjord: Sieben Bilder über Form, Licht und den Blick fürs Wesentliche.",
-   "link": "https://www.heise.de/news/Skulpturen-aus-Holz-Licht-und-Rauch-Die-Bilder-der-Woche-52-11570483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-26T08:00:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-31T08:00:00+00:00"
-  },
-  {
-   "id": "ne34ec9d7a8",
-   "topic": "welt",
-   "title": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
-   "text": "Argentinien setzt zunehmend auf den Export von Flüssiggas, gewonnen durch Fracking. Auch Deutschland soll bald zu den Abnehmern zählen. Doch der Sandabbau gefährdet Naturschutzgebiete. Es regt sich Protest. Von Kai Laufen.",
-   "link": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
-   "published": "2026-12-26T07:49:44+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-29T07:49:44+00:00",
-   "img": "https://images.tagesschau.de/image/5c2bcac3-c84d-4cc1-af48-ffb07a817f65/AAABoq4QDqc/AAABnSSvrFg/16x9-big/argentinien-sandabbau-100.jpg?width=1920"
-  },
-  {
-   "id": "nd5513536c6",
-   "topic": "wirtschaft",
-   "title": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
-   "text": "Ramen, Sushi, Matcha: Japanische Ess- und Trinkkultur ist weltweit verbreitet. Nun versuchen sich Winzer in dem ostasiatischen Land mit Wein aus besonders klimaresistenten Trauben. Von Thorsten Iffland.",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
-   "published": "2026-12-26T07:31:31+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-29T07:31:31+00:00",
-   "img": "https://images.tagesschau.de/image/442b9370-07f9-4dee-af04-94b55a7c4398/AAABlgq8RWw/AAABnSSvrFg/16x9-big/wein-glas-alkohol-101.jpg?width=1920"
-  },
-  {
-   "id": "n249d9462de",
-   "topic": "welt",
-   "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
-   "text": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.",
-   "link": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
-   "published": "2026-12-26T07:21:56+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-29T07:21:56+00:00",
-   "img": "https://images.tagesschau.de/image/d2b4a089-ce97-4c77-9008-550b884a91b4/AAABoq-L_CA/AAABnSSvrFg/16x9-big/oesterreich-schnee-106.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Lawinengefahr in Österreich - Erste Straßensperrungen in Tirol nach starkem Schneefall aufgehoben",
-     "link": "https://www.deutschlandfunk.de/erste-strassensperrungen-in-tirol-nach-starkem-schneefall-aufgehoben-102.html"
-    }
-   ]
-  },
-  {
-   "id": "ne58266b031",
-   "topic": "wissenschaft",
-   "title": "Gehirnwäsche im Tiefschlaf: Schutz vor Alzheimer? | Verena Dzialas (Sc",
-   "text": "Wie wird unser Gehirn eigentlich seinen »Müll« wieder los? Die Science Slam Meistern des Jahres 2025, Verena Dzialas, erzählt es euch. In ihrem Auftaktvortrag b",
-   "link": "https://www.spektrum.de/video/gehirnwaesche-im-tiefschlaf-schutz-vor-alzheimer-verena-dzialas-sc/2360388",
-   "published": "2026-12-26T07:14:27+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-09T07:14:27+00:00"
-  },
-  {
-   "id": "n10a1f390a9",
-   "topic": "wissenschaft",
-   "title": "Wie groß ist der Umkreisradius?",
-   "text": "Wie lässt sich der Umkreisradius des Schwimmbeckens errechnen?",
-   "link": "https://www.spektrum.de/raetsel/wie-gross-ist-der-umkreisradius/2356472",
-   "published": "2026-12-26T07:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-09T07:00:00+00:00"
-  },
-  {
-   "id": "n493e23a508",
-   "topic": "it",
-   "title": "Virtual Reality läuft die Zeit davon",
-   "text": "2026 war ein schwarzes Jahr für die VR-Branche. Im nächsten steht das Medium vor einer entscheidenden Bewährungsprobe.",
-   "link": "https://www.heise.de/hintergrund/Virtual-Reality-laeuft-die-Zeit-davon-11560617.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-26T07:00:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2026-12-31T07:00:00+00:00"
-  },
-  {
-   "id": "n5b7a0c7661",
-   "topic": "welt",
-   "title": "Kurze Waffenruhe im Ukraine-Krieg vorbei - Kyjiw unter Beschuss",
-   "text": "Kaum ist die zwischen Russland und der Ukraine vereinbarte Weihnachtswaffenruhe beendet, nimmt Moskau wieder Kyjiw ins Visier. Die Feuerpause war ohnehin von Verstößen geprägt.",
-   "link": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-26T06:53:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2026-12-30T06:53:00+00:00",
-   "img": "https://static.dw.com/image/80297025_302.jpg"
   }
  ]
 }
