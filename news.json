@@ -1,50 +1,694 @@
 {
- "generated": "2026-12-30T06:29:43.121070+00:00",
+ "generated": "2026-12-30T17:00:20.701512+00:00",
  "briefing": [
-  "n2e3097b227",
-  "n4fe45aa32a",
-  "nb483e26d16",
-  "n3048c0c702",
   "n8a61a8ed7a",
-  "n596d5668e7",
+  "nae3e28732e",
+  "n0d107a9cd5",
+  "n3048c0c702",
+  "n9504bb9429",
+  "n91f68c9072",
   "na2bcb883fa",
-  "n00f5537dcf"
+  "n2e3097b227"
  ],
  "ranked": [
   {
-   "id": "n2e3097b227",
-   "s": 31.0
-  },
-  {
-   "id": "n4fe45aa32a",
-   "s": 30.5
-  },
-  {
-   "id": "nb483e26d16",
-   "s": 29.3
-  },
-  {
-   "id": "n3048c0c702",
-   "s": 28.4
-  },
-  {
    "id": "n8a61a8ed7a",
-   "s": 28.4
+   "s": 37.0
   },
   {
-   "id": "n596d5668e7",
+   "id": "nae3e28732e",
    "s": 27.0
   },
   {
-   "id": "na2bcb883fa",
-   "s": 22.8
+   "id": "n0d107a9cd5",
+   "s": 27.0
   },
   {
-   "id": "n00f5537dcf",
-   "s": 21.0
+   "id": "n3048c0c702",
+   "s": 27.0
+  },
+  {
+   "id": "n9504bb9429",
+   "s": 25.4
+  },
+  {
+   "id": "n91f68c9072",
+   "s": 22.7
+  },
+  {
+   "id": "na2bcb883fa",
+   "s": 20.2
+  },
+  {
+   "id": "n2e3097b227",
+   "s": 18.4
   }
  ],
  "items": [
+  {
+   "id": "n0b8ca7b992",
+   "topic": "politik",
+   "title": "Hessen am Abend: Von guten Vorsätzen und einem Wildschwein, das ein Kuschel-Yak war",
+   "text": "Zwei Frauen mit Genitalverstümmelung zu Unrecht am Flughafen festgehalten, KI-Eilanträge überschwemmen Hessens Sozialgerichte und ein vermeintlich totes Wildschwein sorgt für Aufregung. Das und mehr gibt es in Sven-Oliver Schibats Blick auf den Tag.",
+   "link": "https://www.hessenschau.de/hessen-am-abend/hessen-am-abend-von-guten-vorsaetzen-und-einem-wildschwein-das-ein-kuschel-yak-war-v1,hessen-am-abend-mittwoch-302.html",
+   "published": "2026-12-30T16:57:19+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-03T16:57:19+00:00",
+   "img": "https://www.hessenschau.de/panorama/hessen-am-abend-1006~_t-1798642542571_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "n8b6a10ad18",
+   "topic": "it",
+   "title": "Facebook sperrt „Aktivistmuss“ mit 267.000 Followern",
+   "text": "Hunderttausende Follower, mehr als zwölf Jahre gegen Hass im Netz – dann sperrt Facebook „Aktivistmuss“. Die Begründung sorgt bei den Initiatoren für Empörung.",
+   "link": "https://www.heise.de/news/Facebook-sperrt-Aktivistmuss-mit-267-000-Followern-11573789.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-30T16:48:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-04T16:48:00+00:00"
+  },
+  {
+   "id": "nd07f1d138b",
+   "topic": "politik",
+   "title": "Staatsanwaltschaft - Hauseinsturz in Leverkusen: Haftbefehl gegen Bewohner erlassen",
+   "text": "Nach dem Hauseinsturz in Leverkusen hat die Staatsanwaltschaft einen Haftbefehl gegen den 56-jährigen Beschuldigten erlassen. Dieser laute unter anderem auf dringenden Verdacht des achtfachen Mordes sowie der Herbeiführung einer Sprengstoffexplosion, teilten Polizei und Staatsanwaltschaft in Köln mit.",
+   "link": "https://www.deutschlandfunk.de/hauseinsturz-in-leverkusen-haftbefehl-gegen-bewohner-erlassen-100.html",
+   "published": "2026-12-30T16:46:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-01T16:46:33+00:00",
+   "img": "https://bilder.deutschlandfunk.de/22/01/05/5a/2201055a-d7e6-47bd-833e-76e1f8e138b0/leverkusen-hauseinsturz-tote-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Deutschland: Acht Tote aus eingestürztem Haus in Leverkusen geborgen",
+     "link": "https://www.dw.com/de/deutschland-acht-tote-aus-eingestürztem-haus-in-leverkusen-geborgen/a-80319639?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n0bf8a84448",
+   "topic": "politik",
+   "title": "Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
+   "text": "Die Bundesregierung hat ihre Zweifel an der Völkerrechts-Konformität des US-Angriffs auf Kuba bekräftigt. Ein Regierungssprecher sagte in Berlin, auf Grundlage des bisher Präsentierten komme die Bundesregierung nicht zum Schluss, dass der Militärschlag im Einklang mit dem Völkerrecht erfolgt sei.",
+   "link": "https://www.deutschlandfunk.de/bundesregierung-bekraeftigt-zweifel-an-voelkerrechts-konformitaet-von-us-angriff-auf-kuba-100.html",
+   "published": "2026-12-30T16:46:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-01T16:46:33+00:00",
+   "img": "https://bilder.deutschlandfunk.de/1a/bf/be/79/1abfbe79-0781-4b6c-8a85-2d39d9f685ae/cuba-nach-dem-angriff-havanna-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
+     "link": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html"
+    }
+   ]
+  },
+  {
+   "id": "n1977a0be4c",
+   "topic": "politik",
+   "title": "Innere Sicherheit - Polizeigewerkschaft besorgt wegen Aufrufen zu \"Chaos\" in Silvesternacht",
+   "text": "Die Gewerkschaft der Polizei warnt vor möglichen Ausschreitungen in der Silvesternacht.",
+   "link": "https://www.deutschlandfunk.de/polizeigewerkschaft-besorgt-wegen-aufrufen-zu-chaos-in-silvesternacht-100.html",
+   "published": "2026-12-30T16:46:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-01T16:46:33+00:00",
+   "img": "https://bilder.deutschlandfunk.de/bc/3a/7f/8a/bc3a7f8a-2b91-4558-ba7b-933eb84373eb/silvester-berlin-polizei-gdp-100-1920x1920.jpg"
+  },
+  {
+   "id": "nbde7c7bb48",
+   "topic": "politik",
+   "title": "\"Ally Pally\" - Darts-WM: Schindler scheitert im Achtelfinale am Briten Gilding",
+   "text": "Bei der Darts-Weltmeisterschaft in London hat Martin Schindler den erstmaligen Einzug ins Viertelfinale verpasst.",
+   "link": "https://www.deutschlandfunk.de/darts-wm-schindler-scheitert-im-achtelfinale-am-briten-gilding-100.html",
+   "published": "2026-12-30T16:46:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-01T16:46:33+00:00",
+   "img": "https://bilder.deutschlandfunk.de/a2/ce/1a/f3/a2ce1af3-b056-42e2-85c8-cadbfe7da225/darts-martin-schindler-london-alexandra-palace-wm-niederlage-achtelfinale-100-1920x1920.jpg"
+  },
+  {
+   "id": "n5de0c5d2a2",
+   "topic": "politik",
+   "title": "Angriffskrieg - Großer Gefangenenaustausch zwischen Russland und der Ukraine - Eingeschlossene Bergleute befreit",
+   "text": "Beim bisher größten Gefangenenaustausch zwischen der Ukraine und Russland läuft die letzte Phase mit der geplanten Übergabe von insgesamt 1.400 Soldaten.",
+   "link": "https://www.deutschlandfunk.de/grosser-gefangenenaustausch-zwischen-russland-und-der-ukraine-eingeschlossene-bergleute-befreit-100.html",
+   "published": "2026-12-30T16:46:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-01T16:46:33+00:00",
+   "img": "https://bilder.deutschlandfunk.de/0e/0d/d7/b6/0e0dd7b6-5370-47e5-b32f-c9a65b696133/grosser-gefangengenaustausch-silvester-ukraine-russland-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Ukraine: Bergleute nach russischen Angriffen zeitweise eingeschlossen",
+     "link": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n9a525c05fc",
+   "topic": "politik",
+   "title": "Ostafrika - Sudan und Äthiopien werfen sich gegenseitig Unterstützung von Milizen vor",
+   "text": "Der Sudan und Äthiopien haben sich gegenseitig die Unterstützzung von Milizen vorgeworfen.",
+   "link": "https://www.deutschlandfunk.de/sudan-und-aethiopien-werfen-sich-gegenseitig-unterstuetzung-von-milizen-vor-100.html",
+   "published": "2026-12-30T16:46:33+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-01T16:46:33+00:00",
+   "img": "https://bilder.deutschlandfunk.de/1c/35/84/7b/1c35847b-e58d-47f5-b30e-15aedb674c10/sudan-suedsudan-angriff-drohnen-gefechte-100-1920x1920.jpg"
+  },
+  {
+   "id": "nc5d4a1b481",
+   "topic": "nfl",
+   "title": "Week 17 Fantasy Football Sleepers: 7 overlooked options that could help you win a championship",
+   "text": "Scott Pianowski shines a light on some potential hidden gems for your Week 17 fantasy title game.",
+   "link": "https://sports.yahoo.com/fantasy/article/week-17-fantasy-football-sleepers-7-overlooked-options-that-could-help-you-win-a-championship-164658547.html",
+   "published": "2026-12-30T16:45:52+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-04T16:45:52+00:00"
+  },
+  {
+   "id": "n2eb6a5dddc",
+   "topic": "nfl",
+   "title": "Giants looking into signing Aaron Rodgers",
+   "text": "The New York Giants are considering signing former Steelers QB Aaron Rodgers.",
+   "link": "https://sports.yahoo.com/nfl/articles/giants-looking-signing-aaron-rodgers-164330303.html",
+   "published": "2026-12-30T16:43:30+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-04T16:43:30+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/1712748d1cf51a29fb79b87d2429b7e3.jpg"
+  },
+  {
+   "id": "n620ed9209f",
+   "topic": "politik",
+   "title": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
+   "text": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart und in Dortmund.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+   "published": "2026-12-30T16:40:39+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T16:40:39+00:00",
+   "img": "https://images.tagesschau.de/image/948b45ef-2703-4a38-a30f-87df6aa54fc2/AAABoseWIRk/AAABnSSvrFg/16x9-big/pyrotechnik-174.jpg?width=1920"
+  },
+  {
+   "id": "na81a3e48a5",
+   "topic": "it",
+   "title": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
+   "text": "In einer Gesprächsaufnahme malt Metas Superintelligenz-Chef ein düsteres KI-Bild, das Zuckerbergs Optimismus widerspricht. Der 29-Jährige entschuldigt sich.",
+   "link": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-30T16:28:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-04T16:28:00+00:00"
+  },
+  {
+   "id": "n3e29e746d7",
+   "topic": "politik",
+   "title": "Daran muss die Agrarpolitik 2027 arbeiten",
+   "text": "Bundesagrarminister Rainer nimmt einige ungelöste Probleme mit ins neue Jahr. An manchen davon arbeitet die Agrarpolitik schon seit Jahrzehnten. Doch es sind auch uneingelöste Versprechen aus dem Koalitionsvertrag dabei. Von Lorenz Storch.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/agrarpolitik-herausforderungen-2027-100.html",
+   "published": "2026-12-30T16:24:47+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T16:24:47+00:00",
+   "img": "https://images.tagesschau.de/image/e481a203-20f4-426c-96ea-ae4ff442161e/AAABopkD3U0/AAABnSSvrFg/16x9-big/traktor-acker-104.jpg?width=1920"
+  },
+  {
+   "id": "n1867407bc8",
+   "topic": "nfl",
+   "title": "Aaron the Giant? New York move would give Rodgers the victory lap -- and final spotlight -- he's craved",
+   "text": "With an NFC East title within reach, stepping in for Big Blue offers the 43-year-old QB a dream playoff stage instead of fading out",
+   "link": "https://www.cbssports.com/nfl/news/aaron-the-giant-new-york-move-would-give-rodgers-victory-lap-hes-craved/",
+   "published": "2026-12-30T16:19:52+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-04T16:19:52+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/30/fc124b02-0392-407b-8ab9-fabdbceb98e2/rodgerseagles.jpg"
+  },
+  {
+   "id": "ne7487186d0",
+   "topic": "nfl",
+   "title": "NFL facing possible nightmare scenario in Week 17 that could kill all playoff drama",
+   "text": "The NFL definitely doesn't want this to happen entering the final week of the season",
+   "link": "https://www.cbssports.com/nfl/news/nfl-facing-possible-nightmare-scenario-week-17-playoff-drama/",
+   "published": "2026-12-30T16:09:19+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-04T16:09:19+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/09/11/68e38037-d8d1-44c7-9798-a225a97debc6/roger-goodell.png"
+  },
+  {
+   "id": "n2b2ea2a19b",
+   "topic": "wissenschaft",
+   "title": "Primzahljahr 2027: Smalltalk-Rettung für die Silvesterparty",
+   "text": "Ihnen gehen vor Mitternacht die Gesprächsthemen aus? Wie wäre es mit ein paar spannenden Fakten zur Zahl 2027? Sie ist prim, sicher, regulär – und steckt voller ungelöster Rätsel.",
+   "link": "https://www.spektrum.de/news/raetsel-um-primzahlen-was-die-zahl-2027-besonders-macht/2360555",
+   "published": "2026-12-30T16:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-13T16:00:00+00:00"
+  },
+  {
+   "id": "n9bc3847551",
+   "topic": "welt",
+   "title": "Hintergrund: Wer hat welche Macht in Kuba?",
+   "text": "Nach dem Militärschlag gegen Kuba beharren die USA mehr denn je auf einen Regimewechsel in dem seit 1959 kommunistisch geführten Karibikstaat. Doch wer hat dort überhaupt das Sagen? Wie groß ist der Einfluss der Castro-Familie? Ein Überblick.",
+   "link": "https://www.tagesschau.de/ausland/kuba-fuehrung-uebersicht-100.html",
+   "published": "2026-12-30T15:58:29+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T15:58:29+00:00",
+   "img": "https://images.tagesschau.de/image/48ed7f35-27db-47b5-b429-9cebe61fdf65/AAABosbz7IA/AAABnSSvrFg/16x9-big/diaz-canel-136.jpg?width=1920"
+  },
+  {
+   "id": "n91f68c9072",
+   "topic": "welt",
+   "title": "Neue Welle von Cyberangriffen trifft Frankreich",
+   "text": "Frankreichs Premier Lecornu warnt vor Cyberangriffen von \"beispiellosener Intensität\". Zuvor hatte ein groß angelegter Hackerangriff staatliche französische Dienste getroffen, darunter die Seite der Nationalversammlung.",
+   "link": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
+   "published": "2026-12-30T15:52:53+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T15:52:53+00:00",
+   "img": "https://images.tagesschau.de/image/29d86f50-f216-4db3-b9b4-ad6fefcf961c/AAABosdvI4M/AAABnSSvrFg/16x9-big/sebastien-lecornu-112.jpg?width=1920"
+  },
+  {
+   "id": "ne70b6af228",
+   "topic": "politik",
+   "title": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
+   "text": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
+   "link": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
+   "published": "2026-12-30T15:38:25+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T15:38:25+00:00",
+   "img": "https://images.tagesschau.de/image/65111e08-ca94-48a9-8a50-0af0417ee97e/AAABmsmOtdU/AAABnSSvrFg/16x9-big/kanzleramt-286.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
+     "link": "https://www.deutschlandfunk.de/bundesregierung-bekraeftigt-zweifel-an-voelkerrechts-konformitaet-von-us-angriff-auf-kuba-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n182058976b",
+   "topic": "welt",
+   "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+   "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten.",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+   "published": "2026-12-30T15:37:06+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T15:37:06+00:00",
+   "img": "https://images.tagesschau.de/image/cb0076d6-2a9d-4a78-9c38-03106a0549ae/AAABosba_eA/AAABnSSvrFg/16x9-big/truemmer-kiew-102.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Angriffskrieg - Großer Gefangenenaustausch zwischen Russland und der Ukraine - Eingeschlossene Bergleute befreit",
+     "link": "https://www.deutschlandfunk.de/grosser-gefangenenaustausch-zwischen-russland-und-der-ukraine-eingeschlossene-bergleute-befreit-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Ukraine: Bergleute nach russischen Angriffen zeitweise eingeschlossen",
+     "link": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n49a4f3b5c3",
+   "topic": "it",
+   "title": "40C3-Einblick: Wie Datenhändler Bürger durchleuchten",
+   "text": "Auf dem 40C3 beleuchtet Kim Albrecht die Praktiken von Daten-Brokern wie Oracle und Acxiom – und deren drohende Rolle beim KI-Training.",
+   "link": "https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2026-12-30T15:30:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-04T15:30:00+00:00"
+  },
+  {
+   "id": "nd3da39568f",
+   "topic": "it",
+   "title": "Shaheds und Co.: Der Mann, der tonnenweise Drohnen aus der Ukraine mitnimmt",
+   "text": "Der Museumsdirektor Enno Lenze und sein Team analysieren diverse Drohnen, die in der Ukraine teils einfach auf dem Boden liegen. Eine Drohne lief mit Ubuntu. ( 40C3 , CCC )",
+   "link": "https://www.golem.de/news/shaheds-und-co-der-mann-der-tonnenweise-drohnen-aus-der-ukraine-mitnimmt-2612-216845.html",
+   "published": "2026-12-30T15:23:01+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-04T15:23:01+00:00",
+   "img": "https://www.golem.de/2612/216845-616419-616417_rc.jpg"
+  },
+  {
+   "id": "ne0635bbb72",
+   "topic": "it",
+   "title": "Lunarlink: SpaceX plant 605 Satelliten für den Mond",
+   "text": "SpaceX will ein großes Satelliten-Kommunikationsnetz für den Mond und den Raum zwischen Erde und Mond aufbauen. Ein Antrag zeigt die Pläne. ( SpaceX , FCC )",
+   "link": "https://www.golem.de/news/lunarlink-spacex-plant-605-satelliten-fuer-den-mond-2612-216842.html",
+   "published": "2026-12-30T15:01:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-04T15:01:02+00:00",
+   "img": "https://www.golem.de/2612/216842-616401-616399_rc.jpg"
+  },
+  {
+   "id": "nd21e994f70",
+   "topic": "welt",
+   "title": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+   "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
+   "link": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
+   "published": "2026-12-30T14:29:43+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T14:29:43+00:00",
+   "img": "https://images.tagesschau.de/image/b290cb91-ec5b-4422-a3de-d5d172cd06a2/AAABoseD6HU/AAABnSSvrFg/16x9-big/gefangenenaustausch-134.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Angriffskrieg - Großer Gefangenenaustausch zwischen Russland und der Ukraine - Eingeschlossene Bergleute befreit",
+     "link": "https://www.deutschlandfunk.de/grosser-gefangenenaustausch-zwischen-russland-und-der-ukraine-eingeschlossene-bergleute-befreit-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Ukraine: Bergleute nach russischen Angriffen zeitweise eingeschlossen",
+     "link": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n46270a4768",
+   "topic": "wirtschaft",
+   "title": "Marktbericht: DAX beendet Börsenjahr mit deutlichem Plus",
+   "text": "Ein Börsenjahr mit vielen Überraschungen geht zu Ende. Der DAX hat sich zum Schluss noch einmal kräftig nach oben gearbeitet. Für 2027 erwarten Experten weitere Kursgewinne, allerdings in moderatem Umfang.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
+   "published": "2026-12-30T14:15:59+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T14:15:59+00:00",
+   "img": "https://images.tagesschau.de/image/1cd7783b-220b-4d14-9b74-536f856c926b/AAABnjsd-94/AAABnSSvrFg/16x9-big/dax-220.jpg?width=1920"
+  },
+  {
+   "id": "n741b6270e9",
+   "topic": "politik",
+   "title": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
+   "text": "Nach der Enthüllung von Plänen für einen Brandanschlag in Baden-Württemberg hat die Bundesanwaltschaft die Ermittlungen an sich gezogen. Sie vermutet Russland dahinter. Die Bundesregierung erwägt diplomatische Schritte.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
+   "published": "2026-12-30T14:04:02+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T14:04:02+00:00",
+   "img": "https://images.tagesschau.de/image/2d873e64-4b4e-46b1-bb36-2d367af2d57e/AAABohdVFtY/AAABnSSvrFg/16x9-big/generalbundesanwalt-115.jpg?width=1920"
+  },
+  {
+   "id": "na2d12bcf08",
+   "topic": "wissenschaft",
+   "title": "Kometen im Januar 2027: Der Enckesche Komet nähert sich einem Kugelsternhaufen",
+   "text": "2P/Encke legt im Januar stark an Helligkeit zu. Seine Bahn führt ihn in einigen Grad Abstand am Kugelsternhaufen Messier 2 vorbei, ein lohnendes Fotomotiv!",
+   "link": "https://www.spektrum.de/news/beobachtungstipp-kometen-im-januar-2027/2346963",
+   "published": "2026-12-30T14:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-13T14:00:00+00:00",
+   "img": "https://static.spektrum.de/fm/912/thumbnails/LESERBILD_ENCKE_Nov8.jpg.8412786.jpg?f=1280x720"
+  },
+  {
+   "id": "n09dffb82d2",
+   "topic": "welt",
+   "title": "Melonis umstrittene Bauamnestie: Stimmenfang mit Schwarzbauten?",
+   "text": "Millionen Menschen in Italien leben in Schwarzbauten. Melonis Lösung: Eine Neuauflage der Bauamnestie, die illegal errichtete Häuser im Nachhinein legalisieren soll. Kritiker werten das als Stimmenfang für die Wahl 2027. Von A. Giordano.",
+   "link": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
+   "published": "2026-12-30T13:56:25+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T13:56:25+00:00",
+   "img": "https://images.tagesschau.de/image/c9239252-ad19-4b96-a836-00c3a97ab7f8/AAABosc84g8/AAABnSSvrFg/16x9-big/meloni-240.jpg?width=1920"
+  },
+  {
+   "id": "n623691d4e5",
+   "topic": "politik",
+   "title": "Wetterbilanz 2026: Hitzerekorde, Niedrigwasser und Schneechaos",
+   "text": "2026 zeigte extremes Wetter: Rekordwärme mit mehr als 35 Grad und außergewöhnlich viele Sonnenstunden, aber auch ein schneereicher Winter. Insgesamt lag der Niederschlag deutlich unter dem Durchschnitt.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/wetterbilanz-2026-100.html",
+   "published": "2026-12-30T13:49:22+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T13:49:22+00:00",
+   "img": "https://images.tagesschau.de/image/934cc061-3a67-4e7c-8b22-a7a20f0542d2/AAABoscQIEU/AAABnSSvrFg/16x9-big/boote-duerre-100.jpg?width=1920"
+  },
+  {
+   "id": "n5e34990522",
+   "topic": "wissenschaft",
+   "title": "Räumliche Orientierung: Computerspiel offenbart Navigationsnetzwerk im Gehirn",
+   "text": "Zahlreiche Hirnregionen helfen uns, den richtigen Weg zu finden. Mithilfe eines Computerspiels hat ein Forschungsteam dieses Netzwerk umfassend vermessen.",
+   "link": "https://www.spektrum.de/news/orientierung-computerspiel-offenbart-navigationsnetzwerk-im-gehirn/2360628",
+   "published": "2026-12-30T13:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-13T13:00:00+00:00"
+  },
+  {
+   "id": "n497c098ad8",
+   "topic": "politik",
+   "title": "Bundesverfassungsgericht sieht Rechte zweier Asylbewerberinnen verletzt",
+   "text": "Das Bundesverfassungsgericht hat den Klagen von zwei Frauen stattgegeben, deren Asylanträge in Grenzverfahren am Frankfurter Flughafen abgelehnt worden waren. Es sah das Grundrecht der Schutzsuchenden auf effektiven Rechtsschutz verletzt.",
+   "link": "https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html",
+   "published": "2026-12-30T12:19:28+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T12:19:28+00:00",
+   "img": "https://images.tagesschau.de/image/45d96ab7-f0c1-4810-bead-8f3690d909d7/AAABn5S_RL8/AAABnSSvrFg/16x9-big/bundesverfassungsgericht-344.jpg?width=1920"
+  },
+  {
+   "id": "n7b6ac7635b",
+   "topic": "wirtschaft",
+   "title": "Inflation im neuen Jahr: Erstmal steigen die Preise - und dann?",
+   "text": "Europas Währungshüter erwarten für 2027 einen neuen Inflationsschub. Die Analyse ist aber umstritten. Als sicher gilt hingegen, dass die Preise in Deutschland erst mal steigen werden. Von Klaus-Rainer Jackisch.",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html",
+   "published": "2026-12-30T12:14:26+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T12:14:26+00:00",
+   "img": "https://images.tagesschau.de/image/c6dbcf99-9f97-462c-bd1c-648eefe18e0d/AAABosX0h9M/AAABnSSvrFg/16x9-big/obst-gemueseabteilung-100.jpg?width=1920"
+  },
+  {
+   "id": "na8f3a9ddd8",
+   "topic": "welt",
+   "title": "Begegnungen, die ARD-Korrespondenten im Jahr 2026 beeindruckt haben",
+   "text": "Beim Blick zurück auf 2026 gibt es genügend Nachrichten, die sorgenvoll stimmen können. Doch was ist mit den positiven Geschichten? ARD-Korrespondenten berichten über Momente aus dem zu Ende gehenden Jahr, die ihnen für 2027 Mut machen.",
+   "link": "https://www.tagesschau.de/ausland/europa/rueckblick-2026-bewegende-begegnungen-100.html",
+   "published": "2026-12-30T11:35:41+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T11:35:41+00:00",
+   "img": "https://images.tagesschau.de/image/245c4ec2-83f2-47a5-bbbd-03363b5a9c1b/AAABoonHAWY/AAABnSSvrFg/16x9-big/empty-chairs-100.jpg?width=1920"
+  },
+  {
+   "id": "n90fd8c9a91",
+   "topic": "welt",
+   "title": "Ukraine: Bergleute nach russischen Angriffen zeitweise eingeschlossen",
+   "text": "Kurz vor der vereinbarten Waffenruhe zum Jahreswechsel hat Russland die Ukraine mit einer massiven Angriffswelle überzogen. In zahlreichen Regionen sind die Strom-, Wasser- und Wärmeversorgung beeinträchtigt.",
+   "link": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-30T11:31:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2027-01-03T11:31:00+00:00",
+   "img": "https://static.dw.com/image/80319565_302.jpg",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Angriffskrieg - Großer Gefangenenaustausch zwischen Russland und der Ukraine - Eingeschlossene Bergleute befreit",
+     "link": "https://www.deutschlandfunk.de/grosser-gefangenenaustausch-zwischen-russland-und-der-ukraine-eingeschlossene-bergleute-befreit-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+    }
+   ]
+  },
+  {
+   "id": "na31da7f155",
+   "topic": "wirtschaft",
+   "title": "DAX 2026: Die größten Gewinner und Verlierer des Jahres",
+   "text": "Ein turbulentes Börsenjahr neigt sich dem Ende zu. Während der DAX zulegen konnte, fällt die Bilanz der einzelnen Unternehmen unterschiedlich aus. Wer überzeugte und wer enttäuschte im Jahr 2026? Von Michelle Goddemeier.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html",
+   "published": "2026-12-30T11:18:37+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T11:18:37+00:00",
+   "img": "https://images.tagesschau.de/image/50074d5b-f085-4f1f-8bc1-e86b5fc68d5e/AAABlesRZC4/AAABnSSvrFg/16x9-big/boerse-398.jpg?width=1920"
+  },
+  {
+   "id": "n52880cf885",
+   "topic": "welt",
+   "title": "Deutschland: Acht Tote aus eingestürztem Haus in Leverkusen geborgen",
+   "text": "Nach dem Einsturz eines Mehrfamilienhauses in der westdeutschen Stadt Leverkusen sind alle acht Vermissten aus den Trümmern geborgen worden. Die Behörden ermitteln inzwischen gegen einen 56-jährigen Hausbewohner.",
+   "link": "https://www.dw.com/de/deutschland-acht-tote-aus-eingestürztem-haus-in-leverkusen-geborgen/a-80319639?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-30T11:11:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2027-01-03T11:11:00+00:00",
+   "img": "https://static.dw.com/image/80319473_302.jpg",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Staatsanwaltschaft - Hauseinsturz in Leverkusen: Haftbefehl gegen Bewohner erlassen",
+     "link": "https://www.deutschlandfunk.de/hauseinsturz-in-leverkusen-haftbefehl-gegen-bewohner-erlassen-100.html"
+    }
+   ]
+  },
+  {
+   "id": "nca5d5b4ba2",
+   "topic": "politik",
+   "title": "Folgen für Wahlkämpfe und Koalitionen: Wie die AfD die Merz-CDU verändert",
+   "text": "Die AfD-Minderheitsregierung in Sachsen-Anhalt birgt für die Merz-CDU ein hohes Risiko. Was im Landtag geschieht, könnte Wahlkämpfe, Koalitionen und die Parteispitze erschüttern - die fünf größten Probleme der CDU. Von Tina Handel.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-dilemma-ausbilck-2027-100.html",
+   "published": "2026-12-30T09:23:36+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T09:23:36+00:00",
+   "img": "https://images.tagesschau.de/image/d2b34ac9-cc48-4ec0-87e3-890f2194d116/AAABosYGMcU/AAABnSSvrFg/16x9-big/merz-1894.jpg?width=1920"
+  },
+  {
+   "id": "n0764e566c1",
+   "topic": "welt",
+   "title": "Bundesliga-Traum: mit Kopftuch gegen Vorurteile",
+   "text": "Miray-Selin Kutlu leitet Männerspiele im Amateurfußball - als eine von wenigen Schiedsrichterinnen und als erste mit Hidschab in ihrem Verband. Sie kämpft gegen Vorurteile und will Vorbild sein. Ihr Ziel: die Bundesliga.",
+   "link": "https://www.dw.com/de/bundesliga-traum-mit-kopftuch-gegen-vorurteile/a-80303916?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-30T08:34:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2027-01-03T08:34:00+00:00",
+   "img": "https://static.dw.com/image/80303658_302.jpg"
+  },
+  {
+   "id": "n954e1496e1",
+   "topic": "welt",
+   "title": "Extremisten oder Staat - wer hat die Macht im Libanon?",
+   "text": "Libanons Regierung steht unter internationalem Druck. Sie soll die Hisbollah entwaffnen. Doch Anhänger der schiitischen Miliz protestieren seit Wochen. Wer hat im Libanon das Gewaltmonopol? Von Sabina Matthay.",
+   "link": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html",
+   "published": "2026-12-30T08:20:38+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T08:20:38+00:00",
+   "img": "https://images.tagesschau.de/image/e26cc9d8-4c6c-4dcf-bc45-02cf13819de3/AAABosYJdv0/AAABnSSvrFg/16x9-big/beirut-hisbollah-100.jpg?width=1920"
+  },
+  {
+   "id": "nf64af3e901",
+   "topic": "welt",
+   "title": "News kompakt: Letzter Vermisster in Leverkusen tot geborgen",
+   "text": "Es gibt wenig Hoffnung, aber die Feuerwehr durchsucht weiter die Wohnhausruine in der westdeutschen Stadt Leverkusen. US-Präsident Donald Trump setzt auf Verhandlungen mit Kuba. Der DW-Nachrichtenüberblick.",
+   "link": "https://www.dw.com/de/news-kompakt-letzter-vermisster-in-leverkusen-tot-geborgen/a-80318404?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2026-12-30T08:00:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2027-01-03T08:00:00+00:00",
+   "img": "https://static.dw.com/image/80318450_302.jpg",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Staatsanwaltschaft - Hauseinsturz in Leverkusen: Haftbefehl gegen Bewohner erlassen",
+     "link": "https://www.deutschlandfunk.de/hauseinsturz-in-leverkusen-haftbefehl-gegen-bewohner-erlassen-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n98f7ac5841",
+   "topic": "wirtschaft",
+   "title": "Wirtschaftsweiser Truger erwartet höhere Steuern",
+   "text": "Auf den Haushalt für 2027 konnte sich die Koalition nur nach langem Ringen mühsam einigen. Doch auch im Jahr darauf müssen Milliardenlücken gestopft werden. Der Wirtschaftsweise Truger hält Steuererhöhungen deshalb für kaum vermeidbar.",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html",
+   "published": "2026-12-30T07:06:44+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T07:06:44+00:00",
+   "img": "https://images.tagesschau.de/image/17eb2792-b592-42dd-a75b-55bbf0ff6465/AAABosXFy14/AAABnSSvrFg/16x9-big/truger-100.jpg?width=1920"
+  },
+  {
+   "id": "nc028675267",
+   "topic": "wirtschaft",
+   "title": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
+   "text": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden. Krankenkassen und Patientenvertreter halten davon wenig.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
+   "published": "2026-12-30T07:05:29+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T07:05:29+00:00",
+   "img": "https://images.tagesschau.de/image/a500a895-36ff-4d0b-a555-cb6dd348e6cc/AAABog1DNug/AAABnSSvrFg/16x9-big/sprechzimmer-arztpraxis-100.jpg?width=1920"
+  },
+  {
+   "id": "n9504bb9429",
+   "topic": "welt",
+   "title": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
+   "text": "Trump hat wiederholt klar gemacht, dass er den Sturz der kubanischen Führung will. Nun versichert US-Außenminister Rubio: \"Wir wollen keine Vorherrschaft.\" Offenbar gibt es Gespräche mit Kuba - doch wer könnte an die Spitze rücken?",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
+   "published": "2026-12-30T06:34:34+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-02T06:34:34+00:00",
+   "img": "https://images.tagesschau.de/image/8625536e-1e98-41d1-a5fc-06292f2b0981/AAABosWoWHQ/AAABnSSvrFg/16x9-big/rubio-trump-108.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Nach Militärschlag - Rubio: \"Wollen keine Herrschaft über Kuba\"",
+     "link": "https://www.deutschlandfunk.de/rubio-wollen-keine-herrschaft-ueber-kuba-104.html"
+    }
+   ]
+  },
   {
    "id": "n707065843e",
    "topic": "wissenschaft",
@@ -122,7 +766,14 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2027-01-01T05:39:00+00:00",
-   "img": "https://bilder.deutschlandfunk.de/bb/e5/77/f8/bbe577f8-9b85-4286-9c64-96ad1a2a1571/leverkusen-wohnhaus-einsturz-100-1920x1920.jpg"
+   "img": "https://bilder.deutschlandfunk.de/bb/e5/77/f8/bbe577f8-9b85-4286-9c64-96ad1a2a1571/leverkusen-wohnhaus-einsturz-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Deutschland: Acht Tote aus eingestürztem Haus in Leverkusen geborgen",
+     "link": "https://www.dw.com/de/deutschland-acht-tote-aus-eingestürztem-haus-in-leverkusen-geborgen/a-80319639?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
   },
   {
    "id": "n968e68b7b9",
@@ -135,7 +786,14 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2027-01-01T05:39:00+00:00",
-   "img": "https://bilder.deutschlandfunk.de/d9/33/c6/c7/d933c6c7-227d-442f-bd44-5fc7fe8c30d8/rubio-america-first-healthcare-100-1920x1920.jpg"
+   "img": "https://bilder.deutschlandfunk.de/d9/33/c6/c7/d933c6c7-227d-442f-bd44-5fc7fe8c30d8/rubio-america-first-healthcare-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html"
+    }
+   ]
   },
   {
    "id": "n6d1bd06314",
@@ -228,26 +886,6 @@
    "img": "https://images.tagesschau.de/image/dde70305-3dfa-4104-87b7-1c5210298a38/AAABosT9xlY/AAABnSSvrFg/16x9-big/spritpreise-360.jpg?width=1920"
   },
   {
-   "id": "n182058976b",
-   "topic": "welt",
-   "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-   "text": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen. Der ukrainische Präsident Selenskyj hatte zuvor vor einem russischen Großangriff vor einer zweitägigen Feuerpause zum Jahreswechsel gewarnt.",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
-   "published": "2026-12-30T03:59:08+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T03:59:08+00:00",
-   "img": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Unter Vermittlung der USA - Russland bestätigt Gefangenenaustausch mit der Ukraine noch für dieses Jahr",
-     "link": "https://www.deutschlandfunk.de/russland-bestaetigt-gefangenenaustausch-mit-der-ukraine-noch-fuer-dieses-jahr-102.html"
-    }
-   ]
-  },
-  {
    "id": "na5188fdef1",
    "topic": "welt",
    "title": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen",
@@ -258,14 +896,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2027-01-02T02:49:12+00:00",
-   "img": "https://images.tagesschau.de/image/3d1f9330-a838-4721-9577-357df9475312/AAABosTaBEA/AAABnSSvrFg/16x9-big/un-sicherheitsrat-386.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Angriff auf Kuba - Bundesregierung verlangt Klarstellung - internationale Kritik an Militäraktion",
-     "link": "https://www.deutschlandfunk.de/bundesregierung-verlangt-klarstellung-internationale-kritik-an-militaeraktion-100.html"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/3d1f9330-a838-4721-9577-357df9475312/AAABosTaBEA/AAABnSSvrFg/16x9-big/un-sicherheitsrat-386.jpg?width=1920"
   },
   {
    "id": "n70aecb69ac",
@@ -316,7 +947,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2027-01-12T23:05:20+00:00",
-   "img": "https://images.tagesschau.de/image/f3ed964e-7e1e-4f5b-ba87-ca9d7f209869/AAABosQNEfg/AAABnSSvrFg/16x9-big/reiche-266.jpg?width=1920"
+   "img": "https://images.tagesschau.de/image/f3ed964e-7e1e-4f5b-ba87-ca9d7f209869/AAABosWqER4/AAABnSSvrFg/16x9-big/reiche-266.jpg?width=1920"
   },
   {
    "id": "n2e3097b227",
@@ -329,14 +960,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-31T22:33:37+00:00",
-   "img": "https://bilder.deutschlandfunk.de/46/b3/fa/7f/46b3fa7f-454b-4374-8263-e3e1db96add2/us-kongress-gebaeude-sonnenaufgang-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Von Sanktionen zu Bomben: Was bezweckt Trump mit dem Angriff auf Kuba?",
-     "link": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
+   "img": "https://bilder.deutschlandfunk.de/46/b3/fa/7f/46b3fa7f-454b-4374-8263-e3e1db96add2/us-kongress-gebaeude-sonnenaufgang-100-1920x1920.jpg"
   },
   {
    "id": "nf525beb0af",
@@ -349,7 +973,14 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-31T22:33:37+00:00",
-   "img": "https://bilder.deutschlandfunk.de/41/99/8e/10/41998e10-a80b-4146-b81f-409ecdd2fc38/leverkusen-sucharbeiten-hauseinsturz-100-1920x1920.jpg"
+   "img": "https://bilder.deutschlandfunk.de/41/99/8e/10/41998e10-a80b-4146-b81f-409ecdd2fc38/leverkusen-sucharbeiten-hauseinsturz-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Deutschland: Acht Tote aus eingestürztem Haus in Leverkusen geborgen",
+     "link": "https://www.dw.com/de/deutschland-acht-tote-aus-eingestürztem-haus-in-leverkusen-geborgen/a-80319639?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
   },
   {
    "id": "nf40c40f911",
@@ -368,6 +999,11 @@
      "source": "Tagesschau",
      "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Ukraine: Bergleute nach russischen Angriffen zeitweise eingeschlossen",
+     "link": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -467,14 +1103,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2027-01-01T20:24:21+00:00",
-   "img": "https://images.tagesschau.de/image/d05bb890-0c1d-40ae-b105-fb9a13e9dfa3/AAABosNhdNI/AAABnSSvrFg/16x9-big/usa-angriff-kuba-106.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Angriff auf Kuba - Bundesregierung verlangt Klarstellung - internationale Kritik an Militäraktion",
-     "link": "https://www.deutschlandfunk.de/bundesregierung-verlangt-klarstellung-internationale-kritik-an-militaeraktion-100.html"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/d05bb890-0c1d-40ae-b105-fb9a13e9dfa3/AAABosNhdNI/AAABnSSvrFg/16x9-big/usa-angriff-kuba-106.jpg?width=1920"
   },
   {
    "id": "nd3a454675a",
@@ -499,14 +1128,7 @@
    "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
    "lang": "de",
    "expires": "2027-01-02T19:29:00+00:00",
-   "img": "https://static.dw.com/image/80309420_302.jpg",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Schlag gegen Kuba - US-Senatoren verlangen von Trump, von weiteren Angriffen abzusehen",
-     "link": "https://www.deutschlandfunk.de/us-senatoren-verlangen-von-trump-von-weiteren-angriffen-abzusehen-106.html"
-    }
-   ]
+   "img": "https://static.dw.com/image/80309420_302.jpg"
   },
   {
    "id": "nf0b599df14",
@@ -647,14 +1269,7 @@
    "lang": "de",
    "expires": "2027-01-02T17:06:55+00:00",
    "img": "https://www.hessenschau.de/panorama/hessen-am-abend-1004~_t-1798557092090_v-16to9.jpg",
-   "tag": "Hessen",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Vornamen-Ranking 2026: Noah und Sophia bleiben an der Spitze",
-     "link": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html"
-    }
-   ]
+   "tag": "Hessen"
   },
   {
    "id": "ncf3f2409ec",
@@ -692,7 +1307,14 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2026-12-31T17:00:13+00:00",
-   "img": "https://bilder.deutschlandfunk.de/ce/a5/7c/c6/cea57cc6-d102-4dc4-839f-e2520afd59e5/leverkusen-hauseinsturz-suchhund-suchtrupps-100-1920x1920.jpg"
+   "img": "https://bilder.deutschlandfunk.de/ce/a5/7c/c6/cea57cc6-d102-4dc4-839f-e2520afd59e5/leverkusen-hauseinsturz-suchhund-suchtrupps-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Deutschland: Acht Tote aus eingestürztem Haus in Leverkusen geborgen",
+     "link": "https://www.dw.com/de/deutschland-acht-tote-aus-eingestürztem-haus-in-leverkusen-geborgen/a-80319639?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
   },
   {
    "id": "n3e57c35d99",
@@ -710,6 +1332,11 @@
      "source": "Tagesschau",
      "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Ukraine: Bergleute nach russischen Angriffen zeitweise eingeschlossen",
+     "link": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -872,14 +1499,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2027-01-01T15:38:52+00:00",
-   "img": "https://images.tagesschau.de/image/26ab9456-f87e-4da7-8055-e128077f53b2/AAABosMV0AQ/AAABnSSvrFg/16x9-big/feijoo-120.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Nach der Parlamentswahl - Spaniens König beginnt Gespräche zur Regierungsbildung",
-     "link": "https://www.deutschlandfunk.de/spaniens-koenig-beginnt-gespraeche-zur-regierungsbildung-100.html"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/26ab9456-f87e-4da7-8055-e128077f53b2/AAABosMV0AQ/AAABnSSvrFg/16x9-big/feijoo-120.jpg?width=1920"
   },
   {
    "id": "nfe92a680e7",
@@ -918,7 +1538,14 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2027-01-01T14:47:17+00:00",
-   "img": "https://images.tagesschau.de/image/d0addc9e-ba9f-46d5-afd6-77d0198c2066/AAABosItXRU/AAABnSSvrFg/16x9-big/miliband-120.jpg?width=1920"
+   "img": "https://images.tagesschau.de/image/d0addc9e-ba9f-46d5-afd6-77d0198c2066/AAABosItXRU/AAABnSSvrFg/16x9-big/miliband-120.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
+     "link": "https://www.deutschlandfunk.de/bundesregierung-bekraeftigt-zweifel-an-voelkerrechts-konformitaet-von-us-angriff-auf-kuba-100.html"
+    }
+   ]
   },
   {
    "id": "n8bd6a702af",
@@ -1020,8 +1647,13 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Unter Vermittlung der USA - Russland bestätigt Gefangenenaustausch mit der Ukraine noch für dieses Jahr",
-     "link": "https://www.deutschlandfunk.de/russland-bestaetigt-gefangenenaustausch-mit-der-ukraine-noch-fuer-dieses-jahr-102.html"
+     "title": "Angriffskrieg - Großer Gefangenenaustausch zwischen Russland und der Ukraine - Eingeschlossene Bergleute befreit",
+     "link": "https://www.deutschlandfunk.de/grosser-gefangenenaustausch-zwischen-russland-und-der-ukraine-eingeschlossene-bergleute-befreit-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Ukraine: Bergleute nach russischen Angriffen zeitweise eingeschlossen",
+     "link": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -1088,14 +1720,7 @@
    "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
    "lang": "de",
    "expires": "2027-01-02T11:15:00+00:00",
-   "img": "https://static.dw.com/image/78069461_302.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe",
-     "link": "https://www.tagesschau.de/ausland/unicef-kinder-humanitaere-hilfe-100.html"
-    }
-   ]
+   "img": "https://static.dw.com/image/78069461_302.jpg"
   },
   {
    "id": "n9f718305de",
@@ -1145,583 +1770,6 @@
    "type": "Fachmedium (KI)",
    "lang": "de",
    "expires": "2027-01-05T09:53:39+00:00"
-  },
-  {
-   "id": "n4ca9d3d96e",
-   "topic": "welt",
-   "title": "Trump nach US-Militärschlag gegen Kuba unter Druck",
-   "text": "China und Russland trommeln wegen der Luftschläge in Havanna den UN-Sicherheitsrat zusammen. Experten haben Zweifel an den Angaben von US-Präsident Trump. Und auch die Opposition in den USA geht auf Konfrontationskurs.",
-   "link": "https://www.dw.com/de/trump-nach-us-militärschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-29T09:48:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2027-01-02T09:48:00+00:00",
-   "img": "https://static.dw.com/image/80309268_302.jpg",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Schlag gegen Kuba - US-Senatoren verlangen von Trump, von weiteren Angriffen abzusehen",
-     "link": "https://www.deutschlandfunk.de/us-senatoren-verlangen-von-trump-von-weiteren-angriffen-abzusehen-106.html"
-    }
-   ]
-  },
-  {
-   "id": "n0b40256e1e",
-   "topic": "politik",
-   "title": "Vornamen-Ranking 2026: Noah und Sophia bleiben an der Spitze",
-   "text": "Sie bleiben die Dauerbrenner unter den Babynamen: Noah und Sophia liegen im Ranking für das Jahr 2026 erneut ganz vorn. In der bundesweiten Liste taucht viel Altbewährtes auf - in den Ländern gibt es mehr Abwechslung.",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/beliebte-vornamen-ranking-2026-100.html",
-   "published": "2026-12-29T09:23:29+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T09:23:29+00:00",
-   "img": "https://images.tagesschau.de/image/4c3b2995-693a-4a4a-a2c8-824d8f7157ea/AAABosDzI1s/AAABnSSvrFg/16x9-big/vornamen-sophia-noah-102.jpg?width=1920",
-   "also": [
-    {
-     "source": "hessenschau (hr)",
-     "title": "Hessen am Abend: Die Böllersaison hat begonnen - und Hessen mag Sophia und Noah am liebsten",
-     "link": "https://www.hessenschau.de/hessen-am-abend/hessen-am-abend-die-boellersaison-hat-begonnen---und-hessen-mag-sophia-und-noah-am-liebsten-v1,hessen-am-abend-dienstag-306.html"
-    }
-   ]
-  },
-  {
-   "id": "n88afd8d23a",
-   "topic": "politik",
-   "title": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest",
-   "text": "\"Die CDU wollte es auch\": Arbeitsminister Schweitzer will größtenteils an der abschlagsfreien Frührente festhalten. Gegenüber der Union zeigte sich der SPD-Politiker zwar kompromissbereit - auf Basis seines Gesetzentwurfs.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html",
-   "published": "2026-12-29T09:20:23+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T09:20:23+00:00",
-   "img": "https://images.tagesschau.de/image/98180dbe-c7a2-4099-b24a-d4463ea0c659/AAABolUcgy0/AAABnSSvrFg/16x9-big/merz-schweitzer-102.jpg?width=1920"
-  },
-  {
-   "id": "na74eb24d39",
-   "topic": "wirtschaft",
-   "title": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
-   "text": "Singapur hat als erstes Land weltweit Anklage gegen Megaspeed erhoben. Dem Unternehmen mit Sitz in Singapur wird vorgeworfen, beim Schmuggel von hochmodernen Nvidia-Chips nach China geholfen zu haben. Von J. Johnston.",
-   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html",
-   "published": "2026-12-29T09:04:04+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T09:04:04+00:00",
-   "img": "https://images.tagesschau.de/image/44f28fb9-1d79-4afd-a22b-900f516a144a/AAABosEK3BE/AAABnSSvrFg/16x9-big/megaspeed-firmenzentrale-100.jpg?width=1920"
-  },
-  {
-   "id": "n632b984a2c",
-   "topic": "politik",
-   "title": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
-   "text": "Das BSW stellt einen eigenen Kandidaten für die Wahl des Bundespräsidenten oder der Bundespräsidentin im Februar auf: Harald Kujat. Der Ex-Generalinspekteur der Bundeswehr dürfte aber nur geringe Chancen haben.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html",
-   "published": "2026-12-29T07:58:31+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T07:58:31+00:00",
-   "img": "https://images.tagesschau.de/image/db4d0359-9c50-4d59-be6d-dd5d613b2e9f/AAABlgdRim0/AAABnSSvrFg/16x9-big/kujat-101.jpg?width=1920"
-  },
-  {
-   "id": "nf7f3ccb249",
-   "topic": "it",
-   "title": "Autonomes Fahren: Tesla verkauft erstes Cybercab an Privatperson",
-   "text": "Tesla hat erstmals ein Cybercab an eine Privatperson verkauft. Das autonome Auto kostet 29.990 US-Dollar. ( Cybercab , Börse )",
-   "link": "https://www.golem.de/news/autonomes-fahren-tesla-verkauft-erstes-cybercab-an-privatperson-2612-216782.html",
-   "published": "2026-12-29T07:05:01+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2027-01-03T07:05:01+00:00",
-   "img": "https://www.golem.de/2612/216782-616150-616148_rc.jpg"
-  },
-  {
-   "id": "n5db1bb88a1",
-   "topic": "wissenschaft",
-   "title": "Wie lässt sich die Fläche des Außenquadrats berechnen?",
-   "text": "Wie lässt sich die Fläche des Außenquadrats berechnen?",
-   "link": "https://www.spektrum.de/raetsel/wie-gross-ist-die-flaeche/2340228",
-   "published": "2026-12-29T07:03:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-12T07:03:00+00:00",
-   "img": "https://static.spektrum.de/fm/912/thumbnails/2000x857-47.png.8436614.png?f=1280x720"
-  },
-  {
-   "id": "nc9602e37a1",
-   "topic": "wissenschaft",
-   "title": "Verblüffendes Geometrie-Experiment: Das Geheimnis des Dodekaederschaums",
-   "text": "Ein Dodekaeder lässt sich so zerlegen, dass daraus ein außergewöhnliches Fraktal entsteht. Seine Zwischenräume sind unendlich kompliziert und haben dennoch das Volumen null.",
-   "link": "https://www.spektrum.de/news/fraktal-das-geheimnis-des-mathematischen-dodekaederschaums/2359842",
-   "published": "2026-12-29T07:00:00+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-12T07:00:00+00:00",
-   "img": "https://static.spektrum.de/fm/912/thumbnails/DSC00871.JPG.8437695.gif?f=1280x720"
-  },
-  {
-   "id": "n1e57da74ad",
-   "topic": "politik",
-   "title": "News zu Eintracht Frankfurt",
-   "text": "Hier bekommen Sie immer die neuesten Nachrichten über Eintracht Frankfurt.",
-   "link": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/news-zu-eintracht-frankfurt--hellmann-lob-fuer-freiburg,bundesliga-ticker-104.html",
-   "published": "2026-12-29T06:47:35+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T06:47:35+00:00",
-   "img": "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/hellmann-276~_t-1798393465039_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "nfc070ee020",
-   "topic": "nfl",
-   "title": "Malik Nabers left frustrated by brutal drops against Lions",
-   "text": "Monday night featured two of the top receivers in the NFL. Only one showed up, and it was the guy with a broken rib.",
-   "link": "https://sports.yahoo.com/nfl/articles/malik-nabers-left-frustrated-brutal-064053503.html",
-   "published": "2026-12-29T06:40:53+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-03T06:40:53+00:00",
-   "img": "https://media.zenfs.com/en/ny_post_sports_articles_389/bd0aeb7ff9c4a54e14b2cd10aa5b504f.jpg"
-  },
-  {
-   "id": "n6b37970e7c",
-   "topic": "nfl",
-   "title": "Giants’ Cam Skattebo brushes off lack of usage after viral sideline incident with John Harbaugh",
-   "text": "Skattebo was seen on the broadcast counting on his fingers in a heated manner toward Harbaugh, who turned away before the Giants threw an incomplete pass on fourth-and-2 late in the first half.",
-   "link": "https://sports.yahoo.com/nfl/articles/giants-cam-skattebo-brushes-off-064051378.html",
-   "published": "2026-12-29T06:40:51+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-03T06:40:51+00:00",
-   "img": "https://media.zenfs.com/en/ny_post_sports_articles_389/4ddef4e1d9e8526f21fcf41fb2decdf5.jpg"
-  },
-  {
-   "id": "nbd6ff32292",
-   "topic": "politik",
-   "title": "Nach US-Angriff auf Ziele in Kuba - EU-Länder fordern Deeskalation",
-   "text": "Die Europäische Union hat angesichts des militärischen Vorgehens der USA gegen Kuba zur Deeskalation aufgerufen. ⁠",
-   "link": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-102.html",
-   "published": "2026-12-29T06:34:18+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-31T06:34:18+00:00",
-   "img": "https://bilder.deutschlandfunk.de/01/4b/8e/63/014b8e63-b24d-4e80-8b33-efa0f6a6e324/kaja-kallas-bruessel-100-1920x1920.jpg"
-  },
-  {
-   "id": "n6e445845f4",
-   "topic": "politik",
-   "title": "Nach US-Angriff - Sondersitzung des UNO-Sicherheitsrats - Proteste gegen US-Militärschlag",
-   "text": "Der UNO-Sicherheitsrat kommt heute zu einer Dringlichkeitssitzung zusammen. Das teilte die russische Vertretung bei den Vereinten Nationen mit. Anlass ist der Angriff der USA auf Ziele in Kuba. Beantragt wurde die Sitzung von Russland und China, die den US-Militäreinsatz als rechtswidrig ansehen. Auch die kubanische …",
-   "link": "https://www.deutschlandfunk.de/sondersitzung-des-uno-sicherheitsrats-proteste-gegen-us-militaerschlag-102.html",
-   "published": "2026-12-29T06:34:18+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-31T06:34:18+00:00",
-   "img": "https://bilder.deutschlandfunk.de/15/bb/5f/06/15bb5f06-e0fe-4bfb-9535-dc5f1ba5d4ec/kuba-krieg-100-1920x1920.jpg"
-  },
-  {
-   "id": "n5b701e9b56",
-   "topic": "politik",
-   "title": "USA - Innenpolitische Kritik an Trump für Kuba-Angriffe",
-   "text": "US-Präsident Trump sieht sich für die Luftangriffe auf Ziele in Kuba innenpolitischer Kritik ausgesetzt.",
-   "link": "https://www.deutschlandfunk.de/innenpolitische-kritik-an-trump-fuer-kuba-angriffe-106.html",
-   "published": "2026-12-29T06:34:18+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-31T06:34:18+00:00",
-   "img": "https://bilder.deutschlandfunk.de/eb/f6/35/6b/ebf6356b-184d-48bd-b990-8e52cda125b0/trump-kuba-pk-100-1920x1920.jpg"
-  },
-  {
-   "id": "n2be8a4fe91",
-   "topic": "politik",
-   "title": "Gesundheitsreform - Kassenärzte erwarten Verknappung bei Terminangebot",
-   "text": "Die Kassenärzte rechnen wegen der Milliarden-Einsparungen im Gesundheitswesen im neuen Jahr mit einem teilweise verknappten Terminangebot.",
-   "link": "https://www.deutschlandfunk.de/kassenaerzte-erwarten-verknappung-bei-terminangebot-100.html",
-   "published": "2026-12-29T06:34:18+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-31T06:34:18+00:00",
-   "img": "https://bilder.deutschlandfunk.de/75/e9/e5/ce/75e9e5ce-185d-44aa-9ca3-7060b13a7cde/andreas-gassen-kassenaerztliche-bundesvereinigung-2022-100-1920x1920.jpg"
-  },
-  {
-   "id": "n68e542e81a",
-   "topic": "politik",
-   "title": "Ministerpräsidentenkonferenz Ost - Woidke macht Treffen von Kurs der AfD-Regierung in Sachsen-Anhalt abhängig",
-   "text": "Brandenburgs Regierungschef Woidke knüpft den Fortbestand der Ministerpräsidentenkonferenz Ost nach dem Start der AfD-Regierung in Sachsen-Anhalt an Bedingungen.",
-   "link": "https://www.deutschlandfunk.de/woidke-macht-treffen-von-kurs-der-afd-regierung-in-sachsen-anhalt-abhaengig-102.html",
-   "published": "2026-12-29T06:34:18+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-31T06:34:18+00:00",
-   "img": "https://bilder.deutschlandfunk.de/53/53/98/f6/535398f6-ca82-4b5b-a732-5669c3159a9a/woidke-potsdam-pk-100-1920x1920.jpg"
-  },
-  {
-   "id": "n2fca442aa6",
-   "topic": "politik",
-   "title": "Israel - Ehemaliger Ministerpräsident Netanjahu ruft zu weiteren Protesten gegen neue Regierung auf",
-   "text": "Nach Ausschreitungen bei Protesten gegen Israels neue Regierung hat der frühere Ministerpräsident Netanjahu zu weiteren Demonstrationen aufgerufen.",
-   "link": "https://www.deutschlandfunk.de/ehemaliger-ministerpraesident-netanjahu-ruft-zu-weiteren-protesten-gegen-neue-regierung-auf-102.html",
-   "published": "2026-12-29T06:34:18+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-31T06:34:18+00:00",
-   "img": "https://bilder.deutschlandfunk.de/c5/14/81/f8/c51481f8-4808-4934-88a5-c8f44cc8856d/tel-aviv-demonstration-104-1920x1920.jpg"
-  },
-  {
-   "id": "nc5a47f9e00",
-   "topic": "politik",
-   "title": "Verkauf von Feuerwerk für Silvester in Deutschland gestartet",
-   "text": "Schon in der Nacht bildeten sich Schlangen: In Deutschland hat der Verkauf von Feuerwerk begonnen. Während sich Fans von Pyrotechnik für Silvester eindecken, bleiben Forderungen nach einem Böllerverbot aktuell.",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html",
-   "published": "2026-12-29T06:31:28+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T06:31:28+00:00",
-   "img": "https://images.tagesschau.de/image/8ad8d2fc-6a3e-44ce-8774-04964302364a/AAABosBxews/AAABnSSvrFg/16x9-big/verkauf-feuerwerk-106.jpg?width=1920"
-  },
-  {
-   "id": "n5f14c86987",
-   "topic": "welt",
-   "title": "Frankreich und die Illusion vom mächtigen Präsidenten",
-   "text": "Alle fünf Jahre wählen die Franzosen einen Präsidenten, der das Land verändern soll. Doch dessen Handlungsspielraum schrumpft. Wird die Fixierung auf den Élysée-Palast selbst zum politischen Problem?",
-   "link": "https://www.dw.com/de/frankreich-und-die-illusion-vom-mächtigen-präsidenten/a-80280524?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-29T06:31:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2027-01-02T06:31:00+00:00",
-   "img": "https://static.dw.com/image/73272415_302.jpg"
-  },
-  {
-   "id": "n2aae9e3f9d",
-   "topic": "welt",
-   "title": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
-   "text": "Die Trump-Regierung rechtfertigt die Angriffe auf Kuba mit einer unmittelbaren Bedrohung der USA. Doch Experten können keine Gefahr erkennen, die von dem Inselstaat ausgeht. Auch die Demokraten hegen starke Zweifel. Von Samuel Jackisch.",
-   "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
-   "published": "2026-12-29T06:23:56+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T06:23:56+00:00",
-   "img": "https://images.tagesschau.de/image/17454261-6764-4c0f-aa09-ef8f342a2c0d/AAABosDZVPA/AAABnSSvrFg/16x9-big/trump-5530.jpg?width=1920"
-  },
-  {
-   "id": "n3f5c671aef",
-   "topic": "wissenschaft",
-   "title": "Hinter dem Ereignishorizont tauschen Raum und Zeit die Plätze #vAzS020",
-   "text": "Was geschieht eigentlich mit Raum und Zeit, wenn man dem Ereignishorizont eines Schwarzen Lochs immer näher kommt? Josef M. Gaßner zeigt in dieser Folge, warum",
-   "link": "https://www.spektrum.de/video/hinter-dem-ereignishorizont-tauschen-raum-und-zeit-die-plaetze-vazs020/2360507",
-   "published": "2026-12-29T06:14:09+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-12T06:14:09+00:00"
-  },
-  {
-   "id": "n4c1fd14eb9",
-   "topic": "welt",
-   "title": "200 Jahre Beethoven: Ein Todestag, der zum Aufbruch wird",
-   "text": "Die Welt bereitet sich auf das Beethovenjahr 2027 vor. Mit außergewöhnlichen Konzerten, neuen Perspektiven und der Frage, warum Beethovens Musik auch 200 Jahre nach seinem Tod virulent bleibt.",
-   "link": "https://www.dw.com/de/200-jahre-beethoven-ein-todestag-der-zum-aufbruch-wird/a-80242404?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-29T05:45:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2027-01-02T05:45:00+00:00",
-   "img": "https://static.dw.com/image/75191125_302.jpg"
-  },
-  {
-   "id": "nb5c917a41b",
-   "topic": "nfl",
-   "title": "NFL Week 16 grades for every game: Giants earn 'C+' on Monday loss to Lions, Patriots fail embarrassingly",
-   "text": "The Patriots suffered a stunning 34-0 loss to the Jets, but they weren't the only AFC playoff hopefuls to squander a golden opportunity in Week 16",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas/",
-   "published": "2026-12-29T04:50:33+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-03T04:50:33+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/29/6f60826a-43f4-4c99-9eb5-307ca38ff755/gibbs-halftime.jpg"
-  },
-  {
-   "id": "ne37eaffa99",
-   "topic": "nfl",
-   "title": "NFL playoff picture 2026: Updated AFC, NFC standings as Bears, Broncos, Lions clinch postseason berths",
-   "text": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
-   "link": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
-   "published": "2026-12-29T04:38:39+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-03T04:38:39+00:00"
-  },
-  {
-   "id": "n596d5668e7",
-   "topic": "welt",
-   "title": "Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe",
-   "text": "Mehr als 200 Millionen Kinder und Jugendliche werden laut UNICEF-Schätzungen im kommenden Jahr auf humanitäre Hilfe angewiesen sein. Besonders in Konfliktgebieten sei die Lage dramatisch. Gleichzeitig werden Hilfsmittel gekürzt.",
-   "link": "https://www.tagesschau.de/ausland/unicef-kinder-humanitaere-hilfe-100.html",
-   "published": "2026-12-29T03:12:51+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T03:12:51+00:00",
-   "img": "https://images.tagesschau.de/image/bbacbaa5-28c0-4a7d-b213-0ac35a688b15/AAABor-7Txg/AAABnSSvrFg/16x9-big/sudan-fluechtlinge-118.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "UNICEF: Mehr als 200 Millionen Kinder brauchen 2027 Hilfe",
-     "link": "https://www.dw.com/de/unicef-mehr-als-200-millionen-kinder-brauchen-2027-hilfe/a-80312452?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n38ab83c8ef",
-   "topic": "welt",
-   "title": "Kein leichtes Jahr für die britische Königsfamilie",
-   "text": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Röhling.",
-   "link": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
-   "published": "2026-12-29T01:52:48+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T01:52:48+00:00",
-   "img": "https://images.tagesschau.de/image/b5e1e93d-ebba-482a-9dca-ef574cfb3209/AAABor27DOs/AAABnSSvrFg/16x9-big/mitglieder-britische-koenigsfamilie-100.jpg?width=1920"
-  },
-  {
-   "id": "n50cbe06258",
-   "topic": "welt",
-   "title": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
-   "text": "In Havanna haben Tausende Menschen gegen die Angriffe der USA demonstriert. In einer kämpferischen Rede wies der kubanische Präsident Vorwürfe zurück, sein Land bedrohe die USA. Gesprächen mit Washington erteilte er eine Absage.",
-   "link": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
-   "published": "2026-12-29T01:33:06+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T01:33:06+00:00",
-   "img": "https://images.tagesschau.de/image/19e637ea-cc25-49c6-bbb8-fbc1c8587bc6/AAABor9Fswk/AAABnSSvrFg/16x9-big/diaz-canel-130.jpg?width=1920"
-  },
-  {
-   "id": "n570864e713",
-   "topic": "nfl",
-   "title": "Raiders center Tyler Linderbaum to undergo season-ending surgery for bicep injury",
-   "text": "The Raiders' run game had improved and Mendoza had steadily improved with the three-time Pro Bowler leading the offensive line.",
-   "link": "https://sports.yahoo.com/nfl/article/raiders-center-tyler-linderbaum-to-undergo-season-ending-surgery-for-bicep-injury-221651940.html",
-   "published": "2026-12-28T22:16:51+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-02T22:16:51+00:00"
-  },
-  {
-   "id": "n3ffa037451",
-   "topic": "nfl",
-   "title": "Let’s check in on Bills failed drive rate through Week 16",
-   "text": "How FDR explains Buffalo’s high-powered offense despite turnovers",
-   "link": "https://sports.yahoo.com/nfl/articles/let-check-bills-failed-drive-221556475.html",
-   "published": "2026-12-28T22:15:56+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-02T22:15:56+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/6e3635769c75dd9b60597014a7115892.jpg"
-  },
-  {
-   "id": "n300e7e3b65",
-   "topic": "nfl",
-   "title": "2027 NFL Draft order after Week 16: Dolphins' loss all but assures them of top overall pick",
-   "text": "Titans climb back into No. 2 spot; Jets currently have two picks in the top 8",
-   "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-after-week-16-dolphins-top-overall-pick/",
-   "published": "2026-12-28T21:46:43+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-02T21:46:43+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/27/ad7d2333-5cb0-44ec-a45b-466d5cc51dcb/finschargers.jpg"
-  },
-  {
-   "id": "n99417b1b39",
-   "topic": "nfl",
-   "title": "Is Amon-Ra St. Brown playing in Lions-Giants on 'MNF?' Latest updates on star wide receiver",
-   "text": "St. Brown is dealing with a broken rib suffered last week",
-   "link": "https://www.cbssports.com/nfl/news/amon-ra-st-brown-playing-status-injury-update-lions-vs-giants-mnf/",
-   "published": "2026-12-28T21:30:32+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-02T21:30:32+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/28/ef40b92d-55b8-4b41-90b4-70acb22391bd/amon-ra-st-brown-lions-2.jpg"
-  },
-  {
-   "id": "nebfa135b14",
-   "topic": "it",
-   "title": "Geheimdienstreform ist „Träume für autoritäre Regierungen“: Klagen angekündigt",
-   "text": "Kurz vor Inkrafttreten der Reform des Nachrichtendienstrechts kritisieren GFF und Reporter ohne Grenzen massive Grundrechtseingriffe und prüfen Beschwerden.",
-   "link": "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-28T21:17:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2027-01-02T21:17:00+00:00"
-  },
-  {
-   "id": "ncf25fc5e0a",
-   "topic": "politik",
-   "title": "Angriff auf Kuba - Bundesregierung verlangt Klarstellung - internationale Kritik an Militäraktion",
-   "text": "Die Bundesregierung hat in einer ersten Stellungnahme direkte Kritik am US-Angriff auf Kuba vermieden, jedoch eine Klarstellung eingefordert.",
-   "link": "https://www.deutschlandfunk.de/bundesregierung-verlangt-klarstellung-internationale-kritik-an-militaeraktion-100.html",
-   "published": "2026-12-28T21:11:06+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-30T21:11:06+00:00",
-   "img": "https://bilder.deutschlandfunk.de/49/ff/ef/85/49ffef85-968f-4ffe-9769-04686b89ba84/kuba-angriff-usa-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen",
-     "link": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n0a1e17b4cf",
-   "topic": "politik",
-   "title": "Nach Verhandlungen - Ukraine-Krieg: Neuer Gefangenenaustausch noch vor Jahresende",
-   "text": "Russland und die Ukraine wollen am Mittwoch erneut Kriegsgefangene austauschen.",
-   "link": "https://www.deutschlandfunk.de/ukraine-krieg-neuer-gefangenenaustausch-noch-vor-jahresende-102.html",
-   "published": "2026-12-28T21:11:06+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-30T21:11:06+00:00"
-  },
-  {
-   "id": "n674b2066fc",
-   "topic": "politik",
-   "title": "Telefonat mit Stubb - Putin räumt Eindringen von russischem Flugkörper in finnischen Luftraum ein",
-   "text": "Der russische Staatschef Putin hat eingeräumt, dass vergangene Woche ein russischer Flugkörper in den Luftraum Finnlands eingedrungen ist. Putin erklärte in einem Telefonat mit dem finnischen Präsidenten Stubb, er bedauere die Verletzung des Luftraums, die nicht absichtlich geschehen sei. Vielmehr habe es sich um eine …",
-   "link": "https://www.deutschlandfunk.de/putin-raeumt-eindringen-von-russischem-flugkoerper-in-finnischen-luftraum-ein-100.html",
-   "published": "2026-12-28T21:11:06+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-30T21:11:06+00:00",
-   "img": "https://bilder.deutschlandfunk.de/a9/97/99/a8/a99799a8-21ae-406c-827f-b1fbe71e20b0/abschuss-finnland-100-1280x1280.jpg"
-  },
-  {
-   "id": "n232c9e2625",
-   "topic": "politik",
-   "title": "Verwaltungsgericht München: Mutter und Tochter trotz UNO-Appells rechtmäßig nach Syrien zurückgeführt",
-   "text": "Das Verwaltungsgericht München hat noch einmal zu der vor zwei Tagen erfolgten Rückführung einer Syrerin und ihrer Tochter Stellung bezogen.",
-   "link": "https://www.deutschlandfunk.de/verwaltungsgericht-muenchen-mutter-und-tochter-trotz-uno-appells-rechtmaessig-nach-syrien-zurueckgef-100.html",
-   "published": "2026-12-28T21:11:06+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-30T21:11:06+00:00",
-   "img": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg"
-  },
-  {
-   "id": "nfff8af5906",
-   "topic": "politik",
-   "title": "Digitales - Verbraucherzentrale mahnt Meta wegen KI-Assistent \"Muse\" ab",
-   "text": "Verbraucherschützer kritisieren den KI-Agenten \"Muse\" des Meta-Konzerns.",
-   "link": "https://www.deutschlandfunk.de/verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab-100.html",
-   "published": "2026-12-28T21:11:06+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-30T21:11:06+00:00",
-   "img": "https://bilder.deutschlandfunk.de/32/6e/b1/56/326eb156-8f85-4192-958a-b45593cbe6d1/meta-mark-zuckerberg-jolly-ki-agent-muse-100-1920x1920.jpg"
-  },
-  {
-   "id": "nb11d6bd202",
-   "topic": "politik",
-   "title": "Nach der Parlamentswahl - Spaniens König beginnt Gespräche zur Regierungsbildung",
-   "text": "Rund einen Monat nach der Parlamentswahl in Spanien hat dort König Felipe VI. Konsultationen zur Bildung einer neuen Regierung aufgenommen.",
-   "link": "https://www.deutschlandfunk.de/spaniens-koenig-beginnt-gespraeche-zur-regierungsbildung-100.html",
-   "published": "2026-12-28T21:11:06+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2026-12-30T21:11:06+00:00",
-   "img": "https://bilder.deutschlandfunk.de/5c/08/d9/2d/5c08d92d-8b87-4aec-aac2-512e1bb2e005/spanien-koenig-felipe-regierungsbildung-parlament-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung",
-     "link": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html"
-    }
-   ]
-  },
-  {
-   "id": "nb857b343f5",
-   "topic": "politik",
-   "title": "Hunderte Menschen demonstrieren in Hessen gegen US-Angriff auf Kuba",
-   "text": "Proteste gegen den Angriff der USA auf Kuba: In zahlreichen hessischen Städten haben mehrere hundert Menschen den Militärschlag verurteilt.",
-   "link": "https://www.hessenschau.de/panorama/hunderte-menschen-demonstrieren-in-hessen-gegen-us-angriff-auf-kuba-v2,demos-kuba-hessen-100.html",
-   "published": "2026-12-28T20:35:50+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T20:35:50+00:00",
-   "img": "https://www.hessenschau.de/panorama/kuba-demo-102~_t-1798485096616_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n52bc1f83b6",
-   "topic": "it",
-   "title": "Suchen ohne KI-Texte: So einfach können Google und Bing sein",
-   "text": "Die großen Suchmaschinen stellen Suchergebnisse inzwischen hinten an, Ausgaben großer Sprachmodelle kommen zuerst. Das muss so nicht sein.",
-   "link": "https://www.heise.de/news/Suchen-ohne-KI-Texte-So-einfach-koennen-Google-und-Bing-sein-11562277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-28T19:42:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2027-01-02T19:42:00+00:00"
-  },
-  {
-   "id": "ndc873064d5",
-   "topic": "welt",
-   "title": "Silvester: Warum kochen beim Böllerverbot so viele Emotionen hoch?",
-   "text": "Feinstaub, Stress für Tiere und tonnenweise Müll: Millionen Deutsche wollen privates Silvester-Feuerwerk verbieten, andere wollen weiter böllern dürfen. Warum sind die Fronten so verhärtet?",
-   "link": "https://www.dw.com/de/silvester-warum-kochen-beim-böllerverbot-so-viele-emotionen-hoch/a-80230244?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-28T19:30:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2027-01-01T19:30:00+00:00",
-   "img": "https://static.dw.com/image/80118806_302.jpg"
-  },
-  {
-   "id": "n631226ce12",
-   "topic": "welt",
-   "title": "US-Angriffe auf Kuba: Was bislang bekannt ist",
-   "text": "Die USA haben am frühen Montagmorgen Ziele auf Kuba angegriffen. Das Ausmaß der Angriffe ist noch unklar. Die Kritik an Präsident Donald Trumps Vorgehen wächst. Kritiker nennen den Militäreinsatz völkerrechtswidrig.",
-   "link": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-28T19:11:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2027-01-01T19:11:00+00:00",
-   "img": "https://static.dw.com/image/80218074_302.jpg"
   }
  ]
 }
