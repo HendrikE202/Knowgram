@@ -1,55 +1,319 @@
 {
- "generated": "2027-01-01T17:25:53.338172+00:00",
+ "generated": "2027-01-01T23:39:12.176100+00:00",
  "briefing": [
   "nf8195a17a6",
-  "n4007efcdc3",
+  "n272b331981",
   "n48c32610b7",
   "nf89767b404",
-  "n272b331981",
-  "nef190623b2",
-  "n586af2614d",
-  "nd019b59a0c",
-  "n96321fe431"
+  "n4007efcdc3",
+  "nc2e4a3dec1",
+  "nba8e5fdf15",
+  "na68cf37ec8",
+  "n586af2614d"
  ],
  "ranked": [
   {
    "id": "nf8195a17a6",
-   "s": 37.5
-  },
-  {
-   "id": "n4007efcdc3",
    "s": 37.0
-  },
-  {
-   "id": "n48c32610b7",
-   "s": 33.0
-  },
-  {
-   "id": "nf89767b404",
-   "s": 33.0
   },
   {
    "id": "n272b331981",
    "s": 32.0
   },
   {
-   "id": "nef190623b2",
-   "s": 22.8
+   "id": "n48c32610b7",
+   "s": 31.4
+  },
+  {
+   "id": "nf89767b404",
+   "s": 31.4
+  },
+  {
+   "id": "n4007efcdc3",
+   "s": 27.0
+  },
+  {
+   "id": "nc2e4a3dec1",
+   "s": 23.0
+  },
+  {
+   "id": "nba8e5fdf15",
+   "s": 23.0
+  },
+  {
+   "id": "na68cf37ec8",
+   "s": 23.0
   },
   {
    "id": "n586af2614d",
    "s": 22.0
-  },
-  {
-   "id": "nd019b59a0c",
-   "s": 20.3
-  },
-  {
-   "id": "n96321fe431",
-   "s": 18.3
   }
  ],
  "items": [
+  {
+   "id": "nc2e4a3dec1",
+   "topic": "welt",
+   "title": "USA und Israel greifen Iran an",
+   "text": "Die USA und Israel haben Ziele in Iran mit Drohnen und Raketen angegriffen. Aus mehreren Großstädten wurden Explosionen gemeldet. Iran reagierte mit Raketen auf Israel.",
+   "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+   "published": "2027-01-01T23:36:19+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T23:36:19+00:00",
+   "img": "https://images.tagesschau.de/image/7a3ae772-d591-4d6d-801c-d5ef4ce4bc7b/AAABnV0M8cg/AAABnSSvrFg/16x9-big/karte-iran-teheran-isfahan-102.jpg?width=1920"
+  },
+  {
+   "id": "nba8e5fdf15",
+   "topic": "politik",
+   "title": "Nahost - Präsident Trump: USA haben erneut Luftangriffe auf den Iran geflogen - auch israelisches Militär bestätigt gemeinsame Angriffe",
+   "text": "Die USA haben nach Angaben von Präsident Trump den Iran erneut mit Raketen und Drohnen angegriffen.",
+   "link": "https://www.deutschlandfunk.de/praesident-trump-usa-haben-erneut-luftangriffe-auf-den-iran-geflogen-auch-israelisches-militaer-best-100.html",
+   "published": "2027-01-01T23:34:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-03T23:34:53+00:00",
+   "img": "https://bilder.deutschlandfunk.de/d9/98/d3/f9/d998d3f9-af1c-4489-9da5-ddb8708bf9a3/iran-teheran-khamenei-100-1920x1920.jpg"
+  },
+  {
+   "id": "na68cf37ec8",
+   "topic": "politik",
+   "title": "Russlands Krieg - Neujahrs-Waffenruhe in der Ukraine endet - Luftalarm ausgerufen",
+   "text": "Die zweitägige Waffenruhe zwischen Russland und der Ukraine ist offiziell beendet.",
+   "link": "https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-104.html",
+   "published": "2027-01-01T23:34:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-03T23:34:53+00:00",
+   "img": "https://bilder.deutschlandfunk.de/0e/ff/06/cb/0eff06cb-692b-4481-ac1b-33c14b9abba0/ukraine-kiew-120-1920x1920.jpg"
+  },
+  {
+   "id": "n366d6a87e8",
+   "topic": "politik",
+   "title": "Nach US-Angriff - Kuba: Drohnen ausschließlich für Verteidigungszwecke - China soll Kuba beim Drohnenbau geholfen haben",
+   "text": "Nach dem US-Angriff auf eine Militäreinrichtung in Kuba hat die Regierung in Havanna den defensiven Charakter ihres Drohnenprogramms bekräftigt.",
+   "link": "https://www.deutschlandfunk.de/kuba-drohnen-ausschliesslich-fuer-verteidigungszwecke-china-soll-kuba-beim-drohnenbau-geholfen-haben-102.html",
+   "published": "2027-01-01T23:34:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-03T23:34:53+00:00",
+   "img": "https://bilder.deutschlandfunk.de/4f/9e/1b/63/4f9e1b63-d4c3-496b-9234-644d7e0ef363/kuba-havanna-drohnen-us-angriff-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Nach dem US-Angriff: Kuba zwischen Angst und Ungewissheit",
+     "link": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "n4bce76d1c3",
+   "topic": "politik",
+   "title": "Unwetter - Sturmtief \"Eric\" in Frankreich: 550.000 Haushalte ohne Strom - Auswirkungen auch in Deutschland und der Schweiz",
+   "text": "In Frankreich sind wegen des Sturmtiefs \"Eric\" hunderttausende Haushalte ohne Strom.",
+   "link": "https://www.deutschlandfunk.de/sturmtief-eric-in-frankreich-550-000-haushalte-ohne-strom-auswirkungen-auch-in-deutschland-und-der-s-104.html",
+   "published": "2027-01-01T23:34:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-03T23:34:53+00:00",
+   "img": "https://bilder.deutschlandfunk.de/2e/26/3b/5f/2e263b5f-4a96-4429-9d4b-0d9550ea3138/sturmtief-eric-frankreich-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+     "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
+    },
+    {
+     "source": "heise online",
+     "title": "Wie Deutschland 2026 seinen Strom erzeugte",
+     "link": "https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    }
+   ]
+  },
+  {
+   "id": "nceb20f48c5",
+   "topic": "politik",
+   "title": "Silvesternacht - Angriffe auf Einsatzkräfte: NRW-Innenminister Reul spricht von \"Silvester-Heckenschützen\"",
+   "text": "Nach der Silvesternacht gibt es erneut eine Diskussion über den Umgang mit Pyrotechnik. Nordrhein-Westfalens Innenminister Reul kritisierte Angriffe auf Einsatzkräfte. Der CDU-Politiker sprach wörtlich von Silvester-Heckenschützen.",
+   "link": "https://www.deutschlandfunk.de/angriffe-auf-einsatzkraefte-nrw-innenminister-reul-spricht-von-silvester-heckenschuetzen-108.html",
+   "published": "2027-01-01T23:34:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-03T23:34:53+00:00",
+   "img": "https://bilder.deutschlandfunk.de/35/5a/f1/68/355af168-17fb-45b0-beb1-21c48b807a3e/silvester-120-1920x1920.jpg"
+  },
+  {
+   "id": "ne07e807b34",
+   "topic": "politik",
+   "title": "Neujahrsansprachen - Ministerpräsidenten werben für Zusammenhalt und Zuversicht",
+   "text": "Mehrere Regierungschefs der Bundesländer haben in ihren Neujahrsansprachen zu Zusammenhalt und Zuversicht aufgerufen. Nordrhein-Westfalens Ministerpräsident Wüst hielt seine Rede in einem Kiosk in Gelsenkirchen. Der CDU-Politiker betonte, besonders wünsche er sich für 2027 Kooperation statt Konfrontation.",
+   "link": "https://www.deutschlandfunk.de/ministerpraesidenten-werben-fuer-zusammenhalt-und-zuversicht-104.html",
+   "published": "2027-01-01T23:34:53+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-03T23:34:53+00:00",
+   "img": "https://bilder.deutschlandfunk.de/c3/c3/d6/36/c3c3d636-1c4c-4153-bec9-054acd142e11/hendrik-wuest-neujahrsansprache-gelsenkirchen-100-1920x1920.jpg"
+  },
+  {
+   "id": "n04b33313b3",
+   "topic": "nfl",
+   "title": "Cowboys injuries: CeeDee Lamb not expected to play Sunday",
+   "text": "Here is Friday's injury report for the Dallas Cowboys.",
+   "link": "https://sports.yahoo.com/nfl/articles/cowboys-injuries-ceedee-lamb-not-233000770.html",
+   "published": "2027-01-01T23:30:00+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-06T23:30:00+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/83c144425e5243aa7d84742634d5f9bc.jpg"
+  },
+  {
+   "id": "nbc84ba4aa3",
+   "topic": "nfl",
+   "title": "Friday Night Happy Hour: New Years edition",
+   "text": "Welcome to the weekend… and the new year.",
+   "link": "https://sports.yahoo.com/nfl/articles/friday-night-happy-hour-years-233000614.html",
+   "published": "2027-01-01T23:30:00+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-06T23:30:00+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/a59f9d317d8e155114073c0538a5f92f.jpg"
+  },
+  {
+   "id": "n4e6d92bafa",
+   "topic": "nfl",
+   "title": "Giants claim Carson Wentz off waivers: New York adds QB depth behind Jameis Winston",
+   "text": "The Giants chose Wentz over Aaron Rodgers as their depth chart option behind Jameis Winston after injuries to Jaxon Dart, J.J. McCarthy",
+   "link": "https://www.cbssports.com/nfl/news/giants-claims-carson-wentz-off-waivers-new-york-qb-depth-jameis-winston/",
+   "published": "2027-01-01T21:35:05+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-06T21:35:05+00:00"
+  },
+  {
+   "id": "n53c2bcc193",
+   "topic": "nfl",
+   "title": "Jaguars vs. Commanders prediction: Washington chases playoff spot, can they pull off upset?",
+   "text": "The Jaguars look to remain perfect at home while the Commanders hope to catch the Giants in the NFC East",
+   "link": "https://www.cbssports.com/nfl/news/jaguars-vs-commanders-prediction-how-to-watch-washington-chases-playoff-spot/",
+   "published": "2027-01-01T21:05:38+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-06T21:05:38+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/31/af0d2865-408a-4f54-b66c-48c6c6f28b83/jacory-croskey-merritt-commanders.jpg"
+  },
+  {
+   "id": "nb2476fcfb0",
+   "topic": "politik",
+   "title": "Quadrantiden: So stehen die Chancen auf Sternschnuppen in Hessen",
+   "text": "Eine neue Sternschnuppen-Flut zieht über Hessen. Unter idealen Bedingungen sind im Schnitt etwa 70 Sternschnuppen pro Stunde zu sehen. Es dürfte allerdings auf Wolkenlücken ankommen.",
+   "link": "https://www.hessenschau.de/panorama/quadrantiden-so-stehen-die-chancen-auf-sternschnuppen-in-hessen-v1,quadrantiden-sternschnuppen-100.html",
+   "published": "2027-01-01T20:55:46+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-05T20:55:46+00:00",
+   "img": "https://www.hessenschau.de/panorama/sternschnuppe-100~_t-1450007911698_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "n1d7c76574a",
+   "topic": "welt",
+   "title": "Afrika 2027: Ein Kontinent stellt die Weichen",
+   "text": "Wahlen in Nigeria, Kenia und Südsudan, mehrere Gipfeltreffen in Äthiopien, ein historischer Afrika-Cup in Ostafrika - 2027 stehen wichtige Entscheidungen an. Der Kontinent präsentiert sich selbstbewusst.",
+   "link": "https://www.dw.com/de/afrika-2027-ein-kontinent-stellt-die-weichen/a-80260237?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2027-01-01T20:40:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2027-01-05T20:40:00+00:00",
+   "img": "https://static.dw.com/image/79040625_302.jpg"
+  },
+  {
+   "id": "n301ebd5510",
+   "topic": "politik",
+   "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+   "text": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
+   "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+   "published": "2027-01-01T19:52:14+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T19:52:14+00:00",
+   "img": "https://images.tagesschau.de/image/5c1ff9f9-5840-4cd3-95f3-c107e1bd5da2/AAABotJc4mY/AAABnSSvrFg/16x9-big/sturm-564.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Unwetter - Sturmtief \"Eric\" in Frankreich: 550.000 Haushalte ohne Strom - Auswirkungen auch in Deutschland und der Schweiz",
+     "link": "https://www.deutschlandfunk.de/sturmtief-eric-in-frankreich-550-000-haushalte-ohne-strom-auswirkungen-auch-in-deutschland-und-der-s-104.html"
+    },
+    {
+     "source": "heise online",
+     "title": "Wie Deutschland 2026 seinen Strom erzeugte",
+     "link": "https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    }
+   ]
+  },
+  {
+   "id": "n31b770a086",
+   "topic": "politik",
+   "title": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern",
+   "text": "Kommende Woche trifft sich die CSU zu ihrer traditionellen Klausur - und da soll es auch um die Autoindustrie gehen. Um den Verkauf heimischer E-Autos voranzubringen, will die CSU die staatliche Förderung am Produktionsstandort ausrichten.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html",
+   "published": "2027-01-01T19:41:36+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T19:41:36+00:00",
+   "img": "https://images.tagesschau.de/image/edcfa4a5-0cb3-43eb-a0de-1b84369f0ee4/AAABotLFnUA/AAABnSSvrFg/16x9-big/e-auto-268.jpg?width=1920"
+  },
+  {
+   "id": "n70c1b8d4c5",
+   "topic": "it",
+   "title": "Über 100 E-Scooter getestet: Das sind die besten günstigen E-Roller bis 300 €",
+   "text": "Ein guter E-Scooter muss nicht teuer sein. Wir haben über 100 Modelle getestet und zeigen die drei besten günstigen E-Roller bis 300 Euro mit Straßenzulassung.",
+   "link": "https://www.heise.de/bestenlisten/testsieger/ueber-100-e-scooter-getestet-das-sind-die-besten-guenstigen-e-roller-bis-300-euro/wzwnpn9?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag#id-16-15-xiaomi-mi-scooter-pro-2",
+   "published": "2027-01-01T19:00:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-06T19:00:00+00:00"
+  },
+  {
+   "id": "nef190623b2",
+   "topic": "welt",
+   "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
+   "text": "41 Menschen starben vor einem Jahr, als bei einer Silvesterparty in Crans-Montana ein Feuer ausbrach. Vor der Bar und bei einer bewegenden Trauerfeier erinnerten nun Überlebende und Angehörige an die Opfer. Von P. Verne, S. Dodt und A. Knake",
+   "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
+   "published": "2027-01-01T17:45:53+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T17:45:53+00:00",
+   "img": "https://images.tagesschau.de/image/ac02217b-99a3-4e76-b8f7-d55ab6a82c8e/AAABotIcIKk/AAABnSSvrFg/16x9-big/crans-montana-gedenken-106.jpg?width=1920"
+  },
+  {
+   "id": "n7de7483ad7",
+   "topic": "politik",
+   "title": "Debatte über Böllerverbot auch zu Neujahr",
+   "text": "Buntes Feuerwerk und friedliche Feiern, aber auch Verletzungen durch Böller und Angriffe auf Einsatzkräfte - die Silvester-Bilanz fällt gemischt aus. Und auch zu Neujahr wird weiter über ein Böllerverbot diskutiert, das andere Länder haben.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html",
+   "published": "2027-01-01T17:38:20+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T17:38:20+00:00",
+   "img": "https://images.tagesschau.de/image/a21cba9c-daea-4c68-b304-4cdf32cab6fb/AAABotJUw9A/AAABnSSvrFg/16x9-big/silvester-502.jpg?width=1920"
+  },
   {
    "id": "nda3489356b",
    "topic": "politik",
@@ -61,7 +325,19 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2027-01-03T17:20:54+00:00",
-   "img": "https://bilder.deutschlandfunk.de/a8/dd/aa/00/a8ddaa00-d558-49c1-990e-7d670c833e26/sturm-in-frankreich-100-1920x1920.jpg"
+   "img": "https://bilder.deutschlandfunk.de/a8/dd/aa/00/a8ddaa00-d558-49c1-990e-7d670c833e26/sturm-in-frankreich-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+     "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
+    },
+    {
+     "source": "heise online",
+     "title": "Wie Deutschland 2026 seinen Strom erzeugte",
+     "link": "https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    }
+   ]
   },
   {
    "id": "n7f1cdf8f64",
@@ -151,14 +427,26 @@
   {
    "id": "nd06dd1f0ca",
    "topic": "it",
-   "title": "Stromerzeugung 2026: Solar überholt Kohle knapp",
+   "title": "Wie Deutschland 2026 seinen Strom erzeugte",
    "text": "Photovoltaikanlagen haben 2026 in Deutschland etwas mehr Strom erzeugt als Braun- und Steinkohlekraftwerke zusammen. Teures Gas trieb den Strompreis nach oben.",
    "link": "https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
    "published": "2027-01-01T17:18:00+00:00",
    "source": "heise online",
    "type": "Fachmedium (IT)",
    "lang": "de",
-   "expires": "2027-01-06T17:18:00+00:00"
+   "expires": "2027-01-06T17:18:00+00:00",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Unwetter - Sturmtief \"Eric\" in Frankreich: 550.000 Haushalte ohne Strom - Auswirkungen auch in Deutschland und der Schweiz",
+     "link": "https://www.deutschlandfunk.de/sturmtief-eric-in-frankreich-550-000-haushalte-ohne-strom-auswirkungen-auch-in-deutschland-und-der-s-104.html"
+    },
+    {
+     "source": "Tagesschau",
+     "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+     "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
+    }
+   ]
   },
   {
    "id": "ncb6c0c36dd",
@@ -196,19 +484,6 @@
    "type": "Wissenschaftsmagazin",
    "lang": "de",
    "expires": "2027-01-15T17:00:00+00:00"
-  },
-  {
-   "id": "nef190623b2",
-   "topic": "welt",
-   "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
-   "text": "41 Menschen starben vor einem Jahr, als bei einer Silvesterparty in Crans-Montana ein Feuer ausbrach. Vor der Bar und bei einer bewegenden Trauerfeier erinnerten nun Überlebende und Angehörige an die Opfer. Von P. Verne, S. Dodt und A. Knake",
-   "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
-   "published": "2027-01-01T16:36:28+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-04T16:36:28+00:00",
-   "img": "https://images.tagesschau.de/image/ac02217b-99a3-4e76-b8f7-d55ab6a82c8e/AAABotIcIKk/AAABnSSvrFg/16x9-big/crans-montana-gedenken-106.jpg?width=1920"
   },
   {
    "id": "n81106374c9",
@@ -690,11 +965,6 @@
      "source": "Tagesschau",
      "title": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
      "link": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "News kompakt: Zweitägige Waffenruhe in der Ukraine in Kraft getreten",
-     "link": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -1117,11 +1387,6 @@
      "source": "Deutschlandfunk",
      "title": "Ukraine-Krieg - Waffenruhe zum Jahreswechsel endet am Abend",
      "link": "https://www.deutschlandfunk.de/waffenruhe-zum-jahreswechsel-endet-am-abend-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "News kompakt: Zweitägige Waffenruhe in der Ukraine in Kraft getreten",
-     "link": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-xml-mrss"
     }
    ]
   },
@@ -1435,8 +1700,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Kuba - Präsident Diaz-Canel ruft nach US-Angriff zu Geschlossenheit auf",
-     "link": "https://www.deutschlandfunk.de/praesident-diaz-canel-ruft-nach-us-angriff-zu-geschlossenheit-auf-100.html"
+     "title": "Nach US-Angriff - Kuba: Drohnen ausschließlich für Verteidigungszwecke - China soll Kuba beim Drohnenbau geholfen haben",
+     "link": "https://www.deutschlandfunk.de/kuba-drohnen-ausschliesslich-fuer-verteidigungszwecke-china-soll-kuba-beim-drohnenbau-geholfen-haben-102.html"
     }
    ]
   },
@@ -1554,251 +1819,6 @@
    "lang": "de",
    "expires": "2027-01-03T09:58:44+00:00",
    "img": "https://images.tagesschau.de/image/414e71f8-4842-4c5d-83b0-da2bf7ecd4c7/AAABosuJoc8/AAABnSSvrFg/16x9-big/unifil-libanon-114.jpg?width=1920"
-  },
-  {
-   "id": "n70c2fc6a94",
-   "topic": "welt",
-   "title": "Trump setzt Importverbot für chinesische Autos in Kraft",
-   "text": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
-   "link": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
-   "published": "2026-12-31T09:39:06+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T09:39:06+00:00",
-   "img": "https://images.tagesschau.de/image/14b35d87-4eba-495f-b043-ad5be5cf598c/AAABostJTUQ/AAABnSSvrFg/16x9-big/chinesische-autos-100.jpg?width=1920"
-  },
-  {
-   "id": "n1a2c0f8e96",
-   "topic": "welt",
-   "title": "Mindestens 23 Tote bei Reisebus-Unglück in der Türkei",
-   "text": "Ein Bus startet im Osten der Türkei zu einer touristischen Fahrt rund um Neujahr. Doch dann kommt das Fahrzeug von der Straße ab und stürzt eine verschneite Böschung hinunter.",
-   "link": "https://www.dw.com/de/mindestens-23-tote-bei-reisebus-unglück-in-der-türkei/a-80324167?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-31T09:01:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2027-01-04T09:01:00+00:00",
-   "img": "https://static.dw.com/image/80323936_302.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen",
-     "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "title": "Himalaya - Dorf bei Lawine in Kaschmir verschüttet - mehr als 60 Todesopfer befürchtet",
-     "link": "https://www.deutschlandfunk.de/dorf-bei-lawine-in-kaschmir-verschuettet-mehr-als-60-todesopfer-befuerchtet-106.html"
-    }
-   ]
-  },
-  {
-   "id": "nf8fc3c2736",
-   "topic": "welt",
-   "title": "News kompakt: Zweitägige Waffenruhe in der Ukraine in Kraft getreten",
-   "text": "Die Feuerpause zwischen der Ukraine und Russland wird bislang eingehalten, Bundeskanzler Merz wirbt bei den Deutschen um Zuversicht und Geduld, und die Weltbevölkerung wächst weiter. Der DW-Nachrichtenüberblick.",
-   "link": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-31T07:59:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2027-01-04T07:59:00+00:00",
-   "img": "https://static.dw.com/image/80322766_302.jpg",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Ukraine-Krieg - Waffenruhe zum Jahreswechsel endet am Abend",
-     "link": "https://www.deutschlandfunk.de/waffenruhe-zum-jahreswechsel-endet-am-abend-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
-     "link": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n3c5e334f60",
-   "topic": "politik",
-   "title": "Polizei: Sorge vor gezielten Angriffen auf Einsatzkräfte an Silvester",
-   "text": "Während sich viele auf ausgelassene Silvester-Feiern freuen, stehen Polizei und Rettungskräfte wohl vor einer arbeitsreichen Nacht. Die Polizei warnt vor gezielten Angriffen auf Einsatzkräfte.",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html",
-   "published": "2026-12-31T07:46:08+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T07:46:08+00:00",
-   "img": "https://images.tagesschau.de/image/9b47c110-43cd-4f5c-82c3-92c75b483994/AAABossQPYU/AAABnSSvrFg/16x9-big/brandenburger-tor-194.jpg?width=1920"
-  },
-  {
-   "id": "n09f64be21a",
-   "topic": "politik",
-   "title": "Neujahrsansprache von Ministerpräsident Rhein: \"Hessen ist ein starkes Land\"",
-   "text": "Ministerpräsident Rhein will die Probleme des Landes und die Debatten nicht den politischen Rändern überlassen. Hessen sei stark, sagte er in seiner Neujahrsansprache. Die Demokratie stehe aktuell vor Herausforderungen - und dafür brauche es die Mitte der Gesellschaft.",
-   "link": "https://www.hessenschau.de/politik/neujahrsansprache-von-ministerpraesident-rhein-hessen-ist-ein-starkes-land-v1,rhein-neujahrsansprache-106.html",
-   "published": "2026-12-31T06:17:25+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-04T06:17:25+00:00",
-   "img": "https://www.hessenschau.de/politik/boris-rhein-108~_t-1790077572853_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n7e2f89f658",
-   "topic": "politik",
-   "title": "Kostenfalle - NRW-Gesundheitsminister Laumann (CDU) für Wohngeld auch in Pflegeheimen",
-   "text": "Angesichts fortwährend steigender Kosten für Pflegebedürftige in Heimen bringt Nordrhein-Westfalens Gesundheits- und Sozialminister Laumann eine Entlastung über das Wohngeld ins Gespräch.",
-   "link": "https://www.deutschlandfunk.de/nrw-gesundheitsminister-laumann-cdu-fuer-wohngeld-auch-in-pflegeheimen-100.html",
-   "published": "2026-12-31T06:17:19+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T06:17:19+00:00",
-   "img": "https://bilder.deutschlandfunk.de/38/bc/7e/e4/38bc7ee4-1803-4f37-91c1-b53055533842/pflegeheim-rollstuhl-pflegekraft-100-1920x1920.jpg"
-  },
-  {
-   "id": "n574896ab2d",
-   "topic": "politik",
-   "title": "Kraftstoffe - Der Tankrabatt läuft aus, in einer Woche folgt der \"Spritpreisdeckel\"",
-   "text": "Am heutigen Silvestertag endet der sogenannte Tankrabatt, also die befristete Senkung der Energiesteuer auf Kraftstoffe.",
-   "link": "https://www.deutschlandfunk.de/der-tankrabatt-laeuft-aus-in-einer-woche-folgt-der-spritpreisdeckel-100.html",
-   "published": "2026-12-31T06:17:19+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T06:17:19+00:00",
-   "img": "https://bilder.deutschlandfunk.de/bf/7f/fd/d7/bf7ffdd7-7abf-4cd4-9475-268ba0c7a24f/tanken-116-1920x1920.jpg"
-  },
-  {
-   "id": "n4e5120da61",
-   "topic": "politik",
-   "title": "Regierungskoalition - SPD drängt erneut auf Reform der Erbschaftsteuer",
-   "text": "Die SPD hat sich erneut für eine Reform der Erbschaftssteuer ausgesprochen.",
-   "link": "https://www.deutschlandfunk.de/spd-draengt-erneut-auf-reform-der-erbschaftsteuer-100.html",
-   "published": "2026-12-31T06:17:19+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T06:17:19+00:00",
-   "img": "https://bilder.deutschlandfunk.de/27/46/12/84/27461284-63e8-4b8f-a521-2b799720add0/wiebke-esdar-spd-102-1920x1920.jpg"
-  },
-  {
-   "id": "nf045c79e3b",
-   "topic": "politik",
-   "title": "Berufswelt - DGB-Chefin Fahimi: \"Jeder Betrieb sollte schnell Einsatz von KI am Arbeitsplatz regeln\"",
-   "text": "Die Vorsitzende des Deutschen Gewerkschaftsbundes, Fahimi, fordert alle Unternehmen auf, klare Richtlinien zum Einsatz Künstlicher Intelligenz am Arbeitsplatz aufzustellen.",
-   "link": "https://www.deutschlandfunk.de/dgb-chefin-fahimi-jeder-betrieb-sollte-schnell-einsatz-von-ki-am-arbeitsplatz-regeln-100.html",
-   "published": "2026-12-31T06:17:19+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T06:17:19+00:00",
-   "img": "https://bilder.deutschlandfunk.de/08/f1/9e/f2/08f19ef2-c85c-49e4-b2b6-1950a544fc2a/fahimi-102-1920x1920.jpg"
-  },
-  {
-   "id": "nc692f95199",
-   "topic": "wissenschaft",
-   "title": "Katherine Johnson und die Reise ins All",
-   "text": "Katherine Johnson ist neugierig, willensstark und eine brillante Mathematikerin. Mit diesen Eigenschaften trug sie maßgeblich zum erfolgreichen Raumfahrtprogramm der NASA bei. 🎙️",
-   "link": "https://www.spektrum.de/podcast/katherine-johnson-und-die-reise-ins-all/2360718",
-   "published": "2026-12-31T06:12:16+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-14T06:12:16+00:00"
-  },
-  {
-   "id": "necbdd1d9ba",
-   "topic": "nfl",
-   "title": "The Good, The Bad, and The Ugly: Utah Utes College Football Playoff Quarterfinal 2026 Edition",
-   "text": "Miami folded in the second half and got their doors blown off by Utah to end the season in a spectacular blaze of failure",
-   "link": "https://sports.yahoo.com/college-football/articles/good-bad-ugly-utah-utes-054204336.html",
-   "published": "2026-12-31T05:42:04+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-05T05:42:04+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/009a14f62b6694a887f84ebde0007e61.jpg"
-  },
-  {
-   "id": "n4961ccc333",
-   "topic": "welt",
-   "title": "Beethoven, Bowie, documenta: Neun Kultur-Highlights 2027",
-   "text": "Fans von David Bowie und Beethoven wissen vermutlich bereits, dass 2027 ein besonderes Jahr werden wird. Doch es gibt noch andere wichtige Jubiläen und Events im kommenden Kulturjahr.",
-   "link": "https://www.dw.com/de/beethoven-bowie-documenta-neun-kultur-highlights-2027/a-80159615?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-31T05:19:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2027-01-04T05:19:00+00:00",
-   "img": "https://static.dw.com/image/65623356_302.jpg"
-  },
-  {
-   "id": "n1110e1a0dc",
-   "topic": "welt",
-   "title": "Auf der Suche nach Unsterblichkeit: Wie das Feuerwerk entstand",
-   "text": "Vom alten China über die Schlachtfelder bis an die Königshöfe Europas: Die Geschichte des Feuerwerks birgt einige Überraschungen. Wie aus einer explosiven Mischung ein Symbol für Freude und Feierlichkeiten wurde.",
-   "link": "https://www.dw.com/de/auf-der-suche-nach-unsterblichkeit-wie-das-feuerwerk-entstand/a-80271201?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-31T05:19:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2027-01-04T05:19:00+00:00",
-   "img": "https://static.dw.com/image/80201617_302.jpg"
-  },
-  {
-   "id": "nd5b7f506ff",
-   "topic": "welt",
-   "title": "Merz zum Jahreswechsel: \"Vertrauen wir uns selbst\"",
-   "text": "Bundeskanzler Friedrich Merz blickt trotz innen- und außenpolitischer Herausforderungen optimistisch auf das Jahr 2027. In seiner Neujahrsansprache verteidigt er den Kurs seiner Regierung und wirbt für Geduld.",
-   "link": "https://www.dw.com/de/merz-zum-jahreswechsel-vertrauen-wir-uns-selbst/a-80320781?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-31T05:03:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2027-01-04T05:03:00+00:00",
-   "img": "https://static.dw.com/image/80320848_302.jpg"
-  },
-  {
-   "id": "n3afc866810",
-   "topic": "nfl",
-   "title": "AJ Shipley ranks Commanders OL 4th-best in Week 16 – All aTwitter",
-   "text": "Shipley poured out love for TE Ben Sinnott in his weekly OL ranking segment on the Pat McAfee show",
-   "link": "https://sports.yahoo.com/nfl/articles/aj-shipley-ranks-commanders-ol-050000762.html",
-   "published": "2026-12-31T05:00:00+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-05T05:00:00+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/0085789498dc36c195b5acb836e84dea.jpg"
-  },
-  {
-   "id": "nf9ed10d22e",
-   "topic": "welt",
-   "title": "Silvesterfeier in New York: Wenn am Times Square die Kugel ins neue Jahr fällt",
-   "text": "Seit 120 Jahren sinkt am Times Square in New York kurz vor Mitternacht eine leuchtende Kugel herab. Der Ball Drop ist legendär. Wer dabei sein will, braucht Geduld - und sollte vorher zur Toilette gehen. Von M. Ganslmeier.",
-   "link": "https://www.tagesschau.de/ausland/amerika/neujahr-ball-drop-new-york-100.html",
-   "published": "2026-12-31T04:25:46+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T04:25:46+00:00",
-   "img": "https://images.tagesschau.de/image/a2b4e04e-88b2-4bdb-a690-30e663717364/AAABosocIkM/AAABnSSvrFg/16x9-big/ball-drop-new-york-100.jpg?width=1920"
-  },
-  {
-   "id": "nbb80ecd463",
-   "topic": "welt",
-   "title": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
-   "text": "Wie geht es weiter nach dem US-Angriff auf Kuba? Die wirtschaftliche Not im Land wächst, Reformen geraten ins Stocken. Doch die Führung in Havanna könnte Investitionen und Privatisierungen als Verhandlungsmasse einsetzen. Von Fabian Grieger.",
-   "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
-   "published": "2026-12-31T04:10:29+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T04:10:29+00:00",
-   "img": "https://images.tagesschau.de/image/fc44b9d4-dac6-47ef-baae-8b8edfeba66f/AAABosmlmOA/AAABnSSvrFg/16x9-big/kuba-428.jpg?width=1920"
   }
  ]
 }
