@@ -1,55 +1,607 @@
 {
- "generated": "2027-01-01T06:56:07.631612+00:00",
+ "generated": "2027-01-01T17:25:53.338172+00:00",
  "briefing": [
   "nf8195a17a6",
-  "n7d33856e16",
+  "n4007efcdc3",
+  "n48c32610b7",
+  "nf89767b404",
   "n272b331981",
-  "n0bf8a84448",
-  "n2dd05abe6a",
+  "nef190623b2",
   "n586af2614d",
   "nd019b59a0c",
-  "n7c5d16be41",
   "n96321fe431"
  ],
  "ranked": [
   {
    "id": "nf8195a17a6",
-   "s": 40.1
+   "s": 37.5
   },
   {
-   "id": "n7d33856e16",
+   "id": "n4007efcdc3",
    "s": 37.0
   },
   {
+   "id": "n48c32610b7",
+   "s": 33.0
+  },
+  {
+   "id": "nf89767b404",
+   "s": 33.0
+  },
+  {
    "id": "n272b331981",
-   "s": 34.5
+   "s": 32.0
   },
   {
-   "id": "n0bf8a84448",
-   "s": 27.0
-  },
-  {
-   "id": "n2dd05abe6a",
-   "s": 24.5
+   "id": "nef190623b2",
+   "s": 22.8
   },
   {
    "id": "n586af2614d",
-   "s": 23.9
+   "s": 22.0
   },
   {
    "id": "nd019b59a0c",
-   "s": 23.0
-  },
-  {
-   "id": "n7c5d16be41",
-   "s": 22.6
+   "s": 20.3
   },
   {
    "id": "n96321fe431",
-   "s": 21.0
+   "s": 18.3
   }
  ],
  "items": [
+  {
+   "id": "nda3489356b",
+   "topic": "politik",
+   "title": "Unwetter - Sturmtief \"Eric\" in Frankreich: 400.000 Haushalte ohne Strom",
+   "text": "In Frankreich sind wegen des Sturmtiefs \"Eric\" 400.000 Haushalte ohne Strom.",
+   "link": "https://www.deutschlandfunk.de/sturmtief-eric-in-frankreich-400-000-haushalte-ohne-strom-100.html",
+   "published": "2027-01-01T17:20:54+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-03T17:20:54+00:00",
+   "img": "https://bilder.deutschlandfunk.de/a8/dd/aa/00/a8ddaa00-d558-49c1-990e-7d670c833e26/sturm-in-frankreich-100-1920x1920.jpg"
+  },
+  {
+   "id": "n7f1cdf8f64",
+   "topic": "politik",
+   "title": "Jahreswechsel - Ende des Tankrabatts: Spritpreise steigen am 1. Januar wie erwartet um rund 17 Cent",
+   "text": "Nach dem Wegfall des sogenannten Tankrabatts sind die Kraftstoffpreise in Deutschland zu Beginn des neuen Jahres wie erwartet spürbar gestiegen.",
+   "link": "https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-104.html",
+   "published": "2027-01-01T17:20:54+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-03T17:20:54+00:00",
+   "img": "https://bilder.deutschlandfunk.de/3f/c3/11/64/3fc31164-87da-414a-8a80-275634871c51/tankstelle-neujahr-hamburg-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
+     "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n48c32610b7",
+   "topic": "politik",
+   "title": "Kuba - Präsident Diaz-Canel ruft nach US-Angriff zu Geschlossenheit auf",
+   "text": "Nach dem US-Angriff auf Havanna hat der kubanische Präsident Díaz-Canel in seiner Neujahrsbotschaft die Bürger zu Geschlossenheit aufgerufen. Díaz-Canel sagte, die Einheit sei die Grundlage für die Unabhängigkeit und Souveränität des Landes. Ähnlich äußerte sich sein Vorgänger Raul Castro.",
+   "link": "https://www.deutschlandfunk.de/praesident-diaz-canel-ruft-nach-us-angriff-zu-geschlossenheit-auf-100.html",
+   "published": "2027-01-01T17:20:54+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-03T17:20:54+00:00",
+   "img": "https://bilder.deutschlandfunk.de/d0/c0/09/ab/d0c009ab-af7c-4a1c-86cd-27f46e9efa25/diaz-canel-100-1920x1920.jpg",
+   "also": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Nach dem US-Angriff: Kuba zwischen Angst und Ungewissheit",
+     "link": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "nf89767b404",
+   "topic": "politik",
+   "title": "Brandenburg - Mutmaßlicher Cyberangriff betrifft womöglich mehrere Landtage",
+   "text": "Mehrere Landtage in Deutschland sind möglicherweise von einem mutmaßlichen Cyberangriff auf den Dienstleister Glomas betroffen.",
+   "link": "https://www.deutschlandfunk.de/mutmasslicher-cyberangriff-betrifft-womoeglich-mehrere-landtage-100.html",
+   "published": "2027-01-01T17:20:54+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-03T17:20:54+00:00",
+   "img": "https://bilder.deutschlandfunk.de/85/84/f3/91/8584f391-28b6-4a0f-91b8-56227f70d827/brandenburg-landtag-potsdam-102-1920x1920.jpg",
+   "also": [
+    {
+     "source": "heise online",
+     "title": "Mutmaßlicher Cyberangriff: Landtage in Deutschland betroffen",
+     "link": "https://www.heise.de/news/Mutmasslicher-Cyberangriff-Landtage-in-Deutschland-betroffen-11574201.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    }
+   ]
+  },
+  {
+   "id": "n74d0a21f06",
+   "topic": "politik",
+   "title": "Ruhestand - Mütterrente III in Kraft, Beginn für Frühstartrente und Altersvorsorgedepot",
+   "text": "Zum Jahresbeginn sind gleich mehrere Neuerungen im Rentensystem in Kraft getreten.",
+   "link": "https://www.deutschlandfunk.de/muetterrente-iii-in-kraft-beginn-fuer-fruehstartrente-und-altersvorsorgedepot-100.html",
+   "published": "2027-01-01T17:20:54+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-03T17:20:54+00:00",
+   "img": "https://bilder.deutschlandfunk.de/d9/b4/3e/6a/d9b43e6a-aa2d-4c67-b6df-7887e08eee28/rentner-boule-100-1920x1920.jpg"
+  },
+  {
+   "id": "na0d4feefa7",
+   "topic": "politik",
+   "title": "Interne Plattform - Missbräuchliche Nutzung? CDU schaltet Portal nach immer gleicher Kritik an Merz vorerst ab",
+   "text": "Die CDU hat eine interne Onlineplattform nach dem massenhaften Auftauchen gleichlautender Kritik an Bundeskanzler Merz wegen des Verdachts auf missbräuchliche Nutzung vorübergehend abgeschaltet.",
+   "link": "https://www.deutschlandfunk.de/missbraeuchliche-nutzung-cdu-schaltet-portal-nach-immer-gleicher-kritik-an-merz-vorerst-ab-100.html",
+   "published": "2027-01-01T17:20:54+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-03T17:20:54+00:00"
+  },
+  {
+   "id": "nd06dd1f0ca",
+   "topic": "it",
+   "title": "Stromerzeugung 2026: Solar überholt Kohle knapp",
+   "text": "Photovoltaikanlagen haben 2026 in Deutschland etwas mehr Strom erzeugt als Braun- und Steinkohlekraftwerke zusammen. Teures Gas trieb den Strompreis nach oben.",
+   "link": "https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2027-01-01T17:18:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-06T17:18:00+00:00"
+  },
+  {
+   "id": "ncb6c0c36dd",
+   "topic": "nfl",
+   "title": "Bears put Sam Roush on injured reserve after he played through lacerated kidney vs. Packers",
+   "text": "Bears tight end Sam Roush is heading to injured reserve with a lacerated kidney.",
+   "link": "https://sports.yahoo.com/nfl/articles/bears-put-sam-roush-injured-171339344.html",
+   "published": "2027-01-01T17:13:39+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-06T17:13:39+00:00"
+  },
+  {
+   "id": "na8cae0721b",
+   "topic": "nfl",
+   "title": "Ravens Snap Count Analysis, Week 17: Carson Vinson starts at left tackle, Matthew Hibner leads tight end room",
+   "text": "Offense Jacoby Brissett took all 65 snaps at quarterback, and the starting offensive line played essentially the entire game in front of him. Carson Vinson started at left tackle with Ronnie Stanley injured. Vega Ioane missed one snap, which backup guard Emery Jones Jr. took. In the backfield, Derrick Henry re-took …",
+   "link": "https://sports.yahoo.com/nfl/articles/ravens-snap-count-analysis-week-170919268.html",
+   "published": "2027-01-01T17:09:19+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-06T17:09:19+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/409429401f50ba50e30021e1b9c39f83.jpg"
+  },
+  {
+   "id": "n1dcfa90acb",
+   "topic": "wissenschaft",
+   "title": "Himmelsbeobachtung: Der Blick zum Mond dämpft das Ego",
+   "text": "Die Sterne am Firmament zu betrachten, weckt das Gefühl, klein und unwichtig zu sein. Eine ähnliche Wirkung hat auch der Mond.",
+   "link": "https://www.spektrum.de/news/nachthimmel-der-blick-zum-mond-daempft-das-ego/2360735",
+   "published": "2027-01-01T17:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-15T17:00:00+00:00"
+  },
+  {
+   "id": "nef190623b2",
+   "topic": "welt",
+   "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
+   "text": "41 Menschen starben vor einem Jahr, als bei einer Silvesterparty in Crans-Montana ein Feuer ausbrach. Vor der Bar und bei einer bewegenden Trauerfeier erinnerten nun Überlebende und Angehörige an die Opfer. Von P. Verne, S. Dodt und A. Knake",
+   "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
+   "published": "2027-01-01T16:36:28+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T16:36:28+00:00",
+   "img": "https://images.tagesschau.de/image/ac02217b-99a3-4e76-b8f7-d55ab6a82c8e/AAABotIcIKk/AAABnSSvrFg/16x9-big/crans-montana-gedenken-106.jpg?width=1920"
+  },
+  {
+   "id": "n81106374c9",
+   "topic": "politik",
+   "title": "Frankfurt: Wie der Flughafen Hunden an Silvester Ruhe bringt",
+   "text": "Statt in einen Flieger zu steigen, war für viele Vierbeiner an Silvester schon der Frankfurter Flughafen das Reiseziel. Zahlreiche Hundebesitzer suchten an den Terminals Zuflucht vor der Knallerei. Einige sind Stammgäste.",
+   "link": "https://www.hessenschau.de/panorama/frankfurt-wie-der-flughafen-hunden-an-silvester-ruhe-bringt-v1,hunde-silvester-flughafen-100.html",
+   "published": "2027-01-01T16:18:56+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-05T16:18:56+00:00",
+   "img": "https://www.hessenschau.de/panorama/hunde-flughafen-100~_t-1798820335992_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "nc0b4a1ee8c",
+   "topic": "ki",
+   "title": "Merry Hackmas: Welle von Cyberangriffen trifft Behörden, Kliniken und Unternehmen weltweit",
+   "text": "Rund um Weihnachten und den Jahreswechsel trafen dutzende Cyberangriffe Behörden und Unternehmen weltweit – von Frankreichs Ausweisbehörde bis zu US-Bundesstaaten im Notstand. Microsoft-Funde auf Angreifer-Servern zeigen, wie autonom und billig KI-Agenten dabei bereits arbeiten. Für die meisten Attacken reichen …",
+   "link": "https://the-decoder.de/merry-hackmas-welle-von-cyberangriffen-trifft-behoerden-kliniken-und-unternehmen-weltweit/",
+   "published": "2027-01-01T16:09:50+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2027-01-08T16:09:50+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2027/01/cybersecurity_christmas.png"
+  },
+  {
+   "id": "n4bd05894d9",
+   "topic": "welt",
+   "title": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien",
+   "text": "In Großbritannien ist ein Gesetz in Kraft getreten, mit dem langfristig eine rauchfreie Gesellschaft geschaffen werden soll. Seit heute gilt ein Tabak-Kaufverbot für alle Menschen, die am oder nach dem 1. Januar 2009 geboren wurden.",
+   "link": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html",
+   "published": "2027-01-01T16:09:13+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T16:09:13+00:00",
+   "img": "https://images.tagesschau.de/image/678223d5-1093-46db-84ea-b8dc5fe790f8/AAABoUQAmWw/AAABnSSvrFg/16x9-big/zigaretten-170.jpg?width=1920"
+  },
+  {
+   "id": "n3393f2b743",
+   "topic": "welt",
+   "title": "Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen",
+   "text": "Seit Oktober 2025 gilt in Gaza eine Waffenruhe, doch immer wieder gibt es Angriffe. Nun sind dabei nach palästinensischen Angaben erneut mindestens 15 Menschen gestorben. Israel sagt, die Luftschläge hätten Terroristen gegolten.",
+   "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
+   "published": "2027-01-01T15:46:07+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T15:46:07+00:00",
+   "img": "https://images.tagesschau.de/image/b83a6ea9-0cee-420f-86eb-9dfb9ddf16b8/AAABotC35K4/AAABnSSvrFg/16x9-big/gaza-auto-zerstoert-100.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Himalaya - Dorf bei Lawine in Kaschmir verschüttet - mehr als 60 Todesopfer befürchtet",
+     "link": "https://www.deutschlandfunk.de/dorf-bei-lawine-in-kaschmir-verschuettet-mehr-als-60-todesopfer-befuerchtet-106.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Lawine in Indien verschüttet Dorf - mindestens 28 Tote",
+     "link": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-xml-mrss"
+    }
+   ]
+  },
+  {
+   "id": "nf38cb79f56",
+   "topic": "nfl",
+   "title": "NFL Week 17 best bets: Ashton Jeanty keeps producing through the air, low-scoring end to Nissan Stadium",
+   "text": "These are Zach Pereles' five best bets as well as game picks for Week 17",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-17-best-bets-ashton-jeanty-low-scoring-titans-steelers/",
+   "published": "2027-01-01T15:38:33+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-06T15:38:33+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/31/8822b52d-6e60-49c9-9513-b53ae0a68c65/ashton-jeanty-raiders.jpg"
+  },
+  {
+   "id": "n606662f370",
+   "topic": "welt",
+   "title": "US-Gericht blockiert Umwandlung von Todesstrafen in Kalifornien",
+   "text": "Kaliforniens Gouverneur Newsom wollte alle Todesurteile im Bundesstaat in lebenslange Haftstrafen umwandeln lassen. Doch das Oberste Gericht erteilte dem Vorhaben eine Absage.",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-kalifornien-todesstrafe-umwandlung-100.html",
+   "published": "2027-01-01T15:20:02+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T15:20:02+00:00",
+   "img": "https://images.tagesschau.de/image/9f1362a7-4314-478c-9c50-6cb0f6dec695/AAABotGqFyg/AAABnSSvrFg/16x9-big/kalifornien-oberster-gerichtshof-100.jpg?width=1920"
+  },
+  {
+   "id": "nd2d66814b3",
+   "topic": "it",
+   "title": "Cyberangriff auf französische Ausweisbehörde",
+   "text": "Frankreichs Behörde für Ausweise und Führerscheine hat ihre Onlinedienste abgeschaltet. Ein Angreifer bietet angeblich 45 GByte erbeutete Daten an.",
+   "link": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2027-01-01T15:16:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-06T15:16:00+00:00"
+  },
+  {
+   "id": "n42172e9cb1",
+   "topic": "wirtschaft",
+   "title": "Mindestlohn auf 14,60 Euro gestiegen",
+   "text": "Seit Mitternacht gilt in Deutschland ein neuer Mindestlohn: Statt wie bisher bei 13,90 Euro liegt er nun bei 14,60 Euro pro Stunde. Gerade im Einzelhandel wird oft nur Mindestlohn gezahlt - von dort kommt Kritik an der Erhöhung.",
+   "link": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
+   "published": "2027-01-01T14:54:06+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T14:54:06+00:00",
+   "img": "https://images.tagesschau.de/image/45316ec9-56bb-4802-a6ac-c9864388de5a/AAABotGwsuY/AAABnSSvrFg/16x9-big/kasse-supermarkt-110.jpg?width=1920"
+  },
+  {
+   "id": "nea72651601",
+   "topic": "it",
+   "title": "Mutmaßlicher Cyberangriff: Landtage in Deutschland betroffen",
+   "text": "Mehrere Landtage sind möglicherweise indirekt von einem Hackerangriff betroffen. Brandenburg nahm einen Teil seiner Internetangebote vorsorglich vom Netz.",
+   "link": "https://www.heise.de/news/Mutmasslicher-Cyberangriff-Landtage-in-Deutschland-betroffen-11574201.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2027-01-01T14:46:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-06T14:46:00+00:00",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Brandenburg - Mutmaßlicher Cyberangriff betrifft womöglich mehrere Landtage",
+     "link": "https://www.deutschlandfunk.de/mutmasslicher-cyberangriff-betrifft-womoeglich-mehrere-landtage-100.html"
+    }
+   ]
+  },
+  {
+   "id": "nc0f889f43b",
+   "topic": "ki",
+   "title": "4 Personen, 60 Tage, unter 8 Millionen Dollar: River-1-Base soll mit hoher Trainingseffizienz Open-Source-KI fördern",
+   "text": "Das US-Start-up River AI unter CEO Igor Babuschkin veröffentlicht das offene Sprachmodell River-1-Base. Ein vierköpfiges Team trainierte das Modell mit 2,66 Billionen Parametern in 60 Tagen auf Hardware für unter acht Millionen Dollar. Laut Blogbeitrag schlägt es alle getesteten offenen Modelle. Für den xAI-Mitgründer …",
+   "link": "https://the-decoder.de/4-personen-60-tage-unter-8-millionen-dollar-river-1-base-soll-mit-hoher-trainingseffizienz-open-source-ki-foerdern/",
+   "published": "2027-01-01T14:36:32+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2027-01-08T14:36:32+00:00"
+  },
+  {
+   "id": "nba78f3c773",
+   "topic": "nfl",
+   "title": "NFL Week 17 bold predictions: Bryce Young shreds Seahawks, Cowboys hold Giants to under 30 points",
+   "text": "Seattle has held four former Super Bowl starters under 200 yards passing, while Dallas enters Sunday trying to snap an NFL record-tying streak of six straight games allowing 30-plus points",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-17-bold-predictions-bryce-young-shreds-seahawks-cowboys-limit-giants/",
+   "published": "2027-01-01T14:26:59+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-06T14:26:59+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/12/05/65be8f3a-d6ba-4a76-9a66-16dddee0d5e3/bryce-young-panthers.jpg"
+  },
+  {
+   "id": "nab3bed278a",
+   "topic": "welt",
+   "title": "CDU meldet Hackerangriff auf \"Mitgliedernetz\"",
+   "text": "Auf der Online-Plattform \"CDUplus\" wurde immer wieder die gleiche Nachricht mit Kritik an Friedrich Merz gepostet. Die Partei des Bundeskanzlers reagiert umgehend.",
+   "link": "https://www.dw.com/de/cdu-meldet-hackerangriff-auf-mitgliedernetz/a-80331726?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2027-01-01T14:07:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2027-01-05T14:07:00+00:00",
+   "img": "https://static.dw.com/image/80331647_302.jpg"
+  },
+  {
+   "id": "n0ced1e3b44",
+   "topic": "politik",
+   "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+   "text": "Millionen Menschen haben um Mitternacht das Jahr 2027 begrüßt - die größte Silvesterfeier gab es in Berlin. Die Feiern fanden meist friedlich statt, aber es gab auch Zwischenfälle und Festnahmen. Zwei Menschen starben.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+   "published": "2027-01-01T14:06:00+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T14:06:00+00:00",
+   "img": "https://images.tagesschau.de/image/f32ed5ab-6b7b-432d-8da2-ff513e04524a/AAABos55-PY/AAABnSSvrFg/16x9-big/berlin-silvester-128.jpg?width=1920"
+  },
+  {
+   "id": "ne22cd62934",
+   "topic": "welt",
+   "title": "Mord an neunjährigem Roma-Mädchen erschüttert Ungarn",
+   "text": "Der Mord an einem Roma-Mädchen weckt in Ungarn Erinnerungen an eine frühere rechtsterroristische Mordserie. Premier Magyar spricht den Umgang mit Antiziganismus und die Verantwortung der Politik an.",
+   "link": "https://www.dw.com/de/mord-an-neunjährigem-roma-mädchen-erschüttert-ungarn/a-80331199?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2027-01-01T14:05:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2027-01-05T14:05:00+00:00",
+   "img": "https://static.dw.com/image/80331706_302.jpg"
+  },
+  {
+   "id": "necfe1f32cc",
+   "topic": "welt",
+   "title": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert",
+   "text": "Erst Venezuela, jetzt Kuba: Unter der Trump-Regierung versuchen die USA, in Lateinamerika ihren Einfluss massiv auszubauen. Politologe Tobias Lambert erklärt beide Fälle - und wie sich Venezuela seit dem Politikwechsel entwickelt hat.",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html",
+   "published": "2027-01-01T13:35:37+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T13:35:37+00:00",
+   "img": "https://images.tagesschau.de/image/1d61ae7b-ea8f-4936-ad14-8f7f6533585e/AAABotFmkbg/AAABnSSvrFg/16x9-big/delcy-rodriguez-110.jpg?width=1920"
+  },
+  {
+   "id": "n5672cac02a",
+   "topic": "wirtschaft",
+   "title": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
+   "text": "Tanken ist mit Beginn des Jahres teurer geworden. Der sogenannte Tankrabatt und die 12-Uhr-Regel sind mit dem Jahreswechsel ausgelaufen. Die Reaktion an den Tankstellen folgt prompt.",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+   "published": "2027-01-01T13:16:06+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T13:16:06+00:00",
+   "img": "https://images.tagesschau.de/image/70f683b3-124b-4620-967a-d0db17cd3124/AAABotDVxrA/AAABnSSvrFg/16x9-big/tankstelle-anzeige-nacht-100.jpg?width=1920"
+  },
+  {
+   "id": "n78cda26a0a",
+   "topic": "ki",
+   "title": "Grok 5 startet in die Beta: Großer Leistungssprung, doch OpenAI und Anthropic bleiben vorn",
+   "text": "Grok 5 startet in die Beta und legt laut Artificial Analysis im Intelligence Index um 25 Punkte zu. Bei Büroarbeit übernimmt das Modell die Führung, beim Coding springt es auf 68 Prozent und arbeitet deutlich günstiger. Für die Spitze reicht es trotzdem nicht: Anthropic und OpenAI bleiben vorn. Der Artikel Grok 5 …",
+   "link": "https://the-decoder.de/grok-5-startet-in-die-beta-grosser-leistungssprung-doch-openai-und-anthropic-bleiben-vorn/",
+   "published": "2027-01-01T12:43:51+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2027-01-08T12:43:51+00:00"
+  },
+  {
+   "id": "n0c6a38def1",
+   "topic": "it",
+   "title": "Mobilität: Bahn will mit KI das Durchsagechaos an Bahnhöfen beenden",
+   "text": "Bei Störungen prasseln oft zahlreiche Ansagen auf Bahnreisende ein. Bahn-Chefin Palla will das mit individuellen Informationen per KI ändern. ( Deutsche Bahn , KI )",
+   "link": "https://www.golem.de/news/mobilitaet-bahn-will-mit-ki-das-durchsagechaos-an-bahnhoefen-beenden-2701-216862.html",
+   "published": "2027-01-01T12:37:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-06T12:37:02+00:00",
+   "img": "https://www.golem.de/2701/216862-616513-616511_rc.jpg"
+  },
+  {
+   "id": "n20f0ea2feb",
+   "topic": "welt",
+   "title": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+   "text": "Eine Waffenruhe über Neujahr sollte eine kurze Verschnaufpause im russisch-ukrainischen Krieg ermöglichen. Dennoch gab es neue Angriffe - nach Angaben Kiews wurden sechs Zivilisten in der Ukraine getötet.",
+   "link": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
+   "published": "2027-01-01T12:15:57+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T12:15:57+00:00"
+  },
+  {
+   "id": "n051c8ae9fc",
+   "topic": "welt",
+   "title": "EU-Importverbot für russisches Flüssigerdgas in Kraft",
+   "text": "Künftig darf kein LNG aus Russland mehr in die Europäische Union importiert werden. Ein entsprechendes Verbot gilt seit dem Jahreswechsel. Hintergrund ist der Ukraine-Krieg.",
+   "link": "https://www.dw.com/de/eu-importverbot-für-russisches-flüssigerdgas-in-kraft/a-80330504?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2027-01-01T12:04:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2027-01-05T12:04:00+00:00",
+   "img": "https://static.dw.com/image/80330815_302.jpg"
+  },
+  {
+   "id": "n84436a6ec3",
+   "topic": "it",
+   "title": "Netz: Ausgerechnet 4chan verbietet Pornos mit realen Menschen",
+   "text": "Ein neues Gesetz in Kalifornien dürfte das für seine ungefilterte Internetkultur bekannte Imageboard 4chan zum Umdenken gezwungen haben. ( Jugendschutz , Zensur )",
+   "link": "https://www.golem.de/news/netz-ausgerechnet-4chan-verbietet-pornos-mit-realen-menschen-2701-216863.html",
+   "published": "2027-01-01T11:58:01+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-06T11:58:01+00:00",
+   "img": "https://www.golem.de/2606/209849-582904-582902_rc.jpg"
+  },
+  {
+   "id": "nae8d16c20b",
+   "topic": "welt",
+   "title": "Griechenland: Social-Media-Verbot für Kinder startet",
+   "text": "TikTok, Instagram und Facebook müssen in Griechenland künftig das Alter ihrer Nutzer überprüfen. Bei Verstößen drohen hohe Strafen. Auch andere europäische Länder wollen ihre Regeln verschärfen.",
+   "link": "https://www.dw.com/de/griechenland-social-media-verbot-für-kinder-startet/a-80330519?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2027-01-01T11:31:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2027-01-05T11:31:00+00:00",
+   "img": "https://static.dw.com/image/79739132_302.jpg"
+  },
+  {
+   "id": "ne71eeae4ac",
+   "topic": "politik",
+   "title": "Was die AfD im Westen vom Osten lernen will",
+   "text": "2026 war ein Jahr, in dem die AfD so erfolgreich war wie nie - vor allem im Osten. Sie stellt zum ersten Mal eine Landesregierung. Was lernt die Partei daraus für die Wahlen im neuen Jahr, die alle im Westen stattfinden? Von Gabor Halasz.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/afd-superwahljahr-landtagswahlen-100.html",
+   "published": "2027-01-01T11:25:19+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T11:25:19+00:00",
+   "img": "https://images.tagesschau.de/image/1dbe3d68-6616-42f7-9120-27c12b6d12a3/AAABn4AHdkM/AAABnSSvrFg/16x9-big/afd-nrw-108.jpg?width=1920"
+  },
+  {
+   "id": "n7377f84a31",
+   "topic": "wissenschaft",
+   "title": "Aktuelles am Himmel im Januar 2027: Astronomische Winterfreuden",
+   "text": "Im Januar sind helle Planeten und Deep-Sky-Objekte sind attraktive Ziele. Hinzu kommt einer der schönsten Meteorströme des Jahres.",
+   "link": "https://www.spektrum.de/news/aktuelles-am-himmel-januar-2027/2349570",
+   "published": "2027-01-01T11:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-15T11:00:00+00:00",
+   "img": "https://static.spektrum.de/fm/912/thumbnails/Teaser_Startrails.jpg.8103767.jpg?f=1280x720"
+  },
+  {
+   "id": "n6c2638a90b",
+   "topic": "wissenschaft",
+   "title": "Erde in Sonnennähe: Eine Supersonne macht noch keinen Sommer",
+   "text": "Am 3. Januar 2027 erreicht die Erde ihr Perihel. Trotz Sonnennähe bleibt es auf der Nordhalbkugel winterlich – entscheidend für die Jahreszeiten ist die Achsenneigung der Erde.",
+   "link": "https://www.spektrum.de/news/erde-in-sonnennaehe-warum-die-supersonne-keinen-sommer-bringt/2303257",
+   "published": "2027-01-01T11:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-15T11:00:00+00:00",
+   "img": "https://static.spektrum.de/fm/912/thumbnails/_DSC7830.jpg.8322780.jpg?f=1280x720"
+  },
+  {
+   "id": "n37a556a1a1",
+   "topic": "welt",
+   "title": "Litauens EU-Ratsvorsitz: Europa vor schwierigen Aufgaben",
+   "text": "Sicherheit, Ukraine-Krieg und Streit um das Verbrenner-Aus: Litauen steht während seines EU-Ratsvorsitzes vor großen Herausforderungen. Besonders die Verteidigung Europas soll gestärkt werden.",
+   "link": "https://www.dw.com/de/litauens-eu-ratsvorsitz-europa-vor-schwierigen-aufgaben/a-80329876?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2027-01-01T09:49:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2027-01-05T09:49:00+00:00",
+   "img": "https://static.dw.com/image/80330386_302.jpg"
+  },
+  {
+   "id": "na1098dd649",
+   "topic": "wirtschaft",
+   "title": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+   "text": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
+   "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+   "published": "2027-01-01T09:10:58+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T09:10:58+00:00",
+   "img": "https://images.tagesschau.de/image/1d9254b0-75a1-48b6-a8e7-77746406dfc0/AAABotFTFZk/AAABnSSvrFg/16x9-big/boerse-518.jpg?width=1920"
+  },
+  {
+   "id": "n1d9bd49654",
+   "topic": "welt",
+   "title": "Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande",
+   "text": "In den Niederlanden galt erstmals ein umfassendes Verbot für den Verkauf und die Verwendung von Feuerwerkskörpern. Doch viele Menschen deckten sich trotzdem ein. Ein Mann starb.",
+   "link": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html",
+   "published": "2027-01-01T08:49:42+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T08:49:42+00:00",
+   "img": "https://images.tagesschau.de/image/fee66b3c-5c81-4816-b0ea-0686b7f9ff20/AAABotBUqMM/AAABnSSvrFg/16x9-big/feuerwerk-silvester-niederlande-tot-100.jpg?width=1920"
+  },
+  {
+   "id": "nd97f12ea3c",
+   "topic": "welt",
+   "title": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+   "text": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen.",
+   "link": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html",
+   "published": "2027-01-01T08:26:28+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T08:26:28+00:00",
+   "img": "https://images.tagesschau.de/image/ed62d3f2-2ca8-46f9-a021-b609fca5b150/AAABotA3shc/AAABnSSvrFg/16x9-big/fluessiggas-schiff-100.jpg?width=1920"
+  },
   {
    "id": "n3253a07c69",
    "topic": "politik",
@@ -169,7 +721,8 @@
    "source": "Tagesschau",
    "type": "Öffentlich-rechtlich",
    "lang": "de",
-   "expires": "2027-01-04T06:42:01+00:00"
+   "expires": "2027-01-04T06:42:01+00:00",
+   "img": "https://images.tagesschau.de/image/af85c9d6-dcc2-4c60-8313-a055cc694997/AAABotCt2-g/AAABnSSvrFg/16x9-big/euro-genua-italien-100.jpg?width=1920"
   },
   {
    "id": "nfd30e4132f",
@@ -207,20 +760,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2027-01-04T06:02:13+00:00",
-   "img": "https://images.tagesschau.de/image/612df7df-3326-4157-bb13-68ed93491a25/AAABos_csKw/AAABnSSvrFg/16x9-big/flaggen-usa-kanada-100.jpg?width=1920"
-  },
-  {
-   "id": "n0ced1e3b44",
-   "topic": "politik",
-   "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
-   "text": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern fanden in Berlin, München und Hamburg statt - meist friedlich, aber es gab auch Zwischenfälle.",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
-   "published": "2027-01-01T05:45:50+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-04T05:45:50+00:00",
-   "img": "https://images.tagesschau.de/image/f32ed5ab-6b7b-432d-8da2-ff513e04524a/AAABos55-PY/AAABnSSvrFg/16x9-big/berlin-silvester-128.jpg?width=1920"
+   "img": "https://images.tagesschau.de/image/ad5db158-9aca-4d2e-8f0d-185e11360fd8/AAABotBpN4A/AAABnSSvrFg/16x9-big/truck-bruecke-usa-kanada-102.jpg?width=1920"
   },
   {
    "id": "n7c5d16be41",
@@ -546,14 +1086,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2027-01-03T16:49:39+00:00",
-   "img": "https://images.tagesschau.de/image/efbeb306-c191-4247-9010-4df392d44d0e/AAABosyv47w/AAABnSSvrFg/16x9-big/wiener-philharmoniker-108.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Ukraine-Krieg - Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
-     "link": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html"
-    }
-   ]
+   "img": "https://images.tagesschau.de/image/efbeb306-c191-4247-9010-4df392d44d0e/AAABosyv47w/AAABnSSvrFg/16x9-big/wiener-philharmoniker-108.jpg?width=1920"
   },
   {
    "id": "na14cc0755f",
@@ -640,8 +1173,8 @@
    "also": [
     {
      "source": "Tagesschau",
-     "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-     "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
+     "title": "Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen",
+     "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html"
     },
     {
      "source": "Deutsche Welle",
@@ -768,8 +1301,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Ende des Tankrabatts - Spritpreise dürften deutlich steigen",
-     "link": "https://www.deutschlandfunk.de/spritpreise-duerften-deutlich-steigen-102.html"
+     "title": "Jahreswechsel - Ende des Tankrabatts: Spritpreise steigen am 1. Januar wie erwartet um rund 17 Cent",
+     "link": "https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-104.html"
     }
    ]
   },
@@ -902,8 +1435,8 @@
    "also": [
     {
      "source": "Deutschlandfunk",
-     "title": "Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
-     "link": "https://www.deutschlandfunk.de/bundesregierung-bekraeftigt-zweifel-an-voelkerrechts-konformitaet-von-us-angriff-auf-kuba-100.html"
+     "title": "Kuba - Präsident Diaz-Canel ruft nach US-Angriff zu Geschlossenheit auf",
+     "link": "https://www.deutschlandfunk.de/praesident-diaz-canel-ruft-nach-us-angriff-zu-geschlossenheit-auf-100.html"
     }
    ]
   },
@@ -948,8 +1481,8 @@
    "also": [
     {
      "source": "Tagesschau",
-     "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-     "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
+     "title": "Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen",
+     "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html"
     },
     {
      "source": "Deutschlandfunk",
@@ -1050,8 +1583,8 @@
    "also": [
     {
      "source": "Tagesschau",
-     "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-     "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
+     "title": "Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen",
+     "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html"
     },
     {
      "source": "Deutschlandfunk",
@@ -1266,563 +1799,6 @@
    "lang": "de",
    "expires": "2027-01-03T04:10:29+00:00",
    "img": "https://images.tagesschau.de/image/fc44b9d4-dac6-47ef-baae-8b8edfeba66f/AAABosmlmOA/AAABnSSvrFg/16x9-big/kuba-428.jpg?width=1920"
-  },
-  {
-   "id": "n3059e279d4",
-   "topic": "nfl",
-   "title": "2027 Pro Bowl rosters: 49ers and Bengals lead the way with a whopping 17 players combined",
-   "text": "The full rosters for the 2027 Pro Bowl were revealed Wednesday",
-   "link": "https://www.cbssports.com/nfl/news/2027-pro-bowl-rosters-49ers-bills-lead-the-way-16-players-combined/",
-   "published": "2026-12-31T04:02:36+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-05T04:02:36+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/09/10/4e79eaaf-7dcd-4f12-9fa1-22a902878ef9/brock-purdy-christian-mccaffrey.jpg"
-  },
-  {
-   "id": "nc5e85a43e8",
-   "topic": "welt",
-   "title": "Kalifornien kämpft mit Sturzfluten und Sturmböen",
-   "text": "Ein Wintersturm mit heftigem Regen und Schneefall zieht über den US-Bundesstaat Kalifornien. Haushalte sind ohne Strom, einige Viertel wurden evakuiert. In Pasadena wurde die traditionsreiche Neujahrsparade verschoben.",
-   "link": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html",
-   "published": "2026-12-31T02:44:43+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T02:44:43+00:00",
-   "img": "https://images.tagesschau.de/image/447ac85c-e99d-49c0-b7a4-92b493444615/AAABosnd1C8/AAABnSSvrFg/16x9-big/kalifornien-unwetter-130.jpg?width=1920"
-  },
-  {
-   "id": "n784cf9f0c9",
-   "topic": "nfl",
-   "title": "NFL faces first-of-its-kind scheduling conundrum if these Week 17 scenarios play out",
-   "text": "The NFL definitely doesn't want this to happen entering the final week of the season",
-   "link": "https://www.cbssports.com/nfl/news/nfl-could-settle-entire-playoff-field-before-week-18-for-first-time-ever/",
-   "published": "2026-12-31T00:21:25+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-05T00:21:25+00:00"
-  },
-  {
-   "id": "nbf638d1fe8",
-   "topic": "welt",
-   "title": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
-   "text": "Mindestens 4.400 Menschen sind laut der UN 2026 bei ihrer Flucht über eine der sechs größten Meeresrouten entweder gestorben oder werden vermisst. Besonders gefährlich bleibt das Mittelmeer.",
-   "link": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
-   "published": "2026-12-31T00:03:17+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T00:03:17+00:00",
-   "img": "https://images.tagesschau.de/image/e1ed313b-afb0-4824-8f54-ed53d5542fd5/AAABoslJz4Q/AAABnSSvrFg/16x9-big/flucht-mittelmeer-116.jpg?width=1920"
-  },
-  {
-   "id": "ncfefd25fb0",
-   "topic": "nfl",
-   "title": "Patriots vs. Broncos Wednesday injury report: Three linebackers among the sidelined",
-   "text": "The first injury report ahead of Week 17 at Gillette Stadium.",
-   "link": "https://sports.yahoo.com/nfl/articles/patriots-vs-broncos-wednesday-injury-232100915.html",
-   "published": "2026-12-30T23:21:00+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-04T23:21:00+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/25d5ed70c3c61113a0dd24355e721073.jpg"
-  },
-  {
-   "id": "nbcc61481e4",
-   "topic": "nfl",
-   "title": "Mike Evans, Deebo Samuel did not practice Wednesday",
-   "text": "The 49ers played without wide receivers Mike Evans and Deebo Samuel in last Sunday's loss to the Chiefs and both players remained out of practice on Wednesday.",
-   "link": "https://sports.yahoo.com/nfl/articles/mike-evans-deebo-samuel-did-231836069.html",
-   "published": "2026-12-30T23:18:36+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-04T23:18:36+00:00"
-  },
-  {
-   "id": "nbb5d09cd3c",
-   "topic": "politik",
-   "title": "Ukraine-Krieg - Zweitägige Waffenruhe in Kraft getreten - erneut Gefangene ausgetauscht",
-   "text": "Im Ukraine-Krieg ist eine zweitägige Waffenruhe zum Jahreswechsel in Kraft getreten. Sie begann am späten Abend um 22 Uhr und soll bis Freitag Abend gelten.",
-   "link": "https://www.deutschlandfunk.de/zweitaegige-waffenruhe-in-kraft-getreten-erneut-gefangene-ausgetauscht-100.html",
-   "published": "2026-12-30T22:43:41+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T22:43:41+00:00",
-   "img": "https://bilder.deutschlandfunk.de/4d/76/25/7d/4d76257d-6de6-4e9e-923d-9f2d0db7a2ad/soldaten-ukraine-106-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
-     "link": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "News kompakt: Zweitägige Waffenruhe in der Ukraine in Kraft getreten",
-     "link": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n8915ced6db",
-   "topic": "politik",
-   "title": "Neujahrsansprache - Bundeskanzler Merz: Schwarz-rote Koalition wird Reformkurs 2027 fortsetzen",
-   "text": "Bundeskanzler Merz dringt darauf, dass die Regierung im neuen ‌Jahr ihren Reformkurs fortsetzt.",
-   "link": "https://www.deutschlandfunk.de/bundeskanzler-merz-schwarz-rote-koalition-wird-reformkurs-2027-fortsetzen-100.html",
-   "published": "2026-12-30T22:43:41+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T22:43:41+00:00",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
-    }
-   ]
-  },
-  {
-   "id": "ndb670ffefe",
-   "topic": "politik",
-   "title": "Vor Silvester - Polizei beschlagnahmt vielerorts illegale Böller und Feuerwerkskörper",
-   "text": "Vor Silvester hat die Polizei in Deutschland an zahlreichen Orten zum Teil illegales Feuerwerk beschlagnahmt.",
-   "link": "https://www.deutschlandfunk.de/polizei-beschlagnahmt-vielerorts-illegale-boeller-und-feuerwerkskoerper-110.html",
-   "published": "2026-12-30T22:43:41+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T22:43:41+00:00",
-   "img": "https://bilder.deutschlandfunk.de/46/87/b0/e3/4687b0e3-de06-4506-aa33-f842d3d5c91e/hessen-siegbach-illegales-feuerwerk-beschlagnahme-beschlagnahmung-polizei-100-1920x1920.jpg"
-  },
-  {
-   "id": "nc7d222fa90",
-   "topic": "politik",
-   "title": "Kraftstoffe - Tankstellenverband erwartet Preissprung für Diesel und Benzin",
-   "text": "Am heutigen Silvestertag endet der sogenannte Tankrabatt, also die befristete Senkung der Energiesteuer auf Benzin und Diesel.",
-   "link": "https://www.deutschlandfunk.de/tankstellenverband-erwartet-preissprung-fuer-diesel-und-benzin-104.html",
-   "published": "2026-12-30T22:43:41+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T22:43:41+00:00"
-  },
-  {
-   "id": "na63b6578f5",
-   "topic": "politik",
-   "title": "KI-gestützte Cyberattacken - Welle von Hackerangriffen in Frankreich und Italien",
-   "text": "In Frankreich haben Unbekannte die Webseiten der Nationalversammlung und der Parlamentswahlen gehackt.",
-   "link": "https://www.deutschlandfunk.de/welle-von-hackerangriffen-in-frankreich-und-italien-102.html",
-   "published": "2026-12-30T22:43:41+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T22:43:41+00:00",
-   "img": "https://bilder.deutschlandfunk.de/7d/f5/c1/22/7df5c122-e932-49d2-bb0f-051771617dfb/tastatur-haende-100-1920x1920.jpg"
-  },
-  {
-   "id": "n4102622c43",
-   "topic": "politik",
-   "title": "Ukraine-Krieg - Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
-   "text": "Nach der Ukraine haben nun auch Lettland, Estland und Litauen angekündigt, das Wiener Neujahrskonzert nicht über ihre Rundfunkanstalten zu übertragen.",
-   "link": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html",
-   "published": "2026-12-30T22:43:41+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T22:43:41+00:00",
-   "img": "https://bilder.deutschlandfunk.de/1b/72/1c/75/1b721c75-cf6a-435c-adec-5a826499724c/tugan-sokhiev-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
-     "link": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html"
-    }
-   ]
-  },
-  {
-   "id": "n37fdd63aa1",
-   "topic": "nfl",
-   "title": "Cowboys' George Pickens fined $100,000 for violating NFL's media policy, per report",
-   "text": "The wideout reportedly hasn't spoken to reporters in over a month",
-   "link": "https://www.cbssports.com/nfl/news/cowboys-george-pickens-fined-violating-media-policy-report/",
-   "published": "2026-12-30T22:17:40+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-04T22:17:40+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/30/4a1b382a-e4b9-4c80-ad85-8f08d19ddaaa/gp.jpg"
-  },
-  {
-   "id": "n620ed9209f",
-   "topic": "politik",
-   "title": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
-   "text": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart, in Berlin und in Dortmund.",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-   "published": "2026-12-30T21:38:30+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T21:38:30+00:00",
-   "img": "https://images.tagesschau.de/image/948b45ef-2703-4a38-a30f-87df6aa54fc2/AAABoseWIRk/AAABnSSvrFg/16x9-big/pyrotechnik-174.jpg?width=1920"
-  },
-  {
-   "id": "n2fbfc41617",
-   "topic": "nfl",
-   "title": "Rams QB Stetson Bennett suspended for remainder of regular season, Ty Simpson to become backup",
-   "text": "With the former Georgia star sidelined for the final two weeks of the regular season, rookie Ty Simpson steps in as Matthew Stafford's primary backup",
-   "link": "https://www.cbssports.com/nfl/news/rams-qb-stetson-bennett-suspended-two-games-performance-enhacing-substance/",
-   "published": "2026-12-30T21:27:17+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-04T21:27:17+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/30/3b492c72-41aa-4683-9139-2074f906ba87/stetson.jpg"
-  },
-  {
-   "id": "n7d33856e16",
-   "topic": "welt",
-   "title": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
-   "text": "Zum Jahreswechsel sollen erneut für 48 Stunden die Waffen schweigen. Gleichzeitig tauschen die Ukraine und Russland weitere Kriegsgefangene aus. Kurz vor Inkrafttreten der Feuerpause gab es aber nochmals heftige Angriffe.",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
-   "published": "2026-12-30T21:17:57+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T21:17:57+00:00",
-   "img": "https://images.tagesschau.de/image/1e4eea8b-ab66-4392-9284-d710dabb12dc/AAABosiS6HU/AAABnSSvrFg/16x9-big/ukraine-waffenruhe-154.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Ukraine-Krieg - Waffenruhe zum Jahreswechsel endet am Abend",
-     "link": "https://www.deutschlandfunk.de/waffenruhe-zum-jahreswechsel-endet-am-abend-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "News kompakt: Zweitägige Waffenruhe in der Ukraine in Kraft getreten",
-     "link": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n7c22f84059",
-   "topic": "politik",
-   "title": "Letztes Programmkino: Gießener Kinocenter schließt nach über 100 Jahren",
-   "text": "Nach über 100 Jahren fällt an Silvester im Gießener Programmkino der letzte Vorhang. Das Kinocenter schließt, weil sich der Betrieb nicht mehr rechnet. Für Cineasten ein schwerer Schlag – doch es gibt zumindest ein kleines Trostpflaster.",
-   "link": "https://www.hessenschau.de/kultur/letztes-programmkino-giessener-kinocenter-schliesst-nach-ueber-100-jahren-v1,kinocenter-giessen-schliessung-programmkino-100.html",
-   "published": "2026-12-30T20:16:20+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T20:16:20+00:00",
-   "img": "https://www.hessenschau.de/kultur/kinocenter-giessen-schliessung-tag-100~_t-1798661777119_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n6d5cc376e4",
-   "topic": "it",
-   "title": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
-   "text": "Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle – mit und ohne Abo.",
-   "link": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-30T19:00:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2027-01-04T19:00:00+00:00"
-  },
-  {
-   "id": "n8f997546db",
-   "topic": "it",
-   "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
-   "text": "Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview.",
-   "link": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-30T18:57:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2027-01-04T18:57:00+00:00"
-  },
-  {
-   "id": "n1f515d8fce",
-   "topic": "wirtschaft",
-   "title": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
-   "text": "2026 war ein wechselhaftes Jahr an der Börse. Rekordhochs trafen auf geopolitische Schocks, Inflations- und Zinsängste. Die KI-Branche erlebte ein Wechselbad der Gefühle. Von Till Bücker.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
-   "published": "2026-12-30T18:37:32+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T18:37:32+00:00",
-   "img": "https://images.tagesschau.de/image/44fb6a56-bad1-4143-8a18-dc5c2550d81c/AAABoshSv7w/AAABnSSvrFg/16x9-big/boerse-620.jpg?width=1920"
-  },
-  {
-   "id": "n16def7a4a5",
-   "topic": "wirtschaft",
-   "title": "Snap schließt Vergleich im Jugendschutz-Streit in den USA",
-   "text": "Der App Snapchat wird vorgeworfen, junge Nutzer süchtig zu machen. Jetzt will der Betreiber Snap bis zu eine halbe Milliarde Dollar zahlen, um Klagen in den USA beizulegen. Zudem soll es neue Regeln für die Nutzung der App geben.",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html",
-   "published": "2026-12-30T18:35:56+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T18:35:56+00:00",
-   "img": "https://images.tagesschau.de/image/f07eb997-530d-4bbd-9b54-23733988e395/AAABosg8yOM/AAABnSSvrFg/16x9-big/snapchat-118.jpg?width=1920"
-  },
-  {
-   "id": "n08f113399c",
-   "topic": "wirtschaft",
-   "title": "Wirtschaft vor acht vom 29.12.2026",
-   "text": "Wirtschaft vor acht vom 29.12.2026",
-   "link": "https://www.tagesschau.de/video/video-1708848.html",
-   "published": "2026-12-30T18:22:01+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T18:22:01+00:00",
-   "img": "https://images.tagesschau.de/image/ac77026a-e52b-4d3b-8e07-98b88e4a1d93/AAABosgv3d0/AAABnSSvrFg/16x9-big/sendungsbild-1850190.jpg?width=1920"
-  },
-  {
-   "id": "n8caa2175d8",
-   "topic": "wirtschaft",
-   "title": "Gucci-Chefs sprechen abfällig über Kundschaft",
-   "text": "\"Verrückte Leute\", die man melken könne \"wie Kühe\": Intern ziehen Gucci-Unternehmensspitzen über ihre reiche Kundschaft her. Ein geleaktes Video kursiert im Internet, und auch die Börse reagiert.",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/gucci-lucademeo-100.html",
-   "published": "2026-12-30T18:21:58+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T18:21:58+00:00",
-   "img": "https://images.tagesschau.de/image/965126d1-82a6-42ae-91bf-5fedcee70df6/AAABosf86kY/AAABnSSvrFg/16x9-big/gucci-122.jpg?width=1920"
-  },
-  {
-   "id": "n2ca9f4dee7",
-   "topic": "politik",
-   "title": "OVG-Urteil: Kontrollen an Grenze zu Luxemburg 2025 waren rechtmäßig",
-   "text": "Ein Jura-Professor hatte gegen die Kontrollen 2025 an der Grenze zu Luxemburg geklagt. In erster Instanz bekam er recht, das Oberverwaltungsgericht entschied nun anders. Der Fall hat grundsätzliche Bedeutung. Von C. Kehlbach und M.-M. Nordhardt.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/grenzkontrollen-ovg-urteil-schengen-luxemburg-100.html",
-   "published": "2026-12-30T18:01:48+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T18:01:48+00:00",
-   "img": "https://images.tagesschau.de/image/3bc3855b-97cf-480c-ae84-f20748d280fb/AAABosgdhlU/AAABnSSvrFg/16x9-big/grenzkontrolle-luxemburg-100.jpg?width=1920"
-  },
-  {
-   "id": "ncd0a87a284",
-   "topic": "ki",
-   "title": "Medizin-Fachjournal macht KI-Prüfung zum festen Bestandteil des Peer-Review-Prozesses",
-   "text": "NEJM AI senkt ab 2027 die Mindestzahl externer Peer-Reviews von zwei auf eines und ergänzt den Prüfprozess fest durch KI-gestützte Redaktionsanalysen. Grund ist die wachsende Einreichungsflut bei gleichzeitigem Gutachtermangel. Die KI darf Fehler aufzeigen, aber keine Empfehlungen aussprechen. Alle Entscheidungen …",
-   "link": "https://the-decoder.de/medizin-fachjournal-macht-ki-pruefung-zum-festen-bestandteil-des-peer-review-prozesses/",
-   "published": "2026-12-30T17:55:22+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2027-01-06T17:55:22+00:00",
-   "img": "https://the-decoder.de/wp-content/uploads/2026/12/stethoskop_medical.png"
-  },
-  {
-   "id": "n162cd87891",
-   "topic": "it",
-   "title": "Trump-Beiträge in Echtzeit: Richter hält API-Zugang für wohl verfassungswidrig",
-   "text": "Seit dem Sommer kann man für viel Geld schneller erfahren, was Donald Trump auf Truth Social schreibt. Ein Richter hält das für wohl verfassungswidrig.",
-   "link": "https://www.heise.de/news/Trump-Beitraege-in-Echtzeit-Richter-haelt-API-Zugang-fuer-wohl-verfassungswidrig-11573649.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-30T17:51:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2027-01-04T17:51:00+00:00"
-  },
-  {
-   "id": "n0fb475672d",
-   "topic": "ki",
-   "title": "Elon Musks KI-Firma SpaceXSI trainierte Grok heimlich mit Claude-Antworten",
-   "text": "SpaceX hat laut New York Times über ein Jahr lang heimlich Anthropic-Modelle genutzt, um Grok zu trainieren. Nach Sperren wichen Ingenieure auf Privatkonten und Drittanbieter aus, bis SpaceX nach einer Beschwerde Projekte mit Hunderten Beteiligten beendete. Ein offener Bruch blieb aus, wahrscheinlich auch weil …",
-   "link": "https://the-decoder.de/elon-musks-ki-firma-spacexsi-trainierte-grok-heimlich-mit-claude-antworten/",
-   "published": "2026-12-30T17:25:15+00:00",
-   "source": "THE DECODER",
-   "type": "Fachmedium (KI)",
-   "lang": "de",
-   "expires": "2027-01-06T17:25:15+00:00"
-  },
-  {
-   "id": "ndd41cf125d",
-   "topic": "it",
-   "title": "Keine EU-Genehmigung: PV-Branche befürchtet Fehlstart ins Solarjahr 2027",
-   "text": "Die Koalition hat lange um die Reform des EEG gerungen. Nun gibt es noch keine EU-Genehmigung für die neuen Förderregeln für Solarstrom. ( Solarenergie , Politik )",
-   "link": "https://www.golem.de/news/keine-eu-genehmigung-pv-branche-befuerchtet-fehlstart-ins-solarjahr-2027-2612-216847.html",
-   "published": "2026-12-30T17:14:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2027-01-04T17:14:02+00:00",
-   "img": "https://www.golem.de/2612/216847-616433-616431_rc.jpg"
-  },
-  {
-   "id": "n85ab72d844",
-   "topic": "welt",
-   "title": "Wie die EU größer werden soll",
-   "text": "Montenegro, Albanien, Serbien: Die EU-Erweiterung wird auch 2027 eines der Brüsseler Top-Themen. Dabei geht es um die Frage, ob die Staaten reif für den Beitritt sind - und inwieweit die EU selbst überhaupt aufnahmebereit ist. Von T. Spickhofen.",
-   "link": "https://www.tagesschau.de/ausland/europa/eu-erweiterung-erwartungen-kos-100.html",
-   "published": "2026-12-30T17:13:37+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T17:13:37+00:00",
-   "img": "https://images.tagesschau.de/image/7af8bb72-d164-41d1-966d-52ebb1008b01/AAABoqLc1eE/AAABnSSvrFg/16x9-big/kos-spajic-byrne-100.jpg?width=1920"
-  },
-  {
-   "id": "n222687f87c",
-   "topic": "it",
-   "title": "(g+) Private Finanzplanung: Fünf Wege zu einem besseren Umgang mit Geld",
-   "text": "Die Financial Times hat Finanzexperten befragt und ausprobiert, wie KI beim Umgang mit Geld helfen kann. Unsere heutige Leseempfehlung. Von Claer Barrett ( Finanzen , KI )",
-   "link": "https://www.golem.de/news/private-finanzplanung-fuenf-wege-zu-einem-besseren-umgang-mit-geld-2612-216834.html",
-   "published": "2026-12-30T17:00:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2027-01-04T17:00:02+00:00",
-   "img": "https://www.golem.de/2612/216834-616375-616373_rc.jpg"
-  },
-  {
-   "id": "n0b8ca7b992",
-   "topic": "politik",
-   "title": "Hessen am Abend: Von guten Vorsätzen und einem Wildschwein, das ein Kuschel-Yak war",
-   "text": "Zwei Frauen mit Genitalverstümmelung zu Unrecht am Flughafen festgehalten, KI-Eilanträge überschwemmen Hessens Sozialgerichte und ein vermeintlich totes Wildschwein sorgt für Aufregung. Das und mehr gibt es in Sven-Oliver Schibats Blick auf den Tag.",
-   "link": "https://www.hessenschau.de/hessen-am-abend/hessen-am-abend-von-guten-vorsaetzen-und-einem-wildschwein-das-ein-kuschel-yak-war-v1,hessen-am-abend-mittwoch-302.html",
-   "published": "2026-12-30T16:57:19+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T16:57:19+00:00",
-   "img": "https://www.hessenschau.de/panorama/hessen-am-abend-1006~_t-1798642542571_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n83767ab372",
-   "topic": "welt",
-   "title": "Deutschlands außenpolitische Herausforderungen 2027",
-   "text": "Neben wenigen Hoffnungsschimmern sieht die Bundesregierung außenpolitisch weiterhin viele dunkle Wolken. Und die eigene Bevölkerung ist kriegs- und krisenmüde geworden.",
-   "link": "https://www.dw.com/de/deutschlands-außenpolitische-herausforderungen-2027/a-80132972?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-30T16:56:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2027-01-03T16:56:00+00:00",
-   "img": "https://static.dw.com/image/75800988_302.jpg"
-  },
-  {
-   "id": "n8b6a10ad18",
-   "topic": "it",
-   "title": "Facebook sperrt „Aktivistmuss“ mit 267.000 Followern",
-   "text": "Hunderttausende Follower, mehr als zwölf Jahre gegen Hass im Netz – dann sperrt Facebook „Aktivistmuss“. Die Begründung sorgt bei den Initiatoren für Empörung.",
-   "link": "https://www.heise.de/news/Facebook-sperrt-Aktivistmuss-mit-267-000-Followern-11573789.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-30T16:48:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2027-01-04T16:48:00+00:00"
-  },
-  {
-   "id": "nd07f1d138b",
-   "topic": "politik",
-   "title": "Staatsanwaltschaft - Hauseinsturz in Leverkusen: Haftbefehl gegen Bewohner erlassen",
-   "text": "Nach dem Hauseinsturz in Leverkusen hat die Staatsanwaltschaft einen Haftbefehl gegen den 56-jährigen Beschuldigten erlassen. Dieser laute unter anderem auf dringenden Verdacht des achtfachen Mordes sowie der Herbeiführung einer Sprengstoffexplosion, teilten Polizei und Staatsanwaltschaft in Köln mit.",
-   "link": "https://www.deutschlandfunk.de/hauseinsturz-in-leverkusen-haftbefehl-gegen-bewohner-erlassen-100.html",
-   "published": "2026-12-30T16:46:33+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T16:46:33+00:00",
-   "img": "https://bilder.deutschlandfunk.de/22/01/05/5a/2201055a-d7e6-47bd-833e-76e1f8e138b0/leverkusen-hauseinsturz-tote-100-1920x1920.jpg"
-  },
-  {
-   "id": "n0bf8a84448",
-   "topic": "politik",
-   "title": "Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
-   "text": "Die Bundesregierung hat ihre Zweifel an der Völkerrechts-Konformität des US-Angriffs auf Kuba bekräftigt. Ein Regierungssprecher sagte in Berlin, auf Grundlage des bisher Präsentierten komme die Bundesregierung nicht zum Schluss, dass der Militärschlag im Einklang mit dem Völkerrecht erfolgt sei.",
-   "link": "https://www.deutschlandfunk.de/bundesregierung-bekraeftigt-zweifel-an-voelkerrechts-konformitaet-von-us-angriff-auf-kuba-100.html",
-   "published": "2026-12-30T16:46:33+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T16:46:33+00:00",
-   "img": "https://bilder.deutschlandfunk.de/1a/bf/be/79/1abfbe79-0781-4b6c-8a85-2d39d9f685ae/cuba-nach-dem-angriff-havanna-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Nach dem US-Angriff: Kuba zwischen Angst und Ungewissheit",
-     "link": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n1977a0be4c",
-   "topic": "politik",
-   "title": "Innere Sicherheit - Polizeigewerkschaft besorgt wegen Aufrufen zu \"Chaos\" in Silvesternacht",
-   "text": "Die Gewerkschaft der Polizei warnt vor möglichen Ausschreitungen in der Silvesternacht.",
-   "link": "https://www.deutschlandfunk.de/polizeigewerkschaft-besorgt-wegen-aufrufen-zu-chaos-in-silvesternacht-100.html",
-   "published": "2026-12-30T16:46:33+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T16:46:33+00:00",
-   "img": "https://bilder.deutschlandfunk.de/bc/3a/7f/8a/bc3a7f8a-2b91-4558-ba7b-933eb84373eb/silvester-berlin-polizei-gdp-100-1920x1920.jpg"
-  },
-  {
-   "id": "nbde7c7bb48",
-   "topic": "politik",
-   "title": "\"Ally Pally\" - Darts-WM: Schindler scheitert im Achtelfinale am Briten Gilding",
-   "text": "Bei der Darts-Weltmeisterschaft in London hat Martin Schindler den erstmaligen Einzug ins Viertelfinale verpasst.",
-   "link": "https://www.deutschlandfunk.de/darts-wm-schindler-scheitert-im-achtelfinale-am-briten-gilding-100.html",
-   "published": "2026-12-30T16:46:33+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T16:46:33+00:00",
-   "img": "https://bilder.deutschlandfunk.de/a2/ce/1a/f3/a2ce1af3-b056-42e2-85c8-cadbfe7da225/darts-martin-schindler-london-alexandra-palace-wm-niederlage-achtelfinale-100-1920x1920.jpg"
-  },
-  {
-   "id": "n5de0c5d2a2",
-   "topic": "politik",
-   "title": "Angriffskrieg - Großer Gefangenenaustausch zwischen Russland und der Ukraine - Eingeschlossene Bergleute befreit",
-   "text": "Beim bisher größten Gefangenenaustausch zwischen der Ukraine und Russland läuft die letzte Phase mit der geplanten Übergabe von insgesamt 1.400 Soldaten.",
-   "link": "https://www.deutschlandfunk.de/grosser-gefangenenaustausch-zwischen-russland-und-der-ukraine-eingeschlossene-bergleute-befreit-100.html",
-   "published": "2026-12-30T16:46:33+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T16:46:33+00:00",
-   "img": "https://bilder.deutschlandfunk.de/0e/0d/d7/b6/0e0dd7b6-5370-47e5-b32f-c9a65b696133/grosser-gefangengenaustausch-silvester-ukraine-russland-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
-     "link": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "News kompakt: Zweitägige Waffenruhe in der Ukraine in Kraft getreten",
-     "link": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-xml-mrss"
-    }
-   ]
-  },
-  {
-   "id": "n9a525c05fc",
-   "topic": "politik",
-   "title": "Ostafrika - Sudan und Äthiopien werfen sich gegenseitig Unterstützung von Milizen vor",
-   "text": "Der Sudan und Äthiopien haben sich gegenseitig die Unterstützzung von Milizen vorgeworfen.",
-   "link": "https://www.deutschlandfunk.de/sudan-und-aethiopien-werfen-sich-gegenseitig-unterstuetzung-von-milizen-vor-100.html",
-   "published": "2026-12-30T16:46:33+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-01T16:46:33+00:00",
-   "img": "https://bilder.deutschlandfunk.de/1c/35/84/7b/1c35847b-e58d-47f5-b30e-15aedb674c10/sudan-suedsudan-angriff-drohnen-gefechte-100-1920x1920.jpg"
   }
  ]
 }
