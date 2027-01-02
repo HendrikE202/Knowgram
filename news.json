@@ -1,55 +1,652 @@
 {
- "generated": "2027-01-02T06:18:21.262039+00:00",
+ "generated": "2027-01-02T16:17:00.679146+00:00",
  "briefing": [
-  "nc2e4a3dec1",
-  "n272b331981",
+  "ncc8aa03cff",
+  "n4a108c97e1",
+  "na67a99cdb3",
+  "n0584f04947",
   "nf89767b404",
-  "n4007efcdc3",
-  "nfa898e8506",
-  "ne249fdce04",
-  "n7d28848d1b",
-  "n586af2614d",
-  "nab3bed278a"
+  "nd2d8998c79",
+  "nea06219161",
+  "n8bdb5016d4",
+  "na1098dd649"
  ],
  "ranked": [
   {
-   "id": "nc2e4a3dec1",
-   "s": 32.9
+   "id": "ncc8aa03cff",
+   "s": 42.6
   },
   {
-   "id": "n272b331981",
-   "s": 32.0
+   "id": "n4a108c97e1",
+   "s": 40.5
+  },
+  {
+   "id": "na67a99cdb3",
+   "s": 33.0
+  },
+  {
+   "id": "n0584f04947",
+   "s": 30.4
   },
   {
    "id": "nf89767b404",
-   "s": 29.8
+   "s": 27.3
   },
   {
-   "id": "n4007efcdc3",
-   "s": 27.0
-  },
-  {
-   "id": "nfa898e8506",
+   "id": "nd2d8998c79",
    "s": 23.0
   },
   {
-   "id": "ne249fdce04",
+   "id": "nea06219161",
    "s": 23.0
   },
   {
-   "id": "n7d28848d1b",
-   "s": 23.0
+   "id": "n8bdb5016d4",
+   "s": 22.9
   },
   {
-   "id": "n586af2614d",
-   "s": 22.0
-  },
-  {
-   "id": "nab3bed278a",
-   "s": 19.0
+   "id": "na1098dd649",
+   "s": 17.0
   }
  ],
  "items": [
+  {
+   "id": "n8aae7cafb9",
+   "topic": "politik",
+   "title": "Auf diesen Zugstrecken baut die Bahn im Jahr 2027: Übersicht für Hessen",
+   "text": "Die Bauoffensive der Deutschen Bahn geht weiter. Der Konzern will 2027 wieder mehr als eine Milliarde Euro in die Schienen in Hessen investieren. Hier folgt die lange Liste der fest geplanten Vorhaben - zu der im Laufe des Jahres weitere dazukommen dürften.",
+   "link": "https://www.hessenschau.de/wirtschaft/auf-diesen-zugstrecken-baut-die-bahn-im-jahr-2027-uebersicht-fuer-hessen-v1,bahn-baustellen-108.html",
+   "published": "2027-01-02T16:09:26+00:00",
+   "source": "hessenschau (hr)",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-06T16:09:26+00:00",
+   "img": "https://www.hr.de/app/news/tagesschau/tagesschau-image-193216~_t-1798469149014_v-16to9.jpg",
+   "tag": "Hessen"
+  },
+  {
+   "id": "na2c8b4ba31",
+   "topic": "politik",
+   "title": "Krieg im Nahen Osten - Nach US-israelischen Angriffen: Iran greift Ölindustrie in Saudien-Arabien und Vereinigten Arabischen Emiraten an",
+   "text": "Als Reaktion auf die amerikanisch-israelischen Luftangriffe auf den Iran haben die Revolutionsgarden Vergeltungsschläge gegen petrochemische Anlagen in Saudi-Arabien und den Vereinigten Arabischen Emiraten geflogen.",
+   "link": "https://www.deutschlandfunk.de/nach-us-israelischen-angriffen-iran-greift-oelindustrie-in-saudien-arabien-und-vereinigten-arabische-106.html",
+   "published": "2027-01-02T16:06:48+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T16:06:48+00:00"
+  },
+  {
+   "id": "nea06219161",
+   "topic": "politik",
+   "title": "Newsblog zur Lage im Nahen Osten - Hegseth: USA wollen \"mit Bomben verhandeln\"",
+   "text": "+++ Revolutionsgarden: Haben acht Tanker in Golfregion angegriffen. +++ USA wollen laut Verteidigungsminister Hegseth mit Bomben verhandeln. +++ Trump gibt Pressekonferenz. +++ Eisenkot: Israel strebt \"kurzen\" Militäreinsatz gegen Iran an. +++ Weitere Informationen im Newsblog:",
+   "link": "https://www.deutschlandfunk.de/hegseth-usa-wollen-mit-bomben-verhandeln-100.html",
+   "published": "2027-01-02T16:06:48+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T16:06:48+00:00",
+   "img": "https://bilder.deutschlandfunk.de/e0/ac/85/bb/e0ac85bb-7d69-4404-98fb-7b64aaf0c361/trump-pressekonferenz-iran-100-1920x1920.jpg"
+  },
+  {
+   "id": "na67a99cdb3",
+   "topic": "politik",
+   "title": "Hintergrund - \"Mutter aller Bomben\" von der US-Armee im Iran eingesetzt",
+   "text": "Bei den jüngsten Angriffen auf den Iran haben die USA nach eigenen Angaben auch ihre stärkste nicht-atomare Bombe eingesetzt: Die als \"Mutter aller Bomben\" bezeichnete Bombe wurde demnach auf eine von den iranischen Revolutionsgarden genutzte Insel abgeworfen.",
+   "link": "https://www.deutschlandfunk.de/mutter-aller-bomben-von-der-us-armee-im-iran-eingesetzt-100.html",
+   "published": "2027-01-02T16:06:48+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T16:06:48+00:00",
+   "img": "https://bilder.deutschlandfunk.de/99/c5/b0/91/99c5b091-c5a1-4485-94f0-3b14852978e4/mother-of-all-bombs-100-1280x1280.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "\"Mutter aller Bomben\": Wie \"GBU-43\" wirkt - und was ihr Einsatz bedeutet",
+     "link": "https://www.tagesschau.de/ausland/amerika/bombe-gbu-43-superbombe-100.html"
+    }
+   ]
+  },
+  {
+   "id": "nd2d8998c79",
+   "topic": "politik",
+   "title": "Großoffensive gegen Iran - Internationale Besorgnis nach Eskalation im Nahen Osten - EU fordert Rückkehr zur Diplomatie",
+   "text": "Die Eskalation im Nahen Osten hat international Besorgnis ausgelöst.",
+   "link": "https://www.deutschlandfunk.de/internationale-besorgnis-nach-eskalation-im-nahen-osten-eu-fordert-rueckkehr-zur-diplomatie-100.html",
+   "published": "2027-01-02T16:06:48+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T16:06:48+00:00",
+   "img": "https://bilder.deutschlandfunk.de/78/4c/84/22/784c8422-aae9-4005-96cd-59bc21fc82ca/von-der-leyen-142-1920x1920.jpg"
+  },
+  {
+   "id": "na1d5684c28",
+   "topic": "politik",
+   "title": "Iran-Krieg - \"Wirtschaftsweise\" Schnitzer: \"Neuer Energiepreisschock droht\"",
+   "text": "Die Vorsitzende des Wirtschafts-Sachverständigenrats, Schnitzer, warnt vor einem Energiepreisschock. Eine solche Entwicklung infolge der erneuten Eskalation im Iran-Krieg würde Deutschland und die Wirtschaft hierzulande doppelt hart treffen, sagte die Ökonomin der Deutschen Presse-Agentur.",
+   "link": "https://www.deutschlandfunk.de/wirtschaftsweise-schnitzer-neuer-energiepreisschock-droht-100.html",
+   "published": "2027-01-02T16:06:48+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T16:06:48+00:00",
+   "img": "https://bilder.deutschlandfunk.de/80/4c/29/a2/804c29a2-7195-4e51-99cd-5409d6bbfef9/monika-schnitzer-wirtschaftsweise-100-1920x1920.jpg"
+  },
+  {
+   "id": "ne4e1904ff5",
+   "topic": "politik",
+   "title": "Deutsche NGO - Sea Watch: \"Mindestens 25 tote Migranten im Mittelmeer\"",
+   "text": "Bei einem Unglück im Mittelmeer sind vermutlich mindestens 25 Migranten ums Leben gekommen.",
+   "link": "https://www.deutschlandfunk.de/sea-watch-mindestens-25-tote-migranten-im-mittelmeer-100.html",
+   "published": "2027-01-02T16:06:48+00:00",
+   "source": "Deutschlandfunk",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-04T16:06:48+00:00",
+   "img": "https://bilder.deutschlandfunk.de/a0/b2/48/f5/a0b248f5-4764-4e8b-ab55-9d09330a9b53/bootsfluechtlinge-lampedusa-mittelmeer-schiff-boot-100-1920x1920.jpg"
+  },
+  {
+   "id": "n1da46f829b",
+   "topic": "nfl",
+   "title": "Cleveland Browns: Some fun milestones still in play with two games to go",
+   "text": "In addition to the playoffs, a handful of Cleveland players are within reach of some franchise records.",
+   "link": "https://sports.yahoo.com/nfl/articles/cleveland-browns-fun-milestones-still-160252929.html",
+   "published": "2027-01-02T16:02:52+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-07T16:02:52+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/f45a8cc8baab92238928e926cb1291e6.jpg"
+  },
+  {
+   "id": "n3355269bea",
+   "topic": "nfl",
+   "title": "Unsung hero: Ty Okada has stabilized the back end for the Seahawks defense",
+   "text": "Ty Okada has filled in brilliantly after Coby Bryant left for the Bears.",
+   "link": "https://sports.yahoo.com/nfl/articles/unsung-hero-ty-okada-stabilized-160000312.html",
+   "published": "2027-01-02T16:00:00+00:00",
+   "source": "Yahoo Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-07T16:00:00+00:00",
+   "img": "https://media.zenfs.com/en/sb_nation_articles_115/cc9bde04896117705b0c0d9562b53f8c.jpg"
+  },
+  {
+   "id": "nac03ad32a2",
+   "topic": "it",
+   "title": "heise+ | Was Sie über Sicherheit und Datenschutz bei d-you wissen sollten",
+   "text": "Haben Hacker wirklich einen digitalen Ausweis aus d-you geklaut? Wir besprechen die wichtigsten Sicherheits- und Datenschutzfragen zur digitalen Brieftasche.",
+   "link": "https://www.heise.de/ratgeber/Was-Sie-ueber-Sicherheit-und-Datenschutz-bei-d-you-wissen-sollten-11565674.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "published": "2027-01-02T16:00:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-07T16:00:00+00:00"
+  },
+  {
+   "id": "n8bdb5016d4",
+   "topic": "welt",
+   "title": "Angriff auf Iran: Trump will vollständigen Sieg über Teheran",
+   "text": "US-Präsident Trump will den Krieg gegen Iran so lange fortsetzen, bis dieser niemals mehr Atomwaffen besitzen wird. Er bezeichnete die US-Demokraten als \"beste Waffe\" der Iraner und erhob schwere Vorwürfe gegen sie.",
+   "link": "https://www.tagesschau.de/ausland/usa-iran-reaktionen-102.html",
+   "published": "2027-01-02T15:52:13+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-05T15:52:13+00:00",
+   "img": "https://images.tagesschau.de/image/cf23e071-f003-4284-96ac-716aff11332f/AAABotcZ-Kw/AAABnSSvrFg/16x9-big/donald-trump-pressekonferenz-100.jpg?width=1920"
+  },
+  {
+   "id": "n270af028c9",
+   "topic": "nfl",
+   "title": "Chargers vs. Chiefs prediction: Kansas City looks to clinch playoff berth",
+   "text": "A victory would also keep Andy Reid's squad alive in the AFC West race, while Los Angeles tries to play spoiler behind an improved offense under interim coordinator Shane Day",
+   "link": "https://www.cbssports.com/nfl/news/chargers-vs-chiefs-prediction-odds-how-to-watch/",
+   "published": "2027-01-02T15:38:25+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-07T15:38:25+00:00"
+  },
+  {
+   "id": "n47854fa4b0",
+   "topic": "welt",
+   "title": "Europäische Union: Eskalation in Nahost bedroht den Weltfrieden",
+   "text": "EU-Kommissionschefin von der Leyen und EU-Ratspräsident Costa rufen die Konfliktparteien auf, an den Verhandlungstisch zurückzukehren. Deutschland verschärft seine Reisewarnungen.",
+   "link": "https://www.dw.com/de/europäische-union-eskalation-in-nahost-bedroht-den-weltfrieden/a-80335322?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2027-01-02T15:38:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2027-01-06T15:38:00+00:00",
+   "img": "https://static.dw.com/image/74479266_302.jpg"
+  },
+  {
+   "id": "n1bce006ce9",
+   "topic": "politik",
+   "title": "App \"d-you\" startet - Ab heute dient das Handy auch als digitaler Ausweis",
+   "text": "Das Smartphone ist für die meisten Menschen immer dabei. Es soll nun auch als Ausweis dienen. Ab heute lässt sich die dafür nötige App \"d-you\" downloaden. Der Personalausweis in Form der bekannten Plastikkarte gilt weiter wie bisher.",
+   "link": "https://www.tagesschau.de/inland/gesellschaft/digitaler-ausweis-d-you-100.html",
+   "published": "2027-01-02T15:28:49+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-05T15:28:49+00:00",
+   "img": "https://images.tagesschau.de/image/484e2da4-e04e-4251-ac86-014407addc51/AAABotZ01ig/AAABnSSvrFg/16x9-big/smartphone-d-you-app-102.jpg?width=1920"
+  },
+  {
+   "id": "n1dff73d2eb",
+   "topic": "politik",
+   "title": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+   "text": "Nach den Angriffen der USA und Israels auf den Iran zeigt sich die Bundesregierung besorgt. Parteien kritisieren die Eskalation und warnen vor Folgen für Sicherheit und Energiepreise.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html",
+   "published": "2027-01-02T15:12:04+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-05T15:12:04+00:00",
+   "img": "https://images.tagesschau.de/image/a9d33043-ab17-4b78-a9e6-1dfec4800940/AAABotYFJ7U/AAABnSSvrFg/16x9-big/friedrich-merz-574.jpg?width=1920",
+   "also": [
+    {
+     "source": "Golem.de",
+     "title": "Operation Covenant of Truth: USA und Israel greifen Iran erneut an",
+     "link": "https://www.golem.de/news/operation-covenant-of-truth-usa-und-israel-greifen-iran-erneut-an-2701-216875.html"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "title": "Nahost - Angriffe der USA und Israels auf den Iran - Gegenangriffe auf Israel und arabische Staaten",
+     "link": "https://www.deutschlandfunk.de/angriffe-der-usa-und-israels-auf-den-iran-gegenangriffe-auf-israel-und-arabische-staaten-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n11ecd7667b",
+   "topic": "wirtschaft",
+   "title": "Sorge vor hohen Energiepreisen - Reiche will sich auf EU-Ebene absprechen",
+   "text": "Nach den Angriffen auf Iran gibt es Warnungen vor einem erneuten Energiepreisschock und weiter steigenden Kraftstoffpreisen. Ministerin Reiche will sich schnell mit den EU-Partnern beraten.",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/iran-usa-israel-energiepreise-sorge-100.html",
+   "published": "2027-01-02T15:09:03+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-05T15:09:03+00:00",
+   "img": "https://images.tagesschau.de/image/7f537002-403e-4756-965d-eed4fb1ba8cd/AAABotbK4z4/AAABnSSvrFg/16x9-big/katherina-reiche-180.jpg?width=1920"
+  },
+  {
+   "id": "nf274ed7ac0",
+   "topic": "welt",
+   "title": "Irankrieg flammt wieder auf: Tote, Zerstörungen und Drohungen",
+   "text": "Israel und die USA haben eine neue Großoffensive gegen den Iran gestartet. Die Führung in Teheran reagiert mit Raketenangriffen auf Israel und andere Länder der Region.",
+   "link": "https://www.dw.com/de/irankrieg-flammt-wieder-auf-tote-zerstörungen-und-drohungen/a-80334707?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2027-01-02T15:03:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2027-01-06T15:03:00+00:00",
+   "img": "https://static.dw.com/image/80335205_302.jpg"
+  },
+  {
+   "id": "na77e015f1f",
+   "topic": "welt",
+   "title": "Luftverkehr wegen Nahost-Eskalation stark beeinträchtigt",
+   "text": "Die neue Großoffensive gegen den Iran hat weit über die Region Auswirkungen: Lufträume sind gesperrt, Flüge wurden umgeleitet, Passagiere sind gestrandet.",
+   "link": "https://www.dw.com/de/luftverkehr-wegen-nahost-eskalation-stark-beeinträchtigt/a-80335571?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2027-01-02T15:01:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2027-01-06T15:01:00+00:00",
+   "img": "https://static.dw.com/image/80335528_302.jpg"
+  },
+  {
+   "id": "n8ff5870591",
+   "topic": "it",
+   "title": "Operation Covenant of Truth: USA und Israel greifen Iran erneut an",
+   "text": "Trump hat Angriffe auf Iran bekanntgemacht. Vieles zu Zielen, Schäden und möglichen Toten in der Führung ist bislang unbestätigt. ( Militär , Politik )",
+   "link": "https://www.golem.de/news/operation-covenant-of-truth-usa-und-israel-greifen-iran-erneut-an-2701-216875.html",
+   "published": "2027-01-02T14:52:02+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-07T14:52:02+00:00",
+   "img": "https://www.golem.de/2701/216875-616599-616597_rc.jpg",
+   "also": [
+    {
+     "source": "Tagesschau",
+     "title": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "title": "Nahost - Angriffe der USA und Israels auf den Iran - Gegenangriffe auf Israel und arabische Staaten",
+     "link": "https://www.deutschlandfunk.de/angriffe-der-usa-und-israels-auf-den-iran-gegenangriffe-auf-israel-und-arabische-staaten-100.html"
+    }
+   ]
+  },
+  {
+   "id": "ncc8aa03cff",
+   "topic": "welt",
+   "title": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
+   "text": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen - nach iranischen Angaben soll es fast 100 Tote gegeben haben. Das Regime reagierte mit Gegenschlägen. International gibt es Kritik.",
+   "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
+   "published": "2027-01-02T14:50:50+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-05T14:50:50+00:00",
+   "img": "https://images.tagesschau.de/image/a3af8a27-5663-4899-b44c-068c39865352/AAABotcSoLc/AAABnSSvrFg/16x9-big/israel-1460.jpg?width=1920",
+   "also": [
+    {
+     "source": "Golem.de",
+     "title": "Operation Covenant of Truth: USA und Israel greifen Iran erneut an",
+     "link": "https://www.golem.de/news/operation-covenant-of-truth-usa-und-israel-greifen-iran-erneut-an-2701-216875.html"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "title": "Nahost - Angriffe der USA und Israels auf den Iran - Gegenangriffe auf Israel und arabische Staaten",
+     "link": "https://www.deutschlandfunk.de/angriffe-der-usa-und-israels-auf-den-iran-gegenangriffe-auf-israel-und-arabische-staaten-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n3f33cc025e",
+   "topic": "ki",
+   "title": "Wenn KI Forschungsthemen vorschlägt, droht der Wissenschaft ein Verlust an Vielfalt",
+   "text": "Forscher der Vanderbilt University haben 496.000 KI-Forschungsideen untersucht und warnen vor einem \"epistemischen Kollaps\". Schon im ersten Schritt erreichen GPT-4o-mini und Claude Fable 5.2 nur etwa halb so viel Themenvielfalt wie menschliche Fachartikel. Bauen sie auf eigenen Vorschlägen auf, kann die Vielfalt …",
+   "link": "https://the-decoder.de/wenn-ki-forschungsthemen-vorschlaegt-droht-der-wissenschaft-ein-verlust-an-vielfalt/",
+   "published": "2027-01-02T14:41:00+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2027-01-09T14:41:00+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/idea_space.png"
+  },
+  {
+   "id": "nb2233fadb3",
+   "topic": "it",
+   "title": "Mesa 1: Metall-3D-Drucker druckt Kupfer und Stahl ohne Laser",
+   "text": "Der Mesa 1 druckt Metall ohne Laser, sondern erzeugt auch noch die Einmal-Gußform selbst. ( 3D-Drucker , Kickstarter )",
+   "link": "https://www.golem.de/news/mesa-1-metall-3d-drucker-druckt-kupfer-und-stahl-ohne-laser-2701-216864.html",
+   "published": "2027-01-02T14:31:01+00:00",
+   "source": "Golem.de",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-07T14:31:01+00:00",
+   "img": "https://www.golem.de/2701/216864-616518-616516_rc.jpg"
+  },
+  {
+   "id": "n557dcf1613",
+   "topic": "nfl",
+   "title": "Week 17 NFL odds, lines, totals, spreads for every game, including Commanders-Jaguars, Chiefs-Chargers",
+   "text": "Check out the latest Week 17 NFL odds, spreads, moneylines and totals for every game.",
+   "link": "https://www.cbssports.com/betting/news/week-17-nfl-betting-lines-odds-spreads-totals/",
+   "published": "2027-01-02T14:05:19+00:00",
+   "source": "CBS Sports",
+   "type": "Sportmedium",
+   "lang": "en",
+   "expires": "2027-01-07T14:05:19+00:00",
+   "img": "https://sportshub.cbsistatic.com/i/2026/11/30/d8dee576-d391-4f49-aafe-6f01ad7b9c3b/patrick-mahomes-kansas-city-chiefs-imagn-images-4.jpg"
+  },
+  {
+   "id": "n42b5b7b112",
+   "topic": "it",
+   "title": "heise+ | Fünf Open-Source-Passwortmanager im Vergleich",
+   "text": "Das Angebot an Passwortmanagern schrumpft deutlich, wenn man Quelloffenheit voraussetzt. Wir vergleichen fünf Stück, die kaum unterschiedlicher sein könnten.",
+   "link": "https://www.heise.de/ratgeber/Fuenf-Open-Source-Passwortmanager-im-Vergleich-11172914.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "published": "2027-01-02T14:00:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-07T14:00:00+00:00"
+  },
+  {
+   "id": "nfcc9837aa2",
+   "topic": "ki",
+   "title": "KI-Wettrennen spitzt sich zu: USA schränken Chinas Zugang zu KI-Chip-Technik weiter ein",
+   "text": "Donald Trump ließ das neue US-Gesetz gegen Chinas Zugang zu moderner KI-Chiptechnik ohne Unterschrift und ohne Veto in Kraft treten. Firmen müssen Chips künftig gegen Schmuggel nachverfolgen. Peking kündigt Gegenmaßnahmen an – und Trump sieht eine Gefahr für Taiwan. Der Artikel KI-Wettrennen spitzt sich zu: USA …",
+   "link": "https://the-decoder.de/ki-wettrennen-spitzt-sich-zu-usa-schraenken-chinas-zugang-zu-ki-chip-technik-weiter-ein/",
+   "published": "2027-01-02T13:57:49+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2027-01-09T13:57:49+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/09/china_usa_flag_AI.png"
+  },
+  {
+   "id": "n01d8ffc524",
+   "topic": "welt",
+   "title": "\"Mutter aller Bomben\": Wie \"GBU-43\" wirkt - und was ihr Einsatz bedeutet",
+   "text": "Das US-Militär hat bei den Angriffen gegen Iran auch den größten konventionellen Sprengkörper in seinem Arsenal eingesetzt: die Bombe vom Typ \"GBU-43\", die auch \"Mutter aller Bomben\" genannt wird. Wie funktioniert sie?",
+   "link": "https://www.tagesschau.de/ausland/amerika/bombe-gbu-43-superbombe-100.html",
+   "published": "2027-01-02T13:56:17+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-05T13:56:17+00:00",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Hintergrund - \"Mutter aller Bomben\" von der US-Armee im Iran eingesetzt",
+     "link": "https://www.deutschlandfunk.de/mutter-aller-bomben-von-der-us-armee-im-iran-eingesetzt-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n113ec4149c",
+   "topic": "ki",
+   "title": "OpenAI lockert die Zügel: KI-Agenten sollen ohne feste Ziele forschen",
+   "text": "OpenAI lässt seine KI-Agenten laut New York Times ohne feste Ziele in Mathematik und Informatik forschen. Mit \"Tensor Geometry\" lösten die Systeme unter anderem \"VP versus VNP\" und die Riemannsche Vermutung. Oxford-Mathematiker James Maynard sieht nun echte Theoriebildung bei KI‑Agenten. Große Fragen formuliere …",
+   "link": "https://the-decoder.de/openai-lockert-die-zuegel-ki-agenten-sollen-ohne-feste-ziele-forschen/",
+   "published": "2027-01-02T13:43:20+00:00",
+   "source": "THE DECODER",
+   "type": "Fachmedium (KI)",
+   "lang": "de",
+   "expires": "2027-01-09T13:43:20+00:00",
+   "img": "https://the-decoder.de/wp-content/uploads/2026/12/openai_lightcone.png"
+  },
+  {
+   "id": "nd88a38e1eb",
+   "topic": "it",
+   "title": "VDA: Fast jedes zweite neue deutsche Auto fährt 2027 elektrisch",
+   "text": "Knapp jeder zweite Pkw aus deutscher Produktion könnte 2027 laut VDA ein E-Auto sein. Gleichzeitig sinkt die Inlandsproduktion.",
+   "link": "https://www.heise.de/news/VDA-Fast-jedes-zweite-neue-deutsche-Auto-faehrt-2027-elektrisch-11574356.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "published": "2027-01-02T13:40:00+00:00",
+   "source": "heise online",
+   "type": "Fachmedium (IT)",
+   "lang": "de",
+   "expires": "2027-01-07T13:40:00+00:00"
+  },
+  {
+   "id": "n0df6ccf2a5",
+   "topic": "wissenschaft",
+   "title": "Ziele erreichen: Die Illusion der Willenskraft",
+   "text": "Oft geben wir mangelnder Selbstkontrolle die Schuld an gescheiterten Vorsätzen – doch so einfach ist es nicht. Wie man mit mehr Leichtigkeit an seinen Zielen dranbleibt.",
+   "link": "https://www.spektrum.de/news/warum-sie-ihre-ziele-auch-ohne-starke-willenskraft-erreichen/2296546",
+   "published": "2027-01-02T13:30:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-16T13:30:00+00:00"
+  },
+  {
+   "id": "n57f7a0df1a",
+   "topic": "politik",
+   "title": "Klausur in Kloster Seeon: CSU will härtere Strafen und ein Kopftuchverbot",
+   "text": "Die CSU im Bundestag startet mit der Forderung nach härteren Strafen bei Landfriedensbruch, Spionage und Sabotage ins politische Jahr. Zudem setzt sie auf ein Kopftuchverbot an Schulen für Mädchen unter 14.",
+   "link": "https://www.tagesschau.de/inland/innenpolitik/csu-klausur-strafen-kopftuchverbot-100.html",
+   "published": "2027-01-02T12:29:00+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-05T12:29:00+00:00"
+  },
+  {
+   "id": "n904b5b2ad0",
+   "topic": "welt",
+   "title": "Russland und Ukraine nehmen Kampfhandlungen wieder auf",
+   "text": "Die Neujahrs-Waffenruhe ist vorbei. In der Ukraine wurde umgehend Luftalarm ausgelöst. In wenigen Tagen soll es eine weitere Feuerpause geben.",
+   "link": "https://www.dw.com/de/russland-und-ukraine-nehmen-kampfhandlungen-wieder-auf/a-80334889?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2027-01-02T11:58:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2027-01-06T11:58:00+00:00",
+   "img": "https://static.dw.com/image/80334782_302.jpg"
+  },
+  {
+   "id": "n75fd142949",
+   "topic": "welt",
+   "title": "d-you: Deutschlands nächster Digitalisierungsschritt",
+   "text": "Andere Länder sind in Sachen Digitalisierung schon weiter. Nun zieht Deutschland nach: mit der digitalen Brieftasche fürs Handy.",
+   "link": "https://www.dw.com/de/d-you-deutschlands-nächster-digitalisierungsschritt/a-80335104?maca=de-rss-de-all-1119-xml-mrss",
+   "published": "2027-01-02T11:49:00+00:00",
+   "source": "Deutsche Welle",
+   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
+   "lang": "de",
+   "expires": "2027-01-06T11:49:00+00:00",
+   "img": "https://static.dw.com/image/80335018_302.jpg"
+  },
+  {
+   "id": "n1881940c12",
+   "topic": "welt",
+   "title": "Nahost-Expertin Scheller zu Angriffen auf Iran: \"Keine klaren Ziele formuliert\"",
+   "text": "Was politisch und strategisch mit den neuen Angriffen auf Iran erreicht werden soll, sei völlig unklar, sagt Nahost-Expertin Scheller. Zumal US-Präsident Trump und Israels Premier Eisenkot aus unterschiedlichen Motiven handelten.",
+   "link": "https://www.tagesschau.de/ausland/asien/angriffe-iran-interview-scheller-100.html",
+   "published": "2027-01-02T10:57:38+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-05T10:57:38+00:00",
+   "img": "https://images.tagesschau.de/image/d4291f8f-3bb7-4a12-affe-273c364e0fed/AAABotX-r8U/AAABnSSvrFg/16x9-big/iran-angriffe-106.jpg?width=1920"
+  },
+  {
+   "id": "n48fbb045cc",
+   "topic": "wirtschaft",
+   "title": "Preisdeckel statt \"Tankrabatt\" - Koalitionspolitiker dämpfen Erwartungen",
+   "text": "Der \"Tankrabatt\" ist Geschichte, stattdessen kommt am 6. Januar der Spritpreisdeckel. Aber Koalitionspolitiker warnen schon, Autofahrer sollten sich aber nicht zu viele Hoffnungen machen.",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html",
+   "published": "2027-01-02T09:05:07+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-05T09:05:07+00:00",
+   "img": "https://images.tagesschau.de/image/32237548-06b3-484b-b959-d8a5096995b9/AAABotWlRDU/AAABnSSvrFg/16x9-big/tankstelle-464.jpg?width=1920"
+  },
+  {
+   "id": "n77b2b652a7",
+   "topic": "welt",
+   "title": "Neue Führung im US-Kongress - Hakeem Jeffries schreibt Geschichte",
+   "text": "Der neue US-Kongress tritt morgen zusammen - und schreibt gleich Geschichte. Das Repräsentantenhaus wählt Hakeem Jeffries zum Sprecher. Er ist dann einer der mächtigsten US-Politiker - und der erste Schwarze in diesem Amt. Von Carsten Kühntopp.",
+   "link": "https://www.tagesschau.de/ausland/amerika/usa-kongress-jeffries-100.html",
+   "published": "2027-01-02T08:26:12+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-05T08:26:12+00:00",
+   "img": "https://images.tagesschau.de/image/63806f78-26b5-4db3-afed-44686d967b93/AAABotWBo5w/AAABnSSvrFg/16x9-big/hakeem-jeffries-112.jpg?width=1920"
+  },
+  {
+   "id": "nc2e4a3dec1",
+   "topic": "welt",
+   "title": "USA und Israel greifen Iran an",
+   "text": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel und Angriffen auf viele andere Länder der Region.",
+   "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+   "published": "2027-01-02T08:24:55+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-05T08:24:55+00:00",
+   "also": [
+    {
+     "source": "Golem.de",
+     "title": "Operation Covenant of Truth: USA und Israel greifen Iran erneut an",
+     "link": "https://www.golem.de/news/operation-covenant-of-truth-usa-und-israel-greifen-iran-erneut-an-2701-216875.html"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "title": "Nahost - Angriffe der USA und Israels auf den Iran - Gegenangriffe auf Israel und arabische Staaten",
+     "link": "https://www.deutschlandfunk.de/angriffe-der-usa-und-israels-auf-den-iran-gegenangriffe-auf-israel-und-arabische-staaten-100.html"
+    }
+   ]
+  },
+  {
+   "id": "n9ac8f9e616",
+   "topic": "wissenschaft",
+   "title": "Vorsicht, Denkfalle! : Sind psychische Probleme ansteckend?",
+   "text": "Seelische Nöte offen anzusprechen, ist wichtig. Doch der Trend zur Selbstdiagnose hat auch unerwünschte Nebenwirkungen, erklärt unser Psychologiekolumnist.",
+   "link": "https://www.spektrum.de/kolumne/psychische-gesundheit-die-risiken-von-selbstdiagnosen/2352676",
+   "published": "2027-01-02T08:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-16T08:00:00+00:00"
+  },
+  {
+   "id": "nea860a81a9",
+   "topic": "wirtschaft",
+   "title": "Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?",
+   "text": "Bundeswirtschaftsministerin Reiche will Deutschland bis 2030 zum führenden KI-Standort machen. Während die Branche auf Wachstum hofft, debattieren Fachleute über eine mögliche Automatisierungs- und Robotersteuer. Von Laura Bisch.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html",
+   "published": "2027-01-02T07:59:46+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-05T07:59:46+00:00",
+   "img": "https://images.tagesschau.de/image/d0478ce9-3682-42e4-8d29-1e8ad04f6970/AAABm8DHM8M/AAABnSSvrFg/16x9-big/fertigungsstrasse-vw-101.jpg?width=1920"
+  },
+  {
+   "id": "n1b36e00abc",
+   "topic": "wirtschaft",
+   "title": "Altersarmut bedroht Millionen ältere Menschen in der Türkei",
+   "text": "Mehr als zwei Millionen ältere Menschen in der Türkei sind von Armut oder sozialer Ausgrenzung bedroht. Die Rente reicht oft nicht für die Grundbedürfnisse. Von Gabriele Dunkel und Yasemin Öymen.",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html",
+   "published": "2027-01-02T07:02:27+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-05T07:02:27+00:00",
+   "img": "https://images.tagesschau.de/image/99b53b4b-cbfd-451d-bdf2-2528f521e6a6/AAABotU3hfY/AAABnSSvrFg/16x9-big/markt-istanbul-106.jpg?width=1920"
+  },
+  {
+   "id": "n6a8aba03e4",
+   "topic": "wissenschaft",
+   "title": "Wie viele Münzen kann die Box enthalten?",
+   "text": "Wie viele 1- und 2-Euro-Münzen können sich in der Box befinden?",
+   "link": "https://www.spektrum.de/raetsel/wie-viele-muenzen-kann-die-box-enthalten/2356465",
+   "published": "2027-01-02T07:00:00+00:00",
+   "source": "Spektrum der Wissenschaft",
+   "type": "Wissenschaftsmagazin",
+   "lang": "de",
+   "expires": "2027-01-16T07:00:00+00:00"
+  },
+  {
+   "id": "n4a108c97e1",
+   "topic": "welt",
+   "title": "Wahljahr in Frankreich: Starke Vorbehalte gegen Deutschland und die EU",
+   "text": "Wenn Frankreich im Frühjahr einen neuen Präsidenten wählt, müssen sich Deutschland und die EU auf schwierige Zeiten einstellen. Die führenden Kandidaten Le Pen und Mélenchon setzen auf strikte Distanz zu Berlin und Brüssel. Von J. Borutta.",
+   "link": "https://www.tagesschau.de/ausland/europa/frankreich-wahljahr-deutschland-eu-100.html",
+   "published": "2027-01-02T06:19:38+00:00",
+   "source": "Tagesschau",
+   "type": "Öffentlich-rechtlich",
+   "lang": "de",
+   "expires": "2027-01-05T06:19:38+00:00",
+   "img": "https://images.tagesschau.de/image/af0d34d2-120c-4d26-a613-16503904effc/AAABop5xBqM/AAABnSSvrFg/16x9-big/le-pen-melenchon-100.jpg?width=1920",
+   "also": [
+    {
+     "source": "Deutschlandfunk",
+     "title": "Unwetter - Sturmtief \"Eric\" in Frankreich: 550.000 Haushalte ohne Strom - Auswirkungen auch in Deutschland und der Schweiz",
+     "link": "https://www.deutschlandfunk.de/sturmtief-eric-in-frankreich-550-000-haushalte-ohne-strom-auswirkungen-auch-in-deutschland-und-der-s-104.html"
+    },
+    {
+     "source": "heise online",
+     "title": "Wie Deutschland 2026 seinen Strom erzeugte",
+     "link": "https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    }
+   ]
+  },
   {
    "id": "nfa898e8506",
    "topic": "politik",
@@ -61,7 +658,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2027-01-05T06:15:52+00:00",
-   "img": "https://images.tagesschau.de/image/4ecc3271-244e-48de-bc20-fea12e0265c7/AAABlgzZ8us/AAABnSSvrFg/16x9-big/erneuerbare-energien-107.jpg?width=1920"
+   "img": "https://images.tagesschau.de/image/4ecc3271-244e-48de-bc20-fea12e0265c7/AAABotUaB4w/AAABnSSvrFg/16x9-big/erneuerbare-energien-107.jpg?width=1920"
   },
   {
    "id": "n0750b8bcf0",
@@ -78,8 +675,13 @@
    "also": [
     {
      "source": "Tagesschau",
-     "title": "USA und Israel greifen Iran an",
-     "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html"
+     "title": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html"
+    },
+    {
+     "source": "Golem.de",
+     "title": "Operation Covenant of Truth: USA und Israel greifen Iran erneut an",
+     "link": "https://www.golem.de/news/operation-covenant-of-truth-usa-und-israel-greifen-iran-erneut-an-2701-216875.html"
     }
    ]
   },
@@ -192,26 +794,6 @@
    "expires": "2027-01-16T06:12:28+00:00"
   },
   {
-   "id": "nc2e4a3dec1",
-   "topic": "welt",
-   "title": "USA und Israel greifen Iran an",
-   "text": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel.",
-   "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
-   "published": "2027-01-02T06:02:59+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-05T06:02:59+00:00",
-   "img": "https://images.tagesschau.de/image/ef4ea26b-95b2-4806-a009-2aeb86f56425/AAABotO0xm8/AAABnSSvrFg/16x9-big/iran-usa-246.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Nahost - Angriffe der USA und Israels auf den Iran - Gegenangriffe auf Israel und arabische Staaten",
-     "link": "https://www.deutschlandfunk.de/angriffe-der-usa-und-israels-auf-den-iran-gegenangriffe-auf-israel-und-arabische-staaten-100.html"
-    }
-   ]
-  },
-  {
    "id": "n0584f04947",
    "topic": "welt",
    "title": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
@@ -321,8 +903,13 @@
    "also": [
     {
      "source": "Tagesschau",
-     "title": "USA und Israel greifen Iran an",
-     "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html"
+     "title": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html"
+    },
+    {
+     "source": "Golem.de",
+     "title": "Operation Covenant of Truth: USA und Israel greifen Iran erneut an",
+     "link": "https://www.golem.de/news/operation-covenant-of-truth-usa-und-israel-greifen-iran-erneut-an-2701-216875.html"
     }
    ]
   },
@@ -373,8 +960,8 @@
    "also": [
     {
      "source": "Tagesschau",
-     "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
-     "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
+     "title": "Wahljahr in Frankreich: Starke Vorbehalte gegen Deutschland und die EU",
+     "link": "https://www.tagesschau.de/ausland/europa/frankreich-wahljahr-deutschland-eu-100.html"
     },
     {
      "source": "heise online",
@@ -590,8 +1177,8 @@
    "also": [
     {
      "source": "Tagesschau",
-     "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
-     "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
+     "title": "Wahljahr in Frankreich: Starke Vorbehalte gegen Deutschland und die EU",
+     "link": "https://www.tagesschau.de/ausland/europa/frankreich-wahljahr-deutschland-eu-100.html"
     },
     {
      "source": "heise online",
@@ -611,14 +1198,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2027-01-03T17:20:54+00:00",
-   "img": "https://bilder.deutschlandfunk.de/3f/c3/11/64/3fc31164-87da-414a-8a80-275634871c51/tankstelle-neujahr-hamburg-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
-     "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html"
-    }
-   ]
+   "img": "https://bilder.deutschlandfunk.de/3f/c3/11/64/3fc31164-87da-414a-8a80-275634871c51/tankstelle-neujahr-hamburg-100-1920x1920.jpg"
   },
   {
    "id": "n48c32610b7",
@@ -691,14 +1271,14 @@
    "expires": "2027-01-06T17:18:00+00:00",
    "also": [
     {
+     "source": "Tagesschau",
+     "title": "Wahljahr in Frankreich: Starke Vorbehalte gegen Deutschland und die EU",
+     "link": "https://www.tagesschau.de/ausland/europa/frankreich-wahljahr-deutschland-eu-100.html"
+    },
+    {
      "source": "Deutschlandfunk",
      "title": "Unwetter - Sturmtief \"Eric\" in Frankreich: 550.000 Haushalte ohne Strom - Auswirkungen auch in Deutschland und der Schweiz",
      "link": "https://www.deutschlandfunk.de/sturmtief-eric-in-frankreich-550-000-haushalte-ohne-strom-auswirkungen-auch-in-deutschland-und-der-s-104.html"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
-     "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
     }
    ]
   },
@@ -1130,19 +1710,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2027-01-03T06:47:16+00:00",
-   "img": "https://bilder.deutschlandfunk.de/70/7c/e5/f5/707ce5f5-6b99-493f-b4cc-e4a3a281a852/berlin-134-1920x1920.jpg",
-   "also": [
-    {
-     "source": "heise online",
-     "title": "heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!",
-     "link": "https://www.heise.de/news/heise-wuenscht-einen-guten-Rutsch-und-ein-gesundes-neues-Jahr-2027-11557781.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
-     "link": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html"
-    }
-   ]
+   "img": "https://bilder.deutschlandfunk.de/70/7c/e5/f5/707ce5f5-6b99-493f-b4cc-e4a3a281a852/berlin-134-1920x1920.jpg"
   },
   {
    "id": "nf5b4e70174",
@@ -1168,14 +1736,7 @@
    "type": "Öffentlich-rechtlich",
    "lang": "de",
    "expires": "2027-01-03T06:47:16+00:00",
-   "img": "https://bilder.deutschlandfunk.de/dd/a9/a8/e5/dda9a8e5-904b-416c-828a-73ec3c93d7fb/zapfsaeule-102-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
-     "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html"
-    }
-   ]
+   "img": "https://bilder.deutschlandfunk.de/dd/a9/a8/e5/dda9a8e5-904b-416c-828a-73ec3c93d7fb/zapfsaeule-102-1920x1920.jpg"
   },
   {
    "id": "n18a7932770",
@@ -1207,585 +1768,6 @@
      "source": "Tagesschau",
      "title": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
      "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html"
-    }
-   ]
-  },
-  {
-   "id": "nd019b59a0c",
-   "topic": "politik",
-   "title": "Handelsstreit - China will \"zu gegebener Zeit\" auf US-Autoverbot reagieren",
-   "text": "Im Handelsstreit mit den USA hat China Gegenmaßnahmen angekündigt.",
-   "link": "https://www.deutschlandfunk.de/china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-100.html",
-   "published": "2027-01-01T06:47:16+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T06:47:16+00:00",
-   "img": "https://bilder.deutschlandfunk.de/35/ab/61/c5/35ab61c5-02b2-4fa6-89e8-4b3fcc3aba66/china-hafen-autos-100-1920x1920.jpg"
-  },
-  {
-   "id": "nf690059e51",
-   "topic": "wirtschaft",
-   "title": "Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde",
-   "text": "In der Nacht zum 1. Januar 2002 wurde in Deutschland und elf weiteren Staaten erstmals Euro-Bargeld ausgegeben. Heute ist die Gemeinschaftswährung nicht mehr wegzudenken. Von Klaus-Rainer Jackisch.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/25-jahre-euro-bargeld-100.html",
-   "published": "2027-01-01T06:42:01+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-04T06:42:01+00:00",
-   "img": "https://images.tagesschau.de/image/af85c9d6-dcc2-4c60-8313-a055cc694997/AAABotCt2-g/AAABnSSvrFg/16x9-big/euro-genua-italien-100.jpg?width=1920"
-  },
-  {
-   "id": "nfd30e4132f",
-   "topic": "it",
-   "title": "The Audacity bei MagentaTV: Große Egos im Silicon Valley - was gibt's sonst Neues?",
-   "text": "Wenn es um die Tech-Elite geht, hat die Realität die Satire längst eingeholt. So wird das skrupellose Treiben der Unsympathen in The Audacity zur reinen Geduldsprobe. Von Peter Osteried ( Filme & Serien , Streaming )",
-   "link": "https://www.golem.de/news/the-audacity-bei-magentatv-grosse-egos-im-silicon-valley-was-gibt-s-sonst-neues-2701-216579.html",
-   "published": "2027-01-01T06:30:02+00:00",
-   "source": "Golem.de",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2027-01-06T06:30:02+00:00",
-   "img": "https://www.golem.de/2701/216579-615036-615033_rc.jpg"
-  },
-  {
-   "id": "ne0d8199add",
-   "topic": "wissenschaft",
-   "title": "„Spinal Tap“-Phänomen im Check: Sterben Schlagzeuger früher?",
-   "text": "Sterben Schlagzeuger früher als ihre Bandkollegen und -kolleginnen? Eine neue wissenschaftliche Untersuchung hat den Mythos aus der Kult-Mockumentary »This is Spinal Tap« empirisch überprüft. 🎙️",
-   "link": "https://www.spektrum.de/podcast/spinal-tap-phaenomen-im-check-sterben-schlagzeuger-frueher/2360783",
-   "published": "2027-01-01T06:12:25+00:00",
-   "source": "Spektrum der Wissenschaft",
-   "type": "Wissenschaftsmagazin",
-   "lang": "de",
-   "expires": "2027-01-15T06:12:25+00:00"
-  },
-  {
-   "id": "nab2148abe9",
-   "topic": "wirtschaft",
-   "title": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
-   "text": "Im Handelsstreit mit Kanada will die US-Regierung die Einfuhrzölle auf Autos und Autoteile von bisher 25 auf 35 Prozent erhöhen. Kanadas Premier Carney spricht von einemVerstoß gegen Handelsabkommen und droht Maßnahmen an.",
-   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
-   "published": "2027-01-01T06:02:13+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-04T06:02:13+00:00",
-   "img": "https://images.tagesschau.de/image/ad5db158-9aca-4d2e-8f0d-185e11360fd8/AAABotBpN4A/AAABnSSvrFg/16x9-big/truck-bruecke-usa-kanada-102.jpg?width=1920"
-  },
-  {
-   "id": "n7c5d16be41",
-   "topic": "welt",
-   "title": "2027: Europas Superwahljahr",
-   "text": "2027 wird in zahlreichen europäischen Ländern gewählt. Die großen Gewinner könnten Rechtsaußen-Parteien sein. Was bedeutet das für die EU?",
-   "link": "https://www.dw.com/de/2027-europas-superwahljahr/a-80262973?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2027-01-01T05:32:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2027-01-05T05:32:00+00:00",
-   "img": "https://static.dw.com/image/79757080_302.jpg"
-  },
-  {
-   "id": "nf5a35fb6ad",
-   "topic": "nfl",
-   "title": "Derrick Henry's electric 'TNF' performance helps Ravens RB rewrite franchise, NFL record books",
-   "text": "The numbers say that Henry stands among the greatest running backs of all time.",
-   "link": "https://www.cbssports.com/nfl/news/derrick-henry-ravens-tnf-performance-franchise-nfl-record-books/",
-   "published": "2027-01-01T05:31:21+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-06T05:31:21+00:00"
-  },
-  {
-   "id": "ncef85c96f8",
-   "topic": "nfl",
-   "title": "Joe Burrow, Bengals keep battling, claim AFC North title: TNF winners, losers",
-   "text": "The Cincinnati Bengals defeated the Baltimore Ravens to win the AFC North. But winners and losers of the \"TNF\" contest go beyond that.",
-   "link": "https://sports.yahoo.com/nfl/articles/joe-burrow-bengals-keep-battling-050805880.html",
-   "published": "2027-01-01T05:08:05+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-06T05:08:05+00:00"
-  },
-  {
-   "id": "n0b59e3b20e",
-   "topic": "nfl",
-   "title": "Updating the AFC playoff picture after the Bengals game Thursday",
-   "text": "The Bengals are the most likely Chiefs’ Wild Card opponent, so how did their game on Thursday impact the standings?",
-   "link": "https://sports.yahoo.com/nfl/articles/updating-afc-playoff-picture-bengals-050000408.html",
-   "published": "2027-01-01T05:00:00+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-06T05:00:00+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/b5cfa7ed781649e9c3f91bb1bf78c3bd.jpg"
-  },
-  {
-   "id": "n2d96a3c337",
-   "topic": "nfl",
-   "title": "49ers' Christian McCaffrey expected to miss Week 17 game against Eagles with kidney issue, per report",
-   "text": "McCaffrey did not practice on Thursday because of the kidney problem",
-   "link": "https://www.cbssports.com/nfl/news/49ers-christian-mccaffrey-to-miss-week-17-game-kidney-issue/",
-   "published": "2026-12-31T23:38:32+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-05T23:38:32+00:00"
-  },
-  {
-   "id": "n164b07361b",
-   "topic": "nfl",
-   "title": "Minnesota Vikings at New York Jets: Second Injury Report",
-   "text": "A lot of names for the Vikings",
-   "link": "https://sports.yahoo.com/nfl/articles/minnesota-vikings-york-jets-second-232442856.html",
-   "published": "2026-12-31T23:24:42+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-05T23:24:42+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/ae621de3ec968b85f4235fb18c509ada.jpg"
-  },
-  {
-   "id": "n97fbadd412",
-   "topic": "nfl",
-   "title": "Christian McCaffrey misses practice with ‘kidney issue’; a defensive starter pops up on the injury report",
-   "text": "Renardo Green has a knee injury and was officially limited.",
-   "link": "https://sports.yahoo.com/nfl/articles/christian-mccaffrey-misses-practice-injury-225054946.html",
-   "published": "2026-12-31T23:20:56+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-05T23:20:56+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/9f6e3f834d9f454ffa85d734be3bc6c2.jpg"
-  },
-  {
-   "id": "n96321fe431",
-   "topic": "politik",
-   "title": "USA - Präsident Trump ernennt Lee Zeldin zum neuen US-Botschafter bei den Vereinten Nationen",
-   "text": "US-Präsident Trump hat den Leiter der Umweltschutzbehörde, Zeldin, zum US-Botschafter bei den Vereinten Nationen ernannt.",
-   "link": "https://www.deutschlandfunk.de/praesident-trump-ernennt-lee-zeldin-zum-neuen-us-botschafter-bei-den-vereinten-nationen-104.html",
-   "published": "2026-12-31T22:47:33+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T22:47:33+00:00",
-   "img": "https://bilder.deutschlandfunk.de/63/f3/de/93/63f3de93-ac8c-4f21-bf2d-91c4b647882a/lee-zeldin-usa-republikaner-100-1920x1920.jpg"
-  },
-  {
-   "id": "ne2f707eebb",
-   "topic": "politik",
-   "title": "EU-Ratspräsidentschaft - Litauen übernimmt Vorsitz",
-   "text": "Litauen übernimmt heute turnusmäßig für sechs Monate die EU-Ratspräsidentschaft.",
-   "link": "https://www.deutschlandfunk.de/litauen-uebernimmt-vorsitz-100.html",
-   "published": "2026-12-31T22:47:33+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T22:47:33+00:00",
-   "img": "https://bilder.deutschlandfunk.de/8a/82/3a/a4/8a823aa4-5b97-4932-a2b5-2a0677f59b5f/litauen-fahne-102-1920x1920.jpg"
-  },
-  {
-   "id": "n1e7718b33f",
-   "topic": "politik",
-   "title": "Libanon - UNO-Mandat abgelaufen",
-   "text": "Nach fast 50 Jahren ist das Mandat der UNO-Mission Unifil im Libanon abgelaufen.",
-   "link": "https://www.deutschlandfunk.de/uno-mandat-abgelaufen-100.html",
-   "published": "2026-12-31T22:47:33+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T22:47:33+00:00",
-   "img": "https://bilder.deutschlandfunk.de/b1/c1/47/13/b1c14713-4d62-4a20-aa0a-506c765a7c53/unifil-libanon-hauptquartier-uno-mission-israel-truppen-soldaten-beschuss-100-1920x1920.jpg"
-  },
-  {
-   "id": "n6f4bf8fb66",
-   "topic": "nfl",
-   "title": "Bengals vs. Ravens prediction: Can Baltimore play spoiler as Cincy hopes to clinch AFC North?",
-   "text": "The Bengals can clinch the AFC North division title on \"Thursday Night Football,\" but the Ravens are coming off a surprise win against the Steelers",
-   "link": "https://www.cbssports.com/nfl/news/bengals-vs-ravens-prediction-spread-preview-how-to-watch/",
-   "published": "2026-12-31T22:33:36+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-05T22:33:36+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/31/bce3a6dd-e297-4972-9ca3-e168f8fd2620/flowers-ravens.jpg"
-  },
-  {
-   "id": "n51f1bfa423",
-   "topic": "nfl",
-   "title": "Today's top games to watch, best bets, odds: Bengals vs Ravens TNF, Texas Bowl, Winter Classic and more",
-   "text": "Find best bets and props for the biggest games in sports on New Year's Eve from the SportsLine Projection Model and top CBS Sports experts",
-   "link": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-bengals-vs-ravens-tnf-texas-bowl-winter-classic-and-more/",
-   "published": "2026-12-31T20:36:17+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-05T20:36:17+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/29/a5728ea7-32d2-442a-98af-b9a4b5302982/joe-burrow.jpg"
-  },
-  {
-   "id": "nf8195a17a6",
-   "topic": "welt",
-   "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-   "text": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
-   "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
-   "published": "2026-12-31T19:18:26+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T19:18:26+00:00",
-   "img": "https://images.tagesschau.de/image/5a80eefe-b5ce-4924-8a7f-7ec67d2104be/AAABosyawUo/AAABnSSvrFg/16x9-big/kaschmir-lawine-102.jpg?width=1920"
-  },
-  {
-   "id": "n4d8ce71d82",
-   "topic": "politik",
-   "title": "Kirchen rufen zu Mut und Engagement auf",
-   "text": "Zuversicht trotz Krisen und Kriegen: In ihren Predigten und Botschaften zum Jahreswechsel haben die beiden großen Kirchen dazu aufgerufen, sich nicht von Ängsten lähmen zu lassen und sich für Frieden, Menschenwürde und den gesellschaftlichen Zusammenhalt einzusetzen.",
-   "link": "https://www.hessenschau.de/gesellschaft/kirchen-rufen-zu-mut-und-engagement-auf-v1,kirchen-jahreswechsel-100.html",
-   "published": "2026-12-31T17:30:05+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-04T17:30:05+00:00",
-   "img": "https://www.hessenschau.de/gesellschaft/kirche-kerzen-104~_t-1798733832553_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n4b3dc4f0d0",
-   "topic": "it",
-   "title": "heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!",
-   "text": "Die Redaktionen von heise wünschen ein friedliches und schönes Jahr 2027. Auf dass Ihre Hoffnungen und Wünsche erfüllt werden. Kommen Sie jetzt gut rein!",
-   "link": "https://www.heise.de/news/heise-wuenscht-einen-guten-Rutsch-und-ein-gesundes-neues-Jahr-2027-11557781.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-31T17:30:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2027-01-05T17:30:00+00:00",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Silvester - Große Feier am Brandenburger Tor - viele Länder begrüßten bereits 2027",
-     "link": "https://www.deutschlandfunk.de/grosse-feier-am-brandenburger-tor-viele-laender-begruessten-bereits-106.html"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
-     "link": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html"
-    }
-   ]
-  },
-  {
-   "id": "n5e7dc9218f",
-   "topic": "it",
-   "title": "Top 10: Die beste Gaming-Maus im Test – schon ab 30 Euro gut",
-   "text": "Kabellose Gaming-Mäuse sollen leicht und präzise sein und gleichzeitig viele Zusatztasten bieten. Wir zeigen die besten unter ihnen.",
-   "link": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-gaming-maus-im-test-schon-ab-30-euro-gut/116hh77?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-31T17:15:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2027-01-05T17:15:00+00:00"
-  },
-  {
-   "id": "n2dd05abe6a",
-   "topic": "politik",
-   "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-   "text": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
-   "link": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
-   "published": "2026-12-31T17:07:55+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T17:07:55+00:00",
-   "img": "https://images.tagesschau.de/image/9827dc84-c061-4da9-82ff-36a12b433098/AAABoskvEgc/AAABnSSvrFg/16x9-big/merz-2052.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Neujahrsansprache - Merz wirbt für Zuversicht und Geduld: \"Koalition wird Reformkurs fortsetzen\"",
-     "link": "https://www.deutschlandfunk.de/merz-wirbt-fuer-zuversicht-und-geduld-koalition-wird-reformkurs-fortsetzen-100.html"
-    }
-   ]
-  },
-  {
-   "id": "nbabef72020",
-   "topic": "politik",
-   "title": "\"Rekordaufgebot\" an Silvester: Mehr als 2.500 Polizisten in Hessen im Einsatz",
-   "text": "Mehr Einsatzkräfte, Böllerverbote und besondere Vorkehrungen für Tiere: Hessens Städte haben sich auf die Silvesternacht vorbereitet. Allein in Frankfurt sind mehr als 1.500 Polizisten im Dienst - ein \"Rekordaufgebot\", wie Innenminister Poseck betont.",
-   "link": "https://www.hessenschau.de/panorama/rekordaufgebot-an-silvester-mehr-als-2500-polizisten-in-hessen-im-einsatz-v5,frankfurt-silvester-100.html",
-   "published": "2026-12-31T17:06:11+00:00",
-   "source": "hessenschau (hr)",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-04T17:06:11+00:00",
-   "img": "https://www.hessenschau.de/gesellschaft/polizisten-frankfurt-100~_t-1798725574607_v-16to9.jpg",
-   "tag": "Hessen"
-  },
-  {
-   "id": "n272b331981",
-   "topic": "welt",
-   "title": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
-   "text": "Im Atoll Kiritimati begann 2027 bereits um 11 Uhr deutscher Zeit, wenig später folgten weitere Inseln. In Neuseeland, Australien und anderen Ländern wurde das neue Jahr mit gigantischen Feuerwerk-Shows begrüßt.",
-   "link": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html",
-   "published": "2026-12-31T17:03:11+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T17:03:11+00:00",
-   "img": "https://images.tagesschau.de/image/d1fcc89c-3ad5-402f-88c8-b5267c3105ff/AAABosy1RVU/AAABnSSvrFg/16x9-big/neujahr-sydney-104.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Silvester - Große Feier am Brandenburger Tor - viele Länder begrüßten bereits 2027",
-     "link": "https://www.deutschlandfunk.de/grosse-feier-am-brandenburger-tor-viele-laender-begruessten-bereits-106.html"
-    },
-    {
-     "source": "heise online",
-     "title": "heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!",
-     "link": "https://www.heise.de/news/heise-wuenscht-einen-guten-Rutsch-und-ein-gesundes-neues-Jahr-2027-11557781.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    }
-   ]
-  },
-  {
-   "id": "nbd51d42df4",
-   "topic": "nfl",
-   "title": "2026 Week 17 rooting guide for Cowboys fans",
-   "text": "We are big Texans fans this week",
-   "link": "https://sports.yahoo.com/nfl/articles/2026-week-17-rooting-guide-170000605.html",
-   "published": "2026-12-31T17:00:00+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-05T17:00:00+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/7af5946a962a51a9f5198d151367f193.jpg"
-  },
-  {
-   "id": "nf23c334c31",
-   "topic": "nfl",
-   "title": "Tracking snap counts and PFF grades from Arizona’s Holiday Bowl win over Duke",
-   "text": "For just the fifth time in program history, Arizona finished the season with 10 wins after a hard fought 24-14 Holiday Bowl victory over Duke. Pro Football Focus gave the Wildcats an overall mark of 68.9, which was their lowest in a win this season. The offense was given an overall mark of 69.4 and […]",
-   "link": "https://sports.yahoo.com/college-football/articles/tracking-snap-counts-pff-grades-170000003.html",
-   "published": "2026-12-31T17:00:00+00:00",
-   "source": "Yahoo Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-05T17:00:00+00:00",
-   "img": "https://media.zenfs.com/en/sb_nation_articles_115/c1c5fec1882894598d30642ab43fb96a.jpg"
-  },
-  {
-   "id": "n60ae34d970",
-   "topic": "welt",
-   "title": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
-   "text": "Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Mehrere baltische Länder schließen sich aus Solidarität an. Beim Orchester selbst reagiert man irritiert.",
-   "link": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
-   "published": "2026-12-31T16:49:39+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T16:49:39+00:00",
-   "img": "https://images.tagesschau.de/image/efbeb306-c191-4247-9010-4df392d44d0e/AAABosyv47w/AAABnSSvrFg/16x9-big/wiener-philharmoniker-108.jpg?width=1920"
-  },
-  {
-   "id": "na14cc0755f",
-   "topic": "it",
-   "title": "Auch Daten abgegriffen: Webseite der französischen Nationalversammlung gekapert",
-   "text": "Bei einem Angriff auf die Webseite der französischen Nationalversammlung wurden auch Daten erbeutet, wie heise online erfuhr – womöglich auch personenbezogene.",
-   "link": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "published": "2026-12-31T16:44:00+00:00",
-   "source": "heise online",
-   "type": "Fachmedium (IT)",
-   "lang": "de",
-   "expires": "2027-01-05T16:44:00+00:00"
-  },
-  {
-   "id": "n4007efcdc3",
-   "topic": "welt",
-   "title": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
-   "text": "Viele sind gezeichnet von Gewalt und Mangel, doch jetzt überwiegt die Freude: Zum Jahreswechsel wurden weitere Kriegsgefangene ausgetauscht. In Kiew hoffen die Menschen auf eine Nacht ohne Angriffe. Doch die Waffenruhe hält nur bedingt. Von R. Barth.",
-   "link": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html",
-   "published": "2026-12-31T16:26:13+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T16:26:13+00:00",
-   "img": "https://images.tagesschau.de/image/ea06aa8e-c6c5-4856-a347-df47d077de09/AAABoszsYzo/AAABnSSvrFg/16x9-big/ukraine-gefangenenaustausch-156.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Russlands Krieg - Neujahrs-Waffenruhe in der Ukraine endet - Luftalarm ausgerufen",
-     "link": "https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-116.html"
-    }
-   ]
-  },
-  {
-   "id": "n3f191457ee",
-   "topic": "politik",
-   "title": "Neujahrsansprache - Merz wirbt für Zuversicht und Geduld: \"Koalition wird Reformkurs fortsetzen\"",
-   "text": "Bundeskanzler Merz dringt darauf, dass die Regierung im neuen ‌Jahr ihren Reformkurs fortsetzt. Andernfalls wäre der Sozialstaat für die nächste Generation nicht mehr bezahlbar, sagte Merz in seiner vorab veröffentlichten Neujahrsansprache. Der Kanzler mahnte in diesem Zusammenhang Reformen in den Sektoren Gesundheit …",
-   "link": "https://www.deutschlandfunk.de/merz-wirbt-fuer-zuversicht-und-geduld-koalition-wird-reformkurs-fortsetzen-100.html",
-   "published": "2026-12-31T16:15:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T16:15:51+00:00",
-   "img": "https://bilder.deutschlandfunk.de/1a/d0/1f/9a/1ad01f9a-e552-44ad-b017-f0946504793a/bundeskanzler-merz-neujahrsansprache-100-1920x1920.jpg",
-   "also": [
-    {
-     "source": "Tagesschau",
-     "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
-    }
-   ]
-  },
-  {
-   "id": "nf42a10e9ff",
-   "topic": "politik",
-   "title": "Elektromobilität - Verkehrsminister Bilger: \"Gut jeder 4. Neuwagen war 2026 ein E-Auto\"",
-   "text": "Bundesverkehrsminister Bilger sieht die Elektromobilität in Deutschland weiter auf Wachstumskurs.",
-   "link": "https://www.deutschlandfunk.de/verkehrsminister-bilger-gut-jeder-4-neuwagen-war-2026-ein-e-auto-102.html",
-   "published": "2026-12-31T16:15:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T16:15:51+00:00",
-   "img": "https://bilder.deutschlandfunk.de/84/00/2d/0c/84002d0c-d355-421c-b5b1-12d16c341db2/elektroauto-102-1920x1920.jpg"
-  },
-  {
-   "id": "n1023d7e377",
-   "topic": "politik",
-   "title": "Himalaya - Dorf bei Lawine in Kaschmir verschüttet - mehr als 60 Todesopfer befürchtet",
-   "text": "Im indisch kontrollierten Teil Kaschmirs sind bei einem Lawinenabgang zahlreiche Menschen verschüttet worden.",
-   "link": "https://www.deutschlandfunk.de/dorf-bei-lawine-in-kaschmir-verschuettet-mehr-als-60-todesopfer-befuerchtet-106.html",
-   "published": "2026-12-31T16:15:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T16:15:51+00:00",
-   "img": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg"
-  },
-  {
-   "id": "nc9da667404",
-   "topic": "politik",
-   "title": "Internationale Organisation für Migration - 3.250 Menschen in diesem Jahr auf dem Weg nach Europa ums Leben gekommen",
-   "text": "In diesem Jahr sind laut Schätzungen mindestens 3.250 Menschen auf dem Weg nach Europa ums Leben gekommen oder werden vermisst. Diese Zahl nannte die Internationale Organisation für Migration in Genf.",
-   "link": "https://www.deutschlandfunk.de/3-250-menschen-in-diesem-jahr-auf-dem-weg-nach-europa-ums-leben-gekommen-100.html",
-   "published": "2026-12-31T16:15:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T16:15:51+00:00",
-   "img": "https://bilder.deutschlandfunk.de/FI/LE/_9/c5/FILE_9c5c78eb68b37a24b069578bc30c04ce/tote-bei-bootsunglue-65650233-jpg-100-768x768.jpg"
-  },
-  {
-   "id": "n4bd6154163",
-   "topic": "politik",
-   "title": "Silvester - Das Jahr 2027 hat begonnen - zunächst etwa in Neuseeland",
-   "text": "Nach und nach begrüßen Milliarden Menschen rund um die Welt heute das neue Jahr. Im Atoll Kiritimati hatte 2027 bereits um elf Uhr unserer Zeit begonnen. Es folgten um 12 Uhr Neuseeland und um 14 Uhr ein Teil Australiens. Den Abschluss machen morgen rund um den Mittag Hawaii, Amerikanisch-Samoa und zuletzt die …",
-   "link": "https://www.deutschlandfunk.de/das-jahr-2027-hat-begonnen-zunaechst-etwa-in-neuseeland-100.html",
-   "published": "2026-12-31T16:15:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T16:15:51+00:00",
-   "img": "https://bilder.deutschlandfunk.de/51/b8/2a/62/51b82a62-9f79-4683-be43-1a9e475939b4/neujahr-sydney-100-1280x1280.jpg",
-   "also": [
-    {
-     "source": "heise online",
-     "title": "heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!",
-     "link": "https://www.heise.de/news/heise-wuenscht-einen-guten-Rutsch-und-ein-gesundes-neues-Jahr-2027-11557781.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    },
-    {
-     "source": "Tagesschau",
-     "title": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
-     "link": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html"
-    }
-   ]
-  },
-  {
-   "id": "ne5d6d6403d",
-   "topic": "politik",
-   "title": "Bericht - Großspenden an Parteien 2026 zurückgegangen - höchste Summe an CDU",
-   "text": "Die Großspenden an Parteien in Deutschland sind in diesem Jahr deutlich zurückgegangen.",
-   "link": "https://www.deutschlandfunk.de/grossspenden-an-parteien-2026-zurueckgegangen-hoechste-summe-an-cdu-100.html",
-   "published": "2026-12-31T16:15:51+00:00",
-   "source": "Deutschlandfunk",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-02T16:15:51+00:00",
-   "img": "https://bilder.deutschlandfunk.de/e6/e8/64/6e/e6e8646e-aa2a-4b57-8664-dba40f373cdb/wahlplakate-landtwagswahl-sachsen-anhalt-100-1920x1920.jpg"
-  },
-  {
-   "id": "n5b3d46b3cd",
-   "topic": "wirtschaft",
-   "title": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
-   "text": "Für deutsche Autobauer war es kein gutes Jahr. Hohe Kosten, sinkende Umsätze, und chinesische Hersteller gewannen Marktanteile. Eigene Fehler verschärfen die Krise - bis 2030 droht weiterer Stellenabbau. Von Heidi Radvilas.",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
-   "published": "2026-12-31T15:47:30+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T15:47:30+00:00",
-   "img": "https://images.tagesschau.de/image/2a3ef16f-d534-46e9-8943-8a19ae9bfa6c/AAABol9VKxg/AAABnSSvrFg/16x9-big/bmw-322.jpg?width=1920"
-  },
-  {
-   "id": "nf47d0c485c",
-   "topic": "politik",
-   "title": "Diese positiven Trends brachte 2026",
-   "text": "Neben Krieg und Krisen in Deutschland und der Welt gibt es sie: die guten Nachrichten - und das in fast allen Bereichen unseres Lebens. Trendforscher Eike Wenzel ist sich sogar sicher: Einige positive Kipppunkte sind erreicht. Von Laura Bisch.",
-   "link": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
-   "published": "2026-12-31T15:29:34+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T15:29:34+00:00",
-   "img": "https://images.tagesschau.de/image/930550e1-389c-4253-a2a8-cc7adf257633/AAABosyScoY/AAABnSSvrFg/16x9-big/luchs-110.jpg?width=1920"
-  },
-  {
-   "id": "nb365cb0060",
-   "topic": "nfl",
-   "title": "NFL Week 17 picks: Experts split on Ravens at Bengals on 'TNF' and big Lions vs. Bears matchup",
-   "text": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-17-picks-experts-predictions-odds-ravens-at-bengals-tnf-lions-vs-bears/",
-   "published": "2026-12-31T14:48:56+00:00",
-   "source": "CBS Sports",
-   "type": "Sportmedium",
-   "lang": "en",
-   "expires": "2027-01-05T14:48:56+00:00",
-   "img": "https://sportshub.cbsistatic.com/i/2026/12/29/5318ff8f-ef27-4679-a6f9-8eb37704268f/joe.jpg"
-  },
-  {
-   "id": "n1c9c67c7c5",
-   "topic": "welt",
-   "title": "Warum der Synthesizer Instrument des Jahres 2027 ist",
-   "text": "In der Popmusik ist der Synthesizer allgegenwärtig. In Deutschland steht das Instrument 2027 in einem besonderen Fokus. Wie kaum ein anderes verbindet es Menschen und Kulturen.",
-   "link": "https://www.dw.com/de/warum-der-synthesizer-instrument-des-jahres-2027-ist/a-80253701?maca=de-rss-de-all-1119-xml-mrss",
-   "published": "2026-12-31T14:48:00+00:00",
-   "source": "Deutsche Welle",
-   "type": "Öffentlich-rechtlich (Auslandsrundfunk)",
-   "lang": "de",
-   "expires": "2027-01-04T14:48:00+00:00",
-   "img": "https://static.dw.com/image/80234336_302.jpg"
-  },
-  {
-   "id": "n586af2614d",
-   "topic": "wirtschaft",
-   "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
-   "text": "Das Ende des \"Tankrabatts\" sorgt für Staus an den Zapfsäulen. Viele wollen mit einem vollen Tank ins neue Jahr starten, bevor die Preise steigen. Womit müssen Autofahrer rechnen? Was bringt der Spritpreisdeckel? Und wie kann man Sprit sparen?",
-   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html",
-   "published": "2026-12-31T14:25:33+00:00",
-   "source": "Tagesschau",
-   "type": "Öffentlich-rechtlich",
-   "lang": "de",
-   "expires": "2027-01-03T14:25:33+00:00",
-   "img": "https://images.tagesschau.de/image/1fdc32b0-ebc3-4fe0-aabb-e9334de10c30/AAABostkl2Y/AAABnSSvrFg/16x9-big/tankstelle-456.jpg?width=1920",
-   "also": [
-    {
-     "source": "Deutschlandfunk",
-     "title": "Jahreswechsel - Ende des Tankrabatts: Spritpreise steigen am 1. Januar wie erwartet um rund 17 Cent",
-     "link": "https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-104.html"
     }
    ]
   }
